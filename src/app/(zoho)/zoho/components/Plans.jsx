@@ -117,8 +117,7 @@ function Plans() {
           <div className="mx-auto flex flex-col gap-4 items-center pb-10 md:pb-0">
             <h2
               className={
-                "text-center font-bold sm:font-bold text-[22px] sm:text-4xl md:text-5xl sm:leading-[44px] sm:items-center mb-0 " +
-                poppinsfont
+                "text-center font-bold sm:font-bold text-[22px] sm:text-4xl md:text-5xl sm:leading-[44px] sm:items-center mb-0 " 
               }
               id="plans"
             >
@@ -128,8 +127,7 @@ function Plans() {
             </h2>
             <h3
               className={
-                "text-center text-[#424B57] font-normal text-sm sm:text-base leading-6 md:text-lg max-w-[750px] sm:mt-2 " +
-                poppinsfont
+                "text-center text-[#424B57] font-normal text-sm sm:text-base leading-6 md:text-lg max-w-[750px] sm:mt-2 " 
               }
             >
               Run your business with scalable corporate email and secure
@@ -210,7 +208,7 @@ function Plans() {
                           <Check size={18} color="#00A871" strokeWidth={2} />
 
                           <div
-                            className={cn(item.bg, "text-sm", dmsansfont)}
+                            className={cn(item.bg, "text-sm")}
                             dangerouslySetInnerHTML={{
                               __html: item.feature,
                             }}
@@ -250,7 +248,7 @@ function Plans() {
                           <Check size={18} color="#00A871" strokeWidth={2} />
 
                           <div
-                            className={cn(item.bg, "text-sm", dmsansfont)}
+                            className={cn(item.bg, "text-sm")}
                             dangerouslySetInnerHTML={{
                               __html: item.feature,
                             }}

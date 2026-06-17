@@ -134,19 +134,14 @@ useEffect(() => {
 
       {/* Main Container with Timeline Line layout */}
       <div
-        className="relative lg:grid lg:grid-cols-12 lg:gap-16"
+        className=" relative lg:grid lg:grid-cols-12 space-y-30 lg:gap-16 "
         ref={solutionImageContainerRef}
       >
-        {/* Left Column: Scrolling Content Sections */}
-        <div className="lg:col-span-6 flex flex-col gap-40">
-          {/* Continuous Vertical Central Timeline Line (hidden on small/mobile devices) */}
-          <div className="hidden lg:block absolute left-0 top-0 bottom-0 w-px bg-gray-200" />
-
-          {solutions.map((item, index) => (
-            <div
+        {solutions.map((item, index)=>(
+          <React.Fragment>
+             <div
               key={item.id}
-              ref={(el) => (solutionSectionRef.current[index] = el)}
-              className="relative pl-20 "
+              className="relative pl-20 lg:col-span-7"
             >
               {/* Timeline Icon Node Badge */}
               <div className="hidden text-2xl lg:flex absolute left-0 -translate-x-1/2 w-12 h-12 rounded-full bg-white border border-gray-100 shadow-md items-center justify-center z-10 font-bold  text-slate-700">
@@ -168,70 +163,20 @@ useEffect(() => {
                 
               </div>
 
-              {/* Mobile Image (shown only on small screens) */}
-              <div className="lg:hidden mt-8">
+             
+            </div>
+
+              <div className="lg:col-span-5 lg:sticky lg:top-[30%]">
                 <Image
                   src={item.image}
                   height={1000}
                   width={1000}
                   alt={item.title}
-                  className="w-full object-contain rounded-lg"
+                  className="w-full bg-white object-contain rounded-lg"
                 />
               </div>
-            </div>
-          ))}
-        </div>
-
-        {/* Right Column: Stacked Images with ClipPath Reveal */}
-        <div className="hidden lg:block lg:col-span-6 h-full relative">
-          <div className="mx-auto max-w-2xl px-10 sticky top-20">
-            {/* Laptop Frame */}
-            <div className="relative overflow-hidden rounded-t-3xl bg-zinc-950 p-3">
-              {/* Top Notch */}
-              <div className="absolute inset-x-0 top-0 flex items-center justify-center">
-                <div className="flex h-6 w-20 items-center justify-center rounded-b-md bg-zinc-950">
-                  <div className="size-1.25 rounded-full bg-zinc-800 ring-2 ring-zinc-700/75"></div>
-                </div>
-              </div>
-
-              {/* Screen Glow */}
-              <div className="absolute inset-x-10 bottom-0 h-2 bg-white blur-xl"></div>
-
-              {/* Stacked Images Container */}
-              <div className="aspect-16/10 w-full overflow-hidden rounded-t-2xl relative">
-                {solutions.map((solution, index) => (
-                  <div
-                    key={solution.id}
-                    ref={(el) => (solutionImagesRef.current[index] = el)}
-                    className="absolute inset-0 w-full h-full"
-                    style={{
-                      clipPath: index === 0 ? "inset(0% 0% 0% 0%)" : "inset(100% 0% 0% 0%)",
-                      zIndex: index + 1,
-                    }}
-                  >
-                    <Image
-                      src={solution.image}
-                      alt={solution.title}
-                      fill
-                      className="object-cover"
-                    />
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            {/* Laptop Base */}
-            <div className="-mx-10 pb-1">
-              <div className="relative h-4 w-full rounded-b-2xl bg-linear-to-r from-zinc-800 via-zinc-950 to-zinc-800">
-                <div className="absolute inset-0 flex items-start justify-center">
-                  <div className="h-1.75 w-20 rounded-b-md border-x border-b border-zinc-600/25 bg-linear-to-r from-zinc-800 via-zinc-700 to-zinc-800 opacity-75"></div>
-                </div>
-                <div className="absolute -bottom-1 left-8 h-1 w-10 rounded-b-full bg-zinc-900"></div>
-                <div className="absolute right-8 -bottom-1 h-1 w-10 rounded-b-full bg-zinc-900"></div>
-              </div>
-            </div>
-          </div>
-        </div>
+          </React.Fragment>
+        ))}
       </div>
     </section>
   );

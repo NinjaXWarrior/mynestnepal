@@ -6,6 +6,7 @@ import Image from "next/image";
 import { useState } from "react";
 // Path to your local or fetched JSON configuration file
 import data from "@/data/microsoft-azure.json";
+import HoverButton from "@/components/ui/HoverButton";
 
 export default function Secured() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -47,23 +48,27 @@ export default function Secured() {
             {ecosystem_section.description}
           </p>
           <div className="flex mt-3 gap-3 sm:gap-6">
-            <Button
+            <HoverButton
               href={ecosystem_section.primary_btn.link}
               role="link"
               aria-label={ecosystem_section.primary_btn.aria_label}
               className="bg-[#4580FF] text-white"
             >
               {ecosystem_section.primary_btn.text}
-            </Button>
+            </HoverButton>
             <div className="flex">
-              <Button
+              <HoverButton
                 onClick={() => setIsModalOpen(true)}
                 aria-label={ecosystem_section.secondary_btn.aria_label}
                 variant="outline"
-                className="text-[#4580FF] !border-[#4580FF]"
+                className=" text-[#4580FF]! !border-[#4580FF]"
               >
                 {ecosystem_section.secondary_btn.text}
-              </Button>
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M7.58398 2.9165H11.084V6.4165" stroke="#0078D4" stroke-width="1.16667" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M11.0827 2.9165L2.91602 11.0832" stroke="#0078D4" stroke-width="1.16667" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+              </HoverButton>
             </div>
           </div>
         </div>

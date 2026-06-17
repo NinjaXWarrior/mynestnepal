@@ -210,7 +210,7 @@ function Plans() {
                       <Check size={18} color="#00A871" strokeWidth={2} />
 
                       <div
-                        className={cn(item.bg, "text-sm", dmsansfont)}
+                        className={cn(item.bg, "text-sm")}
                         dangerouslySetInnerHTML={{
                           __html: item.feature,
                         }}
@@ -291,7 +291,7 @@ function Plans() {
                       <Check size={18} color="#00A871" strokeWidth={2} />
 
                       <div
-                        className={cn(item.bg, "text-sm", dmsansfont)}
+                        className={cn(item.bg, "text-sm")}
                         dangerouslySetInnerHTML={{
                           __html: item.feature,
                         }}
@@ -375,7 +375,7 @@ function Plans() {
                       <Check size={18} color="#00A871" strokeWidth={2} />
 
                       <div
-                        className={cn(item.bg, "text-sm", dmsansfont)}
+                        className={cn(item.bg, "text-sm")}
                         dangerouslySetInnerHTML={{
                           __html: item.feature,
                         }}

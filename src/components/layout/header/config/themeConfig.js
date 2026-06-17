@@ -29,7 +29,7 @@ export const dropdownBgColorMap = {
     "/zoho-partner-in-nepal/": "bg-gradient-to-b from-[#DDF7F2] to-[#EAF9F5] ",
   "/google-cloud/": "bg-[#EBF1FF]",
 
-  default: "bg-[#F6F8FA]"
+  default: "bg-[#F0F3F8] shadow! "
 };
 
 export const dropdownBorderColorMap = {
@@ -40,7 +40,7 @@ export const dropdownBorderColorMap = {
   "/zoho-bigin/": "border-b-1 border-t-0! border-[#fff]!",
   "/zoho-partner-in-nepal/": "border-b-1 border-t-0! border-[#fff]!",
   "/microsoft-power-bi-in-nepal/": "border-t-[#FF7605]",
-  default: "border-t-0 shadow-none!"
+  default: "border-t-0 shadow-[0_8px_12px_-4px_rgba(0,0,0,0.15)]! "
 };
 
 export const dropdownDescColorMap = {

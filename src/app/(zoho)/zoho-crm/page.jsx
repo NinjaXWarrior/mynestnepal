@@ -1,3 +1,4 @@
+import GradientWrapper from "@/app/(microsoft)/microsoft-office-365/components/GradientWrapper";
 import TrustedBy from "@/components/home/TrustedBy";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
@@ -15,8 +16,6 @@ import SEOSchema from "./component/SEOSchema";
 import SEOScript from "./component/SEOScript";
 import TeamsSection from "./component/WorkTogether";
 import ZiaAgentsSection from "./component/ZiaAgents";
-import GradientWrapper from "@/app/(microsoft)/microsoft-office-365/components/GradientWrapper";
-import TabbedFeatureSection from "@/components/reusables/TabbedFeatureSection";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -51,7 +50,7 @@ function page() {
         <SEOSchema />
         <Hero />
         </GradientWrapper>
-        <TrustedBy bgColor="bg-[#FFF2E0] pt-10"/>
+        <TrustedBy showBorder={false} bgColor="bg-[#FFF2E0] "/>
         <HostingPlans />
         <TeamsSection/>
         <Features />

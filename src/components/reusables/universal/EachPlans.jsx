@@ -16,8 +16,10 @@ function EachPlans({
   children,
   border,
   height,
-  primaryColor = " bg-gradient-to-r from-[#1A326D] to-[#045DC3] ",
+  primaryColor = "",
   chevronColor = "border-[#2267ee]",
+  activeBtn = " bg-gradient-to-r from-[#1A326D] to-[#045DC3] ",
+  inActiveBtn = "border-[#DADCE0] text-[#045DC3]"
 }) {
   const currentDate = new Date();
 
@@ -110,8 +112,8 @@ function EachPlans({
 
           
           <div className="flex flex-col items-start w-full pb-2">
-            <div className="flex items-end justify-start mb-3">
-              <div className={`text-[34px] font-semibold ` }>
+            <div className="flex items-end flex-wrap justify-start mb-3">
+              <div className={`text-[30px] font-semibold ` }>
                 <span className="text-lg">Rs.</span>
                 {offer && offer === "active" ? (
                   <>
@@ -200,7 +202,7 @@ function EachPlans({
 
           <Link
             href={buyLink}
-            className={`py-2 border px-12 rounded-full text-center mt-1 hover:shadow-lg  hover:opacity-90 border-[#DADCE0] transition-all duration-300 ease-in-out w-full ${featured ? `${primaryColor} text-white border-0 ` : 'bg-transparent text-[#045DC3]'}`}
+            className={`py-2 border px-12 rounded-full text-center mt-1 hover:shadow-lg  hover:opacity-90  transition-all duration-300 ease-in-out w-full ${featured ? `${primaryColor} text-white border-0 ${activeBtn} ` : `bg-transparent  ${inActiveBtn}`}`}
           >
             <div className={" font-semibold " }>{buttonName}</div>
           </Link>

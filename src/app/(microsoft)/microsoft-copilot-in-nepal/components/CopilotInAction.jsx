@@ -10,7 +10,7 @@ export default function CopilotActionSection() {
       <div className="relative w-full max-w-3xl lg:max-w-6xl flex flex-col items-center z-10">
         {/* Section Title */}
         <h2 className="text-3xl md:text-4xl font-semibold text-slate-400 text-center mb-8 tracking-tight">
-          Copilot in Action
+         One Platform - Endless Possibilities
         </h2>
 
         <div className="w-full aspect-video rounded-xl overflow-hidden">
@@ -19,10 +19,7 @@ export default function CopilotActionSection() {
 
         {/* Bottom Detailed Promo Text */}
         <p className="mt-12 max-w-7xl text-center  text-slate-700 font-normal leading-relaxed px-4">
-          Supercharge productivity, streamline tasks, and uncover insights in
-          seconds with secure AI chat powered by Work IQ. It works across
-          Microsoft apps and gives everyone access to agents—all in the flow of
-          work.
+       Watch Copilot in action across Microsoft 365 apps from drafting content and analyzing data to summarizing emails and managing tasks, helping the team work more efficiently every day. 
         </p>
       </div>
     </section>

@@ -172,13 +172,13 @@ const Hero = () => {
       href: "#contact",
       ariaLabel: "Get a service quotation",
       className:
-        "border-2 border-gray-600 text-gray-600 hover:border-blue-500 hover:text-blue-500 active:scale-95 rounded-lg text-xs sm:text-sm md:text-base px-3 py-2 md:px-4 md:py-3 transition-all duration-200",
+        "border-2 border-gray-600 text-gray-600  active:scale-95 rounded-lg text-xs sm:text-sm md:text-base px-3 py-2 md:px-4 md:py-3 transition-all duration-200",
     },
   };
 
   return (
     <section
-      className="bg-cover bg-center bg-no-repeat rounded-b-4xl"
+      className="bg-cover bg-center min-h-[85vh] flex justify-center items-center bg-no-repeat rounded-b-4xl"
  
     >
       <div className="container mx-auto grid grid-cols-1 items-center lg:grid-cols-5 gap-6   md:py-4 xl:py-8">

@@ -35,7 +35,7 @@ const logos = [
 ];
 
 
-const TrustedBy = ({ bgColor = "" }) => {
+const TrustedBy = ({ bgColor = "", showBorder=true }) => {
   const [emblaRef] = useEmblaCarousel({ loop: true }, [
     AutoScroll({ speed: 1, stopOnInteraction: false, stopOnMouseEnter: true }),
   ]);
@@ -45,7 +45,7 @@ const TrustedBy = ({ bgColor = "" }) => {
   return (
     <section className={`${bgColor}`}>
       <div className=" p-2 lg:p-4 mt-4 container">
-      <div className="h-0.5 w-full mb-3 lg:mb-0 bg-linear-to-r from-gray-50/50 via-gray-200 to-gray-50/50"/>
+      {showBorder && <div className="h-0.5 w-full mb-3 lg:mb-0 bg-linear-to-r from-gray-50/50 via-gray-200 to-gray-50/50"/>}
         <div className=" flex justify-center">
           <div className="w-full lg:divide-x-2 divide-[#36415331] flex flex-col lg:flex-row items-center">
             <div
@@ -99,7 +99,7 @@ const TrustedBy = ({ bgColor = "" }) => {
             </div>
           </div>
         </div>
-         <div className="h-0.5 w-full bg-linear-to-r from-gray-50/50 via-gray-200 to-gray-50/50"/>
+         {showBorder && <div className="h-0.5 w-full bg-linear-to-r from-gray-50/50 via-gray-200 to-gray-50/50"/>}
       </div>
     </section>
   );

@@ -1,429 +1,154 @@
 "use client";
 
-import EachPlans from "@/components/reusables/universal/EachPlans";
-import { cn } from "@/lib/utils";
-import { Check } from "lucide-react";
-import React, { useEffect, useMemo, useRef, useState } from "react";
-import whmcsData from "../../../../../data/whmcs.json";
 import { useBillingCycle } from "@/context/BillingCycleContext";
+import React, { useMemo } from "react";
+import whmcsData from "../../../../../data/whmcs.json";
+import { PlanGrid } from "@/components/pricing/plangrid";
+import AdditionalPurchases from "./Additional";
+import { PlanTabs } from "@/components/pricing/PlansTabs";
+import { BillingToggle } from "@/components/pricing/BillingToggle";
+
+
+
+// Helper to build plan objects with dynamic prices
+const buildPlans = (
+  prices,
+  billingCycle,
+  refFrom,
+  activeOffer
+) => {
+  const planConfigs = [
+    {
+      slug: "zoho-crm-standard",
+      title: "CRM Standard",
+      motto: "Streamline your business with Zoho CRM Standard.",
+      features: zohoCRMStandard,
+    },
+    {
+      slug: "zoho-crm-professional",
+      title: "CRM Professional",
+      motto: "Maximize growth and profit with Zoho CRM Professional.",
+      features: zohoCRMProfessional,
+    },
+    {
+      slug: "zoho-crm-enterprise",
+      title: "CRM Enterprise",
+      motto: "Boost efficiency and growth with Zoho CRM Enterprise.",
+      featured: true,
+      features: zohoCRMEnterprise,
+    },
+    {
+      slug: "zoho-crm-ultimate",
+      title: "CRM Ultimate",
+      motto: "Achieve peak potential with Zoho CRM Ultimate.",
+      features: zohoCRMUltimate,
+    },
+  ];
+
+  return planConfigs.map((config) => {
+    const price = prices[config.slug]?.[billingCycle] ?? 0;
+    const isOffer = refFrom === activeOffer;
+    const savings =
+      billingCycle === "monthly"
+        ? isOffer
+          ? "10% Savings"
+          : "No Savings"
+        : billingCycle === "annually"
+        ? isOffer
+          ? "60% Savings"
+          : "50% Savings"
+        : isOffer
+        ? "80% Savings"
+        : "70% Savings";
+
+    const buyLink = `https://myaccount.nestwebhost.com/store/zoho-crm/${config.slug}?billingcycle=${billingCycle}${
+      refFrom ? `&promocode=${refFrom.toUpperCase()}` : ""
+    }`;
+
+    return {
+      ...config,
+      price,
+      billingCycle,
+      buyLink,
+      savings,
+      offer: isOffer ? "active" : "inactive",
+    };
+  });
+};
 
 function HostingPlans() {
-  // const [billingCycle, setBillingCycle] = React.useState("annually");
-  const { billingCycle, setBillingCycle } = useBillingCycle();
-  const [pageCount, setPageCount] = useState(0);
-  const [activeIndex, setActiveIndex] = useState(0);
+  const { billingCycle } = useBillingCycle();
+  const refFrom = "none";
+  const activeOffer = "nestnew81";
 
-  const [updatedPrices, setUpdatedPrices] = React.useState({
-    "zoho-crm-standard": {
-      monthly: 0,
-      annually: 0,
-      triennially: 0,
-    },
-    "zoho-crm-professional": {
-      monthly: 0,
-      annually: 0,
-      triennially: 0,
-    },
-    "zoho-crm-enterprise": {
-      monthly: 0,
-      annually: 0,
-      triennially: 0,
-    },
-    "zoho-crm-ultimate": {
-      monthly: 0,
-      annually: 0,
-      triennially: 0,
-    },
+  // Fetch prices from WHMCS JSON
+  const [priceMap, setPriceMap] = React.useState({
+    "zoho-crm-standard": { monthly: 0, annually: 0, triennially: 0 },
+    "zoho-crm-professional": { monthly: 0, annually: 0, triennially: 0 },
+    "zoho-crm-enterprise": { monthly: 0, annually: 0, triennially: 0 },
+    "zoho-crm-ultimate": { monthly: 0, annually: 0, triennially: 0 },
   });
 
-  const ref = useRef(null);
-
   useMemo(() => {
-    const getPrices = async () => {
-      const data = whmcsData.products.product;
-
-      data.map((item) => {
-        if (item.slug === "zoho-crm-standard") {
-          setUpdatedPrices((prev) => ({
-            ...prev,
-            "zoho-crm-standard": {
-              monthly: item.pricing.NPR.monthly,
-              annually: item.pricing.NPR.annually,
-              triennially: item.pricing.NPR.triennially,
-            },
-          }));
-        } else if (item.slug === "zoho-crm-professional") {
-          setUpdatedPrices((prev) => ({
-            ...prev,
-            "zoho-crm-professional": {
-              monthly: item.pricing.NPR.monthly,
-              annually: item.pricing.NPR.annually,
-              triennially: item.pricing.NPR.triennially,
-            },
-          }));
-        } else if (item.slug === "zoho-crm-enterprise") {
-          setUpdatedPrices((prev) => ({
-            ...prev,
-            "zoho-crm-enterprise": {
-              monthly: item.pricing.NPR.monthly,
-              annually: item.pricing.NPR.annually,
-              triennially: item.pricing.NPR.triennially,
-            },
-          }));
-        } else if (item.slug === "zoho-crm-ultimate") {
-          setUpdatedPrices((prev) => ({
-            ...prev,
-            "zoho-crm-ultimate": {
-              monthly: item.pricing.NPR.monthly,
-              annually: item.pricing.NPR.annually,
-              triennially: item.pricing.NPR.triennially,
-            },
-          }));
-        }
-      });
-    };
-    getPrices();
+    const data = whmcsData.products.product;
+    const newPrices = { ...priceMap };
+    data.forEach((item) => {
+      if (item.slug in newPrices) {
+        newPrices[item.slug] = {
+          monthly: item.pricing.NPR.monthly,
+          annually: item.pricing.NPR.annually,
+          triennially: item.pricing.NPR.triennially,
+        };
+      }
+    });
+    setPriceMap(newPrices);
   }, []);
 
-  useEffect(() => {
-    const container = ref.current;
-    if (!container) return;
+  // Build plan objects for the current billing cycle
+  const mainPlans = useMemo(
+    () => buildPlans(priceMap, billingCycle, refFrom, activeOffer),
+    [priceMap, billingCycle]
+  );
 
-    const updatePageCount = () => {
-      const pages = Math.ceil(container.scrollWidth / container.clientWidth);
-      setPageCount(pages);
-    };
-
-    const handleScroll = () => {
-      if (!container) return;
-      const index = Math.round(container.scrollLeft / container.clientWidth);
-      setActiveIndex(index);
-    };
-
-    updatePageCount();
-    container.addEventListener("scroll", handleScroll);
-    window.addEventListener("resize", updatePageCount);
-
-    return () => {
-      container.removeEventListener("scroll", handleScroll);
-      window.removeEventListener("resize", updatePageCount);
-    };
-  }, []);
-
-  const scrollToSlide = (index) => {
-    if (ref.current) {
-      const width = ref.current.clientWidth;
-      ref.current.scrollTo({
-        left: width * index,
-        behavior: "smooth",
-      });
-    }
-  };
+  // Tabs configuration
+  const tabs = [
+    {
+      label: "Email & Collaboration Suite",
+      content: <PlanGrid plans={mainPlans} />,
+    },
+    {
+      label: "Additional Purchase",
+      content: <AdditionalPurchases />,
+    },
+  ];
 
   return (
-    <>
-      <section className="mt-16 plans-gradient" id="plans">
-        <div className="container lg:px-0">
-          <div className="mx-auto flex flex-col gap-4 items-center">
-            <h2
-              className={
-                "text-center font-bold sm:leading-[44px] sm:font-bold text-[22px] sm:text-4xl md:text-5xl sm:items-center mb-0 "
-              }
-              id="plans"
-            >
-          Choose the Best <span className="zoho-crm-text-gradient">Zoho CRM</span> for Your Business
-              
-            </h2>
-            <h3
-              className={
-                "text-center text-[#424B57] font-normal text-sm sm:text-base leading-6 md:text-lg max-w-175 sm:mt-2 "
-              }
-            >
-            Find the perfect plan to simplify your sales operations and accelerate deal closures.
-            </h3>
-          </div>
+    <section className="my-16  container mx-auto">
+      {/* Heading */}
+      <div className="text-center max-w-3xl mx-auto">
+        <h2 className="font-bold text-2xl sm:text-4xl md:text-5xl mb-2">
+          Choose the Best{" "}
+          <span className="bg-[#2267ee] text-transparent bg-clip-text">
+            Zoho CRM
+          </span>{" "}
+          for Your Business
+        </h2>
+        <p className="text-[#424B57] text-sm sm:text-base md:text-lg">
+          Find the perfect plan to simplify your sales operations and accelerate
+          deal closures.
+        </p>
+      </div>
 
-          <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
-            <div
-              className={
-                "flex bg-transparent border border-gray-300 rounded-[46px] px-1 py-1 font-normal text-[13px] md:text-[14px] relative items-center justify-center "
-              }
-            >
-              <div
-                className={
-                  billingCycle === "monthly"
-                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-medium md:font-bold"
-                    : "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-medium md:font-bold"
-                }
-                onClick={() => setBillingCycle("monthly")}
-              >
-                Monthly
-                <span className="text-[14.5px] font-[300] hidden md:flex text-center">
-                  Great for short-term value and growth
-                </span>
-              </div>
-              <div
-                className={
-                  billingCycle === "annually"
-                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-medium md:font-bold"
-                    : "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-medium md:font-bold"
-                }
-                onClick={() => setBillingCycle("annually")}
-              >
-                Annually
-                <span className="text-[14.5px] font-[300] hidden md:flex text-center">
-                  A balanced choice for steady progress.
-                </span>
-              </div>
-            </div>
-          </div>
-          <div className="flex justify-center my-8 gap-4">
-            {pageCount > 1 && (
-              <div className="flex justify-center my-8 gap-4">
-                {Array.from({ length: pageCount }, (_, i) => (
-                  <button
-                    key={i}
-                    onClick={() => scrollToSlide(i)}
-                    className={`h-2 rounded-full transition-all ${activeIndex === i ? "bg-black w-14" : "bg-black/25 w-8"
-                      }`}
-                  />
-                ))}
-              </div>
-            )}
-          </div>
 
-          <div
-            onMouseOver={() => {
-              const html = document.querySelector("html");
-              html.style.overscrollBehaviorX = "none";
-
-              const body = document.querySelector("body");
-              body.style.overscrollBehaviorX = "none";
-
-              if (window?.safari) {
-                history.pushState(null, null, location.href);
-                window.onpopstate = function () {
-                  history.go(1);
-                };
-              }
-            }}
-            onMouseOut={() => {
-              const html = document.querySelector("html");
-              html.style.overscrollBehaviorX = "auto";
-
-              const body = document.querySelector("body");
-              body.style.overscrollBehaviorX = "auto";
-            }}
-
-            className="w-full "
-          >
-            <div
-              className="w-full h-full  flex mx-auto overflow-x-scroll"
-              ref={ref}
-              style={{ scrollbarWidth: "none" }}
-            >
-              <EachPlans
-                height={"min-h-[830px] bg-white"}
-                border="border-[2px] border-[#e5e7eb]"
-                productTitle="CRM Standard"
-                productMoto="Streamline your business with Zoho CRM Standard."
-                price={
-                  billingCycle === "monthly"
-                    ? updatedPrices["zoho-crm-standard"].monthly
-                    : billingCycle === "annually"
-                      ? updatedPrices["zoho-crm-standard"].annually
-                      : updatedPrices["zoho-crm-standard"].triennially
-                }
-                billingCycle={billingCycle}
-                buyLink={`https://myaccount.nestwebhost.com/store/zoho-crm/zoho-crm-standard?billingcycle=${billingCycle === "monthly"
-                  ? "monthly"
-                  : billingCycle === "annually"
-                    ? "annually"
-                    : "triennially"
-                  }`}
-                duration="user/mo"
-                buttonName={"Buy Now"}
-                savings={
-                  billingCycle === "monthly"
-                    ? "with a 1-mo term (No Savings)"
-                    : billingCycle === "annually"
-                      ? "with a 1-yr term (upto 34% Savings)"
-                      : "with a 3-yr term (70% Savings)"
-                }
-              >
-                {zohoCRMStandard?.map((item, index) => (
-                  <ul key={index} className="space-y-1 mt-4">
-                    {item.divider ? (
-                      <div className="min-h-[1px] w-full bg-gray-200"></div>
-                    ) : (
-                      <li className="flex items-center justify-start gap-1">
-                        <Check size={18} color="#00A871" strokeWidth={2} />
-
-                        <div
-                          className={cn(item.bg, "text-sm")}
-                          dangerouslySetInnerHTML={{
-                            __html: item.feature,
-                          }}
-                        ></div>
-                      </li>
-                    )}
-                  </ul>
-                ))}
-              </EachPlans>
-              <EachPlans
-                border="border-y-[2px] border-[#e5e7eb]"
-                height={"min-h-[830px] bg-white"}
-                productTitle="CRM Professional"
-                productMoto="Maximize growth and profit with Zoho CRM Professional."
-                price={
-                  billingCycle === "monthly"
-                    ? updatedPrices["zoho-crm-professional"].monthly
-                    : billingCycle === "annually"
-                      ? updatedPrices["zoho-crm-professional"].annually
-                      : updatedPrices["zoho-crm-professional"].triennially
-                }
-                billingCycle={billingCycle}
-                buyLink={`https://myaccount.nestwebhost.com/store/zoho-crm/zoho-crm-professional?billingcycle=${billingCycle === "monthly"
-                  ? "monthly"
-                  : billingCycle === "annually"
-                    ? "annually"
-                    : "triennially"
-                  }`}
-                duration="user/mo"
-                buttonName={"Buy Now"}
-                savings={
-                  billingCycle === "monthly"
-                    ? "with a 1-mo term (No Savings)"
-                    : billingCycle === "annually"
-                      ? "with a 1-yr term (upto 34% Savings)"
-                      : "with a 3-yr term (70% Savings)"
-                }
-              >
-                {zohoCRMProfessional?.map((item, index) => (
-                  <ul key={index} className="space-y-1 mt-4">
-                    {item.divider ? (
-                      <div className="min-h-[1px] w-full bg-gray-200"></div>
-                    ) : (
-                      <li className="flex items-center justify-start gap-1">
-                        <Check size={18} color="#00A871" strokeWidth={2} />
-
-                        <div
-                          className={cn(item.bg, "text-sm")}
-                          dangerouslySetInnerHTML={{
-                            __html: item.feature,
-                          }}
-                        ></div>
-                      </li>
-                    )}
-                  </ul>
-                ))}
-              </EachPlans>
-              <EachPlans
-                border="border-[2px] border-[#e5e7eb]"
-                height={"min-h-[830px] bg-white"}
-                productTitle="CRM Enterprise"
-                productMoto="Boost efficiency and growth with Zoho CRM Enterprise."
-                featured={true}
-                price={
-                  billingCycle === "monthly"
-                    ? updatedPrices["zoho-crm-enterprise"].monthly
-                    : billingCycle === "annually"
-                      ? updatedPrices["zoho-crm-enterprise"].annually
-                      : updatedPrices["zoho-crm-enterprise"].triennially
-                }
-                billingCycle={billingCycle}
-                buyLink={`https://myaccount.nestwebhost.com/store/zoho-crm/zoho-crm-enterprise?billingcycle=${billingCycle === "monthly"
-                  ? "monthly"
-                  : billingCycle === "annually"
-                    ? "annually"
-                    : "triennially"
-                  }`}
-                duration="user/mo"
-                buttonName={"Buy Now"}
-                savings={
-                  billingCycle === "monthly"
-                    ? "with a 1-mo term (No Savings)"
-                    : billingCycle === "annually"
-                      ? "with a 1-yr term (upto 34% Savings)"
-                      : "with a 3-yr term (70% Savings)"
-                }
-              >
-                {zohoCRMEnterprise?.map((item, index) => (
-                  <ul key={index} className="space-y-1 mt-4">
-                    {item.divider ? (
-                      <div className="min-h-[1px] w-full bg-gray-200"></div>
-                    ) : (
-                      <li className="flex items-center justify-start gap-1">
-                        <Check size={18} color="#00A871" strokeWidth={2} />
-
-                        <div
-                          className={cn(item.bg, "text-sm")}
-                          dangerouslySetInnerHTML={{
-                            __html: item.feature,
-                          }}
-                        ></div>
-                      </li>
-                    )}
-                  </ul>
-                ))}
-              </EachPlans>
-              <EachPlans
-                height={"min-h-[830px] bg-white"}
-                border="border-y-[2px] border-r-[2px] border-[#e5e7eb]"
-                productTitle="CRM Ultimate"
-                productMoto="Achieve peak potential with Zoho CRM Ultimate."
-                price={
-                  billingCycle === "monthly"
-                    ? updatedPrices["zoho-crm-ultimate"].monthly
-                    : billingCycle === "annually"
-                      ? updatedPrices["zoho-crm-ultimate"].annually
-                      : updatedPrices["zoho-crm-ultimate"].triennially
-                }
-                billingCycle={billingCycle}
-                buyLink={`https://myaccount.nestwebhost.com/store/zoho-crm/zoho-crm-ultimate?billingcycle=${billingCycle === "monthly"
-                  ? "monthly"
-                  : billingCycle === "annually"
-                    ? "annually"
-                    : "triennially"
-                  }`}
-                duration="user/mo"
-                buttonName={"Buy Now"}
-                savings={
-                  billingCycle === "monthly"
-                    ? "with a 1-mo term (No Savings)"
-                    : billingCycle === "annually"
-                      ? "with a 1-yr term (upto 34% Savings)"
-                      : "with a 3-yr term (70% Savings)"
-                }
-              >
-                {zohoCRMUltimate?.map((item, index) => (
-                  <ul key={index} className="space-y-1 mt-4">
-                    {item.divider ? (
-                      <div className="min-h-[1px] w-full bg-gray-200"></div>
-                    ) : (
-                      <li className="flex items-center justify-start gap-1">
-                        <Check size={18} color="#00A871" strokeWidth={2} />
-
-                        <div
-                          className={cn(item.bg, "text-sm")}
-                          dangerouslySetInnerHTML={{
-                            __html: item.feature,
-                          }}
-                        ></div>
-                      </li>
-                    )}
-                  </ul>
-                ))}
-              </EachPlans>
-            </div>
-          </div>
-        </div>
-      </section>
-    </>
+      {/* Tabs + Content */}
+      <PlanTabs tabs={tabs} className="mt-4" />
+    </section>
   );
 }
 
 export default HostingPlans;
+
+
 
 const zohoCRMStandard = [
   {
@@ -501,13 +226,7 @@ const zohoCRMProfessional = [
     feature: "<b>Google Ads</b> Integration",
     bg: "",
   },
-  {
-    divider: true,
-  },
-  {
-    feature: "<b>+ Everything in Standard</b>",
-    bg: "bg-[#BBFFAA]",
-  },
+
 ];
 
 const zohoCRMEnterprise = [
@@ -547,13 +266,7 @@ const zohoCRMEnterprise = [
     feature: "<b>Sandbox</b> - Testing Environment",
     bg: "",
   },
-  {
-    divider: true,
-  },
-  {
-    feature: "<b>+ Everything in Professional</b>",
-    bg: "bg-[#BBFFAA]",
-  },
+
 ];
 
 const zohoCRMUltimate = [
@@ -593,11 +306,5 @@ const zohoCRMUltimate = [
     feature: "<b>Enhanced</b> Security",
     bg: "",
   },
-  {
-    divider: true,
-  },
-  {
-    feature: "<b>+ Everything in Enterprise</b>",
-    bg: "bg-[#BBFFAA]",
-  },
+
 ];

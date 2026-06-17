@@ -2,7 +2,7 @@ import React from 'react';
 
 export default function ServicesGrid() {
   return (
-    <section className="w-full  py-16 px-4 md:py-24 font-sans overflow-hidden">
+    <section className="w-full  py-16 px-4 md:py-24  overflow-hidden">
       <div className="max-w-7xl mx-auto space-y-16">
         
         {/* Centered Top Header Block */}
