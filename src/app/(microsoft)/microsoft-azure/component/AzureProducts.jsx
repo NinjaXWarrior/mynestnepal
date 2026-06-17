@@ -1,36 +1,32 @@
 import React from 'react';
-import { 
-  Layers, Lightbulb, Github, Box, Globe, Cpu, Activity,
-  Database, Server, Shield, MessageSquare, Search, Monitor, Phone
-} from 'lucide-react';
 import Image from 'next/image';
 import HoverButton from '@/components/ui/HoverButton';
 
-// Product data array based on image_06f78e.png
+// Product data array with actual Azure product icons
 const products = [
-  { name: 'Foundry', icon: Layers, color: 'text-blue-600' },
-  { name: 'SalesIQ', icon: Lightbulb, color: 'text-orange-500' },
-  { name: 'Github', icon: Github, color: 'text-slate-900' },
-  { name: 'Kube..', icon: Box, color: 'text-purple-600' },
-  { name: 'Cosmos', icon: Globe, color: 'text-cyan-500' },
-  { name: 'Arc', icon: Cpu, color: 'text-sky-600' },
-  { name: 'Fabric', icon: Layers, color: 'text-emerald-500' },
+  { name: 'Foundry', imageSrc: '/revamp/microsoft-azure/icons/foundry.png' },
+  { name: 'SalesIQ', imageSrc: '/revamp/microsoft-azure/icons/salesiq.png' },
+  { name: 'Github', imageSrc: '/revamp/microsoft-azure/icons/github.png' },
+  { name: 'Kube..', imageSrc: '/revamp/microsoft-azure/icons/kubernetics.png' },
+  { name: 'Cosmos', imageSrc: '/revamp/microsoft-azure/icons/cosmos.png' },
+  { name: 'Arc', imageSrc: '/revamp/microsoft-azure/icons/arch.png' },
+  { name: 'Fabric', imageSrc: '/revamp/microsoft-azure/icons/fabric.png' },
   
-  { name: 'SQL D.', icon: Database, color: 'text-blue-500' },
-  { name: 'Postgre.', icon: Database, color: 'text-blue-600' },
-  { name: 'SQL D', icon: Database, color: 'text-blue-500' },
-  { name: 'SalesIQ', icon: Lightbulb, color: 'text-blue-600' },
-  { name: 'SQL VM', icon: Server, color: 'text-indigo-500' },
-  { name: 'MySql', icon: Database, color: 'text-cyan-600' },
-  { name: 'Linux', icon: Monitor, color: 'text-yellow-500' },
+  { name: 'SQL D.', imageSrc: '/revamp/microsoft-azure/icons/sqld.png' },
+  { name: 'Postgre.', imageSrc: '/revamp/microsoft-azure/icons/mysqld.png' },
+  { name: 'SQL D', imageSrc: '/revamp/microsoft-azure/icons/mysqld2.png' },
+  { name: 'SalesIQ', imageSrc: '/revamp/microsoft-azure/icons/salesiq2.png' },
+  { name: 'SQL VM', imageSrc: '/revamp/microsoft-azure/icons/sqlvm.png' },
+  { name: 'MySql', imageSrc: '/revamp/microsoft-azure/icons/mysql.png' },
+  { name: 'Linux', imageSrc: '/revamp/microsoft-azure/icons/monitor.png' },
   
-  { name: 'SQL MI', icon: Server, color: 'text-blue-500' },
-  { name: 'Oracle AI', icon: Database, color: 'text-red-500' },
-  { name: 'SalesIQ', icon: Lightbulb, color: 'text-emerald-600' },
-  { name: 'AI Bot', icon: MessageSquare, color: 'text-sky-500' },
-  { name: 'AI Sear.', icon: Search, color: 'text-blue-500' },
-  { name: 'Monit.', icon: Activity, color: 'text-blue-400' },
-  { name: 'Voice', icon: Phone, color: 'text-blue-600' },
+  { name: 'SQL MI', imageSrc: '/revamp/microsoft-azure/icons/sqlmi.png' },
+  { name: 'Oracle AI', imageSrc: '/revamp/microsoft-azure/icons/oracleai.png' },
+  { name: 'SalesIQ', imageSrc: '/revamp/microsoft-azure/icons/copilot.png' },
+  { name: 'AI Bot', imageSrc: '/revamp/microsoft-azure/icons/aibot.png' },
+  { name: 'AI Sear.', imageSrc: '/revamp/microsoft-azure/icons/aisearch.png' },
+  { name: 'Monit.', imageSrc: '/revamp/microsoft-azure/icons/monitor.png' },
+  { name: 'Voice', imageSrc: '/revamp/microsoft-azure/icons/voice.png' },
 ];
 
 export default function AzureProductsSection() {
@@ -53,29 +49,32 @@ export default function AzureProductsSection() {
           <h2 className="text-3xl sm:text-4xl font-semibold text-slate-900 tracking-tight mb-4">
             Explore Azure Products
           </h2>
-          <p className="text-slate-600 text-sm sm:text-base max-w-3xl mx-auto leading-relaxed">
-            Give life to your data-driven insights with the Ultimate tool you need to create and connect. Supercharge your Microsoft today.
+          <p className="text-slate-600 text-sm sm:text-lg max-w-3xl mx-auto leading-relaxed">
+Access a global portfolio of cloud services including computing, analytics, and security to accelerate your digital transformation. 
           </p>
         </div>
 
         {/* Products Grid */}
         <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-7 gap-4 md:gap-6 lg:gap-8 mb-16 justify-items-center">
-          {products.map((product, index) => {
-            const IconComponent = product.icon;
-            return (
-              <div 
-                key={index} 
-                className="flex flex-col items-center justify-between bg-white/80 backdrop-blur-sm rounded-2xl p-4 w-24 h-24 sm:w-28 sm:h-28 shadow-[0_4px_20px_-4px_rgba(0,0,0,0.05)] border border-slate-100/50 hover:shadow-md transition-all duration-300 cursor-pointer group"
-              >
-                <div className={`flex-1 flex items-center justify-center ${product.color} group-hover:scale-110 transition-transform duration-300`}>
-                  <IconComponent size={32} strokeWidth={1.5} />
-                </div>
-                <span className="text-xs font-medium text-slate-700 text-center truncate w-full mt-2">
-                  {product.name}
-                </span>
+          {products.map((product, index) => (
+            <div 
+              key={index} 
+              className="flex flex-col items-center justify-between bg-white/80 backdrop-blur-sm rounded-2xl p-4 w-24 h-24 sm:w-28 sm:h-28 shadow-[0_4px_20px_-4px_rgba(0,0,0,0.05)] border border-slate-100/50 hover:shadow-md transition-all duration-300 cursor-pointer group"
+            >
+              <div className="flex-1 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                <Image
+                  src={product.imageSrc}
+                  alt={product.name}
+                  width={40}
+                  height={40}
+                  className="object-contain"
+                />
               </div>
-            );
-          })}
+              <span className="text-xs font-medium text-slate-700 text-center truncate w-full mt-2">
+                {product.name}
+              </span>
+            </div>
+          ))}
         </div>
 
         {/* Call to Action Footer Banner */}
@@ -89,20 +88,16 @@ export default function AzureProductsSection() {
             </div>
             <div className="text-center sm:text-left">
               <h4 className="text-slate-900 font-bold text-lg mb-1">
-                For more products and pricing
+               24/7 Support
               </h4>
               <p className="text-slate-600 text-sm max-w-xl leading-relaxed">
-                Get help and advice from our friendly customer support team through email or live chat, or visit our{' '}
-                <a href="#" className="text-blue-600 hover:underline font-medium">
-                  Support Center
-                </a>
-                .
+                Get help and advice from our friendly customer support team through email or live chat, or visit our Support Center.
               </p>
             </div>
           </div>
           
           <HoverButton className="bg-[#0078D4]  text-white px-7 py-3 rounded-xl font-medium text-sm whitespace-nowrap shadow-sm transition-colors duration-200">
-            Learn More
+           Contact Us
           </HoverButton>
         </div>
 

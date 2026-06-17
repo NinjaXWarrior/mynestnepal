@@ -103,8 +103,8 @@
     "gradient": "linear-gradient(135deg, #e8f4ff 0%, #f0f7ff 50%, #e8f0ff 100%)",
     "featured": {
       "image": "/revamp/microsoft-azure/cloud-databases.webp",
-      "title": "Cloud databases",
-      "description": "Find the right databases for your needs—including relational, NoSQL, and caching.",
+      "title": "Cosmos DB",
+      "description": "Operate a fully managed, serverless NoSQL database built to handle massive datasets with consistent sub-millisecond latency.  ",
       "btn_text": "Get A Quote",
       "btn_link": "/contact"
     },
@@ -132,7 +132,7 @@
       {
         "icon": "/revamp/microsoft-azure/product5.svg",
         "title": "Azure Local",
-        "description": "Run secure virtual machines, fast containers, and hybrid cloud tools right inside your local office. "
+        "description": "Run a fully managed, serverless NoSQL database to manage massive datasets with sub-millisecond response times. "
       },
       {
         "icon": "/revamp/microsoft-azure/product6.svg",
@@ -145,9 +145,9 @@
     "logo": "/images/optimized/microsoft-azure/azure.png",
     "logo_alt": "Azure Logo",
     "title": "Unlock the Full Microsoft Ecosystem ",
-    "description": "As an official Microsoft Partner in Nepal, we provide even more genuine Microsoft products, including 365, LTSC, and more, empowering your business with trusted solutions.",
+    "description": "As an official Microsoft Partner in Nepal, we offer a wide range of genuine Microsoft products, including 365, LTSC, and more, empowering your business with trusted and reliable solutions. ",
     "primary_btn": {
-      "text": "Start Now",
+      "text": "Learn More",
       "link": "/microsoft-partner-in-nepal",
       "aria_label": "Start now by exploring our plans"
     },

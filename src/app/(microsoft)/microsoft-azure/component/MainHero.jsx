@@ -28,18 +28,18 @@ const MainHero = () => {
     // Main Heading (H1)
     h1: [
       { text: "Microsoft Azure", className: "text-[#0078D4]" },
-      { text: " in Nepal" },
+      { text: " in Nepal:" },
       { br: <br className="hidden lg:block" /> },
-      { text: "for Secure & Scalable" },
+      { text: " Secure & Scalable" },
       { br: <br className="hidden lg:block" /> },
       { text: "Cloud Solutions " },
     ],
     h1Color: "text-gray-900",
-    h1Size: "text-xl sm:text-2xl md:text-3xl! xl:text-[40px]!",
+    h1Size: "text-xl sm:text-2xl md:text-3xl! xl:text-[48px]!",
 
     // Description Paragraph
     description:
-      "Configure, run, and manage secure cloud databases and custom business applications in Nepal with responsive 24/7 technical support from Nest Nepal.",
+      "Configure, run, and manage secure cloud databases and custom business applications in Nepal with responsive 24/7 technical support from Nest Nepal. ",
     descColor: "text-gray-800",
     descSize: "text-sm md:text-base xl:text-lg",
     features: [
@@ -52,7 +52,7 @@ const MainHero = () => {
     // Primary Call-to-Action Button
     primaryBtn: {
       show: true,
-      text: "View Plans",
+      text: "Get Started",
       href: "#plans",
       ariaLabel: "View available web hosting plans",
       className:
