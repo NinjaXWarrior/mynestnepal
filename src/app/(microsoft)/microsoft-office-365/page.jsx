@@ -11,9 +11,9 @@ import {
   ALL_PLANS,
   BILLING_CONFIGS,
   COMPARISON_SLUGS,
-  HOSTING_TYPES,
   MICROSOFT_365_SECTIONS
 } from "@/constants/comparisonValues";
+import { Suspense } from "react";
 import FAQS from "./components/FAQS";
 import GradientWrapper from "./components/GradientWrapper";
 import NewHero from "./components/NewHero";
@@ -22,7 +22,6 @@ import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import MicrosoftFeatures from "./components/WorkSmart";
 import microsoft365Data from "./constants/microsoft365.json";
-import { Suspense } from "react";
 
 const { tabsData, features1, features } = microsoft365Data;
 
@@ -62,12 +61,7 @@ export default async function page() {
         <NewHero />
         <TrustedBy />
         <Suspense>
-<<<<<<< HEAD
-
-          <Plans />
-=======
         <Plans />
->>>>>>> origin/basant
         </Suspense>
       </GradientWrapper>
       <WhyLtsc
