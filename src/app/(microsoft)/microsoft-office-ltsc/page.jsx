@@ -1,21 +1,21 @@
-import Footer from "@/components/layout/footer";
-import Header from "@/components/layout/header/Header";
-import Why from "@/components/reusables/Why";
-import FAQS from "./components/FAQS";
-import NewHero from "./components/NewHero";
-import Plans from "./components/Plans";
-import SEOSchema from "./components/SEOSchema";
-import SEOScript from "./components/SEOScript";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
 import TrustedBy from "@/components/home/TrustedBy";
-import TopHeader from "@/components/TopHeader";
-import GradientWrapper from "../microsoft-office-365/components/GradientWrapper";
-import OfficeLTSCSection from "./components/OfficeLTSCSection";
-import Workspaces from "./components/Workspace";
-import ReusableFAQSection from "./components/ReusableFAQ";
-import Comparison from "./components/ComparisonSection";
+import Footer from "@/components/layout/footer";
+import Header from "@/components/layout/header/Header";
 import ComparisonTable1 from "@/components/reusables/ComparisonTable1";
+import Why from "@/components/reusables/Why";
+import TopHeader from "@/components/TopHeader";
 import { ALL_PLANS, BILLING_CONFIGS, COMPARISON_SLUGS, MICROSOFT_LTSC_2024_SECTIONS } from "@/constants/comparisonValues";
+import GradientWrapper from "../microsoft-office-365/components/GradientWrapper";
+import FAQS from "./components/FAQS";
+import NewHero from "./components/NewHero";
+import OfficeLTSCSection from "./components/OfficeLTSCSection";
+import Plans from "./components/Plans";
+import ReusableFAQSection from "./components/ReusableFAQ";
+import SEOSchema from "./components/SEOSchema";
+import SEOScript from "./components/SEOScript";
+import Workspaces from "./components/Workspace";
+import { Suspense } from "react";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -52,6 +52,7 @@ export default async function page() {
         <Plans />
         <ReusableFAQSection />
         {/* <Comparison /> */}
+        <Suspense>
         <ComparisonTable1
           // baseMonthlyPrices={{
           //   starter: 400,
@@ -65,6 +66,7 @@ export default async function page() {
           sections={MICROSOFT_LTSC_2024_SECTIONS}
           billingOptions={BILLING_CONFIGS["microsoft-ltsc-2024"]}
         />
+        </Suspense>
         <OfficeLTSCSection />
         <Workspaces />
         <PeoplesChoice />
