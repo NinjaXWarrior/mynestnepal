@@ -54,7 +54,7 @@ const NewHero = () => {
       href: "#contact",
       ariaLabel: "Get a service quotation",
       className:
-        "border-2 border-gray-600 text-gray-600 hover:border-blue-500 hover:text-blue-500 active:scale-95 rounded-lg text-xs sm:text-sm md:text-base px-3 py-2 md:px-4 md:py-3 transition-all duration-200",
+        "border-2 border-gray-600 text-gray-600 active:scale-95 rounded-lg text-xs sm:text-sm md:text-base px-3 py-2 md:px-4 md:py-3 transition-all duration-200",
     },
   };
 

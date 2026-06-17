@@ -15,18 +15,13 @@ export default function OfficeLTSCSection() {
       <div className="relative z-10 max-w-5xl w-full text-center flex flex-col items-center">
 
         {/* Main Heading */}
-        <h2 className="text-3xl md:text-4xl font-semibold  tracking-tight mb-4">
+        <h2 className="text-3xl md:text-4xl font-semibold  tracking-tight mb-4 text-[#00031F]!">
           See Office LTSC 2024 in Action
         </h2>
 
         {/* Subtitle / Description */}
-        <p className=" text-[#555a64] max-w-2xl mb-8 leading-relaxed">
-          Explore traditional desktop applications that operate locally with complete stability and zero unexpected updates.        </p>
-
-        {/* Call to Action Button */}
-        <button className="bg-[#0052ff] hover:bg-[#0041cc] text-white text-xs md:text-sm font-medium py-2.5 px-6 rounded-lg shadow-sm hover:shadow transition-all duration-200 mb-16">
-          Buy now
-        </button>
+        <p className=" text-[#00053D] mb-12 leading-relaxed">
+          Explore traditional desktop applications that operate locally with complete stability and zero unexpected updates.</p>
 
         {/* Media Player Container */}
         <div className="relative w-full aspect-[16/10] max-w-4xl bg-white/40 backdrop-blur-md rounded-3xl  group overflow-hidden">

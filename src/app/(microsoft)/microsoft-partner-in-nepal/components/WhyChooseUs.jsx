@@ -27,16 +27,6 @@ export default function WhyChoose() {
     },
     {
       imgSrc: "/images/optimized/microsoft-partner/logo.png",
-      alt: "Microsoft Solutions Logo",
-      title: "Expert Setup & Local Support",
-      description:
-        "Receive expert assistance for deployment, migration, user management, and ongoing optimization with reliable 24/7 local support whenever you need help.",
-      width: 45,
-      height: 35,
-      className: "size-[32px] mx-1",
-    },
-    {
-      imgSrc: "/revamp/icons/localSupport.svg",
       alt: "Local Support Logo",
       title: "Secure & Future-Ready Technology",
       description:
@@ -52,7 +42,7 @@ export default function WhyChoose() {
       className="py-10 lg:py-20 bg-cover bg-center bg-no-repeat"
   
     >
-      <div className="container flex flex-wrap lg:flex-nowrap gap-12 xl:gap-18 2xl:gap-20 items-center">
+      <div className="container flex flex-col-reverse lg:flex-row gap-12 xl:gap-18 2xl:gap-20 items-center">
 
         {/* Left Column: Video Placeholder */}
         <div className="relative aspect-square w-full max-w-125 mx-auto lg:mx-0 bg-[#F3F3F3] rounded-2xl flex items-center justify-center group cursor-pointer border border-gray-100 shadow-sm transition hover:shadow-md">

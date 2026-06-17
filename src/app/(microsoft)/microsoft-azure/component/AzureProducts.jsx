@@ -37,7 +37,6 @@ export default function AzureProductsSection() {
                src="/revamp/microsoft-azure/azuregradient.png"
                fill
                alt="Background"
-     
              />
            </div>
      

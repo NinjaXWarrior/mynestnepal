@@ -62,8 +62,12 @@ export default async function page() {
         <NewHero />
         <TrustedBy />
         <Suspense>
+<<<<<<< HEAD
 
           <Plans />
+=======
+        <Plans />
+>>>>>>> origin/basant
         </Suspense>
       </GradientWrapper>
       <WhyLtsc

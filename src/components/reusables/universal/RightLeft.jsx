@@ -29,13 +29,13 @@ function RightLeft(props) {
       <div className=" grid lg:grid-cols-2 justify-around gap-8 lg:items-center h-full w-full">
         
         {/* Left Side: Dynamic Image Shell */}
-        <div className={`right-image relative w-full   h-full! flex! justify-center items-center  ${props.imageContainerClass} mx-auto lg:mx-0`}>
+        <div className={`order-1 lg:order-0 right-image relative w-full   h-full! flex! justify-center items-center  ${props.imageContainerClass} mx-auto lg:mx-0`}>
           <Image
             width={1100}
             height={900}
             src={props.image}
             /* Added h-auto and w-full to dynamically scale the asset without layout overflow */
-            className="rounded-2xl w-full lg:p-4 h-auto object-contain"
+            className="rounded-2xl w-full lg:p-4 h-auto object-contain max-w-[600px]"
             alt={props.alt}
             loading="lazy"
           />
@@ -56,7 +56,7 @@ function RightLeft(props) {
         </div>
         
         {/* Right Side: Copywriting Engine */}
-        <div className="mt-6 lg:mt-0 left-text w-full  flex flex-col justify-center items-start">
+        <div className="order-0 lg:order-1 mt-6 lg:mt-0 left-text w-full  flex flex-col justify-center items-start">
           {props.subtitle && (
             <div
               className={cn(

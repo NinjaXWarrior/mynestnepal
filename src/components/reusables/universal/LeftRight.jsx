@@ -7,11 +7,11 @@ import HoverButton from "@/components/ui/HoverButton";
 function LeftRight(props) {
   return (
     <section
-      className="container flex lg:w-full my-12"
+      className="container mx-auto px-4 my-12 overflow-hidden"
       style={props.style ? props.style : null}
     >
-      <div className=" grid lg:grid-cols-2 justify-around gap-8 lg:items-center h-full w-full">
-        <div className="order-1 md:order-0 left-text  flex flex-col justify-center items-start lg:me-10 xl:me-0">
+      <div className="grid lg:grid-cols-2 justify-around gap-8 lg:items-center h-full w-full">
+        <div className="order-0 left-text flex flex-col justify-center items-start lg:me-10 xl:me-0">
           {props.subtitle && (
             <div
               className={cn(
@@ -72,7 +72,7 @@ function LeftRight(props) {
 
         {/* Media Logic: Video takes priority, Image is fallback */}
         <div
-          className={`order-0 md:order-1 right-image flex justify-center items-center rounded-2xl relative ${props.imageContainerClass}`}
+          className={`order-1 right-image flex justify-center items-center rounded-2xl relative w-full max-w-[600px] mx-auto ${props.imageContainerClass}`}
         >
           {props.video ? (
             <video
@@ -80,14 +80,14 @@ function LeftRight(props) {
               autoPlay
               muted
               playsInline
-              className="rounded-2xl w-full lg:w-[600px] h-auto shadow-sm"
+              className="rounded-2xl w-full h-auto shadow-sm"
             />
           ) : (
             <Image
               width={700}
               height={700}
               src={props.image}
-              className="rounded-2xl w-[600px] h-auto"
+              className="rounded-2xl w-full h-auto object-contain"
               alt={props.alt}
               loading="lazy"
             />
@@ -95,7 +95,7 @@ function LeftRight(props) {
 
           {props.iconsrc && (
             <div
-              className="absolute -left-2 md:-left-12 -bottom-2 md:bottom-20 rounded-[16px] bg-white z-2  xl:min-w-[160px] xl:min-h-[160px] lg:min-w-[140px] lg:min-h-[140px] min-w-[120px] min-h-[120px] flex items-center justify-center"
+              className="absolute -left-2 md:-left-12 -bottom-2 md:bottom-20 rounded-[16px] bg-white z-2 xl:min-w-[160px] xl:min-h-[160px] lg:min-w-[140px] lg:min-h-[140px] min-w-[120px] min-h-[120px] flex items-center justify-center"
               style={{ boxShadow: "15px 17px 49px 0px #0000001A" }}
             >
               <Image
@@ -103,6 +103,7 @@ function LeftRight(props) {
                 height={90}
                 src={props.iconsrc}
                 alt={props.alt}
+                className="w-auto h-auto max-w-[80px]"
               />
             </div>
           )}
