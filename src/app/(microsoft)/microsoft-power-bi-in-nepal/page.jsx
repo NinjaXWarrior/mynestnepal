@@ -13,6 +13,7 @@ import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import UseCases from "./components/UseCases";
 import TopHeader from "@/components/TopHeader";
+import ComparisonPlansTable from "./components/ComparisonPlansTable";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -48,6 +49,7 @@ const page = () => {
       <Plans />
       <FeatureAccordian />
       <UseCases />
+      <ComparisonPlansTable />
       <PowerBiCTA />
       <FeaturesList />
       <PeoplesChoice bgImage="/revamp/microsoft-powerbi/powerbigradient.png" />

@@ -56,7 +56,7 @@ const MainHero = () => {
       href: "#plans",
       ariaLabel: "View available web hosting plans",
       className:
-        "bg-[#0078D4] text-white hover:opacity-70 active:scale-95 rounded-lg text-xs sm:text-sm md:text-base px-4 py-2 md:px-6 md:py-3 shadow-sm transition-all duration-200",
+        "bg-[#0078D4] text-white active:scale-95 rounded-lg text-xs sm:text-sm md:text-base px-4 py-2 md:px-6 md:py-3 shadow-sm transition-all duration-200",
     },
 
     // Secondary Call-to-Action Button
@@ -66,7 +66,7 @@ const MainHero = () => {
       href: "#contact",
       ariaLabel: "Get a service quotation",
       className:
-        "border-2 border-gray-600 text-gray-600 hover:border-blue-500 hover:text-blue-500 active:scale-95 rounded-lg text-xs sm:text-sm md:text-base px-3 py-2 md:px-4 md:py-3 transition-all duration-200",
+        "border-1 border-[#202020] text-[#202020] active:scale-95 rounded-lg text-xs sm:text-sm md:text-base px-3 py-2 md:px-4 md:py-3 transition-all duration-200",
     },
   };
 

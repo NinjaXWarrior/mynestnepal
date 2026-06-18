@@ -56,7 +56,7 @@ function page() {
         <PeoplesChoice />
         <Why />
         <FAQ />
-      <Footer />
+        <Footer />
       </div>
     </main>
   );

@@ -40,7 +40,6 @@ function page() {
   return (
     <main className="bg-[#F4FAFF]">
       <GradientWrapper gradientUrl="/revamp/microsoft-azure/azure.png" gradientClassName={"opacity-100"} whiteOverlay={false}>
-
         <TopHeader />
         <Header />
         <SEOSchema />

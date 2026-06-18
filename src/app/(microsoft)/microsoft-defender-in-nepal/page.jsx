@@ -14,6 +14,7 @@ import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import GridFeatures from "./components/GridFeatures";
 import ComparisonPlansTable from "./components/ComparisonPlansTable";
+import GradientWrapper from "@/app/(nord-vpn)/nord-vpn-partner-in-nepal/components/GradientWrapper";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -40,7 +41,8 @@ export const metadata = {
 const page = () => {
   return (
     <main className="bg-[#CDE1FC]">
-      <TopHeader/>
+      {/* <GradientWrapper gradientUrl="/revamp/microsoft-defender/defender-gradient.webp"> */}
+      <TopHeader />
       <Header />
       <SEOScript />
       <SEOSchema />
@@ -56,6 +58,7 @@ const page = () => {
       <Why />
       <FAQS />
       <Footer />
+      {/* </GradientWrapper> */}
     </main>
   );
 };

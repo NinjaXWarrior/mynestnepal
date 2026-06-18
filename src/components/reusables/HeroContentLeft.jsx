@@ -115,29 +115,12 @@ export default function HeroContentLeft({
             </div>
           </div>
         )}
-        {/* <HoverButton
-                  onClick={() => setIsModalOpen(true)}
-                  aria-label="View available web hosting plans"
-                  className="rounded-lg bg-[#E02F1F] text-white"
-                  variant="default">
-                  Talk to an Expert
-                </HoverButton>
-
-                <HoverButton
-                  href="#plans"
-                  aria-label="View available web hosting plans"
-                  className="rounded-lg border border-white text-white"
-                  variant="default">
-                  <span className="flex items-center gap-2">
-                    View plans
-                    <MoveUpRight aria-hidden="true" size={14} />
-                  </span>
-                </HoverButton> */}
+        
         <div className="flex flex-wrap gap-3 md:gap-4 items-center mb-5 mt-4 md:mb-6 lg:mb-8">
           {primaryBtn?.show && (
             <HoverButton
               href={primaryBtn.href}
-              className={`inline-flex items-center justify-center font-semibold text-xs sm:text-sm md:text-base px-4 py-2 md:px-5 md:py-1 rounded-md ${primaryBtn.className}`}
+              className={`inline-flex items-center justify-center font-medium text-xs sm:text-sm md:text-base px-4 py-2 md:px-5 md:py-2.5 rounded-md ${primaryBtn.className}`}
             >
               {primaryBtn.text}
             </HoverButton>
@@ -149,7 +132,7 @@ export default function HeroContentLeft({
               type="button"
               variant="outline"
               onClick={() => setIsModalOpen(true)}
-              className={`inline-flex items-center justify-center font-semibold text-xs sm:text-sm md:text-base gap-1.5 md:gap-2 px-4 py-2 md:px-5 md:py-2.5 rounded-md ${secondaryBtn.className}`}
+              className={`inline-flex items-center justify-center font-medium text-xs sm:text-sm md:text-base gap-1.5 md:gap-2 px-4 py-2 md:px-5 md:py-2.5 rounded-md ${secondaryBtn.className}`}
             >
              <span className="flex items-center gap-2">
                {secondaryBtn.text}

@@ -11,13 +11,11 @@ const ProductsAndServices = () => {
     <section
       className="w-full py-16 pt-4 px-4 bg-cover relative bg-center bg-no-repeat"
     >
-
       <div className="absolute inset-0">
         <Image
           src="/revamp/microsoft-azure/azuregradient.png"
           fill
           alt="Background"
-
         />
       </div>
 
@@ -34,7 +32,8 @@ const ProductsAndServices = () => {
           {title}
         </h2>
 
-        {/* Outer Grid - items-stretch forces column children to share identical matching height */}
+        {/* Outer Grid Framework */}
+        {/* Fixed: Kept standard 2-column format on md layouts so left card sits comfortably next to the main grid wrapper */}
         <div className="grid grid-cols-1 md:grid-cols-[280px_1fr] gap-4 items-stretch">
 
           {/* Featured card */}
@@ -61,8 +60,12 @@ const ProductsAndServices = () => {
             </div>
           </div>
 
-          {/* Items grid - grid-rows-none lets the cards organically expand or stretch evenly within rows */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4 auto-rows-stretch">
+          {/* Items grid container */}
+          {/* Changed: Replaced 'contents' with md:max-lg:grid-cols-2. 
+              The first 4 elements stack 2x2. The last two items automatically occupy the third row and 
+              split the entire grid container width 50/50.
+          */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:max-lg:grid-cols-2 xl:grid-cols-3 gap-4 auto-rows-stretch">
             {items.map((item, idx) => (
               <div
                 key={idx}
