@@ -37,10 +37,10 @@ export default function FeatureAccordian() {
     <AccordionSection
       badge="Business Intelligence Solutions"
       title="Turn Your Data into Actionable Insights"
-      description="Find quick answers about Zoom setup, integrations, support, and pricing for your team in Nepal."
+      description=""
       tabsData={tabsData}
       activeBarColor="#FFBC3E"
-      className="my-10 rounded-[30px] "
+      className="rounded-[30px] "
       textColor="text-black!"
       imageBg={"bg-gray-100"}
       badgeClassName="bg-gradient-to-r from-[#FFAF0F45] to-[#FF760545]"

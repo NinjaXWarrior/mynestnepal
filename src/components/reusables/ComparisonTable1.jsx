@@ -118,7 +118,7 @@ const MAX_VISIBLE_COLS_LG = 4;
 const FEATURED_LIGHT = "transparent";
 const FEATURED_DARK = "transparent";
 const FEATURED_BORDER = "3px solid #1A73E8";
-const NON_FEATURED_BG = "#ffffff";
+const NON_FEATURED_BG = "transparent";
 
 const PLAN_PARAM_TO_BILLING = {
     annually: "annually",
@@ -157,6 +157,7 @@ export default function ComparisonTable1({
     hostingType,
     baseMonthlyPrices,
     customPeriod,
+    headerBg
 }) {
     const searchParams = useSearchParams();
     const pathname = usePathname();
@@ -376,17 +377,17 @@ export default function ComparisonTable1({
     };
 
     return (
-        <div className="container bg-white pt-4 lg:pt-8 pb-5" id="comparePlans">
+        <div className="container pt-4 lg:pt-8 pb-5" id="comparePlans">
             <div className="mx-auto">
                 <div className="w-full relative">
                     {/* ── Title ── */}
-                    <div className="mx-auto pb-0 lg:pb-4">
+                    <div className="mx-auto pb-0 lg:pb-10">
                         <h2 className="font-semibold heading2 text-slate-900 pt-2 lg:pt-6">
                             Compare Plans and Features
                         </h2>
                     </div>
 
-                    <div className="sticky top-0 z-30 bg-white">
+                    <div className={`sticky top-0 z-30 ${headerBg}`}>
                         {/* ── Combined header block ── */}
                         <div className="flex w-full items-stretch">
                             <div
@@ -483,23 +484,6 @@ export default function ComparisonTable1({
                                                         : { flex: "1 1 0", minWidth: 0 }),
                                                 }}
                                             >
-                                                {isLg ? (
-                                                    <div className="h-8 flex flex-col justify-center">
-                                                        {isFeatured ? (
-                                                            <>
-                                                                <div className="flex items-center px-2 lg:px-3 xl:px-4 flex-1">
-                                                                    <span className="text-[#7876EE] text-[12px] font-semibold uppercase tracking-normal select-none">
-                                                                        Top Choice
-                                                                    </span>
-                                                                </div>
-                                                            </>
-                                                        ) : (
-                                                            <div className="h-8" />
-                                                        )}
-                                                    </div>
-                                                ) : (
-                                                    <div className="h-0" />
-                                                )}
 
                                                 {/* Plan info */}
                                                 <div className="flex flex-col flex-1 px-2 lg:px-3 xl:px-4 pb-3 pt-0.5 sm:pt-1 lg:pt-2">

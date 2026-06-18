@@ -19,7 +19,7 @@ export default function PowerBiCTA() {
         <div className="container flex flex-col items-center justify-center py-12">
           <div className="pb-4">
             <Image
-              src={"/revamp/microsoft-powerbi/PowerBi.webp"}
+              src={"/revamp/microsoft-powerbi/analytics.png"}
               alt="Transform Data"
               width={100}
               height={100}

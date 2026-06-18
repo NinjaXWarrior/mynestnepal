@@ -1,21 +1,19 @@
 import PeoplesChoice from "@/components/home/PeoplesChoice";
 import TrustedBy from "@/components/home/TrustedBy";
+import TopHeader from "@/components/TopHeader";
+import GradientWrapper from "../microsoft-office-365/components/GradientWrapper";
+import OfficeLTSCSection from "./components/OfficeLTSCSection";
+import Workspaces from "./components/Workspace";
+import ReusableFAQSection from "./components/ReusableFAQ";
+import ComparisonPlansTable from "./components/ComparisonPlansTable";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
-import ComparisonTable1 from "@/components/reusables/ComparisonTable1";
 import Why from "@/components/reusables/Why";
-import TopHeader from "@/components/TopHeader";
-import { ALL_PLANS, BILLING_CONFIGS, COMPARISON_SLUGS, MICROSOFT_LTSC_2024_SECTIONS } from "@/constants/comparisonValues";
-import GradientWrapper from "../microsoft-office-365/components/GradientWrapper";
 import FAQS from "./components/FAQS";
 import NewHero from "./components/NewHero";
-import OfficeLTSCSection from "./components/OfficeLTSCSection";
 import Plans from "./components/Plans";
-import ReusableFAQSection from "./components/ReusableFAQ";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
-import Workspaces from "./components/Workspace";
-import { Suspense } from "react";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -42,7 +40,7 @@ export const metadata = {
 export default async function page() {
   return (
     <>
-      <GradientWrapper gradientUrl="/revamp/microsoft/bg.jpg" gradientClassName="opacity-50!  " >
+      <GradientWrapper gradientUrl="/revamp/microsoft/microsoftgradient.webp" gradientClassName="opacity-50!  " >
         <TopHeader />
         <Header />
         <SEOScript />
@@ -50,30 +48,15 @@ export default async function page() {
         <NewHero />
         <TrustedBy />
         <Plans />
-        <ReusableFAQSection />
-        {/* <Comparison /> */}
-        <Suspense>
-        <ComparisonTable1
-          // baseMonthlyPrices={{
-          //   starter: 400,
-          //   growth: 800,
-          //   babal: 1400,
-          //   ultimate: 2400,
-          // }}
-          featuredIndex={2}
-          planInfo={ALL_PLANS.MICROSOFT_LTSC_2024}
-          slugs={COMPARISON_SLUGS["microsoft-ltsc-2024"]}
-          sections={MICROSOFT_LTSC_2024_SECTIONS}
-          billingOptions={BILLING_CONFIGS["microsoft-ltsc-2024"]}
-        />
-        </Suspense>
-        <OfficeLTSCSection />
-        <Workspaces />
-        <PeoplesChoice />
-        <Why />
-        <FAQS />
-        <Footer />
       </GradientWrapper>
+      <ReusableFAQSection />
+      <ComparisonPlansTable />
+      <OfficeLTSCSection />
+      <Workspaces />
+      <PeoplesChoice />
+      <Why />
+      <FAQS />
+      <Footer />
     </>
   );
 }

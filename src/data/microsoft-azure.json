@@ -29,25 +29,25 @@
       {
         "title": "Application Modernization",
         "content": "Move your legacy business programs to the secure cloud to lower maintenance costs and improve operational speed.",
-        "image": "/revamp/microsoft-azure/azure_solutions.png"
+        "image": "/revamp/microsoft-azure/azure_solutions.webp"
 
       },
       {
         "title": "Azure AI Applications",
         "content": "Launch smart AI assistants and automation tools to handle repetitive office tasks and improve customer service.",
-        "image": "/revamp/microsoft-azure/azure_solutions.png"
+        "image": "/revamp/microsoft-azure/azure_solutions.webp"
 
       },
       {
         "title": "Azure Application Platform",
         "content": "Run responsive company websites and secure developer APIs on a fully managed application hosting platform.",
-        "image": "/revamp/microsoft-azure/azure_solutions.png"
+        "image": "/revamp/microsoft-azure/azure_solutions.webp"
 
       },
       {
         "title": "Azure AI Infrastructure",
         "content": "Access powerful, isolated processing networks optimized to run complex data analysis and smart AI workflows",
-        "image": "/revamp/microsoft-azure/azure_solutions.png"
+        "image": "/revamp/microsoft-azure/azure_solutions.webp"
 
       }
     ]

@@ -1,19 +1,10 @@
 import TopHeader from "@/components/TopHeader";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
 import TrustedBy from "@/components/home/TrustedBy";
-import WhyLtsc from "@/components/home/WhyLtsc";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
-import ComparisonTable1 from "@/components/reusables/ComparisonTable1";
 import SecureSectionReusable from "@/components/reusables/SecureSectionReusable";
 import Why from "@/components/reusables/Why";
-import {
-  ALL_PLANS,
-  BILLING_CONFIGS,
-  COMPARISON_SLUGS,
-  MICROSOFT_365_SECTIONS
-} from "@/constants/comparisonValues";
-import { Suspense } from "react";
 import FAQS from "./components/FAQS";
 import GradientWrapper from "./components/GradientWrapper";
 import NewHero from "./components/NewHero";
@@ -22,6 +13,9 @@ import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import MicrosoftFeatures from "./components/WorkSmart";
 import microsoft365Data from "./constants/microsoft365.json";
+import { Suspense } from "react";
+import FeatureAccordian from "./components/FeatureAccordian";
+import ComparisonPlansTable from "./components/ComparisonPlansTable";
 
 const { tabsData, features1, features } = microsoft365Data;
 
@@ -61,28 +55,11 @@ export default async function page() {
         <NewHero />
         <TrustedBy />
         <Suspense>
-        <Plans />
+          <Plans />
         </Suspense>
       </GradientWrapper>
-      <WhyLtsc
-        title="Maximize Efficiency with Advanced Professional Tools"
-        tabsData={tabsData}
-      />
-      <Suspense>
-        <ComparisonTable1
-          baseMonthlyPrices={{
-            starter: 400,
-            growth: 800,
-            babal: 1400,
-            ultimate: 2400,
-          }}
-          featuredIndex={2}
-          planInfo={ALL_PLANS.MICROSOFT_365}
-          slugs={COMPARISON_SLUGS["microsoft-365"]}
-          sections={MICROSOFT_365_SECTIONS}
-          billingOptions={BILLING_CONFIGS["google-workspace"]}
-        />
-      </Suspense>
+      <FeatureAccordian />
+      <ComparisonPlansTable />
       <GradientWrapper gradientUrl="/revamp/microsoft/microsoftgradient.webp">
         <MicrosoftFeatures />
 

@@ -40,10 +40,10 @@ export default function FeatureAccordian() {
       description=""
       tabsData={tabsData}
       activeBarColor="#FFBC3E"
-      className="my-10 rounded-[30px] "
+      className="my-14 rounded-[30px] "
       textColor="text-black!"
       imageBg={"bg-gray-100"}
-      badgeClassName="bg-gradient-to-r from-[#FFAF0F45] to-[#FF760545]"
+      badgeClassName="bg-gradient-to-r from-[#0078D4]/20 to-[#BD75FD]/20"
     />
   );
 }

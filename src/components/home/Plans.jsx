@@ -9,8 +9,6 @@ import whmcsData from "../../../data/whmcs.json";
 import { dmsansfont } from "../font/dmsans";
 
 function Plans() {
-  ;
-
   const refFrom = "none";
   const activeOffer = "nestnew81";
   const [billingCycle, setBillingCycle] = useState("triennially");
