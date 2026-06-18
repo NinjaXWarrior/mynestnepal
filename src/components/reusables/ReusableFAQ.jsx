@@ -358,23 +358,6 @@ const AccordionSection = ({
 
   return (
     <section
-<<<<<<< HEAD
-      className={cn("relative container    sm:mx-auto rounded-[30px]! my-12 overflow-hidden ", textColor, className)}
-    >
-      {background && <SectionBackground background={background} />}
-
-      <div className={` ${background && "p-2 py-12 sm:p-8 lg:p-12 md:pb-20"} relative z-30`}>
-              <div className="pb-10">
-                {badge && (
-                  <span
-                    className={cn("bg-gradient-to-r from-[rgba(255,175,15,0.27)] to-[rgba(255,118,5,0.27)] px-4 py-1.5 rounded-full text-sm", badgeClassName, textColor)}
-                  >
-                    {badge}
-                  </span>
-                )}
-                <h2 className={cn("mt-6! lg:leading-tight!", textColor)}>{title}</h2>
-              </div>
-=======
       className={cn("relative container sm:mx-auto rounded-none sm:rounded-[30px] my-12 overflow-hidden", textColor, className)}
     >
       {background && <SectionBackground background={background} />}
@@ -391,7 +374,6 @@ const AccordionSection = ({
           <h2 className={cn("mt-6 lg:leading-tight font-bold text-2xl lg:text-4xl", textColor)}>{title}</h2>
           {description && <p className="mt-2 text-sm opacity-80">{description}</p>}
         </div>
->>>>>>> origin/basant
 
         {hasTabs && (
           <Tabs

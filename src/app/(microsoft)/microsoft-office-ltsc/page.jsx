@@ -14,6 +14,7 @@ import NewHero from "./components/NewHero";
 import Plans from "./components/Plans";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
+import { Suspense } from "react";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -50,7 +51,10 @@ export default async function page() {
         <Plans />
       </GradientWrapper>
       <ReusableFAQSection />
+      <Suspense>
+        
       <ComparisonPlansTable />
+      </Suspense>
       <OfficeLTSCSection />
       <Workspaces />
       <PeoplesChoice />

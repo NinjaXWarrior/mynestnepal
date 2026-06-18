@@ -59,7 +59,10 @@ export default async function page() {
         </Suspense>
       </GradientWrapper>
       <FeatureAccordian />
+      <Suspense>
+
       <ComparisonPlansTable />
+      </Suspense>
       <GradientWrapper gradientUrl="/revamp/microsoft/microsoftgradient.webp">
         <MicrosoftFeatures />
 

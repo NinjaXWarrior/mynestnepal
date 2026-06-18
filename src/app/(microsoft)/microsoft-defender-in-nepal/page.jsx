@@ -14,6 +14,7 @@ import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import GridFeatures from "./components/GridFeatures";
 import ComparisonPlansTable from "./components/ComparisonPlansTable";
+import { Suspense } from "react";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -50,7 +51,10 @@ const page = () => {
       <DefenderServices />
       <Protection />
       <Complete />
+      <Suspense>
+
       <ComparisonPlansTable />
+      </Suspense>
       <GridFeatures />
       <PeoplesChoice />
       <Why />
