@@ -12,6 +12,7 @@ import WorkSpace from "./components/Work-Space";
 import WorkspaceSegments from "./components/WorkspaceSegments";
 import WorkspaceServices from "./components/WorkspaceService";
 import OtherPartners from "@/components/reusables/OtherPartners";
+import ServicesSection from "./components/ServiceSection";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -38,18 +39,21 @@ export const metadata = {
 const page = () => {
   return (
 
-    <div>
+    <div style={{
+      background:"linear-gradient(90deg, rgba(33, 123, 254, 0.16) 5.18%, rgba(7, 142, 251, 0.16) 31.68%, rgba(172, 135, 235, 0.16) 54.88%, rgba(238, 77, 93, 0.16) 96.92%)"
+    }}>
       <TopHeader  bgColor="#0054D0"/>
       <Header />
       <SEOSchema />
       <NewHero />
       <GoogleMarquee />
       <WhyChoose />
-      <WorkspaceServices />
+      <ServicesSection/>
+      {/* <WorkspaceServices />
       <WorkspaceSegments />
       <Benefits />
       <WorkSpace />
-      <GoogleCloudPlans />
+      <GoogleCloudPlans /> */}
       <Why />
       {/* <FAQS /> */}
       <OtherPartners />

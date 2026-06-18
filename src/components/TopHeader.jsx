@@ -35,7 +35,7 @@ const TopHeader = ({ bgColor = "#0F265E", textColor = "#FFFFFF" , wrapperClassNa
   ];
 
   return (
-    <div className={`relative z-[40] ${wrapperClassName}`} style={{ backgroundColor: bgColor, color: textColor }}>
+    <div className={`relative z-[40] ${wrapperClassName}`} style={{ background: bgColor, color: textColor }}>
       <div className="container flex justify-between py-2.5 md:py-2.5">
 
         <div className="flex gap-[11px] md:gap-3 lg:gap-5 items-center">

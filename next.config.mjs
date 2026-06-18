@@ -34,6 +34,10 @@ const nextConfig = {
         hostname: "imagedelivery.net",
         // Allow all Cloudflare Image Delivery paths
       },
+      {
+        protocol:"https",
+        hostname:"res.cloudinary.com"
+      }
     ],
   },
   compiler: {

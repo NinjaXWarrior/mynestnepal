@@ -1,6 +1,7 @@
 "use client";
 import Modal from "@/components/reusables/Modal";
 import HoverButton from "@/components/ui/HoverButton";
+import { ImageData } from "@/images/cloudinary";
 import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -150,7 +151,7 @@ function Hero() {
               <div className="col-span-9 hidden lg:flex">
                 <div className="absolute bottom-0 left-[42%]">
                   <Image
-                    src={"/images/optimized/microsoft-partner/hero.png"}
+                    src={ImageData.microsoft.partnerHero}
                     alt="Hero Image"
                     width={700}
                     height={600}
@@ -160,7 +161,7 @@ function Hero() {
               </div>
 
               {/* Stats Block: Scaled down using lg: max bounds to protect workspace on medium screens */}
-              <div className="absolute top-0 right-0 lg:top-20 lg:right-0 xl:top-0 xl:right-0  z-20 flex flex-col justify-start items-end max-w-[140px] lg:max-w-[160px] xl:max-w-none">
+              <div className="absolute top-0 right-0 lg:top-20 lg:right-0 xl:top-5 xl:right-0  z-20 flex flex-col justify-start items-end max-w-[140px] lg:max-w-[160px] xl:max-w-none">
                 <div>
                   <div className="relative w-11 h-11 lg:w-[55px] lg:h-[55px] xl:w-16 xl:h-16">
                     <Image

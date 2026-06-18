@@ -21,7 +21,7 @@ export default function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
 
   return (
-    <section className="relative w-full flex items-center overflow-hidden px-6 py-8 md:px-16 lg:px-24 lg:py-16">
+    <section className="relative w-full flex items-center overflow-hidden  py-4  lg:py-10">
       <Image
         src="/revamp/google/gradient.webp"
         alt="Background Pattern"
@@ -43,7 +43,7 @@ export default function NewHero() {
             Nepal's Trusted Google Partner - Smart Productivity & Collaboration
           </h1>
 
-          <p className="text-gray-600 text-sm md:text-base leading-relaxed max-w-xl font-normal antialiased">
+          <p className="text-[#282828] md:text-lg leading-relaxed max-w-xl font-normal antialiased">
             Being an authorized Google Partner in Nepal, Nest Nepal provides
             seamless Workspace migrations, expert cloud consulting, and 24/7
             local support for businesses.
@@ -120,7 +120,7 @@ export default function NewHero() {
           </div>
 
           {/* DESKTOP VIEW */}
-          <div className="hidden lg:flex absolute inset-0 w-full h-full items-center justify-center">
+          <div className="hidden lg:flex absolute xl:scale-110 inset-0 w-full h-full items-center justify-center">
             <GAnimated />
           </div>
         </div>

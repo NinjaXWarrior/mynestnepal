@@ -1,17 +1,15 @@
 
 import Header from "@/components/layout/header/Header";
-import Hero from "./components/Hero";
-import SEOSchema from "./components/SEOSchema";
+import OtherPartners from "@/components/reusables/OtherPartners";
 import Why from "@/components/reusables/Why";
-import WhyChooseUs from "./components/WhyChooseUs";
-import TextMarquee from "./components/TextMarquee";
 import TopHeader from "@/components/TopHeader";
 import GradientWrapper from "../microsoft-office-365/components/GradientWrapper";
-import OtherPartners from "@/components/reusables/OtherPartners";
-import MicrosoftSegments from "./components/MicrosoftSegments";
-import MicrosftFeatures from "./components/MicrosoftFeatures";
-import MicrosoftCarousel from "./components/MicrosoftCarousel";
+import Hero from "./components/Hero";
 import LTSC from "./components/LTSC";
+import MicrosoftCarousel from "./components/MicrosoftCarousel";
+import SEOSchema from "./components/SEOSchema";
+import TextMarquee from "./components/TextMarquee";
+import WhyChooseUs from "./components/WhyChooseUs";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -58,21 +56,14 @@ const page = () => {
       <TextMarquee />
       <GradientWrapper gradientUrl="/images/optimized/microsoft-partner/why-choose-bg.png" gradientClassName={"opacity-100"} >
         <WhyChooseUs />
-        {/* <Services /> */}
-        <MicrosoftSegments />
       </GradientWrapper>
-      <MicrosftFeatures />
       <MicrosoftCarousel />
-      {/* <Partner /> */}
-      {/* <Related /> */}
-      {/* <NewBenefits /> */}
       <LTSC />
-      {/* <Workspace /> */}
-      {/* <Business /> */}
-      <Why  />
+      <Why />
       <OtherPartners />
-      
-   </div>  );
+
+    </div>
+    );
 };
 
 export default page;

@@ -38,10 +38,10 @@ export default function Page() {
       </GradientWrapper>
       <TextMarquee />
       <WhyChoose />
-      <FeaturedAppsSection />
+      
       <ProductCarousel />
       <ZohoProductsSection />
-      <ZohoBenefits />
+      {/* <ZohoBenefits /> */}
       <Why
         sectionTitle="Why go with Nest Nepal"
         sectionDescription="Nest Nepal is your one-stop solution for every business need, delivering trusted technology services, expert guidance, and 24/7 local support. "

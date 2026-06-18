@@ -1,143 +1,83 @@
+// https://res.cloudinary.com/dltfmxs9j/image/upload/v1781783732/Frame_2147233023-1_ccevfa.webp
+
+"use client";
+
+
+import { AWS_FEATURES_PAGE_DATA } from "@/app/(aws)/aws-partner-in-nepal/constant";
+import GsapFaq from "@/components/reusables/GsapFaq";
+import { ImageData } from "@/images/cloudinary";
+import { cn } from "@/lib/utils";
 import Image from "next/image";
-import React from "react";
-import "./Partners.css";
+import { useRef, useState } from "react";
 
-export default function WhyChoose() {
+const AWSFeatures = () => {
   return (
-    <section className=" py-16 pb-4  relative overflow-visible!">
+    <ReusableGridFAQ
+      title={<>Why Choose Nest Nepal as <br className="hidden lg:block"/> Your AWS Partner</>}
+      desc={AWS_FEATURES_PAGE_DATA.desc}
+      data={AWS_FEATURES_PAGE_DATA.features}
+      titleClassName="font-medium text-[#F18C46] text-[36px] leading-[46px] bg-white z-[99] "
+      faqTitleClassName="text-[#F18C46]"
+      buttonText="Learn More"
+      buttonClassName={"bg-[#F18C46] hover:bg-[#F18C46]"}
+    />
+  );
+};
 
-      <div className="absolute  overflow-visible! h-[110%] pointer-events-none  top-1/2 -translate-y-1/2 left-[-20%] min-[1800px]:left-[-10%]">
-      <div className="nordvpn-gradient translate-y-[10%]"></div>
-      </div>
-      <div className="absolute  overflow-visible! h-[110%] pointer-events-none  top-1/2 -translate-y-1/2 right-[-20%] min-[1800px]:left-[-10%]">
-      <div className="nordvpn-gradient translate-y-[10%]"></div>
-      </div>
-      <div className="container relative z-10 mx-auto flex flex-wrap lg:flex-nowrap gap-12 xl:gap-18 2xl:gap-20 items-center">
-        {/* Right Column: Features Content */}
-        <div className="space-y-8">
-          <h2 className="text-3xl md:text-4xl lg:text-[42px] font-bold text-gray-900 leading-[110%] tracking-tight">
-            Why Choose <span className="text-[#0067B8]">Nest Nepal</span> as
-            Your <br className="hidden lg:block" /> NordVPN Partner?
-          </h2>
+export default AWSFeatures;
 
-          <div className="space-y-6 pt-2 max-w-2xl">
-            {/* Feature 1 */}
-            <div className="flex items-start space-x-4">
-              <div className="shrink-0 mt-1 text-[#1D4ED8]">
-                {/* Badge/Expertise Icon */}
-                <svg xmlns="http://www.w3.org/2000/svg" width="27" height="28" viewBox="0 0 27 28" fill="none">
-                  <path d="M13.25 1.25C16.5833 1.25 19.6727 1.9425 22.1953 3.11875C23.4327 3.69625 24.05 3.985 24.65 4.8925C25.25 5.8 25.25 6.67875 25.25 8.435V12.7963C25.25 19.9 19.1927 23.85 15.686 25.5425L15.6781 25.5463C14.7047 26.015 14.2167 26.25 13.25 26.25C12.2833 26.25 11.7953 26.015 10.8219 25.5463L10.814 25.5425C7.306 23.8512 1.25 19.9013 1.25 12.7975V8.435C1.25 6.67875 1.25133 5.8 1.85 4.8925C2.44867 3.985 3.06733 3.69625 4.30467 3.11875C6.82867 1.9425 9.91667 1.25 13.25 1.25Z" stroke="#242424" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
-                  <path d="M13.2493 10.0833V11.4166M11.916 10.75C11.916 11.1036 12.0565 11.4427 12.3065 11.6928C12.5566 11.9428 12.8957 12.0833 13.2493 12.0833C13.603 12.0833 13.9421 11.9428 14.1922 11.6928C14.4422 11.4427 14.5827 11.1036 14.5827 10.75C14.5827 10.3963 14.4422 10.0572 14.1922 9.80715C13.9421 9.5571 13.603 9.41663 13.2493 9.41663C12.8957 9.41663 12.5566 9.5571 12.3065 9.80715C12.0565 10.0572 11.916 10.3963 11.916 10.75Z" stroke="#242424" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-                  <path d="M14.25 16.75H12.25L13.25 12.0834L14.25 16.75Z" stroke="#242424" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
 
-              </div>
-              <div>
-                <h3 className="text-xl font-bold text-gray-900 mb-1">
-                  Enterprise-Grade Encryption & Privacy
-                </h3>
-                <p className="text-gray-600 md:text-lg leading-relaxed">
-                  NordVPN protects your data with AES-256 encryption, a strict
-                  no-logs policy, and advanced security features like Threat
-                  Protection Pro that blocks malware, trackers, and malicious
-                  websites.
-                </p>
-              </div>
-            </div>
 
-            {/* Feature 2 */}
-            <div className="flex items-start space-x-4">
-              <div className="shrink-0 mt-1 text-[#2563EB]">
-                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="28" viewBox="0 0 30 28" fill="none">
-                  <g clip-path="url(#clip0_58669_5559)">
-                    <path d="M10.4929 6.07714C10.4929 4.9616 10.9345 3.89174 11.7205 3.10293C12.5065 2.31412 13.5726 1.87097 14.6842 1.87097C15.7958 1.87097 16.8619 2.31412 17.6479 3.10293C18.4339 3.89174 18.8755 4.9616 18.8755 6.07714C18.8755 7.19269 18.4339 8.26254 17.6479 9.05135C16.8619 9.84016 15.7958 10.2833 14.6842 10.2833C13.5726 10.2833 12.5065 9.84016 11.7205 9.05135C10.9345 8.26254 10.4929 7.19269 10.4929 6.07714ZM14.6842 3.97616C14.4093 3.97616 14.137 4.0305 13.883 4.13609C13.629 4.24167 13.3983 4.39643 13.2038 4.59152C13.0094 4.78662 12.8552 5.01823 12.75 5.27313C12.6448 5.52803 12.5907 5.80124 12.5907 6.07714C12.5907 6.35304 12.6448 6.62625 12.75 6.88115C12.8552 7.13605 13.0094 7.36766 13.2038 7.56276C13.3983 7.75785 13.629 7.91261 13.883 8.01819C14.137 8.12378 14.4093 8.17812 14.6842 8.17812C15.2395 8.17812 15.772 7.95677 16.1646 7.56276C16.5572 7.16875 16.7778 6.63435 16.7778 6.07714C16.7778 5.51993 16.5572 4.98553 16.1646 4.59152C15.772 4.19751 15.2395 3.97616 14.6842 3.97616ZM20.9774 7.12973C20.9774 6.71505 21.0588 6.30442 21.217 5.9213C21.3751 5.53818 21.6069 5.19007 21.8991 4.89684C22.1913 4.60362 22.5381 4.37102 22.9199 4.21232C23.3017 4.05363 23.7108 3.97195 24.1241 3.97195C24.5373 3.97195 24.9465 4.05363 25.3282 4.21232C25.71 4.37102 26.0569 4.60362 26.3491 4.89684C26.6412 5.19007 26.873 5.53818 27.0312 5.9213C27.1893 6.30442 27.2707 6.71505 27.2707 7.12973C27.2707 7.96723 26.9392 8.77043 26.3491 9.36263C25.759 9.95483 24.9586 10.2875 24.1241 10.2875C23.2895 10.2875 22.4892 9.95483 21.8991 9.36263C21.309 8.77043 20.9774 7.96723 20.9774 7.12973ZM24.1241 6.07714C23.8459 6.07714 23.5791 6.18804 23.3824 6.38544C23.1857 6.58284 23.0752 6.85057 23.0752 7.12973C23.0752 7.4089 23.1857 7.67663 23.3824 7.87403C23.5791 8.07143 23.8459 8.18233 24.1241 8.18233C24.4022 8.18233 24.669 8.07143 24.8657 7.87403C25.0624 7.67663 25.1729 7.4089 25.1729 7.12973C25.1729 6.85057 25.0624 6.58284 24.8657 6.38544C24.669 6.18804 24.4022 6.07714 24.1241 6.07714ZM5.24436 3.97195C4.40983 3.97195 3.60947 4.30465 3.01937 4.89684C2.42926 5.48904 2.09774 6.29224 2.09774 7.12973C2.09774 7.96723 2.42926 8.77043 3.01937 9.36263C3.60947 9.95483 4.40983 10.2875 5.24436 10.2875C6.0789 10.2875 6.87925 9.95483 7.46936 9.36263C8.05946 8.77043 8.39098 7.96723 8.39098 7.12973C8.39098 6.29224 8.05946 5.48904 7.46936 4.89684C6.87925 4.30465 6.0789 3.97195 5.24436 3.97195ZM4.19549 7.12973C4.19549 6.85057 4.306 6.58284 4.5027 6.38544C4.6994 6.18804 4.96618 6.07714 5.24436 6.07714C5.52254 6.07714 5.78932 6.18804 5.98603 6.38544C6.18273 6.58284 6.29323 6.85057 6.29323 7.12973C6.29323 7.4089 6.18273 7.67663 5.98603 7.87403C5.78932 8.07143 5.52254 8.18233 5.24436 8.18233C4.96618 8.18233 4.6994 8.07143 4.5027 7.87403C4.306 7.67663 4.19549 7.4089 4.19549 7.12973ZM6.85543 12.3927C6.48716 13.0328 6.29327 13.7588 6.29323 14.4979H2.09774V19.7609C2.09757 20.2845 2.22717 20.8 2.47485 21.2609C2.72254 21.7217 3.08054 22.1136 3.51663 22.4011C3.95273 22.6886 4.45323 22.8628 4.97307 22.9079C5.49292 22.9531 6.01579 22.8678 6.49462 22.6597C6.64985 23.3565 6.89319 24.0218 7.20785 24.6428C6.41168 24.9654 5.54876 25.0869 4.69487 24.9966C3.84098 24.9063 3.02224 24.607 2.31054 24.125C1.59885 23.643 1.01598 22.993 0.613114 22.232C0.210249 21.4711 -0.000285394 20.6225 2.90356e-07 19.7609V14.4979C2.90356e-07 13.9396 0.221012 13.4041 0.614415 13.0093C1.00782 12.6145 1.54139 12.3927 2.09774 12.3927H6.85543ZM22.1606 24.6428C22.9567 24.9654 23.8197 25.0869 24.6736 24.9966C25.5274 24.9063 26.3462 24.607 27.0579 24.125C27.7696 23.643 28.3524 22.993 28.7553 22.232C29.1582 21.4711 29.3687 20.6225 29.3684 19.7609V14.4979C29.3684 13.9396 29.1474 13.4041 28.754 13.0093C28.3606 12.6145 27.827 12.3927 27.2707 12.3927H22.513C22.8696 13.0116 23.0752 13.7295 23.0752 14.4979H27.2707V19.7609C27.2708 20.2845 27.1413 20.8 26.8936 21.2609C26.6459 21.7217 26.2879 22.1136 25.8518 22.4011C25.4157 22.6886 24.9152 22.8628 24.3954 22.9079C23.8755 22.9531 23.3526 22.8678 22.8738 22.6597C22.7144 23.3586 22.4766 24.0197 22.1606 24.6428ZM10.4887 12.3906C9.93237 12.3906 9.3988 12.6124 9.00539 13.0072C8.61199 13.402 8.39098 13.9375 8.39098 14.4958V20.8135C8.39098 22.4885 9.05401 24.0949 10.2342 25.2792C11.4144 26.4636 13.0151 27.129 14.6842 27.129C16.3533 27.129 17.954 26.4636 19.1342 25.2792C20.3144 24.0949 20.9774 22.4885 20.9774 20.8135V14.4979C20.9774 13.9396 20.7564 13.4041 20.363 13.0093C19.9696 12.6145 19.4361 12.3927 18.8797 12.3927L10.4887 12.3906ZM10.4887 14.4958H18.8797V20.8135C18.8797 21.9301 18.4377 23.0011 17.6509 23.7907C16.8641 24.5803 15.7969 25.0238 14.6842 25.0238C13.5715 25.0238 12.5044 24.5803 11.7176 23.7907C10.9307 23.0011 10.4887 21.9301 10.4887 20.8135V14.4958Z" fill="#242424" />
-                  </g>
-                  <defs>
-                    <clipPath id="clip0_58669_5559">
-                      <rect width="29.3684" height="29" fill="white" transform="translate(0 -1.87097)" />
-                    </clipPath>
-                  </defs>
-                </svg>
 
-              </div>
-              <div>
-                <h3 className="text-xl font-bold text-gray-900 mb-1">
-                  {" "}
-                  Secure Remote Access for Teams
-                </h3>
-                <p className="text-gray-600 md:text-lg leading-relaxed">
-                  Give your employees safe access to company resources from
-                  anywhere. NordVPN creates encrypted tunnels for remote work,
-                  ensuring sensitive business data.
-                </p>
-              </div>
-            </div>
+ function ReusableGridFAQ({
+  title,
+  desc,
+  data,
+  titleClassName,
+  buttonClick,
+  buttonText,
+  buttonClassName,
+  faqTitleClassName,
+}) {
+  const [activeIndex, setActiveIndex] = useState(0);
+  const contentRefs = useRef([]);
 
-            {/* Feature 3 */}
-            <div className="flex items-start space-x-4">
-              <div className="shrink-0 relative mt-1 text-[#242424]">
-                <svg width="25" height="25" className="absolute bottom-[-2px] right-[-4px]" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M2.60938 0.8125V4.40625V7.56379V15.1875H13.3906L5.76691 7.56379H13.3906L2.60938 0.8125Z" fill="#E32D3C" stroke="#2B4896" strokeWidth="0.625" />
-                  <path d="M5.04838 4.4961L4.94495 4.90253C4.94484 4.90256 4.94507 4.9034 4.94495 4.90344H4.94405L4.58388 4.68933L4.64375 5.10484L4.22824 5.04497L4.44235 5.40513L4.035 5.50947L4.37159 5.76077C4.37159 5.84026 4.38182 5.91756 4.40062 5.9912C3.89989 5.76036 3.50739 5.34544 3.30469 4.83267C3.30469 5.36178 3.51487 5.86921 3.88901 6.24335C4.26314 6.61748 4.77057 6.82767 5.29968 6.82767C5.82878 6.82767 6.33622 6.61748 6.71035 6.24335C7.08448 5.86921 7.29467 5.36178 7.29467 4.83267C7.09197 5.34544 6.69946 5.76036 6.19874 5.9912C6.21754 5.91756 6.22777 5.84027 6.22777 5.76077L6.56435 5.50947L6.15701 5.40513L6.37202 5.04497L5.95651 5.10484L6.01639 4.68933L5.65531 4.90344L5.55098 4.49609L5.29968 4.83267L5.04838 4.4961Z" fill="white" />
-                  <path d="M5.98146 6.11506L6.38823 6.01122L6.05203 5.75979" fill="white" />
-                  <path d="M5.78263 6.41592L6.19817 6.47566L5.98378 6.11471" fill="white" />
-                  <path d="M4.44042 6.11506L4.03364 6.01122L4.36984 5.75979" fill="white" />
-                  <path d="M5.30412 12.8192C6.0028 12.8192 6.56919 12.2528 6.56919 11.5541C6.56919 10.8555 6.0028 10.2891 5.30412 10.2891C4.60545 10.2891 4.03906 10.8555 4.03906 11.5541C4.03906 12.2528 4.60545 12.8192 5.30412 12.8192Z" fill="white" />
-                  <path d="M5.79547 12.7772L5.46805 13.5499L5.14062 12.7772" fill="white" />
-                  <path d="M5.14062 10.3333L5.46805 9.56055L5.79547 10.3333" fill="white" />
-                  <path d="M4.25 11.8834L3.47727 11.5559L4.25 11.2285" fill="white" />
-                  <path d="M6.69602 11.2285L7.46875 11.5559L6.69602 11.8834" fill="white" />
-                  <path d="M5.14522 12.7766L4.47531 13.2821L4.57812 12.4492" fill="white" />
-                  <path d="M5.80114 10.3332L6.47105 9.82777L6.36823 10.6607" fill="white" />
-                  <path d="M4.2507 11.2292L3.74523 10.5593L4.57812 10.6621" fill="white" />
-                  <path d="M6.698 11.8832L7.20348 12.5531L6.37058 12.4503" fill="white" />
-                  <path d="M4.40652 12.446L3.57363 12.5488L4.0791 11.8789" fill="white" />
-                  <path d="M6.19898 10.6578L7.03188 10.555L6.5264 11.2249" fill="white" />
-                  <path d="M4.41142 10.6614L4.3086 9.82848L4.97852 10.334" fill="white" />
-                  <path d="M6.20153 12.4499L6.30434 13.2828L5.63443 12.7773" fill="white" />
-                </svg>
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="40"
-                  height="40"
-                  viewBox="0 0 16 16"
-                >
-                  <path d="M0 0h16v16H0z" fill="none" />
-                  <path
-                    fill="#242424"
-                    d="M8 12a1.5 1.5 0 0 1-1.474-1.22a5 5 0 0 1-2.474-1.712a5 5 0 1 1 8.924-3.567c.027.275-.2.499-.476.499s-.497-.225-.53-.499a4 4 0 1 0-5.285 4.278A1.5 1.5 0 1 1 8 12m-4-1.5v-.027a6 6 0 0 1-.748-.805A1.5 1.5 0 0 0 3 10.5v.5c0 1.971 1.86 4 5 4s5-2.029 5-4v-.5A1.5 1.5 0 0 0 11.5 9H10c.219.29.375.63.45 1h1.05a.5.5 0 0 1 .5.5v.5c0 1.438-1.432 3-4 3s-4-1.562-4-3zM8 8a2.5 2.5 0 0 0-1.572.556A2.99 2.99 0 0 1 5 6a3 3 0 1 1 4.572 2.556A2.5 2.5 0 0 0 8 8M6 6a2 2 0 1 0 4 0a2 2 0 0 0-4 0"
-                  />
-                </svg>
-              </div>
-              <div>
-                <h3 className="text-xl font-bold text-gray-900 mb-1">
-                  Local Setup with Global Reach
-                </h3>
-                <p className="text-gray-600 md:text-lg leading-relaxed">
-                  Our team handles the technical setup while you enjoy instant
-                  access to NordVPN's global network of over 6,000 servers in
-                  60+ countries. Stream, browse, and work without
-                  geo-restrictions.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
+  const faqData = data.map((feature) => ({
+    question: feature.headline,
+    answer: feature.description,
+  }));
 
-        {/* Right Column: Next.js Optimized Image Container */}
-        <div className="w-full lg:w-1/2 flex justify-center lg:justify-end">
-          <div className="relative aspect-square w-full max-w-[500px] overflow-hidden rounded-xl">
-            <Image
-              src="/revamp/nord-vpn/why-choose.webp"
-              alt="Nest Nepal NordVPN Partnership Layout"
-              fill
-              sizes="(max-width: 768px) 100vw, (max-width: 1024px) 500px, 500px"
-              priority
-              className="object-cover"
+  return (
+    <section className="w-full  text-zinc-900 py-8 md:py-12  sm:px-8 lg:px-16  ">
+      <div className="container mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-start">
+
+          <div className="w-full space-y-8">
+            <h2 className={cn(titleClassName, "bg-transparent!")}>{title}</h2>
+            <GsapFaq
+              py="py-2"
+              pr="pr-0"
+              data={faqData}
+              contentRefs={contentRefs}
+              activeIndex={activeIndex}
+              setActiveIndex={setActiveIndex}
+              titleClassName={cn(" text-[#1C1C1C]! ", faqTitleClassName)}
             />
           </div>
+
+          <div className="space-y-6 lg:sticky lg:top-0 ">
+            <Image
+            src={"https://res.cloudinary.com/dltfmxs9j/image/upload/v1781784107/Frame_2147232592-1_kkeqnq.webp"}
+            height={1200}
+            width={600}
+            alt="why choose"
+            />
+          </div>
+
         </div>
       </div>
     </section>
   );
 }
+
+

@@ -1,17 +1,14 @@
-import Footer from '@/components/layout/footer';
+import GradientWrapper from '@/app/(microsoft)/microsoft-office-365/components/GradientWrapper';
 import Header from '@/components/layout/header/Header';
+import OtherPartners from '@/components/reusables/OtherPartners';
 import Why from '@/components/reusables/Why';
-import AWSFeatures from './components/AWSFeatures';
+import TopHeader from '@/components/TopHeader';
 import AWSProduct from './components/AWSProduct';
 import Hero from './components/Hero';
+import AWSPartnerSection from './components/HowBecamePartner';
 import TextMarquee from './components/TextMarquee';
 import WhyChoose from './components/WhyChoose';
-import Workspace from './components/Workspace';
-import TopHeader from '@/components/TopHeader';
-import AWSManagedServices from './components/AWSManagedServices';
-import Functionality from './components/Functionality';
-import OtherPartners from '@/components/reusables/OtherPartners';
-import GradientWrapper from '@/app/(microsoft)/microsoft-office-365/components/GradientWrapper';
+import AWSFeatures from './components/AWSFeatures';
 
 export const metadata = {
   title: "AWS Partner in Nepal - Cloud Solutions & Local Support | Nest Nepal",
@@ -20,24 +17,20 @@ export const metadata = {
 };
 const page = () => {
   return (
-    <>
+    <main className='bg-[#FFEFE2]'>
 
-      <GradientWrapper gradientUrl="/revamp/aws/bg.jpg" gradientClassName="opacity-50!">
-        <TopHeader />
+        <TopHeader bgColor='linear-gradient(90deg, #FFEDD3 -41.6%, #ED963B 103.58%)' textColor='#323232'/>
         <Header />
         <Hero />
         <TextMarquee />
-        <WhyChoose />
-        <AWSManagedServices />
-        <Functionality />
-        <Workspace />
-        <AWSProduct />
         <AWSFeatures />
+        <AWSPartnerSection />
+        <AWSProduct />
         <Why />
         <OtherPartners />
-        
-      </GradientWrapper>
-    </>
+
+
+    </main>
   );
 }
 

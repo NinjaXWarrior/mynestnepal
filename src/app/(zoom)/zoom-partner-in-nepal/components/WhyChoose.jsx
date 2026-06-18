@@ -2,7 +2,30 @@ import React from "react";
 
 export default function WhyChoose() {
   return (
-    <section className="bg-white py-10  md:px-16 lg:px-24">
+    <section className=" py-10 relative overflow-visible  md:px-16 lg:px-24">
+
+<div className="
+  w-[491.407px]
+  h-[447.211px]
+  rounded-[648px]
+  bg-[linear-gradient(148deg,rgba(109,112,210,0.43)_64.76%,rgba(255,255,255,0.43)_90.6%,rgba(255,234,220,0.43)_114.94%)]
+  blur-[150px]
+  -rotate-[165deg]
+  absolute left-[-20%]
+   top-1/2 -translate-y-[30%]
+"/>
+
+<div className="
+  w-[491.407px]
+  h-[447.211px]
+  rounded-[648px]
+  bg-[linear-gradient(148deg,rgba(109,112,210,0.43)_64.76%,rgba(255,255,255,0.43)_90.6%,rgba(255,234,220,0.43)_114.94%)]
+  blur-[150px]
+  -rotate-[165deg]
+  absolute right-[-15%]
+   top-1/2 -translate-y-[60%]
+"/>
+
       <div className="container mx-auto flex flex-wrap lg:flex-nowrap gap-12 xl:gap-18 2xl:gap-20 items-center">
         {/* Left Column: Video Placeholder */}
         <div className="relative aspect-square w-full max-w-125 mx-auto lg:mx-0 bg-[#F3F3F3] rounded-2xl flex items-center justify-center group cursor-pointer border border-gray-100 shadow-sm transition hover:shadow-md">

@@ -4,6 +4,8 @@ import Link from "next/link";
 import React, { useState } from "react";
 import Button from "@/components/reusables/Button";
 import Modal from "@/components/reusables/Modal";
+import Image from "next/image";
+import { ImageData } from "@/images/cloudinary";
 
 const productIcons = [
   {
@@ -293,7 +295,8 @@ As an authorized Zoom partner, Nest Nepal simplifies business communication by p
 
             {/* Right Dashboard Graphics Column */}
             <div className="lg:col-span-6 relative w-full  select-none">
-              <img src="/revamp/zoom/partner-hero.webp" alt="" className="lg:scale-120" />
+              <Image width={1200} height={1200} src={ImageData.zoom.partnerHero} alt="" className="lg:scale-120 xl:-translate-x-5" />
+              
             </div>
           </div>
         </div>

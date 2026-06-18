@@ -3,7 +3,7 @@ import React from 'react'
 
 export default function GradientWrapper({ 
     children, 
-    gradientUrl = "/revamp/nord-vpn/hero-bg.webp", 
+    gradientUrl = "https://res.cloudinary.com/dltfmxs9j/image/upload/v1781783592/hero-bg_hoxkn7.webp", 
     mobileGradientUrl = "/revamp/nord-vpn/bg-medium.webp", 
     gradientClassName = "opacity-100", 
     customGradientStyle = {

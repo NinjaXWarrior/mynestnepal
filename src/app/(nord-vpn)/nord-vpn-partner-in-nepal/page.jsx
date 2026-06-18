@@ -13,6 +13,7 @@ import ServicesSection from "./components/ServicesSection";
 import TopHeader from '@/components/TopHeader'
 import GradientWrapper from "./components/GradientWrapper";
 import OtherPartners from "@/components/reusables/OtherPartners";
+import NordVPNPartnerSection from "./components/WhyVPN";
 
 
 export const metadata = {
@@ -39,7 +40,11 @@ export const metadata = {
 
 const page = () => {
   return (
-    <div>
+    <div
+    // style={{
+    //   background:"linear-gradient(0deg, #FFF 0%, #FFF 100%)"
+    // }}
+    >
     <GradientWrapper>
         <TopHeader bgColor='' textColor='#fff' wrapperClassName="border-b border-white/40" />
         <Header
@@ -54,10 +59,9 @@ const page = () => {
       <SEOSchema />
       <TextMarquee />
       <WhyChoose />
-      <NordVPNServicesGrid />
+      <NordVPNPartnerSection />
       <ServicesSection />
-      <HowNordVpnHelps />
-      <Workspace />
+    
       <Why  containerClass="lg:pb-0"/>
       <OtherPartners />
       
