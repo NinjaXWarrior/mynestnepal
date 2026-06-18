@@ -1,7 +1,7 @@
 import AboutStats from "@/app/(general)/about/components/AboutStats";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
 import TrustedBy from "@/components/home/TrustedBy";
-import Footer from "@/components/layout/footer";
+
 import Header from "@/components/layout/header/Header";
 import ConsultBanner from "@/components/reusables/ConsultBanner";
 import PerformanceSectionReusable from "@/components/reusables/PerformanceSectionReusable";
@@ -188,7 +188,7 @@ export default async function page() {
         <Why />
       </div>
       <FAQS />
-      <Footer />
+      
     </>
   );
 }

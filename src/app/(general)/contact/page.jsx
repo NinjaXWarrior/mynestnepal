@@ -1,7 +1,7 @@
 import Header from "@/components/layout/header/Header";
 import FAQS from "./components/FAQS";
 import Hero from "./components/Hero";
-import Footer from "@/components/layout/footer";
+
 import CompanyStats from "@/components/home/CompanyStats";
 import ContactPlan from "./components/ContactPlan";
 import EmailSpecific from "./components/EmailSpecific";
@@ -44,7 +44,7 @@ export default async function page() {
       <AboutStats />
       <PeoplesChoice />
       <FAQS />
-      <Footer />
+      
     </>
   );
 }

@@ -36,7 +36,7 @@ export default function ZiaSupercharge() {
                 </div>
 
                 {/* HIGH-FIDELITY GRADIENT BLUR BACKDROP BOX */}
-                <div className="relative w-full aspect-[16/10] max-w-7xl rounded-3xl overflow-hidden shadow-sm border border-slate-100/50 bg-slate-50/50">
+                <div className="relative w-full aspect-[16/8] max-w-7xl rounded-3xl overflow-hidden shadow-sm border border-slate-100/50 bg-slate-50/50">
 
                     {/* Layered Vector Mesh Gradients mimicking the colorful blurred aura */}
                     <div className="absolute inset-0 w-full h-full mix-blend-multiply opacity-85 pointer-events-none">

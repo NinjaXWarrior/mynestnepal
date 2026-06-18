@@ -43,7 +43,7 @@ const page = () => {
       <Workspace />
       <PeoplesChoice />
       <FAQ />
-      <Footer />
+      
     </div>
   )
 }

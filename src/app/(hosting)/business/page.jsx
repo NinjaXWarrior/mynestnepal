@@ -5,7 +5,7 @@ import SEOScript from "./components/SEOScript";
 import WebHostingInNepal from "./components/WebHostingInNepal";
 
 import Header from "@/components/layout/header/Header";
-import Footer from "@/components/layout/footer";
+
 import NewHero from "./components/NewHero";
 import Testimonials from "@/components/home/Testimonials";
 import CustomizedSolution from "@/components/reusables/CustomizedSolution";
@@ -53,7 +53,7 @@ export default async function page() {
       <Workspace />
       <Why />
       <FAQS />
-      <Footer />
+      
     </>
   );
 }

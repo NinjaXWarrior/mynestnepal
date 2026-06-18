@@ -6,7 +6,7 @@ export default function GradientWrapper({ children, gradientUrl = "/revamp/micro
         <div className="h-full w-full relative"
             style={customGradientStyle}
         >
-            {gradientUrl && <Image src={gradientUrl} alt="gradient background" fill className={`object-cover opacity-25 ${gradientClassName}`} />}
+            {gradientUrl && <Image src={gradientUrl} alt="gradient background" fill className={`object- opacity-25 ${gradientClassName}`} />}
             {whiteOverlay && <div className="absolute inset-0 bg-linear-to-t from-white"></div>}
             <div className="relative">
                 {children}

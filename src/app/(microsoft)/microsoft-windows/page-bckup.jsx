@@ -1,4 +1,4 @@
-import Footer from "@/components/layout/footer";
+
 import Header from "@/components/layout/header/Header";
 import Blogs from "@/components/reusables/Blogs";
 import CustomizedSolution from "@/components/reusables/CustomizedSolution";
@@ -21,7 +21,7 @@ function page() {
       <Blogs />
       <Why />
       <FAQS />
-      <Footer />
+      
     </>
   );
 }

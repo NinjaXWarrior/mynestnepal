@@ -56,7 +56,7 @@ export default function DulyNoted() {
 
                 {/* ── SLIDE 1 ── */}
                 <section
-                    className="relative bg-gradient-to-br from-amber-50/40 via-white to-purple-50/40 flex items-center justify-center py-16 px-4 sm:px-6 lg:px-8 overflow-hidden flex-shrink-0 w-full snap-start"
+                    className="relative  flex items-center justify-center py-16 px-4 sm:px-6 lg:px-8 overflow-hidden flex-shrink-0 w-full snap-start"
                 >
                     <div className="absolute top-1/4 -left-20 w-96 h-96 bg-amber-200/30 rounded-full blur-3xl pointer-events-none" />
                     <div className="absolute bottom-10 -right-20 w-96 h-96 bg-indigo-100/40 rounded-full blur-3xl pointer-events-none" />
@@ -78,12 +78,12 @@ export default function DulyNoted() {
                                 ))}
                             </div>
                         </div>
-                        <div className="lg:col-span-7 aspect-square relative w-full rounded-2xl overflow-hidden shadow-2xl bg-gray-100">
+                        <div className="lg:col-span-7 aspect-square relative w-full rounded-2xl overflow-hidden  ">
                             <Image
                                 src={duly_noted_content.assets.mainGif.src}
                                 alt={duly_noted_content.assets.mainGif.alt}
                                 fill
-                                className="object-cover"
+                                className="object-"
                             />
                         </div>
                     </div>

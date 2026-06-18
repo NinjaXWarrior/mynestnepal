@@ -1,4 +1,4 @@
-import Footer from "@/components/layout/footer";
+
 import Header from "@/components/layout/header/Header";
 import Hero from "./components/Hero";
 import SEOSchema from "./components/SEOSchema";
@@ -37,7 +37,7 @@ export const metadata = {
 
 const page = () => {
   return (
-    <main className="bg-[#FFF8F3]">
+    <div className="bg-[#FFF8F3]">
       <GradientWrapper
         gradientUrl="/images/optimized/microsoft-partner/hero-bg.png"
         gradientClassName={"opacity-100"}
@@ -71,9 +71,8 @@ const page = () => {
       {/* <Business /> */}
       <Why  />
       <OtherPartners />
-      <Footer />
-    </main>
-  );
+      
+   </div>  );
 };
 
 export default page;

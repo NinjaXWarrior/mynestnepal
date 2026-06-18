@@ -1,7 +1,7 @@
 import "@/app/(google)/g-suite/components/NewHero.css";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
 import TrustedBy from "@/components/home/TrustedBy";
-import Footer from "@/components/layout/footer";
+
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
 import TopHeader from "@/components/TopHeader";
@@ -37,7 +37,7 @@ export const metadata = {
 
 export default async function page() {
   return (
-    <main className="bg-[#EBF1FF]">
+    <div className="bg-[#EBF1FF]">
       <TopHeader />
       <Header />
       <SEOSchema />
@@ -50,7 +50,6 @@ export default async function page() {
       <PeoplesChoice />
       <Why />
       <FAQS />
-      <Footer />
-    </main>
-  );
+      
+   </div>  );
 }

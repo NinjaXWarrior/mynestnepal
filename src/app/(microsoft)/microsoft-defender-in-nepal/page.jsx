@@ -1,7 +1,7 @@
 import TopHeader from "@/components/TopHeader";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
 import TrustedBy from "@/components/home/TrustedBy";
-import Footer from "@/components/layout/footer";
+
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
 import Complete from "./components/Complete";
@@ -40,7 +40,7 @@ export const metadata = {
 
 const page = () => {
   return (
-    <main className="bg-[#CDE1FC]">
+    <div className="bg-[#CDE1FC]">
       <TopHeader/>
       <Header />
       <SEOScript />
@@ -59,9 +59,8 @@ const page = () => {
       <PeoplesChoice />
       <Why />
       <FAQS />
-      <Footer />
-    </main>
-  );
+      
+   </div>  );
 };
 
 export default page;

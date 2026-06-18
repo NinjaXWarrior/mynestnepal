@@ -5,7 +5,7 @@ import NewHero from "./components/Hero";
 import ImageCards from "./components/ImageCards";
 
 import Header from "@/components/layout/header/Header";
-import Footer from "@/components/layout/footer";
+
 import Guarantee from "@/components/reusables/Guarantee";
 import Why from "@/components/reusables/Why";
 import TrustedBy from "@/components/home/TrustedBy";
@@ -54,7 +54,7 @@ export default async function page() {
       <Testimonials />
       <Why />
       <FAQS />
-      <Footer />
+      
     </>
   );
 }

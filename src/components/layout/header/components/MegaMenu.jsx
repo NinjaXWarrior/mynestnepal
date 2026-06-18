@@ -9,7 +9,7 @@ import CloudMenu from "./CloudMenu";
 const MegaMenu = React.memo(({ 
   visible,
   megamenuRef,
-  offerBarHeight,
+  // offerBarHeight,
   currentDropdownBg,
   currentDropdownBorder,
   isDomainOpen,
@@ -30,7 +30,7 @@ const MegaMenu = React.memo(({
           animate={{ y: 0 }}
           exit={{ y: "-100vh" }}
           transition={{ duration: 0.5, origin: 1 }}
-          style={{ top: `${65 + offerBarHeight}px` }}
+          style={{ top: `${65}px` }}
           className={cn(
             "absolute border-b-0 border-[0.75px] border-x-0 border-b-gray-300  left-0 mt-8 w-full h-auto py-5 z-20",
             currentDropdownBg,

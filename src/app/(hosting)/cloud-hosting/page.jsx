@@ -12,7 +12,7 @@ import Guarantee from "@/components/reusables/Guarantee";
 // import WebHostingBenefit from "@/components/reusables/WebHostingBenefit";
 import Why from "@/components/reusables/Why";
 import FAQS from "./components/FAQS";
-import Footer from "@/components/layout/footer";
+
 import Header from "@/components/layout/header/Header";
 import SEOScript from "./components/SEOScript";
 import SEOSchema from "./components/SEOSchema";
@@ -62,7 +62,7 @@ const page = () => {
       <WebBenefit title={"Benefits of Cloud Hosting"} />
       <Why />
       <FAQS />
-      <Footer />
+      
     </div>
   );
 };

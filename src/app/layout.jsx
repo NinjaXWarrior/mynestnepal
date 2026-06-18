@@ -1,16 +1,14 @@
 import "react-toastify/dist/ReactToastify.css";
 import "./globals.css";
 
-import OfferBar from "@/components/layout/OfferBar";
-import NavbarMenuContext from "@/context/NavbarMenuContext";
-import OfferContext from "@/context/OfferContext";
-import WhoisContext from "@/context/WhoisContext";
-
+import LenisScrollProvider from "@/components/LenisWrapper";
 import { helvetica } from "@/components/font/helvetica";
+import Footer from "@/components/layout/footer";
 import AdContext from "@/context/AdContext";
+import NavbarMenuContext from "@/context/NavbarMenuContext";
+import WhoisContext from "@/context/WhoisContext";
 import Script from "next/script";
 import ClientProviders from "./ClientProviders";
-import LenisScrollProvider from "@/components/LenisWrapper";
 
 export default function RootLayout({ children }) {
   return (
@@ -84,17 +82,20 @@ export default function RootLayout({ children }) {
 
         {/* App Providers */}
         <LenisScrollProvider>
-        <OfferContext>
-          <OfferBar />
+        {/* <OfferContext> */}
+          {/* <OfferBar /> */}
           <WhoisContext>
             <AdContext>
               <NavbarMenuContext>
                 <ClientProviders />
-                <main>{children}</main>
-              </NavbarMenuContext>
+                <main>
+                  {children}
+                  <Footer />
+               </main>           
+                  </NavbarMenuContext>
             </AdContext>
           </WhoisContext>
-        </OfferContext>
+        {/* </OfferContext> */}
         </LenisScrollProvider>
       </body>
     </html>

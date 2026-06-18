@@ -3,13 +3,13 @@ import React from 'react';
 const EmailSection = () => {
 
   return (
-    <section className="relative w-full  overflow-hidden flex items-center justify-center px-10"
+    <section className="relative w-full  overflow-hidden flex items-center justify-center px-10 py-8"
       style={{ background: "linear-gradient(180deg, #FCEDC7 0%, #FFF8F3 129.06%)" }}>
 
       <div className="max-w-7xl w-full grid grid-cols-1 lg:grid-cols-2 gap-12 items-center relative">
 
         <div className="relative h-[400px] hidden lg:block">
-
+          <video src={"/video/zoho.mp4"} autoPlay muted loop className='' />
         </div>
 
         <div className="flex flex-col items-start text-left z-10">
@@ -26,8 +26,8 @@ const EmailSection = () => {
 
       </div>
 
-<div className="absolute top-0 h-30 left-0 right-0 bg-linear-to-b from-[#F8F9FA] "/>
-<div className="absolute bottom-0 h-30 left-0 right-0 bg-linear-to-t from-[#F8F9FA] "/>
+      <div className="absolute top-0 h-30 left-0 right-0 bg-linear-to-b from-[#F8F9FA] " />
+      <div className="absolute bottom-0 h-30 left-0 right-0 bg-linear-to-t from-[#F8F9FA] " />
 
     </section>
   );

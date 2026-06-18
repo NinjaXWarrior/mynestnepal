@@ -6,7 +6,7 @@ import SEOScript from "./components/SEOScript";
 import AboutStats from "@/app/(general)/about/components/AboutStats";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
 import TrustedBy from "@/components/home/TrustedBy";
-import Footer from "@/components/layout/footer";
+
 import Header from "@/components/layout/header/Header";
 import ConsultBanner from "@/components/reusables/ConsultBanner";
 import FeaturesCarousel from "@/components/reusables/FeaturesCarousel";
@@ -153,7 +153,7 @@ export default async function page() {
       
       <Why />
       <FAQS />
-      <Footer />
+      
     </>
   );
 }

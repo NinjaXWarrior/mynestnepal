@@ -1,6 +1,6 @@
 import GradientWrapper from "@/app/(microsoft)/microsoft-office-365/components/GradientWrapper";
 import TrustedBy from "@/components/home/TrustedBy";
-import Footer from "@/components/layout/footer";
+
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
 import TopHeader from "@/components/TopHeader";
@@ -41,7 +41,7 @@ export const metadata = {
 
 function page() {
   return (
-    <main className="bg-[#FFF2E0]">
+    <div className="bg-[#FFF2E0]">
       <BillingCycleProvider initialCycle="annually">
         <GradientWrapper gradientUrl="/revamp/zoho/zoho-crm-hero-bg.webp" gradientClassName="opacity-100 " whiteOverlay={false} >
         <TopHeader />
@@ -60,10 +60,9 @@ function page() {
         <FeatureFAQ/>
         <Why />
         <FAQS />
-        <Footer />
+        
       </BillingCycleProvider>
-    </main>
-  );
+   </div>  );
 }
 
 export default page;

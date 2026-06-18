@@ -10,7 +10,7 @@ import NoLimits from "./components/NoLimits";
 import WeNeverCompromise from "./components/WeNeverCompromise";
 import FAQS from "./components/FAQS";
 import Header from "@/components/layout/header/Header";
-import Footer from "@/components/layout/footer";
+
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -48,7 +48,7 @@ function page() {
       <NoLimits />
       <WeNeverCompromise />
       <FAQS />
-      <Footer />
+      
     </>
   );
 }

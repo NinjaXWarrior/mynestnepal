@@ -1,5 +1,5 @@
 import TrustedBy from "@/components/home/TrustedBy";
-import Footer from "@/components/layout/footer";
+
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
 import FAQS from "./components/FAQS";
@@ -42,7 +42,7 @@ export const metadata = {
 export default async function page() {
 
   return (
-    <main className="bg-[#F8F9FA]">
+    <div className="bg-[#F8F9FA]">
       <TopHeader />
       <GradientWrapper gradientUrl="/revamp/zoho-mail/hero-bg.png" gradientClassName="opacity-100">
         <Header />
@@ -63,7 +63,6 @@ export default async function page() {
         <Why />
       </div>
       <FAQS />
-      <Footer />
-    </main>
-  );
+      
+   </div>  );
 }

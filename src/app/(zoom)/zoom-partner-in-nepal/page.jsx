@@ -1,5 +1,5 @@
 import GradientWrapper from "@/app/(microsoft)/microsoft-office-365/components/GradientWrapper";
-import Footer from "@/components/layout/footer";
+
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
 import TopHeader from "@/components/TopHeader";
@@ -22,7 +22,7 @@ export const metadata = {
 
 export default function Page() {
   return (
-    <main>
+    <div>
       <GradientWrapper
         gradientUrl={null}
         customGradientStyle={{
@@ -52,7 +52,6 @@ export default function Page() {
       <ZoomPlansBenefits />
       <Why />
       <OtherPartners cardClassName="bg-[#F7F7F7]"/>
-      <Footer />
-    </main>
-  );
+      
+   </div>  );
 }

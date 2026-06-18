@@ -10,7 +10,7 @@ import Workspace from "./components/Workspace";
 import FAQS from "@/components/home/FAQS";
 import Ratings from "@/components/home/Ratings";
 import TrustedBy from "@/components/home/TrustedBy";
-import Footer from "@/components/layout/footer";
+
 import Header from "@/components/layout/header/Header";
 import WebBenefit from "@/components/reusables/WebBenefit";
 import Why from "@/components/reusables/Why";
@@ -42,7 +42,7 @@ export const metadata = {
 
 const page = () => {
   return (
-    <main>
+    <div>
       <TopHeader />
       <Header />
       <SEOSchema />
@@ -62,9 +62,8 @@ const page = () => {
       <WebBenefit title={"Benefits of Web Hosting"} /> 
       <Why />
       <FAQS />
-      <Footer />
-    </main>
-  );
+      
+   </div>  );
 };
 
 export default page;

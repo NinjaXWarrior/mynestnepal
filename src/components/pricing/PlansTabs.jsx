@@ -40,7 +40,7 @@ export const PlanTabs = ({
       </div>
 
       {/* Tab Content */}
-      <div role="tabpanel" className="w-full bg-white relative z-10">
+      <div role="tabpanel" className="w-full bg-white rounded-2xl rounded-tl-none relative z-10">
         {tabs[activeIndex]?.content}
       </div>
     </div>

@@ -11,7 +11,7 @@ import Workspace from "./components/Workspace";
 // import WebHostingBenefit from "@/components/reusables/WebHostingBenefit";
 import Why from "@/components/reusables/Why";
 import FAQS from "./components/FAQ";
-import Footer from "@/components/layout/footer";
+
 import Header from "@/components/layout/header/Header";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
@@ -67,7 +67,7 @@ const page = () => {
       <WebBenefit title={"Benefits of WordPress Hosting"} />
       <Why />
       <FAQS />
-      <Footer />
+      
     </div>
   );
 };

@@ -9,7 +9,7 @@ import Guarantee from "@/components/reusables/Guarantee";
 import NewBenefit from "./components/NewBenefit";
 import Why from "@/components/reusables/Why";
 import FAQS from "./components/FAQS";
-import Footer from "@/components/layout/footer";
+
 import Header from "@/components/layout/header/Header";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
@@ -61,7 +61,7 @@ export default async function page() {
       <NewBenefit />
       <Why />
       <FAQS />
-      <Footer />
+      
     </>
   );
 }
