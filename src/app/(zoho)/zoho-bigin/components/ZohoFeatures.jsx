@@ -69,6 +69,7 @@ const ZohoFeatures = ({
       textColor={textColor}
       className="mb-10"
       imageBg={"bg-[#107B56]/40"}
+      badgeClassName="bg-white/15"
     />
   );
 };

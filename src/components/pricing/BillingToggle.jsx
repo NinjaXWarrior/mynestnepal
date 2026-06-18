@@ -2,10 +2,8 @@
 import { useBillingCycle } from "@/context/BillingCycleContext";
 import { cn } from "@/lib/utils";
 
-export const BillingToggle = () => {
+export const BillingToggle = ({buttonClassName}) => {
   const { billingCycle, setBillingCycle } = useBillingCycle();
-  const refFrom = "none";
-  const activeOffer = "nestnew81";
 
   return (
     <div className="flex items-center gap-3">
@@ -19,7 +17,7 @@ export const BillingToggle = () => {
           className={cn(
             "px-4 py-2 rounded-[36px] transition-all text-sm font-medium",
             billingCycle === "annually"
-              ? "bg-[#0067FF] text-white"
+              ? `bg-[#0067FF] text-white ${buttonClassName}`
               : "hover:bg-gray-100"
           )}
           onClick={() => setBillingCycle("annually")}
@@ -30,7 +28,7 @@ export const BillingToggle = () => {
           className={cn(
             "px-4 py-2 rounded-[36px] transition-all text-sm font-medium",
             billingCycle === "triennially"
-              ? "bg-[#0067FF] text-white"
+              ? `bg-[#0067FF] text-white ${buttonClassName}`
               : "hover:bg-gray-100"
           )}
           onClick={() => setBillingCycle("triennially")}

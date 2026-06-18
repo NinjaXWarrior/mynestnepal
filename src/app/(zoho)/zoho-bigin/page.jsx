@@ -40,7 +40,7 @@ export const metadata = {
 
 function page() {
   return (
-    <main>
+    <main className="bg-[#F8F9FA]">
       <GradientWrapper
         customGradientStyle={{
           background: "linear-gradient(180deg, #156E4F 0%, #103C46 100%)",
@@ -64,7 +64,7 @@ function page() {
           <Hero />
         </div>
       </GradientWrapper>
-      <div className="my-12">
+      <div className="my-4">
         <TrustedBy />
         <HostingPlans />
       </div>
@@ -73,7 +73,7 @@ function page() {
       <ZohoComparison />
       <FeatureCards />
       <MeaningfulAiSection />
-      <PeoplesChoice />
+      <PeoplesChoice padding="py-16" bgImage="/revamp/zoho/trustedbg.svg" />
       <Why />
       <FAQS />
       <Footer />

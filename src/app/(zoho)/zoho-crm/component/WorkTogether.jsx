@@ -44,90 +44,87 @@ export default function TeamCollaboration() {
   const [activeTab, setActiveTab] = useState(Data.tabs[0]);
 
   return (
-   <section className="container">
-     <div className="container relative min-h-230 w-full overflow-hidden bg-[#FFF8F6]  py-16 rounded-[40px] my-16">
-      {/* Top Main Heading Content */}
-      <div className="mx-auto max-w-4xl text-center">
-        <h2 className="text-3xl font-bold tracking-tight text-[#1a1a1a] sm:text-4xl md:text-5xl">
-          {activeTab.headerTitle ?? Data.header.title}
-        </h2>
-        <p className="mt-5 text-sm md:text-base leading-relaxed text-[#555555] max-w-2xl mx-auto font-medium">
-          {activeTab.headerParagraph ?? Data.header.paragraph}
-        </p>
-      </div>
-
-      {/* Tabs Row */}
-      <div className="mt-10 flex justify-center">
-        <div className="inline-flex flex-wrap justify-center gap-2 rounded-full p-1 bg-transparent">
-          {Data.tabs.map((tab) => {
-            const isActive = activeTab.id === tab.id;
-            return (
-              <button
-                key={tab.id}
-                onClick={() => setActiveTab(tab)}
-                className={`rounded-full px-6 py-2.5 text-xs md:text-sm font-semibold transition-all duration-300 ${
-                  isActive
-                    ? "bg-white text-black shadow-[2px_6px_0px_0px] shadow-rose-500/10"
-                    : "text-gray-500 hover:text-black hover:bg-white/40"
-                }`}
-              >
-                {tab.label}
-              </button>
-            );
-          })}
+    <section className="container px-0! sm:px-4">
+      <div className="container  relative w-full overflow-hidden bg-[#FFF8F6] py-16 sm:rounded-[40px] sm:my-16">
+        {/* Top Main Heading Content */}
+        <div className="mx-auto max-w-4xl text-center">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight text-[#1a1a1a]">
+            {activeTab.headerTitle ?? Data.header.title}
+          </h2>
+          <p className="mt-4 text-sm md:text-base leading-relaxed text-[#555555] max-w-2xl mx-auto font-medium">
+            {activeTab.headerParagraph ?? Data.header.paragraph}
+          </p>
         </div>
-      </div>
 
-      {/* Dynamic Subtitle */}
-      <div className="mx-auto mt-6 max-w-2xl text-center">
-        <p className="text-base md:text-lg font-medium text-[#222222] transition-opacity duration-300">
-          {activeTab.subtitle}
-        </p>
-      </div>
+        {/* Tabs Row */}
+        <div className="mt-8 flex justify-center">
+          <div className="inline-flex flex-wrap justify-center gap-2 rounded-full p-1 bg-transparent">
+            {Data.tabs.map((tab) => {
+              const isActive = activeTab.id === tab.id;
+              return (
+                <button
+                  key={tab.id}
+                  onClick={() => setActiveTab(tab)}
+                  className={`rounded-full px-4 sm:px-6 py-2 text-xs sm:text-sm font-semibold transition-all duration-300 ${
+                    isActive
+                      ? "bg-white text-black shadow-[2px_6px_0px_0px] shadow-rose-500/10"
+                      : "text-gray-500 hover:text-black hover:bg-white/40"
+                  }`}
+                >
+                  {tab.label}
+                </button>
+              );
+            })}
+          </div>
+        </div>
 
-      {/* Dynamic Media Renderer Container */}
-      <div className="absolute bottom-0 left-1/2 -translate-x-1/2 z-10 mb-10 max-w-2xl shadow-2xl overflow-visible aspect-4/3 w-full">
-        {/* Media Window Display Panel */}
-        <div
-          className={`relative w-full h-full transition-colors duration-500 ${activeTab.bgStyle} flex items-center justify-center`}
-        >
-          {activeTab.mediaType === "video" ? (
-            <video
-              key={activeTab.mediaSrc}
-              src={activeTab.mediaSrc}
-              autoPlay
-              loop
-              muted
-              playsInline
-              className="object-cover shadow-md"
-            />
-          ) : (
-            <div className="relative w-full h-full">
-              <Image
+        {/* Dynamic Subtitle */}
+        <div className="mx-auto mt-6 max-w-2xl text-center">
+          <p className="text-sm sm:text-base md:text-lg font-medium text-[#222222] transition-opacity duration-300">
+            {activeTab.subtitle}
+          </p>
+        </div>
+
+        {/* Dynamic Media Renderer Container – now in flow, not absolute */}
+        <div className="relative mx-auto mt-8 max-w-2xl w-full shadow-2xl overflow-visible aspect-[4/3]">
+          <div
+            className={`relative w-full h-full transition-colors duration-500 ${activeTab.bgStyle} flex items-center justify-center`}
+          >
+            {activeTab.mediaType === "video" ? (
+              <video
+                key={activeTab.mediaSrc}
                 src={activeTab.mediaSrc}
-                alt={activeTab.label}
-                fill
-                className="object-cover shadow-md"
-                sizes="(max-w-1024px) 100vw, 1024px"
+                autoPlay
+                loop
+                muted
+                playsInline
+                className="object-cover shadow-md w-full h-full"
               />
-            </div>
-          )}
+            ) : (
+              <div className="relative w-full h-full">
+                <Image
+                  src={activeTab.mediaSrc}
+                  alt={activeTab.label}
+                  fill
+                  className="object-cover shadow-md"
+                  sizes="(max-width: 1024px) 100vw, 1024px"
+                />
+              </div>
+            )}
+          </div>
+        </div>
+
+        {/* Background SVG – responsive height */}
+        <div className="absolute hidden md:block bottom-0 left-0 w-full h-1/2 md:h-2/3 z-0 pointer-events-none">
+          <Image
+            src="/revamp/zoho-mail/zoho-collaboration.svg"
+            alt="Zoho section background graphic"
+            fill
+            className="object-contain object-bottom"
+            priority
+          />
         </div>
       </div>
-
-      {/* Standard Full-Bleed Absolute Background Vector Graphic */}
-     {/* Standard Full-Bleed Absolute Background Vector Graphic */}
-      {/* Changed to object-contain and gave the wrapper clear boundaries so the SVG is 100% uncropped */}
-      <div className="absolute bottom-0 left-0 w-full h-2/3 z-0 pointer-events-none">
-        <Image
-          src="/revamp/zoho-mail/zoho-collaboration.svg"
-          alt="Zoho section background graphic"
-          fill
-          className="object-contain object-bottom"
-          priority
-        />
-      </div>
-    </div>
-   </section>
+    </section>
   );
 }

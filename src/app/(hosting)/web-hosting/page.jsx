@@ -1,22 +1,22 @@
-import React from "react";
-import Hero from "./components/Hero";
-import Star from "../../../components/reusables/Star";
-import HostingPlans from "./components/HostingPlans";
-import Functionality from "./components/Functionality";
 import Testimonials from "@/components/home/Testimonials";
 import CustomizedSolution from "@/components/reusables/CustomizedSolution";
-import Comparison from "./components/Comparison";
-import TheNestStandard from "@/components/reusables/TheNestStandard";
-import Workspace from "./components/Workspace";
 import Guarantee from "@/components/reusables/Guarantee";
-// import WebHostingBenefit from "@/components/reusables/Webhostingbenefit";
-import Why from "@/components/reusables/Why";
+import TheNestStandard from "@/components/reusables/TheNestStandard";
+import Comparison from "./components/Comparison";
+import Functionality from "./components/Functionality";
+import Hero from "./components/Hero";
+import HostingPlans from "./components/HostingPlans";
+import Workspace from "./components/Workspace";
 import FAQS from "@/components/home/FAQS";
+import Ratings from "@/components/home/Ratings";
+import TrustedBy from "@/components/home/TrustedBy";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
+import WebBenefit from "@/components/reusables/WebBenefit";
+import Why from "@/components/reusables/Why";
+import TopHeader from "@/components/TopHeader";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
-import WebBenefit from "@/components/reusables/WebBenefit";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -42,12 +42,14 @@ export const metadata = {
 
 const page = () => {
   return (
-    <div>
+    <main>
+      <TopHeader />
       <Header />
       <SEOSchema />
       <SEOScript />
       <Hero />
-      <Star />
+      <TrustedBy />
+      <Ratings  />
       <HostingPlans />
       <Functionality />
       <Testimonials />
@@ -61,7 +63,7 @@ const page = () => {
       <Why />
       <FAQS />
       <Footer />
-    </div>
+    </main>
   );
 };
 

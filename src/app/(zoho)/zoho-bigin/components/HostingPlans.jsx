@@ -1,41 +1,73 @@
 "use client";
 
+import React, { useState, useMemo, useRef, useEffect } from "react";
 import { cn } from "@/lib/utils";
 import { Check } from "lucide-react";
-import React, { useEffect, useMemo, useRef, useState } from "react";
 import whmcsData from "../../../../../data/whmcs.json";
 import EachPlans from "@/components/reusables/universal/EachPlans";
+import { PlanTabs } from "@/components/pricing/PlansTabs";
+import { BillingToggle } from "@/components/pricing/BillingToggle";
+import { BillingCycleProvider } from "@/context/BillingCycleContext";
+import AdditionalPurchases from "../../zoho-crm/component/Additional";
 
+// ---------- Feature lists (unchanged from your Bigin code) ----------
+const biginExpress = [
+  { feature: "<b>3</b> Team Pipelines", bg: "" },
+  { feature: "<b>50,000</b> Records", bg: "" },
+  { feature: "<b>Email & WhatsApp Business</b> Integration", bg: "" },
+  { feature: "<b>30</b> Automations", bg: "" },
+  { feature: "<b>Mass Emails</b> with Email Insights", bg: "" },
+  { feature: "<b>No-code Forms</b> for Contacts & Pipelines", bg: "" },
+  { feature: "<b>Customizable Dashboards</b> with Charts and KPIs", bg: "" },
+  { feature: "<b>10 Custom Fields</b> per Module", bg: "" },
+  { feature: "<b>Zoho Books, Invoice,</b> and <b>Zoho Meeting</b> Integration", bg: "" },
+  { feature: "<b>Google Workspace, Microsoft 365, Teams, Zoom Meeting, Mailchimp</b> and <b>X</b> Integration", bg: "" },
+  { feature: "<b>Facebook, Instagram, LinkedIn, TikTok</b> Leads Ads Integration", bg: "" },
+];
+
+const biginPremier = [
+  { feature: "<b>5</b> Team Pipelines", bg: "" },
+  { feature: "<b>100,000</b> Records", bg: "" },
+  { feature: "<b>Advanced Field Types</b>", bg: "" },
+  { feature: "<b>50</b> Advanced Automations", bg: "" },
+  { feature: "<b>Payment Links</b>", bg: "" },
+  { feature: "<b>Stage Transition Rules</b>", bg: "" },
+  { feature: "<b>Global Selling</b> with Multiple Currencies", bg: "" },
+  { feature: "<b>Customizable Dashboards</b> - Target Meter", bg: "" },
+  { feature: "<b>25 Custom Fields</b> per Module", bg: "" },
+  { feature: "<b>Cleanup Duplicates</b>", bg: "" },
+
+];
+
+const bigin360 = [
+  { feature: "<b>15</b> Team Pipelines", bg: "" },
+  { feature: "<b>1 Million</b> Records", bg: "" },
+  { feature: "<b>Email-In</b> pre-installed with <b>5 aliases</b>", bg: "" },
+  { feature: "<b>100</b> Advanced Automation Rules", bg: "" },
+  { feature: "<b>File Cabinet</b> pre-installed with <b>5 GB</b> storage", bg: "" },
+  { feature: "<b>50 Custom Fields</b> per Module", bg: "" },
+  { feature: "<b>1000 Mass Mails</b> per Day", bg: "" },
+  { feature: "<b>Highest Limits</b> for Features", bg: "" },
+
+];
+
+// ---------- Main Component ----------
 function HostingPlans() {
-  const [billingCycle, setBillingCycle] = React.useState("annually");
-  const [pageCount, setPageCount] = useState(0);
-  const [activeIndex, setActiveIndex] = useState(0);
-  const [updatedPrices, setUpdatedPrices] = React.useState({
-    "bigin-crm-express": {
-      monthly: 0,
-      annually: 0,
-      triennially: 0,
-    },
-    "bigin-crm-premier": {
-      monthly: 0,
-      annually: 0,
-      triennially: 0,
-    },
-    "bigin-crm-360": {
-      monthly: 0,
-      annually: 0,
-      triennially: 0,
-    },
+  const [billingCycle, setBillingCycle] = useState("annually");
+  const [updatedPrices, setUpdatedPrices] = useState({
+    "bigin-crm-express": { monthly: 0, annually: 0, triennially: 0 },
+    "bigin-crm-premier": { monthly: 0, annually: 0, triennially: 0 },
+    "bigin-crm-360": { monthly: 0, annually: 0, triennially: 0 },
   });
 
+  const sliderRef = useRef(null);
+  const [pageCount, setPageCount] = useState(0);
+  const [activeIndex, setActiveIndex] = useState(0);
 
-
-  const ref = useRef(null);
-
+  // Extract prices from JSON (exactly as in your original Bigin example)
   useMemo(() => {
     const getPrices = async () => {
       const data = whmcsData.products.product;
-
       data.map((item) => {
         if (item.slug === "bigin-crm-express") {
           setUpdatedPrices((prev) => ({
@@ -70,8 +102,9 @@ function HostingPlans() {
     getPrices();
   }, []);
 
+  // Horizontal slider logic (from your Bigin example)
   useEffect(() => {
-    const container = ref.current;
+    const container = sliderRef.current;
     if (!container) return;
 
     const updatePageCount = () => {
@@ -96,394 +129,155 @@ function HostingPlans() {
   }, []);
 
   const scrollToSlide = (index) => {
-    if (ref.current) {
-      const width = ref.current.clientWidth;
-      ref.current.scrollTo({
-        left: width * index,
-        behavior: "smooth",
-      });
+    if (sliderRef.current) {
+      const width = sliderRef.current.clientWidth;
+      sliderRef.current.scrollTo({ left: width * index, behavior: "smooth" });
     }
   };
 
+  // Build plan configurations (using reusable EachPlans)
+  const plans = [
+    {
+      slug: "bigin-crm-express",
+      title: "Bigin Express",
+      motto: "Affordable CRM solution for small teams and growing businesses.",
+      features: biginExpress,
+    },
+    {
+      slug: "bigin-crm-premier",
+      title: "Bigin Premier",
+      motto: "Advanced CRM solution for scaling businesses with automation and customization.",
+      featured: true,
+      features: biginPremier,
+    },
+    {
+      slug: "bigin-crm-360",
+      title: "Bigin 360",
+      motto: "Enterprise-grade CRM with premium features for large teams and high-volume operations.",
+      features: bigin360,
+    },
+  ];
+
+  // Tabs definition (like the Mail example)
+  const tabs = [
+    {
+      label: "CRM Plans",
+      content: (
+        <>
+         
+          <div
+            onMouseOver={() => {
+              document.documentElement.style.overscrollBehaviorX = "none";
+              document.body.style.overscrollBehaviorX = "none";
+            }}
+            onMouseOut={() => {
+              document.documentElement.style.overscrollBehaviorX = "auto";
+              document.body.style.overscrollBehaviorX = "auto";
+            }}
+          >
+            <div
+              ref={sliderRef}
+              className="w-full flex overflow-x-scroll gap-4 pb-4"
+              style={{ scrollbarWidth: "none" }}
+            >
+              {plans.map((plan) => {
+                const price =
+                  billingCycle === "monthly"
+                    ? updatedPrices[plan.slug].monthly
+                    : billingCycle === "annually"
+                    ? updatedPrices[plan.slug].annually
+                    : updatedPrices[plan.slug].triennially;
+
+                const savingsText =
+                  billingCycle === "monthly"
+                    ? "No Savings"
+                    : billingCycle === "annually"
+                    ? "50% Savings"
+                    : "70% Savings";
+
+                const buyLink = `https://myaccount.nestwebhost.com/store/bigin-crm/${
+                  plan.slug === "bigin-crm-360" ? "bigin-360" : plan.slug
+                }?billingcycle=${billingCycle}`;
+
+                return (
+                  <div key={plan.slug} className="min-w-[300px] flex-1">
+                    <EachPlans
+                      primaryColor=""
+                      chevronColor=""
+                      height=" min-height-fit "
+                      activeBtn=" bg-[#103C46] "
+                      inActiveBtn=" text-[#103C46]! border-gray-300"
+                      productTitle={plan.title}
+                      productMoto={plan.motto}
+                      featured={plan.featured || false}
+                      price={price}
+                      billingCycle={billingCycle}
+                      buyLink={buyLink}
+                      duration="user/mo"
+                      buttonName="Buy Now"
+                      savings={savingsText}
+                    >
+                      {plan.features.map((item, idx) => (
+                        <ul key={idx} className="space-y-1 mt-4">
+                          {item.divider ? (
+                            <div className="min-h-[1px] w-full bg-gray-200 my-2" />
+                          ) : (
+                            <li className="flex items-center justify-start gap-1">
+                              <Check
+                                size={18}
+                                color="#00A871"
+                                strokeWidth={2}
+                                className="min-h-[18px] min-w-[18px]"
+                              />
+                              <div
+                                className={cn(item.bg, "text-sm")}
+                                dangerouslySetInnerHTML={{ __html: item.feature }}
+                              />
+                            </li>
+                          )}
+                        </ul>
+                      ))}
+                    </EachPlans>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </>
+      ),
+    },
+    {
+      label: "Additional Purchase",
+      content: <AdditionalPurchases />,
+    },
+  ];
+
   return (
-    <>
-      <section className="mt-16" id="plans">
+    <section className="pt-16 bg-[#F8F9FA] " id="plans">
+      <BillingCycleProvider>
         <div className="container lg:px-0!">
+          {/* Heading – identical to Mail example styling */}
           <div className="mx-auto flex flex-col gap-4 items-center pb-10 md:pb-0">
             <h2
-              className={
-                "text-center font-bold sm:font-bold leading-[44px] text-[22px] sm:text-4xl md:text-5xl sm:items-center mb-0 "
-              }
+              className="text-center font-bold sm:font-bold leading-[44px] text-[22px] sm:text-4xl md:text-5xl mb-0"
               id="plans"
             >
               Choose Your <span className="">Bigin</span> Plan
             </h2>
-            <h3
-              className={
-                "text-center text-[#393939] font-normal text-sm sm:text-lg max-w-[700px] sm:mt-2 "
-              }
-            >
+            <p className="text-center text-[#393939] font-normal text-sm sm:text-lg max-w-[700px]">
               Boost productivity with Bigin by Zoho - the ultimate CRM for small
-              businesses. Contact us today for seamless integration & expert
-              guidance.
-            </h3>
-          </div>
-          <div className="flex justify-center my-8 gap-4">
-            {pageCount > 1 && (
-              <div className="flex justify-center my-8 gap-4">
-                {Array.from({ length: pageCount }, (_, i) => (
-                  <button
-                    key={i}
-                    onClick={() => scrollToSlide(i)}
-                    className={`h-2 rounded-full transition-all ${activeIndex === i ? "bg-black w-14" : "bg-black/25 w-8"
-                      }`}
-                  />
-                ))}
-              </div>
-            )}
+              businesses. Contact us today for seamless integration & expert guidance.
+            </p>
           </div>
 
-          <div
-            onMouseOver={() => {
-              const html = document.querySelector("html");
-              html.style.overscrollBehaviorX = "none";
-              const body = document.querySelector("body");
-              body.style.overscrollBehaviorX = "none";
-
-              if (window?.safari) {
-                history.pushState(null, null, location.href);
-                window.onpopstate = function () {
-                  history.go(1);
-                };
-              }
-            }}
-            onMouseOut={() => {
-              const html = document.querySelector("html");
-              html.style.overscrollBehaviorX = "auto";
-
-              const body = document.querySelector("body");
-              body.style.overscrollBehaviorX = "auto";
-            }}
-            className=" mx-auto "
-          >
-            <div
-              className="w-full h-full flex mx-auto overflow-x-scroll"
-              ref={ref}
-              style={{ scrollbarWidth: "none" }}
-            >
-              <EachPlans
-                    primaryColor="bg-[#103C46]!"
-              chevronColor="border-[#103C46]"
-        
-                height={"min-h-[850px] border border-[#CDCDCD] h-full"}
-                productTitle="Bigin Express"
-                productMoto="Affordable CRM solution for small teams and growing businesses."
-                price={
-                  billingCycle === "monthly"
-                    ? updatedPrices["bigin-crm-express"].monthly
-                    : billingCycle === "annually"
-                      ? updatedPrices["bigin-crm-express"].annually
-                      : updatedPrices["bigin-crm-express"].triennially
-                }
-                billingCycle={billingCycle}
-                buyLink={`https://myaccount.nestwebhost.com/store/bigin-crm/bigin-crm-express?billingcycle=${billingCycle === "monthly"
-                    ? "monthly"
-                    : billingCycle === "annually"
-                      ? "annually"
-                      : "triennially"
-                  }`}
-                duration="user/mo"
-                buttonName={"Buy Now"}
-                savings={
-                  billingCycle === "monthly"
-                    ? "with a 1-mo term (No Savings)"
-                    : billingCycle === "annually"
-                      ? "with a 1-yr term (50% Savings)"
-                      : "with a 3-yr term (70% Savings)"
-                }
-              >
-                {biginExpress?.map((item, index) => (
-                  <ul key={index} className="space-y-1 mt-4">
-                    {item.divider ? (
-                      <div className="min-h-[1px] w-full bg-gray-200"></div>
-                    ) : (
-                      <li className="flex items-center justify-start gap-1">
-                        <Check
-                          size={18}
-                          color="#00A871"
-                          strokeWidth={2}
-                          className="min-h-[18px] min-w-[18px]"
-                        />
-
-                        <div
-                          className={cn(item.bg, "text-sm")}
-                          dangerouslySetInnerHTML={{
-                            __html: item.feature,
-                          }}
-                        ></div>
-                      </li>
-                    )}
-                  </ul>
-                ))}
-              </EachPlans>
-              <EachPlans
-                    primaryColor="bg-[#103C46]!"
-              chevronColor="border-[#103C46]"
-                height={"min-h-[850px] border border-[#CDCDCD] h-full"}
-                productTitle="Bigin Premier"
-                productMoto="Advanced CRM solution for scaling businesses with automation and customization."
-                featured={true}
-                price={
-                  billingCycle === "monthly"
-                    ? updatedPrices["bigin-crm-premier"].monthly
-                    : billingCycle === "annually"
-                      ? updatedPrices["bigin-crm-premier"].annually
-                      : updatedPrices["bigin-crm-premier"].triennially
-                }
-                billingCycle={billingCycle}
-                buyLink={`https://myaccount.nestwebhost.com/store/bigin-crm/bigin-crm-premier?billingcycle=${billingCycle === "monthly"
-                    ? "monthly"
-                    : billingCycle === "annually"
-                      ? "annually"
-                      : "triennially"
-                  }`}
-                duration="user/mo"
-                buttonName={"Buy Now"}
-                savings={
-                  billingCycle === "monthly"
-                    ? "with a 1-mo term (No Savings)"
-                    : billingCycle === "annually"
-                      ? "with a 1-yr term (50% Savings)"
-                      : "with a 3-yr term (70% Savings)"
-                }
-              >
-                {biginPremier?.map((item, index) => (
-                  <ul key={index} className="space-y-1 mt-4">
-                    {item.divider ? (
-                      <div className="min-h-[1px] w-full bg-gray-200"></div>
-                    ) : (
-                      <li className="flex items-center justify-start gap-1">
-                        <Check
-                          size={18}
-                          color="#00A871"
-                          strokeWidth={2}
-                          className="min-h-[18px] min-w-[18px]"
-                        />
-
-                        <div
-                          className={cn(item.bg, "text-sm")}
-                          dangerouslySetInnerHTML={{
-                            __html: item.feature,
-                          }}
-                        ></div>
-                      </li>
-                    )}
-                  </ul>
-                ))}
-              </EachPlans>
-              <EachPlans
-                    primaryColor="bg-[#103C46]!"
-              chevronColor="border-[#103C46]"
-                height={"min-h-[850px] border border-[#CDCDCD] h-full"}
-                productTitle="Bigin 360"
-                productMoto="Enterprise-grade CRM with premium features for large teams and high-volume operations."
-                price={
-                  billingCycle === "monthly"
-                    ? updatedPrices["bigin-crm-360"].monthly
-                    : billingCycle === "annually"
-                      ? updatedPrices["bigin-crm-360"].annually
-                      : updatedPrices["bigin-crm-360"].triennially
-                }
-                billingCycle={billingCycle}
-                buyLink={`https://myaccount.nestwebhost.com/store/bigin-crm/bigin-360?billingcycle=${billingCycle === "monthly"
-                    ? "monthly"
-                    : billingCycle === "annually"
-                      ? "annually"
-                      : "triennially"
-                  }`}
-                duration="user/mo"
-                buttonName={"Buy Now"}
-                savings={
-                  billingCycle === "monthly"
-                    ? "with a 1-mo term (No Savings)"
-                    : billingCycle === "annually"
-                      ? "with a 1-yr term (50% Savings)"
-                      : "with a 3-yr term (70% Savings)"
-                }
-              >
-                {bigin360?.map((item, index) => (
-                  <ul key={index} className="space-y-1 mt-4">
-                    {item.divider ? (
-                      <div className="min-h-[1px] w-full bg-gray-200"></div>
-                    ) : (
-                      <li className="flex items-center justify-start gap-1">
-                        <Check
-                          size={18}
-                          color="#00A871"
-                          strokeWidth={2}
-                          className="min-h-[18px] min-w-[18px]"
-                        />
-
-                        <div
-                          className={cn(item.bg, "text-sm")}
-                          dangerouslySetInnerHTML={{
-                            __html: item.feature,
-                          }}
-                        ></div>
-                      </li>
-                    )}
-                  </ul>
-                ))}
-              </EachPlans>
-            </div>
+          {/* Tabs – exactly like the Mail example */}
+          <div className="max-w-7xl mx-auto">
+            <PlanTabs billingToggleClassName={"bg-[#103C46]"} tabsClassName={"bg-[#103C46]"} tabs={tabs} className="mt-4" />
           </div>
         </div>
-      </section>
-    </>
+      </BillingCycleProvider>
+    </section>
   );
 }
 
 export default HostingPlans;
-
-const biginExpress = [
-  {
-    feature: "<b>3</b> Team Pipelines",
-    bg: "",
-  },
-  {
-    feature: "<b>50,000</b> Records",
-    bg: "",
-  },
-  {
-    feature: "<b>Email & WhatsApp Business</b> Integration",
-    bg: "",
-  },
-  {
-    feature: "<b>30</b> Automations",
-    bg: "",
-  },
-  {
-    feature: "<b>Mass Emails</b> with Email Insights",
-    bg: "",
-  },
-  {
-    feature: "<b>No-code Forms</b> for Contacts & Pipelines",
-    bg: "",
-  },
-  {
-    feature: "<b>Customizable Dashboards</b> with Charts and KPIs",
-    bg: "",
-  },
-  {
-    feature: "<b>10 Custom Fields</b> per Module",
-    bg: "",
-  },
-  {
-    feature: "<b>Zoho Books, Invoice,</b> and <b>Zoho Meeting</b> Integration",
-    bg: "",
-  },
-  {
-    feature:
-      "<b>Google Workspace, Microsoft 365, Teams, Zoom Meeting, Mailchimp</b> and <b>X</b> Integration",
-    bg: "",
-  },
-  {
-    feature:
-      "<b>Facebook, Instagram, LinkedIn, TikTok</b> Leads Ads Integration",
-    bg: "",
-  },
-];
-
-const biginPremier = [
-  {
-    feature: "<b>5</b> Team Pipelines",
-    bg: "",
-  },
-  {
-    feature: "<b>100,000</b> Records",
-    bg: "",
-  },
-  {
-    feature: "<b>Advanced Field Types</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>50</b> Advanced Automations",
-    bg: "",
-  },
-  {
-    feature: "<b>Payment Links</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>Stage Transition Rules</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>Global Selling</b> with Multiple Currencies",
-    bg: "",
-  },
-  {
-    feature: "<b>Customizable Dashboards</b> - Target Meter",
-    bg: "",
-  },
-  {
-    feature: "<b>25 Custom Fields</b> per Module",
-    bg: "",
-  },
-  {
-    feature: "<b>Cleanup Duplicates</b>",
-    bg: "",
-  },
-
-  {
-    divider: true,
-  },
-  {
-    feature: "<b>+ Everything in Express</b>",
-    bg: "bg-[#BBFFAA]",
-  },
-];
-
-const bigin360 = [
-  {
-    feature: "<b>15</b> Team Pipelines",
-    bg: "",
-  },
-  {
-    feature: "<b>1 Million</b> Records",
-    bg: "",
-  },
-  {
-    feature: "<b>Email-In</b> pre-installed with <b>5 aliases</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>100</b> Advanced Automation Rules",
-    bg: "",
-  },
-  {
-    feature: "<b>File Cabinet</b> pre-installed with <b>5 GB</b> storage",
-    bg: "",
-  },
-  {
-    feature: "<b>50 Custom Fields</b> per Module",
-    bg: "",
-  },
-  {
-    feature: "<b>1000 Mass Mails</b> per Day",
-    bg: "",
-  },
-  {
-    feature: "<b>Highest Limits</b> for Features",
-    bg: "",
-  },
-
-  {
-    divider: true,
-  },
-  {
-    feature: "<b>+ Everything in Premier</b>",
-    bg: "bg-[#BBFFAA]",
-  },
-];

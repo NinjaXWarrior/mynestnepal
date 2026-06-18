@@ -39,7 +39,7 @@ export default function RootLayout({ children }) {
       </head>
 
       <body
-        className={`max-w-[100vw] overflow-x-hidden ${helvetica.className}`}
+        className={`max-w-[100vw]  ${helvetica.className}`}
       >
         {process.env.NODE_ENV === "production" && (
           <Script

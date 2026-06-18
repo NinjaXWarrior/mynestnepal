@@ -42,7 +42,7 @@ export const metadata = {
 export default async function page() {
 
   return (
-    <>
+    <main className="bg-[#F8F9FA]">
       <TopHeader />
       <GradientWrapper gradientUrl="/revamp/zoho-mail/hero-bg.png" gradientClassName="opacity-100">
         <Header />
@@ -64,6 +64,6 @@ export default async function page() {
       </div>
       <FAQS />
       <Footer />
-    </>
+    </main>
   );
 }

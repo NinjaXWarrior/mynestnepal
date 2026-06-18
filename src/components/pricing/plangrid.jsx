@@ -11,12 +11,17 @@ export const PlanGrid= ({
   cardClassName,
 }) => {
   return (
-    <div
-      className={cn(
-        "grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-6 bg-white xl:p-2 rounded-2xl rounded-tl-none",
-        className
-      )}
-    >
+<div
+  className={cn(
+    "grid grid-cols-1 sm:grid-cols-2 gap-6 bg-white xl:p-2 rounded-2xl rounded-tl-none",
+    plans.length >= 4
+      ? "xl:grid-cols-4"
+      : plans.length === 3
+      ? "xl:grid-cols-3"
+      : "xl:grid-cols-2",
+    className
+  )}
+>
       {plans.map((plan) => (
         <EachPlans
           key={plan.slug}

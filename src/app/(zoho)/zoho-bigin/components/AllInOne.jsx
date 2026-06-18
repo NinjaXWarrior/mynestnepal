@@ -3,7 +3,7 @@ import React from 'react';
 
 export default function AllInOne() {
   return (
-    <section className="bg-linear-to-r from-[#FFE0AA] to-[#FFEDCD] text-[#1e1e1e]  px-6 py-12 md:py-20 lg:px-16 rounded-3xl container mx-auto my-4 overflow-hidden">
+    <section className="bg-linear-to-r from-[#FFE0AA] to-[#FFEDCD] text-[#1e1e1e]  px-6 py-12  lg:px-16 rounded-3xl container mx-auto my-4 overflow-hidden">
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
         
         {/* Left Column: Text Content */}

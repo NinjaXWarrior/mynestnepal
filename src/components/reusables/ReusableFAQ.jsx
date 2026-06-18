@@ -352,15 +352,15 @@ const AccordionSection = ({
 
   return (
     <section
-      className={cn("relative container  sm:mx-auto rounded-none!  sm:rounded-[30px]! my-12 overflow-hidden ", textColor, className)}
+      className={cn("relative container    sm:mx-auto rounded-[30px]! my-12 overflow-hidden ", textColor, className)}
     >
       {background && <SectionBackground background={background} />}
 
-      <div className={` ${background && "p-4 py-12 sm:p-8 lg:p-12 md:pb-20"} relative z-30`}>
+      <div className={` ${background && "p-2 py-12 sm:p-8 lg:p-12 md:pb-20"} relative z-30`}>
               <div className="pb-10">
                 {badge && (
                   <span
-                    className={cn("bg-white/20 px-4 py-1.5 rounded-full text-sm", badgeClassName, textColor)}
+                    className={cn("bg-gradient-to-r from-[rgba(255,175,15,0.27)] to-[rgba(255,118,5,0.27)] px-4 py-1.5 rounded-full text-sm", badgeClassName, textColor)}
                   >
                     {badge}
                   </span>

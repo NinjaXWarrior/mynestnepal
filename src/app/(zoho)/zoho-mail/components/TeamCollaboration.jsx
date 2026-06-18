@@ -44,7 +44,7 @@ export default function TeamCollaboration() {
   const [activeTab, setActiveTab] = useState(Data.tabs[0]);
 
   return (
-    <section className="container relative min-h-[920px] w-full overflow-hidden bg-[#FFF8F6] px-6 py-16 md:px-12 lg:px-20 rounded-[40px] my-16">
+    <section className="container relative min-h-[920px] w-full overflow-hidden bg-[#FCEDC7] px-6 py-16 md:px-12 lg:px-20 rounded-[40px] my-16">
       {/* Top Main Heading Content */}
       <div className="mx-auto max-w-4xl text-center">
         <h2 className="text-3xl font-bold tracking-tight text-[#1a1a1a] sm:text-4xl md:text-5xl">

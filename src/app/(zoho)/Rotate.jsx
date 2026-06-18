@@ -4,7 +4,7 @@ import "@/app/test/CRM.css"
 
 export default function AnimatedRadar() {
     return (
-        <section style={{ perspective: '1050px' }} className=" scale-125 w-full! ">
+        <section style={{ perspective: '1050px' }} className="scale-70 md:scale-85 lg:scale-110 w-full! ">
             <div className="absolute  inset-0 flex justify-center items-center">
 
 
