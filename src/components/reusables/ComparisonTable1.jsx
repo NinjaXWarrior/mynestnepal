@@ -157,7 +157,10 @@ export default function ComparisonTable1({
     hostingType,
     baseMonthlyPrices,
     customPeriod,
-    headerBg
+    headerBg,
+    primaryButtonClass,
+    textClass,
+    iconClass
 }) {
     const searchParams = useSearchParams();
     const pathname = usePathname();
@@ -420,7 +423,7 @@ export default function ComparisonTable1({
                                             // 2. Conditionally inject the background linear gradient style when active
                                             style={
                                                 billing === option.value
-                                                    ? { background: "linear-gradient(261.57deg, #8176F0 1.82%, #0078D4 170.92%)" }
+                                                    ? { background: primaryButtonClass ??  "linear-gradient(261.57deg, #8176F0 1.82%, #0078D4 170.92%)" }
                                                     : undefined
                                             }
                                         >
@@ -535,7 +538,7 @@ export default function ComparisonTable1({
                                                     <a
                                                         style={{
                                                             background: isFeatured
-                                                                ? "linear-gradient(261.57deg, #8176F0 1.82%, #0078D4 170.92%)"
+                                                                ? primaryButtonClass ?? "linear-gradient(261.57deg, #8176F0 1.82%, #0078D4 170.92%)"
                                                                 : "transparent"
                                                         }}
                                                         href={`${plan.product_url}?billingcycle=${billing}`}
@@ -600,11 +603,11 @@ export default function ComparisonTable1({
                                         >
                                             <ChevronDown
                                                 className={cn(
-                                                    "transition-transform font-bold duration-100 shrink-0 w-4",
+                                                    "transition-transform font-bold duration-100 shrink-0 w-6",
                                                     !isOpen && "-rotate-90",
                                                 )}
                                             />
-                                            <span className="text-base md:text-[14px] 3xl:text-base font-bold tracking-wider whitespace-nowrap z-20">
+                                            <span className="text-[18px] font-bold tracking-wider whitespace-nowrap z-20">
                                                 {section.title}
                                             </span>
                                         </div>
@@ -652,7 +655,7 @@ export default function ComparisonTable1({
                                                     className="flex items-stretch border-b border-slate-100 hover:bg-slate-50/40 transition-colors"
                                                 >
                                                     <p
-                                                        className="shrink-0 flex items-center px-3 lg:px-4 xl:px-4 py-2.5 font-semibold text-slate-700 text-xs lg:text-sm select-none"
+                                                        className="shrink-0 flex items-center px-3 lg:px-4 xl:px-4 py-2.5 font-semibold text-[#111827]  select-none"
                                                         style={{ width: labelWidth }}
                                                     >
                                                         {row.label}

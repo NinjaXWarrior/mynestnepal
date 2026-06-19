@@ -14,6 +14,7 @@ import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import GridFeatures from "./components/GridFeatures";
 import ComparisonPlansTable from "./components/ComparisonPlansTable";
+import GradientWrapper from "@/app/(nord-vpn)/nord-vpn-partner-in-nepal/components/GradientWrapper";
 import { Suspense } from "react";
 
 export const metadata = {
@@ -40,14 +41,19 @@ export const metadata = {
 
 const page = () => {
   return (
-    <div className="bg-[#CDE1FC]">
-      <TopHeader/>
+    <div 
+    style={{
+      background: "url(https://res.cloudinary.com/dltfmxs9j/image/upload/v1781843348/Microsoft_Defender_qoyihd.webp) lightgray 50% / cover no-repeat"
+    }}
+    >
+
+    <TopHeader />
       <Header />
       <SEOScript />
       <SEOSchema />
       <Hero />
-      <TrustedBy />
-      <Plans />
+      <TrustedBy showBorder={false} />
+      <Plans  />
       <DefenderServices />
       <Protection />
       <Complete />
@@ -59,8 +65,10 @@ const page = () => {
       <PeoplesChoice />
       <Why />
       <FAQS />
-      
-   </div>  );
+      {/* </GradientWrapper> */}
+    {/* </GradientWrapper> */}
+    </div>
+  );
 };
 
 export default page;

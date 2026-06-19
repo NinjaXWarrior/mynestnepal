@@ -53,20 +53,22 @@
     ]
   },
   "features_section": {
-    "title": "Powerful Features for Smarter Cloud Management ",
+    "title": "Powerful Features for Smarter Cloud Management",
     "items": [
       {
         "title": "Azure Virtual Machines",
         "description": "Run business programs, remote virtual desktops, and custom workloads with flexible cloud computing power",
         "image": "/images/optimized/microsoft-azure/grid1.png",
+        "bgImage": "/revamp/microsoft-azure/bg-grid1.webp",
         "height": 217,
         "width": 647,
         "alt": "Innovation Hub"
       },
       {
         "title": "Azure SQL Databases",
-        "description": "Store your accounting records, customer databases, and ERP data on secure, managed cloud databases. ",
+        "description": "Store your accounting records, customer databases, and ERP data on secure, managed cloud databases.",
         "image": "/images/optimized/microsoft-azure/grid2.png",
+        "bgImage": "/revamp/microsoft-azure/bg-grid2.webp",
         "height": 320,
         "width": 647,
         "alt": "Data-Driven Decisions"
@@ -75,6 +77,7 @@
         "title": "Azure Cloud Storage",
         "description": "Protect your business files with secure backup drives and automated, ransomware-safe recovery vaults.",
         "image": "/images/optimized/microsoft-azure/grid3.png",
+        "bgImage": "/revamp/microsoft-azure/bg-grid3.webp",
         "height": 230,
         "width": 422,
         "alt": "Robust Security"
@@ -83,14 +86,16 @@
         "title": "Azure Functions",
         "description": "Run event-driven serverless code instantly to build lightweight and fast-loading business applications.",
         "image": "/images/optimized/microsoft-azure/grid4.png",
+        "bgImage": "/revamp/microsoft-azure/bg-grid4.webp",
         "height": 302,
         "width": 422,
         "alt": "Global Reach & Scalability"
       },
       {
         "title": "Azure Monitor",
-        "description": "Track server health, view live traffic metrics, and resolve technical issues before they affect your users. ",
+        "description": "Track server health, view live traffic metrics, and resolve technical issues before they affect your users.",
         "image": "/images/optimized/microsoft-azure/grid5.png",
+        "bgImage": "/revamp/microsoft-azure/bg-grid5.webp",
         "height": 253,
         "width": 422,
         "alt": "AI & ML Integration"
@@ -147,12 +152,12 @@
     "title": "Unlock the Full Microsoft Ecosystem ",
     "description": "As an official Microsoft Partner in Nepal, we offer a wide range of genuine Microsoft products, including 365, LTSC, and more, empowering your business with trusted and reliable solutions. ",
     "primary_btn": {
-      "text": "Learn More",
+      "text": "Start Now",
       "link": "/microsoft-partner-in-nepal",
       "aria_label": "Start now by exploring our plans"
     },
     "secondary_btn": {
-      "text": "Get a Quotation",
+      "text": "Request Pricing",
       "aria_label": "Request a custom pricing quote"
     }
   },

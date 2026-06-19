@@ -2,6 +2,7 @@
 
 import Button from "@/components/reusables/Button";
 import Modal from "@/components/reusables/Modal";
+import HoverButton from "@/components/ui/HoverButton";
 import Image from "next/image";
 import React from "react";
 const Hero = () => {
@@ -26,7 +27,7 @@ const Hero = () => {
               </p>
               <h1
               >
-                Microsoft Copilot in Nepal: <br className="hidden lg:block"/> Your AI Assistant for Business
+                Microsoft Copilot in Nepal: <br className="hidden lg:block" /> Your AI Assistant for Business
               </h1>
               <p
                 className={
@@ -39,7 +40,7 @@ const Hero = () => {
               </p>
               <ul
                 className={
-                  "flex flex-col gap-2 xl:gap-4 text-[14px] lg:text-[16px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl "
+                  "flex flex-col gap-2 xl:gap-4 text-sm sm:text-base leading-5 text-[#242424] pt-6 pb-5 lg:max-w-2xl "
                 }
               >
                 <>
@@ -59,25 +60,40 @@ const Hero = () => {
                   </li>
                 </>
               </ul>
-              <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-                <Button
+
+              <div className="flex flex-wrap gap-3 md:gap-4 items-start justify-start mb-5 mt-2">
+                <HoverButton
                   href="#plans"
-                  className="bg-[#37482D] text-white"
-                  aria-label="View available pricing plans"
+                  className="inline-flex items-center justify-center font-medium text-sm sm:text-base px-4 py-2 sm:px-5 sm:py-2.5 rounded-md bg-[#37482D] text-white"
                 >
                   View Plans
-                </Button>
+                </HoverButton>
 
-                <Button
-                  onClick={() => {
-                    setIsModalOpen(true);
-                  }}
+                <HoverButton
+                  type="button"
                   variant="outline"
-                  className="border-[#37482D] text-[#37482D]"
-                  aria-label="Open quotation request form"
+                  onClick={() => setIsModalOpen(true)}
+                  className="inline-flex items-start sm:items-center justify-center font-medium text-sm md:text-base gap-1.5 md:gap-2 px-4 py-2 sm:px-5 sm:py-2.5 rounded-md border border-[#37482D] text-[#37482D]"
                 >
-                  Get a Quotation
-                </Button>
+                  <span className="flex items-center gap-2">
+                    Get Quotation
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      className="lucide lucide-move-up-right w-3.5 h-3.5 md:w-4 md:h-4"
+                    >
+                      <path d="M13 5H19V11" />
+                      <path d="M19 5L5 19" />
+                    </svg>
+                  </span>
+                </HoverButton>
               </div>
             </div>
           </div>

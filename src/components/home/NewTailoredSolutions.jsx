@@ -184,7 +184,7 @@ export default function TailoredSolutions({
 
   return (
     <section
-      className={`max-w-screen min-h-screen ${sectionClassName}`}
+      className={`max-w-screen overflow-hidden min-h-screen ${sectionClassName}`}
     >
       <div
         ref={parentRef}

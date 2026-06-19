@@ -1,124 +1,163 @@
-"use client";
-import React from "react";
-// Note: If you don't use lucide-react, you can replace these with your own SVG icons
-import {
-  Brain,
-  ShieldCheck,
-  Phone,
-  AlertTriangle,
-  Key,
-  Headphones,
-  Award,
-  Mail,
-  MessageSquare,
-} from "lucide-react";
+"use client"
+import React, { useState, useEffect, useRef } from 'react';
 
-export default function DefenderServices() {
-  const [showAll, setShowAll] = React.useState(true);
+// Embedded Services JSON Data (Exactly 9 items)
+const SERVICES_DATA = [
+  {
+    "icon": "/revamp/microsoft-defender/service1.svg",
+    "title": "Next‑Generation Antivirus & Anti‑Malware",
+    "description": "Cloud‑delivered, machine‑learning‑driven protection against ransomware, fileless attacks, and zero‑day threats."
+  },
+  {
+    "icon": "/revamp/microsoft-defender/service2.svg",
+    "title": "Endpoint Detection & Response (EDR)",
+    "description": "Real‑time behaviour monitoring, automated alert prioritisation, and deep investigation tools to uncover hidden attacks."
+  },
+  {
+    "icon": "/revamp/microsoft-defender/service3.svg",
+    "title": "Automated Investigation & Remediation",
+    "description": "Self‑healing endpoints that contain and remove threats without manual intervention - saving your IT team hours."
+  },
+  {
+    "icon": "/revamp/microsoft-defender/service4.svg",
+    "title": "Cross‑Platform Coverage",
+    "description": "Protect Windows, macOS, Linux, Android, and iOS from a single console."
+  },
+  {
+    "icon": "/revamp/microsoft-defender/service5.svg",
+    "title": "Identity & Access Management",
+    "description": "Integrate with Microsoft Entra ID to enforce conditional access and multi‑factor authentication."
+  },
+  {
+    "icon": "/revamp/microsoft-defender/service6.svg",
+    "title": "Vulnerability Management",
+    "description": "Discover, assess, and prioritize security gaps. Patch what matters first based on real-world exploit risk."
+  },
+  {
+    "icon": "/revamp/microsoft-defender/service7.svg",
+    "title": "Threat Intelligence Integration",
+    "description": "Leverages global Microsoft threat data to detect emerging attacks faster and improve detection accuracy."
+  },
+  {
+    "icon": "/revamp/microsoft-defender/service8.svg",
+    "title": "Cloud Security Posture Management",
+    "description": "Continuously monitors cloud workloads and configurations to identify misconfigurations and reduce attack surface."
+  },
+  {
+    "icon": "/revamp/microsoft-defender/service9.svg",
+    "title": "Centralized Security Dashboard",
+    "description": "Unified security view across endpoints, identities, emails, and cloud apps for simplified monitoring and control."
+  }
+];
 
-  const services = [
-    {
-      icon: <Brain className="w-6 h-6 text-blue-600" />,
-      title: "Next‑Generation Antivirus & Anti‑Malware",
-      description:
-        "Cloud‑delivered, machine‑learning‑driven protection against ransomware, fileless attacks, and zero‑day threats.",
-    },
-    {
-      icon: <ShieldCheck className="w-6 h-6 text-blue-600" />,
-      title: "Endpoint Detection & Response (EDR)",
-      description:
-        "Real‑time behaviour monitoring, automated alert prioritisation, and deep investigation tools to uncover hidden attacks.",
-    },
-    {
-      icon: <Phone className="w-6 h-6 text-blue-600" />,
-      title: "Automated Investigation & Remediation",
-      description:
-        "Self‑healing endpoints that contain and remove threats without manual intervention - saving your IT team hours.",
-    },
-    {
-      icon: <AlertTriangle className="w-6 h-6 text-blue-600" />,
-      title: "Cross‑Platform Coverage",
-      description:
-        "Protect Windows, macOS, Linux, Android, and iOS from a single console.",
-    },
-    {
-      icon: <Key className="w-6 h-6 text-blue-600" />,
-      title: "Identity & Access Management",
-      description:
-        "Integrate with Microsoft Entra ID to enforce conditional access and multi‑factor authentication.",
-    },
-    {
-      icon: <Headphones className="w-6 h-6 text-blue-600" />,
-      title: "Vulnerability Management",
-      description:
-        "Discover, assess, and prioritize security gaps. Patch what matters first based on real-world exploit risk.",
-    },
-    {
-      icon: <Award className="w-6 h-6 text-blue-600" />,
-      title: "Threat Intelligence Integration",
-      description:
-        "Leverages global Microsoft threat data to detect emerging attacks faster and improve detection accuracy.",
-    },
-    {
-      icon: <Mail className="w-6 h-6 text-blue-600" />,
-      title: "Cloud Security Posture Management",
-      description:
-        " Continuously monitors cloud workloads and configurations to identify misconfigurations and reduce attack surface.",
-    },
-    {
-      icon: <MessageSquare className="w-6 h-6 text-blue-600" />,
-      title: "Centralized Security Dashboard",
-      description:
-        " Unified security view across endpoints, identities, emails, and cloud apps for simplified monitoring and control.",
-    },
-  ];
+// Isolated Service Card Component to track individual scroll entry points
+function ServiceCard({ item, index, showAll }) {
+  const [isVisible, setIsVisible] = useState(false);
+  const cardRef = useRef(null);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setIsVisible(true);
+          if (cardRef.current) observer.unobserve(cardRef.current);
+        }
+      },
+      {
+        rootMargin: '0px 0px -50px 0px',
+        threshold: 0.15,
+      }
+    );
+
+    if (cardRef.current) {
+      observer.observe(cardRef.current);
+    }
+
+    return () => observer.disconnect();
+  }, []);
+
+  // Check if this card belongs to the 3rd row (index 6, 7, 8)
+  const isThirdRow = index >= 6;
 
   return (
-    <section className="w-full py-16 px-4 sm:px-6 lg:px-8 flex flex-col items-center container mx-auto">
-      {/* Header Heading */}
-      <h2 className="text-3xl font-bold text-center tracking-tight text-slate-900 sm:text-4xl mb-16">
-        Why Choose Microsoft Defender ?
-      </h2>
-
-      {/* Services Grid */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-10 w-full ">
-        {services
-          // 1. Only slice down to 6 elements (first two rows) if showAll is false
-          .slice(0, showAll ? services.length : 9)
-          .map((service, index) => {
-         
-
-            return (
-              <div
-                key={index}
-                className={`flex flex-col items-center sm:items-start text-center sm:text-left p-2 transition-all duration-300 `}
-              >
-                {/* White Rounded Square Icon Wrapper */}
-                <div className="flex items-center justify-center w-12 h-12 bg-white rounded-2xl shadow-sm border border-white/60 mb-5">
-                  {service.icon}
-                </div>
-
-                {/* Content */}
-                <h3 className="text-xl font-semibold text-slate-900 tracking-wide mb-3">
-                  {service.title}
-                </h3>
-                <p className="text-slate-600  leading-relaxed max-w-[280px] sm:max-w-none">
-                  {service.description}
-                </p>
-              </div>
-            );
-          })}
+    <div
+      ref={cardRef}
+      className={`flex flex-col items-start space-y-4 transition-all duration-700 ease-out transform ${
+        isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-12'
+      } ${
+        !showAll && isThirdRow 
+          ? 'opacity-40 pointer-events-none' 
+          : 'opacity-100'
+      }`}
+      style={{ transitionDelay: `${(index % 3) * 100}ms` }}
+    >
+      {/* Icon Container */}
+      <div className="w-12 h-12 bg-[#FFFFFF] rounded-xl flex items-center justify-center shadow-sm">
+        {typeof item.icon === 'string' && item.icon.startsWith('/') ? (
+          <img src={item.icon} alt={item.title} className="w-6 h-6 object-contain" />
+        ) : (
+          item.icon
+        )}
       </div>
 
-      {/* Action Button */}
-      {/* <div className="mt-12">
-        <button
-          onClick={() => setShowAll(!showAll)}
-          className="inline-flex items-center justify-center px-6 py-2.5 border border-blue-500 text-blue-600 font-medium rounded-lg hover:bg-blue-50 transition-colors duration-200 focus:outline-none"
+      {/* Service Title */}
+      <div className="pt-1">
+        <h3 className="text-lg md:text-[22px] text-[#00031F] tracking-tight font-medium">
+          {item.title}
+        </h3>
+      </div>
+
+      {/* Description Text Body */}
+      <p className="text-[#00053D] text-[14px] md:text-base leading-relaxed font-normal max-w-sm">
+        {item.description}
+      </p>
+    </div>
+  );
+}
+
+export default function DefenderFeatures() {
+  const [showAll, setShowAll] = useState(false);
+
+  return (
+    <section id='services' className="py-16 px-6 md:px-16 lg:px-24 select-none">
+      <div className="container mx-auto">
+
+        {/* Header Title Section */}
+        <div className="mb-16 text-center">
+          <h2 className="text-3xl md:text-4xl lg:text-[40px] font-bold text-[#131619] tracking-tight">
+            What’s included in our Defender Services?
+          </h2>
+        </div>
+
+        {/* Dynamic Grid Layout Wrapper */}
+        <div
+          className={`grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-14 gap-y-16 relative transition-all ${
+            showAll 
+              ? 'max-h-[2200px] md:max-h-[1300px] lg:max-h-[950px]' 
+              : 'max-h-[1600px] md:max-h-[850px] lg:max-h-[600px] overflow-hidden'
+          }`}
         >
-          {showAll ? "View Less" : "View More"}
-        </button>
-      </div> */}
+          {SERVICES_DATA.map((item, index) => (
+            <ServiceCard key={index} item={item} index={index} showAll={showAll} />
+          ))}
+
+          {/* Masking gradient layer used exclusively while structure remains truncated */}
+          {!showAll && (
+            <div className="absolute bottom-0 left-0 right-0 h-56 bg-linear-to-t from-[#C6EBFE] via-[#CDE1FC]/30 to-transparent pointer-events-none z-10" />
+          )}
+        </div>
+
+        {/* Trigger Button Controller */}
+        <div className="mt-14 flex justify-center relative z-20">
+          <button
+            onClick={() => setShowAll(!showAll)}
+            className="px-6 py-2.5 border border-[#2A446F] text-[#2A446F] bg-transparent rounded-lg text-sm font-medium transition-all duration-100 hover:bg-[#2A446F] hover:text-white outline-none active:scale-95"
+          >
+            {showAll ? 'View Less' : 'View More'}
+          </button>
+        </div>
+
+      </div>
     </section>
   );
 }

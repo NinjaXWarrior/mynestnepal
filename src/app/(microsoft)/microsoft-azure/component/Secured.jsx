@@ -24,7 +24,7 @@ export default function Secured() {
         setActiveTab={setActiveTab}
       />
       <div>
-        <div className="container flex flex-col items-center justify-center py-8 sm:my-12">
+        <div className="container flex flex-col items-center justify-center py-8 sm:mt-12">
           <div className="pb-4">
             <Image
               src={ecosystem_section.logo}
@@ -47,29 +47,41 @@ export default function Secured() {
           >
             {ecosystem_section.description}
           </p>
-          <div className="flex mt-3 gap-3 sm:gap-6">
+
+          <div className="flex flex-wrap gap-3 md:gap-4 items-center mb-5 mt-4 md:mb-6 lg:mb-8">
             <HoverButton
               href={ecosystem_section.primary_btn.link}
-              role="link"
-              aria-label={ecosystem_section.primary_btn.aria_label}
-              className="bg-[#4580FF] text-white"
+              className={`inline-flex items-center justify-center font-medium text-xs sm:text-sm md:text-base px-4 py-2 md:px-5 md:py-2.5 rounded-md`}
             >
               {ecosystem_section.primary_btn.text}
             </HoverButton>
-            <div className="flex">
-              <HoverButton
-                onClick={() => setIsModalOpen(true)}
-                aria-label={ecosystem_section.secondary_btn.aria_label}
-                variant="outline"
-                className=" text-[#4580FF]! !border-[#4580FF]"
-              >
+
+            {/* 3. Button triggers the local state directly */}
+            <HoverButton
+              type="button"
+              variant="outline"
+              onClick={() => setIsModalOpen(true)}
+              className={`inline-flex items-center justify-center font-medium text-xs sm:text-sm md:text-base gap-1.5 md:gap-2 px-4 py-2 md:px-5 md:py-2.5 rounded-md}`}
+            >
+              <span className="flex items-center gap-2">
                 {ecosystem_section.secondary_btn.text}
-                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <path d="M7.58398 2.9165H11.084V6.4165" stroke="#0078D4" stroke-width="1.16667" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M11.0827 2.9165L2.91602 11.0832" stroke="#0078D4" stroke-width="1.16667" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
-              </HoverButton>
-            </div>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  className="lucide lucide-move-up-right w-3.5 h-3.5 md:w-4 md:h-4"
+                >
+                  <path d="M13 5H19V11" />
+                  <path d="M19 5L5 19" />
+                </svg>
+              </span>
+            </HoverButton>
           </div>
         </div>
       </div>

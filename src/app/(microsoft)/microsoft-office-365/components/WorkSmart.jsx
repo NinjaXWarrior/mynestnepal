@@ -3,6 +3,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import React, { useState } from 'react';
 import Modal from "@/components/reusables/Modal";
+import HoverButton from '@/components/ui/HoverButton';
 
 export default function MicrosoftFeatures() {
     const [isModalOpen, setIsModalOpen] = useState(false);
@@ -59,10 +60,10 @@ export default function MicrosoftFeatures() {
                 <div className="container mx-auto text-center">
 
                     <h2 className="text-3xl sm:text-4xl lg:text-5xl font-semibold text-slate-900 tracking-tight">
-                        Work smarter across Microsoft 365
+                        Get the Full Microsoft 365 Experience
                     </h2>
                     <p className="mt-6 max-w-3xl mx-auto text-base sm:text-lg text-slate-600 font-normal leading-relaxed">
-                        AI built into Microsoft 365 Copilot helps you create, collaborate, and work across documents, presentations, and data.
+                        Bring together productivity, collaboration, communication, and AI-powered capabilities in one powerful platform.
                     </p>
 
                     {/* Dynamically Rendered App Icon Row */}
@@ -84,18 +85,40 @@ export default function MicrosoftFeatures() {
                         ))}
                     </div>
 
-                    {/* CTA Buttons */}
-                    <div className="mt-4 lg:mt-8 flex flex-row justify-center items-center gap-4">
-                        <Link
-                            href="/microsoft-partner-in-nepal/"
-                            className="bg-[#0067b8] hover:scale-105 transition-all hover:bg-[#005da6] text-white font-medium px-4 py-2.5 rounded  transition-colors shadow-sm">
-                            Get Started
-                        </Link>
-                        <button
+                    <div className="flex flex-wrap gap-3 md:gap-4 items-center justify-center mx-auto mb-5 mt-4 md:mb-6 lg:mb-8">
+                        <HoverButton
+                            href="/microsoft-partner-in-nepal"
+                            className={`inline-flex items-center justify-center font-medium text-xs sm:text-sm md:text-base px-4 py-2 md:px-5 md:py-2.5 rounded bg-[#0067b8]`}
+                        >
+                            Learn More
+                        </HoverButton>
+
+                        {/* 3. Button triggers the local state directly */}
+                        <HoverButton
+                            type="button"
+                            variant="outline"
                             onClick={() => setIsModalOpen(true)}
-                            className='bg-white hover:scale-105 transition-all hover:bg-slate-50 text-slate-700 font-medium px-4 py-2.5 rounded  border border-slate-300 transition-colors shadow-sm flex items-center justify-center gap-1' variant="outline">
-                            Request Pricing <span>↗</span>
-                        </button>
+                            className={`inline-flex items-center justify-center font-medium text-xs sm:text-sm md:text-base gap-1.5 md:gap-2 px-4 py-2 md:px-5 md:py-2.5 rounded  border border-slate-300 transition-colors}`}
+                        >
+                            <span className="flex items-center gap-2">
+                                Request Pricing
+                                <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="16"
+                                    height="16"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    strokeWidth="2"
+                                    strokeLinecap="round"
+                                    strokeLinejoin="round"
+                                    className="lucide lucide-move-up-right w-3.5 h-3.5 md:w-4 md:h-4"
+                                >
+                                    <path d="M13 5H19V11" />
+                                    <path d="M19 5L5 19" />
+                                </svg>
+                            </span>
+                        </HoverButton>
                     </div>
 
                     <div className=" mt-8 lg:mt-16 mb-8">

@@ -226,7 +226,7 @@ function HostingPlans() {
   ];
 
   return (
-    <section className="mt-16" id="plans">
+    <section className="pt-16 bg-[#F8F9FA]" id="plans">
       <BillingCycleProvider>
       <div className="container">
         {/* Heading */}
