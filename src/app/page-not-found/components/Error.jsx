@@ -2,7 +2,7 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
-import Footer from "@/components/layout/footer";
+
 import Header from "@/components/layout/header/Header";
 import Image from "next/image";
 const Error = () => {
@@ -66,7 +66,7 @@ const Error = () => {
           </div>
         </div>
       </div>
-      <Footer />
+      
     </div>
   );
 };

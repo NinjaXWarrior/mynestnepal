@@ -1,4 +1,4 @@
-import Footer from "@/components/layout/footer";
+
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
 import TopHeader from "@/components/TopHeader";
@@ -38,7 +38,7 @@ export const metadata = {
 const page = () => {
   return (
 
-    <main>
+    <div>
       <TopHeader  bgColor="#0054D0"/>
       <Header />
       <SEOSchema />
@@ -54,9 +54,8 @@ const page = () => {
       {/* <FAQS /> */}
       <OtherPartners />
 
-      <Footer />
-    </main>
-  );
+      
+   </div>  );
 };
 
 export default page;

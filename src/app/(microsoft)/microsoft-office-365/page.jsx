@@ -1,7 +1,7 @@
 import TopHeader from "@/components/TopHeader";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
 import TrustedBy from "@/components/home/TrustedBy";
-import Footer from "@/components/layout/footer";
+
 import Header from "@/components/layout/header/Header";
 import SecureSectionReusable from "@/components/reusables/SecureSectionReusable";
 import Why from "@/components/reusables/Why";
@@ -59,7 +59,10 @@ export default async function page() {
         </Suspense>
       </GradientWrapper>
       <FeatureAccordian />
+      <Suspense>
+
       <ComparisonPlansTable />
+      </Suspense>
       <GradientWrapper gradientUrl="/revamp/microsoft/microsoftgradient.webp">
         <MicrosoftFeatures />
 
@@ -97,7 +100,7 @@ export default async function page() {
         <Why />
         <FAQS />
       </GradientWrapper>
-      <Footer />
+      
     </>
   );
 }

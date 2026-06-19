@@ -66,7 +66,7 @@ const NewHero = () => {
 
   return (
     <section className="relative bg-cover bg-center bg-no-repeat">
-      <div className="container mx-autop grid grid-cols-1 items-center lg:grid-cols-5 pt-4 lg:py-8">
+      <div className="container mx-autop grid grid-cols-1  items-center lg:grid-cols-5 pb-16">
         {/* Left Content Column */}
         <div className="lg:col-span-2 z-20">
           <HeroContentLeft {...HERO_LEFT_CONTENT_PROPS} />

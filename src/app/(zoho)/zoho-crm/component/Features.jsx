@@ -113,7 +113,7 @@ BackgroundCarousels.displayName = "BackgroundCarousels";
 // ─── Main section ─────────────────────────────────────────────────────────────
 export default function Features() {
   return (
-    <section className="relative w-full min-height-[600px]  py-28 flex items-center justify-center overflow-visible!">
+    <section className="relative w-full min-height-[600px]  py-28 flex items-center max-w-screen justify-center overflow-hidden!">
       {/* Background image */}
       <div className="absolute inset-0 overflow-visible!">
         <Image

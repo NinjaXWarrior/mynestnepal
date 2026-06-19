@@ -16,6 +16,8 @@ export const buttonBgColorMap = {
 export const secondaryButtonBgColorMap = {
  
 "/zoom-partner-in-nepal/":" text-white! ",
+"/zoho-bigin/": "text-white!",
+
   default: "bg-transparent"
 };
 
@@ -28,7 +30,7 @@ export const dropdownBgColorMap = {
   "/microsoft-power-bi-in-nepal/": "bg-gradient-to-br from-[#FFF9E6] to-[#FFE6CC]",
     "/zoho-partner-in-nepal/": "bg-gradient-to-b from-[#DDF7F2] to-[#EAF9F5] ",
   "/google-cloud/": "bg-[#EBF1FF]",
-
+"/zoho-mail/":" bg-linear-to-l from-[#D5DBFD] via-white to-white",
   default: "bg-[#F0F3F8] shadow! "
 };
 

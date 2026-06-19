@@ -184,7 +184,7 @@ export default function TabbedFeatureSection({
       )}
 
       {/* ── Tabs ── */}
-      <div className="flex flex-wrap justify-center gap-3 mb-12">
+      <div className="flex flex-wrap justify-center gap-3 mb-8">
         {features.map((feature, index) => {
           const isActive = index === activeIndex;
           return (
@@ -211,10 +211,11 @@ export default function TabbedFeatureSection({
 
       {/* ── Card ── */}
       <div
-        className={`w-full max-w-4xl border border-emerald-900/40 rounded-3xl p-8 md:p-12 ${cardClassName}`}
+        className={`w-full max-w-4xl border border-emerald-900/40 rounded-3xl p-8 md:p-10 ${cardClassName}`}
         style={{ backgroundColor: cardBgColor }}
       >
-        {/* Content title */}
+        <div className="max-w-2xl mx-auto">
+          {/* Content title */}
         {showCardTitle && (
           <div className="pb-4">
             <h3
@@ -243,7 +244,7 @@ export default function TabbedFeatureSection({
 
         {/* Description */}
         <p
-          className={`text-lg md:text-xl text-white/90 max-w-2xl mb-10 leading-relaxed min-h-14 transition-all duration-300 ${
+          className={`text-lg md:text-lg text-white/90 max-w-2xl mb-10 leading-relaxed min-h-14 transition-all duration-300 ${
             isTransitioning ? "opacity-0 translate-y-2" : "opacity-100 translate-y-0"
           } ${cardDescClassName}`}
         >
@@ -264,6 +265,7 @@ export default function TabbedFeatureSection({
             />
           </div>
         )}
+        </div>
       </div>
     </section>
   );

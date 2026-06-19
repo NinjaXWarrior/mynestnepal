@@ -178,7 +178,7 @@ const Hero = () => {
 
   return (
     <section
-      className="bg-cover bg-center min-h-[85vh] flex justify-center items-center bg-no-repeat rounded-b-4xl"
+      className="bg-cover bg-center xl:min-h-[85vh] flex justify-center items-center bg-no-repeat rounded-b-4xl"
  
     >
       <div className="container mx-auto grid grid-cols-1 items-center lg:grid-cols-5 gap-6   md:py-4 xl:py-8">

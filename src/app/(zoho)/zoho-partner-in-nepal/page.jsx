@@ -1,6 +1,6 @@
 import GradientWrapper from "@/app/(microsoft)/microsoft-office-365/components/GradientWrapper";
 import TopHeader from "@/components/TopHeader";
-import Footer from "@/components/layout/footer";
+
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
 import ProductCarousel from "./components/Carousel";
@@ -22,7 +22,7 @@ export const metadata = {
 
 export default function Page() {
   return (
-    <main className="bg-[#FFF2E0]">
+    <div className="bg-[#FFF2E0]">
       <GradientWrapper
         gradientUrl="/revamp/zoho/newgradient.png"
         gradientClassName="opacity-100!  blur-[4px]"
@@ -48,7 +48,6 @@ export default function Page() {
       />
       <OtherPartners cardClassName="bg-[#FFDFA7]" />
 
-      <Footer />
-    </main>
-  );
+      
+   </div>  );
 }

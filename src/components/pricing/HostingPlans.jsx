@@ -117,7 +117,7 @@ function HostingPlans() {
   const tabs = [
     {
       label: "Email & Collaboration Suite",
-      content: <PlanGrid plans={mainPlans} />,
+      content: <PlanGrid  plans={mainPlans} />,
     },
     {
       label: "Additional Purchase",

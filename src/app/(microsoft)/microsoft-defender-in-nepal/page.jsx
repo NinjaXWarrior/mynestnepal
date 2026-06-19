@@ -1,7 +1,7 @@
 import TopHeader from "@/components/TopHeader";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
 import TrustedBy from "@/components/home/TrustedBy";
-import Footer from "@/components/layout/footer";
+
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
 import Complete from "./components/Complete";
@@ -14,7 +14,7 @@ import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import GridFeatures from "./components/GridFeatures";
 import ComparisonPlansTable from "./components/ComparisonPlansTable";
-import GradientWrapper from "@/app/(nord-vpn)/nord-vpn-partner-in-nepal/components/GradientWrapper";
+import { Suspense } from "react";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -52,15 +52,17 @@ const page = () => {
       <DefenderServices />
       <Protection />
       <Complete />
+      <Suspense>
+
       <ComparisonPlansTable />
+      </Suspense>
       <GridFeatures />
       <PeoplesChoice />
       <Why />
       <FAQS />
-      <Footer />
-      {/* </GradientWrapper> */}
-    </main>
-  );
+      
+   </main>
+     );
 };
 
 export default page;

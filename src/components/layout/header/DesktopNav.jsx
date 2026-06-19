@@ -1,20 +1,20 @@
 "use client";
 
-import React, { useContext, useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
-import { OfferContexts } from "@/context/OfferContext";
+import { useEffect, useState } from "react";
+// import { OfferContexts } from "@/context/OfferContext";
+import AuthButtons from "./components/AuthButtons";
+import MegaMenu from "./components/MegaMenu";
+import NavLinks from "./components/NavLinks";
 import { getThemeColors } from "./config/themeConfig";
 import { useNavigation } from "./hooks/useNavigation";
-import NavLinks from "./components/NavLinks";
-import MegaMenu from "./components/MegaMenu";
-import AuthButtons from "./components/AuthButtons";
 
 const DesktopNav = ({
   desktopNavTextClassName = "text-[#353535]",
   desktopNavHoverClassName = "hover:text-black",
 }) => {
   const [mounted, setMounted] = useState(false);
-  const { offerBarHeight } = useContext(OfferContexts);
+  // const { offerBarHeight } = useContext(OfferContexts);
   const pathname = usePathname();
   
   const {
@@ -66,7 +66,7 @@ const DesktopNav = ({
         <MegaMenu
           visible={visible}
           megamenuRef={megamenuRef}
-          offerBarHeight={offerBarHeight}
+          // offerBarHeight={offerBarHeight}
           currentDropdownBg={dropdownBg}
           currentDropdownBorder={dropdownBorder}
           isDomainOpen={isDomainOpen}

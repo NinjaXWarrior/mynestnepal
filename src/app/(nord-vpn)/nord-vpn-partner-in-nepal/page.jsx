@@ -1,4 +1,4 @@
-import Footer from "@/components/layout/footer";
+
 import Header from "@/components/layout/header/Header";
 import Hero from "./components/Hero";
 import Why from "@/components/reusables/Why";
@@ -60,7 +60,7 @@ const page = () => {
       <Workspace />
       <Why  containerClass="lg:pb-0"/>
       <OtherPartners />
-      <Footer />
+      
     </div>
   );
 };

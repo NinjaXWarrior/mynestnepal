@@ -32,7 +32,7 @@ export default function Home() {
       <Faq/>
       <Contact />
       <Sales/>
-      <Footer />
+      
     </>
   )
 }

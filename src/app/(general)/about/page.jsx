@@ -1,4 +1,4 @@
-import Footer from "@/components/layout/footer";
+
 import Header from "@/components/layout/header/Header";
 import { Suspense } from "react";
 import OurClient from "./components/OurClient";
@@ -61,7 +61,7 @@ const About = () => {
       {/* <OurTeam /> */}
       <Why />
       <FAQS />
-      <Footer />
+      
     </Suspense>
   );
 };

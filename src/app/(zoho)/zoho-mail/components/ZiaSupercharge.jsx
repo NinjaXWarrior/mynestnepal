@@ -9,7 +9,7 @@ export default function ZiaSupercharge() {
     };
 
     return (
-        <section className="bg-white min-h-[70vh] flex flex-col items-center justify-center py-16 container">
+        <section className=" min-h-[70vh] flex flex-col items-center justify-center py-16 container">
             <div className="container w-full mx-auto flex flex-col items-center text-center">
 
                 {/* HEADER BLOCK WITH AI LOGO */}
@@ -36,7 +36,7 @@ export default function ZiaSupercharge() {
                 </div>
 
                 {/* HIGH-FIDELITY GRADIENT BLUR BACKDROP BOX */}
-                <div className="relative w-full aspect-[16/10] max-w-7xl rounded-3xl overflow-hidden shadow-sm border border-slate-100/50 bg-slate-50/50">
+                <div className="relative w-full aspect-[16/8] max-w-7xl rounded-3xl overflow-hidden shadow-sm border border-slate-100/50 bg-slate-50/50">
 
                     {/* Layered Vector Mesh Gradients mimicking the colorful blurred aura */}
                     <div className="absolute inset-0 w-full h-full mix-blend-multiply opacity-85 pointer-events-none">

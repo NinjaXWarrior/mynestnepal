@@ -1,6 +1,6 @@
 import PeoplesChoice from "@/components/home/PeoplesChoice";
 import TrustedBy from "@/components/home/TrustedBy";
-import Footer from "@/components/layout/footer";
+
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
 import TopHeader from "@/components/TopHeader";
@@ -38,12 +38,12 @@ export const metadata = {
 
 function page() {
   return (
-    <main className="bg-[#F4FAFF]">
+    <div className="bg-[#F4FAFF]">
       <GradientWrapper gradientUrl="/revamp/microsoft-azure/azure.png" gradientClassName={"opacity-100"} whiteOverlay={false}>
         <TopHeader />
         <Header />
         <SEOSchema />
-        <MainHero />
+        <divHero />
         <SEOSchema />
       </GradientWrapper>
       <TrustedBy bgColor="#F4FAFD" />
@@ -56,9 +56,8 @@ function page() {
       <PeoplesChoice bgImage="/revamp/microsoft-azure/bg-peoples-choice.png" />
       <Why />
       <FAQS />
-      <Footer />
-    </main>
-  );
+      
+   </div>  );
 }
 
 export default page;

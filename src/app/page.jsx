@@ -12,7 +12,6 @@ import Ratings from "@/components/home/Ratings";
 import SEOSchema from "@/components/home/SEOSchema";
 import SEOScript from "@/components/home/SEOScript";
 import EmailSolutions from "@/components/home/Solutions";
-import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
 import dynamic from "next/dynamic";
@@ -41,7 +40,7 @@ export const metadata = {
 
 export default function Home() {
   return (
-    <main className="bg-[#F8F9FA]">
+    <div className="bg-[#F8F9FA]">
       <TopHeader />
       <Header />
       <SEOScript />
@@ -60,7 +59,5 @@ export default function Home() {
       <PeoplesChoice trustedText="white" padding="py-18 mb-12 bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] " textClassName={"text-white!"} bgImage="radial-gradient(186.47% 128.92% at 50% 50%, #0953A8 0%, #042142 100%)" />
       <Why />
       <FAQS />
-      <Footer />
-    </main>
-  );
+    </div>);
 }

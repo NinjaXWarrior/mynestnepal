@@ -2,7 +2,7 @@ import GradientWrapper from "@/app/(microsoft)/microsoft-office-365/components/G
 import TopHeader from "@/components/TopHeader";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
 import TrustedBy from "@/components/home/TrustedBy";
-import Footer from "@/components/layout/footer";
+
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
 import AllInOne from "./components/AllInOne";
@@ -40,7 +40,7 @@ export const metadata = {
 
 function page() {
   return (
-    <main>
+    <div className="bg-[#F8F9FA]">
       <GradientWrapper
         customGradientStyle={{
           background: "linear-gradient(180deg, #156E4F 0%, #103C46 100%)",
@@ -64,7 +64,7 @@ function page() {
           <Hero />
         </div>
       </GradientWrapper>
-      <div className="my-12">
+      <div className="my-4">
         <TrustedBy />
         <HostingPlans />
       </div>
@@ -73,12 +73,11 @@ function page() {
       <ZohoComparison />
       <FeatureCards />
       <MeaningfulAiSection />
-      <PeoplesChoice />
+      <PeoplesChoice padding="py-16" bgImage="/revamp/zoho/trustedbg.svg" />
       <Why />
       <FAQS />
-      <Footer />
-    </main>
-  );
+      
+   </div>  );
 }
 
 export default page;

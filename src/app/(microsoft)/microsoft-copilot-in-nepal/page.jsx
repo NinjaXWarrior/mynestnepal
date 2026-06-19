@@ -1,6 +1,6 @@
 import PeoplesChoice from "@/components/home/PeoplesChoice";
 import TrustedBy from "@/components/home/TrustedBy";
-import Footer from "@/components/layout/footer";
+
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
 import TopHeader from "@/components/TopHeader";
@@ -39,7 +39,7 @@ export const metadata = {
 
 function page() {
   return (
-    <main>
+    <div>
       <TopHeader />
       <SEOScript />
       <SEOSchema />
@@ -56,10 +56,9 @@ function page() {
         <PeoplesChoice />
         <Why />
         <FAQ />
-        <Footer />
+      
       </div>
-    </main>
-  );
+   </div>  );
 }
 
 export default page;

@@ -13,7 +13,7 @@ function optimize() {
     </svg>
   );
   return (
-    <div className="my-12">
+    <div className="my-10">
       <LeftRight
         title="Enterprise-Grade Safety and Inbox Control"
         image=""

@@ -1,6 +1,6 @@
 import PeoplesChoice from "@/components/home/PeoplesChoice";
 import TrustedBy from "@/components/home/TrustedBy";
-import Footer from "@/components/layout/footer";
+
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
 import FAQS from "./components/FAQS";
@@ -39,7 +39,7 @@ export const metadata = {
 
 const page = () => {
   return (
-    <main className="bg-gradient-to-b from-[#F5F0E5]/50 to-[#F5F0E5]/50">
+    <div className="bg-gradient-to-b from-[#F5F0E5]/50 to-[#F5F0E5]/50">
       <TopHeader />
       <Header />
       <SEOScript />
@@ -55,9 +55,8 @@ const page = () => {
       <PeoplesChoice bgImage="/revamp/microsoft-powerbi/powerbigradient.png" />
       <Why />
       <FAQS />
-      <Footer />
-    </main>
-  );
+      
+   </div>  );
 };
 
 export default page;

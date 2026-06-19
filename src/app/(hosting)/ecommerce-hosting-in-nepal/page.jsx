@@ -12,7 +12,7 @@ import Guarantee from "@/components/reusables/Guarantee";
 // import WebHostingBenefit from "@/components/reusables/WebHostingBenefit";
 import Why from "@/components/reusables/Why";
 import FAQS from "./components/FAQS";
-import Footer from "@/components/layout/footer";
+
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import WebBenefit from "@/components/reusables/WebBenefit";
@@ -59,7 +59,7 @@ export default async function page() {
       <WebBenefit title={"Benefits of eCommerce Hosting"} />
       <Why />
       <FAQS />
-      <Footer />
+      
     </>
   );
 }

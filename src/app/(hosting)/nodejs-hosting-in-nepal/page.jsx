@@ -4,7 +4,7 @@ import FAQS from "./components/FAQS";
 import SEOScript from "./components/SEOScript";
 import SEOSchema from "./components/SEOSchema";
 import Header from "@/components/layout/header/Header";
-import Footer from "@/components/layout/footer";
+
 import NewHero from "./components/NewHero";
 import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import Guarantee from "@/components/reusables/Guarantee";
@@ -64,7 +64,7 @@ export default async function page() {
       {/* <NewBenefit title={"Benefits of NodeJS Hosting"} /> */}
       <Why />
       <FAQS />
-      <Footer />
+      
     </>
   );
 }

@@ -11,7 +11,7 @@ export default function Thankyou() {
     <>
       <Header />
 
-      <main className="bg-gray-50 min-h-screen">
+      <div className="bg-gray-50 min-h-screen">
 
         {/* Blue Success Banner */}
         <section className="px-4 mt-6">
@@ -50,9 +50,8 @@ export default function Thankyou() {
         {/* Sales Contact Card */}
 
         <Sales />
-      </main>
-
-      <Footer />
+     </div>
+      
     </>
   );
 }

@@ -9,7 +9,7 @@ import WordPressHostFeatures from "@/app/(hosting)/wordpress-hosting-in-nepal/co
 import ConsultBanner from "@/app/(zoho)/zoho-crm/component/ConsultBanner";
 import LogoSlider from "@/components/home/LogoSlider";
 import PeopleReview from "@/components/home/PeopleReview";
-import Footer from "@/components/layout/footer";
+
 import Header from "@/components/layout/header/Header";
 import PerformanceSectionReusable from "@/components/reusables/PerformanceSectionReusable";
 import Why from "@/components/reusables/Why";
@@ -292,7 +292,7 @@ export default async function page() {
         />
       </div>
       <FAQS />
-      <Footer />
+      
     </div>
   );
 }

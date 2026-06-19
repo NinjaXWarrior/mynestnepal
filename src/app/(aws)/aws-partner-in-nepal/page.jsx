@@ -35,7 +35,7 @@ const page = () => {
         <AWSFeatures />
         <Why />
         <OtherPartners />
-        <Footer />
+        
       </GradientWrapper>
     </>
   );

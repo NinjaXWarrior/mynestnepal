@@ -6,7 +6,7 @@ import WhatAreAWS from "./components/WhatAreAWS";
 import Workspace from "./components/Workspace";
 
 import PeoplesChoice from "@/components/home/PeoplesChoice";
-import Footer from "@/components/layout/footer";
+
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
 import TopHeader from "@/components/TopHeader";
@@ -60,7 +60,7 @@ export default async function page() {
         <PeoplesChoice />
         <Why />
         <FAQS />
-        <Footer />
+        
       </GradientWrapper>
     </>
   );
