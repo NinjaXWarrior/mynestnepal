@@ -36,8 +36,20 @@ const ServicesSection = () => {
     return (
         <section className="pb-10 lg:pb-16 relative z-20">
 
-           
-            <div className="container">
+
+           <div className="size-137.5 blur-[120px] absolute top-1/2 -translate-y-[40%] left-[-20%]"
+           style={{
+            background:"linear-gradient(148deg, rgba(171, 222, 250, 0.43) 64.76%, rgba(255, 255, 255, 0.43) 90.6%, rgba(255, 234, 220, 0.43) 114.94%)"
+           }}
+           ></div>
+
+            <div className="size-137.5 blur-[120px] absolute top-1/2 -translate-y-[20%] right-[-20%]"
+           style={{
+            background:"linear-gradient(148deg, rgba(171, 222, 250, 0.43) 64.76%, rgba(255, 255, 255, 0.43) 90.6%, rgba(255, 234, 220, 0.43) 114.94%)"
+           }}
+           ></div>
+
+            <div className="container relative z-20">
 
                 {/* Top Feature Tag */}
                 <div className="flex justify-center mb-4">
@@ -52,7 +64,7 @@ const ServicesSection = () => {
                 </h2>
 
                 {/* Feature Cards Grid */}
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+                <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
                     {SERVICES_DATA.map((service) => (
                         <div
                             key={service.id}

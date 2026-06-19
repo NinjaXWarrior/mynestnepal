@@ -1,3 +1,4 @@
+"use client";
 import { AnimatePresence, motion } from "framer-motion";
 import { X } from "lucide-react";
 import ReCAPTCHA from "react-google-recaptcha";
@@ -13,7 +14,6 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
   const [sent, setSent] = React.useState(false);
   const recaptcha = useRef(null);
   const modalRef = useRef(null);
-  const scrollPosition = useRef(0);
 
   const [quoteData, setQuoteData] = React.useState({
     fullName: "",
@@ -23,37 +23,38 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
     message: "",
   });
 
-  // ───── RELIABLE BACKGROUND SCROLL LOCK ─────────────────────────────
+  // ───── MODERN & STABLE SCROLL LOCK ─────────────────────────────────────────
   useEffect(() => {
     if (!isModalOpen) return;
 
-    scrollPosition.current = window.scrollY;
+    // Calculate scrollbar width to prevent page from shifting sideways
+    const scrollbarWidth = window.innerWidth - document.documentElement.clientWidth;
 
-    document.body.style.position = "fixed";
-    document.body.style.top = `-${scrollPosition.current}px`;
-    document.body.style.width = "100%";
-    document.body.style.overflowY = "scroll";
+    // Save existing inline styles to cleanly revert them back later
+    const originalOverflow = document.documentElement.style.overflow;
+    const originalBodyOverflow = document.body.style.overflow;
+    const originalPaddingRight = document.body.style.paddingRight;
+
+    // Apply the standard freeze parameters
+    document.documentElement.style.overflow = "hidden";
+    document.body.style.overflow = "hidden";
+    if (scrollbarWidth > 0) {
+      document.body.style.paddingRight = `${scrollbarWidth}px`;
+    }
 
     return () => {
-      document.body.style.position = "";
-      document.body.style.top = "";
-      document.body.style.width = "";
-      document.body.style.overflowY = "";
-
-      requestAnimationFrame(() => {
-        window.scrollTo(0, scrollPosition.current);
-      });
+      // Revert back immediately to standard values on modal close
+      document.documentElement.style.overflow = originalOverflow;
+      document.body.style.overflow = originalBodyOverflow;
+      document.body.style.paddingRight = originalPaddingRight;
     };
   }, [isModalOpen]);
 
   // ───── PREVENT TOUCH-MOVE ON BACKDROP ──────────────────────────────
-  const preventBackgroundScroll = useCallback(
-    (e) => {
-      if (modalRef.current && modalRef.current.contains(e.target)) return;
-      e.preventDefault();
-    },
-    []
-  );
+  const preventBackgroundScroll = useCallback((e) => {
+    if (modalRef.current && modalRef.current.contains(e.target)) return;
+    e.preventDefault();
+  }, []);
 
   useEffect(() => {
     if (!isModalOpen) return;
@@ -124,7 +125,7 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
         productInterested: "",
         message: "",
       });
-      recaptcha.current.reset();
+      if (recaptcha.current) recaptcha.current.reset();
       setSent(true);
     }
 
@@ -184,9 +185,9 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
             exit="exit"
             className={cn(
               "fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2",
-              "z-[101] w-[90%] sm:w-[60%] lg:w-[90%] md:max-w-[1100px] max-h-300!",
-              "h-[85vh]  flex flex-col", // fixed height, not max-height
-              "bg-white shadow-md rounded-xl overflow-hidden " // outer overflow hidden
+              "z-[101] w-[90%] sm:w-[60%] lg:w-[90%] md:max-w-[1100px]",
+              "h-[85vh] flex flex-col",
+              "bg-white shadow-md rounded-xl overflow-hidden"
             )}
             style={{
               willChange: "transform, opacity",

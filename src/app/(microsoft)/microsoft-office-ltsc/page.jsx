@@ -52,15 +52,14 @@ export default async function page() {
       </GradientWrapper>
       <ReusableFAQSection />
       <Suspense>
-        
-      <ComparisonPlansTable />
+        <ComparisonPlansTable />
       </Suspense>
       <OfficeLTSCSection />
       <Workspaces />
       <PeoplesChoice />
       <Why />
       <FAQS />
-      
+
     </>
   );
 }

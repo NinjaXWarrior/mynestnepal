@@ -11,9 +11,9 @@ const Accordion = ({
   accordionData, 
   activeBarColor = "#4580FF", 
   textColor = "text-black", 
-  imageBg="bg-white/20",
+  imageBg = "bg-white/20",
   tabBorder = "divide-gray-300/30",
-  minHeight = "min-h-100"
+  minHeight = "lg:min-h-[500px]" // Fixed: Using standard arbitrary Tailwind value
 }) => {
   const [openIndex, setOpenIndex] = useState(0);
   const [isDesktop, setIsDesktop] = useState(true);
@@ -23,7 +23,6 @@ const Accordion = ({
   const contentRefs = useRef([]);
   const barRefs = useRef([]);
   const rowRefs = useRef([]);
-  const prevIndexRef = useRef(0);
   const autoRotateTimerRef = useRef(null);
 
   // Track screen size to safely toggle animations off on mobile
@@ -112,7 +111,7 @@ const Accordion = ({
         startAutoRotate();
       }
     },
-    [openIndex, activeBarColor, isDesktop]
+    [openIndex, isDesktop]
   );
 
   // Auto-rotate function (Only active on desktop screen sizes)
@@ -122,10 +121,8 @@ const Accordion = ({
     autoRotateTimerRef.current = setInterval(() => {
       setOpenIndex((prevIndex) => {
         const nextIndex = (prevIndex + 1) % accordionData.length;
-        requestAnimationFrame(() => {
-          toggleAccordion(nextIndex, false);
-        });
-        return prevIndex;
+        toggleAccordion(nextIndex, false);
+        return nextIndex;
       });
     }, 4000);
   }, [accordionData.length, toggleAccordion, isDesktop]);
@@ -155,7 +152,7 @@ const Accordion = ({
       if (!el) return;
       gsap.set(el, { x: "0%", zIndex: i === 0 ? 10 : 1 });
     });
-  }, [activeBarColor, isDesktop]);
+  }, [activeBarColor, isDesktop, accordionData]);
 
   // Auto-rotate effect trigger
   useEffect(() => {
@@ -173,9 +170,11 @@ const Accordion = ({
   }, [startAutoRotate, isDesktop]);
 
   return (
-    <div className="flex flex-col lg:flex-row gap-6 md:gap-8 lg:gap-10 items-start justify-center lg:items-center">
+    /* FIXED: Switched container to grid layout tracking with `lg:items-stretch` and explicit relative minHeight context */
+    <div className={cn("relative grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-8 lg:gap-12 items-start lg:items-stretch w-full", minHeight)}>
+      
       {/* LEFT — Title and Accordion list */}
-      <div className={cn("flex flex-col w-full lg:w-1/2", textColor)}>
+      <div className={cn("flex flex-col w-full justify-center pb-4 lg:pb-0 z-10", textColor)}>
         <div className={`space-y-3 md:space-y-6 divide-y ${tabBorder}`}>
           {accordionData.map((item, index) => {
             const isOpen = openIndex === index;
@@ -188,19 +187,19 @@ const Accordion = ({
                 <div 
                   className="flex items-stretch gap-5 pl-4"
                   style={{
-                    borderLeft: isDesktop && isOpen ? `3px solid ${activeBarColor}` : 'none'
+                    borderLeft: isDesktop && isOpen ? `4px solid ${activeBarColor}` : '4px solid transparent'
                   }}
                 >
                   <div className="flex-1" ref={(el) => (rowRefs.current[index] = el)}>
                     <button
-                      className="flex justify-between items-center w-full"
+                      className="flex justify-between items-center w-full focus:outline-none"
                       aria-expanded={isOpen}
                     >
-                      <h3 className={cn("text-[18px] lg:text-[20px] leading-[100%] text-left font-medium", textColor)}>
+                      <h3 className={cn("text-[18px] lg:text-[20px] leading-[120%] text-left font-semibold tracking-tight", textColor)}>
                         {item.title}
                       </h3>
                       <span className="ml-4 shrink-0">
-                        {isOpen ? <ChevronUp size={24} /> : <ChevronDown size={24} />}
+                        {isOpen ? <ChevronUp size={22} /> : <ChevronDown size={22} />}
                       </span>
                     </button>
 
@@ -213,7 +212,7 @@ const Accordion = ({
                       )}
                       style={isDesktop ? { display: "none", height: 0, opacity: 0 } : undefined}
                     >
-                      <p className={cn("mt-4 text-[14px] md:text-base leading-[130%] max-w-xl pr-5", textColor)}>
+                      <p className={cn("mt-4 text-[14px] md:text-base leading-[150%] max-w-xl pr-5 opacity-80", textColor)}>
                         {item.content}
                       </p>
 
@@ -241,29 +240,33 @@ const Accordion = ({
       </div>
 
       {/* DESKTOP ONLY — Sticky Image Stack right side */}
-      <div className={cn(`hidden lg:flex ${imageBg} sm:rounded-xl overflow-hidden justify-center items-center w-full lg:w-1/2 lg:sticky top-8`, minHeight)}>
-        <div
-          ref={imageContainerRef}
-          className="relative w-full h-[400px] rounded-xl overflow-hidden"
-        >
-          {accordionData.map((item, index) => (
-            <div
-              key={index}
-              ref={(el) => (imageRefs.current[index] = el)}
-              className="absolute inset-0 w-full h-full"
-            >
-              <Image
-                src={item.image}
-                alt={item.title}
-                fill
-                className="h-full w-full object-cover object-left"
-                sizes="50vw"
-                priority={index === 0}
-              />
-            </div>
-          ))}
+      {/* FIXED: Reconfigured to absolute layout grid tracking on desktop sizes to bypass content jiggle */}
+      <div className="hidden lg:block relative w-full h-full">
+        <div className={cn(`absolute inset-0 ${imageBg} rounded-2xl overflow-hidden shadow-md`)}>
+          <div
+            ref={imageContainerRef}
+            className="relative w-full h-full rounded-2xl overflow-hidden"
+          >
+            {accordionData.map((item, index) => (
+              <div
+                key={index}
+                ref={(el) => (imageRefs.current[index] = el)}
+                className="absolute inset-0 w-full h-full"
+              >
+                <Image
+                  src={item.image}
+                  alt={item.title}
+                  fill
+                  className="h-full w-full object-cover object-left"
+                  sizes="50vw"
+                  priority={index === 0}
+                />
+              </div>
+            ))}
+          </div>
         </div>
       </div>
+
     </div>
   );
 };
@@ -350,7 +353,7 @@ const AccordionSection = ({
   className = "",
   textColor = "text-black",
   imageBg,
-  minHeight="min-h-100",
+  minHeight = "lg:min-h-[500px]", // Set safe standard baseline height value
   tabelBorder
 }) => {
   const [activeTab, setActiveTab] = useState(0);
@@ -366,13 +369,13 @@ const AccordionSection = ({
         <div className="pb-10">
           {badge && (
             <span
-              className={cn("bg-white/20 px-4 py-1.5 rounded-full text-sm", badgeClassName, textColor)}
+              className={cn("bg-white/20 px-4 py-1.5 rounded-full text-sm font-medium tracking-wide shadow-sm", badgeClassName, textColor)}
             >
               {badge}
             </span>
           )}
-          <h2 className={cn("mt-6 lg:leading-tight font-bold text-2xl lg:text-4xl", textColor)}>{title}</h2>
-          {description && <p className="mt-2 text-sm opacity-80">{description}</p>}
+          <h2 className={cn("mt-6 lg:leading-tight font-bold text-2xl lg:text-4xl tracking-tight", textColor)}>{title}</h2>
+          {description && <p className="mt-2 text-sm opacity-80 max-w-2xl">{description}</p>}
         </div>
 
         {hasTabs && (
@@ -401,40 +404,3 @@ const AccordionSection = ({
 };
 
 export default AccordionSection;
-
-// ─── Usage examples ───────────────────────────────────────────────────────────
-//
-// 1. Background image (with auto dark overlay)
-// <AccordionSection
-//   badge="Solutions"
-//   title="Everything your team needs"
-//   description="Explore our suite of tools built for modern businesses."
-//   tabsData={myTabsData}
-//   background={{ type: "image", src: "/images/bg.webp" }}
-//   activeBarColor="#4580FF"
-// />
-//
-// 2. Custom gradient background
-// <AccordionSection
-//   badge="Features"
-//   title="Built for scale"
-//   tabsData={myTabsData}
-//   background={{ type: "gradient", value: "linear-gradient(135deg, #0f172a, #1e3a5f)" }}
-//   activeBarColor="#22d3ee"
-// />
-//
-// 3. Solid color background
-// <AccordionSection
-//   badge="Why us"
-//   title="Trusted by thousands"
-//   tabsData={myTabsData}
-//   background={{ type: "solid", value: "#111827" }}
-//   activeBarColor="#f59e0b"
-// />
-//
-// 4. No background prop → defaults to dark navy gradient
-// <AccordionSection
-//   badge="Overview"
-//   title="Platform highlights"
-//   tabsData={myTabsData}
-// />

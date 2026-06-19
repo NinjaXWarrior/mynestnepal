@@ -5,7 +5,7 @@ const WhyChoose = () => {
   return (
     <div className="container py-8 md:py-12">
       {/* CHANGED: Swapped grid layout for dynamic flex stacking to control mobile order seamlessly */}
-      <div className="flex flex-col-reverse lg:flex-row gap-8 w-full">
+      <div className="flex flex-col-reverse lg:flex-row-reverse gap-8 w-full">
         
         {/* Left Side Container: Holds logo asset, stacks at the bottom on viewports below xl */}
         <div className="w-full lg:w-1/2 flex justify-center items-center">

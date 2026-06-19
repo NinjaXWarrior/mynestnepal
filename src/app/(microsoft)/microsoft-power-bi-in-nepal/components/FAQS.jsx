@@ -21,8 +21,8 @@ const menuItem = [
     answer: `Power BI provides enterprise-level security with row-level security (RLS), multi-factor logins, data encryption, and full access controls.`,
   },
   {
-    question: "What is the maximum storage limit for a Power BI Pro user?",
-    answer: `Each individual Power BI Pro user gets a maximum of 10GB of secure cloud storage space to store and manage their custom reports.`,
+    question: "How do I start using Power BI with Nest Nepal?",
+    answer: `It’s simple. Contact us to discuss your goals. We’ll help you choose the right plan, set up your Power BI workspace, integrate your data sources, and provide training to your team.`,
   },
 ];
   return <FAQ menuItem={menuItem} />;

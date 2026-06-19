@@ -231,7 +231,7 @@ export default function ZoomServicesSection() {
   ];
 
   return (
-    <section className="bg-white py-16  pt-5 px-6 md:px-16 lg:px-24 text-center sm:text-left">
+    <section className=" py-16  pt-5 px-6 md:px-16 lg:px-24 text-center sm:text-left">
       <div className="container mx-auto">
         {/* Top Header & Badge Section */}
         <div className="mb-14 flex flex-col items-center justify-center space-y-4">

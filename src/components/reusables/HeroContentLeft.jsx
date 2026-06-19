@@ -35,14 +35,14 @@ export default function HeroContentLeft({
       <div className="flex flex-col my-2 sm:my-3 md:my-4 lg:my-6 xl:my-4">
         {badge?.show && (
           <span
-            className={`inline-flex items-center w-fit px-3 py-0.5 sm:px-4 sm:py-1 rounded-full text-xs sm:text-xs font-normal tracking-wide mb-2 md:mb-3 lg:mb-4 ${badge.className}`}
+            className={`inline-flex items-center w-fit px-3 py-0.5 sm:px-4 sm:py-1 rounded-full text-xs sm:text-sm font-medium tracking-wide mb-2 md:mb-3 lg:mb-4 ${badge.className}`}
           >
             {badge.text}
           </span>
         )}
 
         {/* Customizable heading tag */}
-        <h1 className={`font-semibold! mb-3 md:mb-4 ${h1Color} ${h1Size}`}>
+        <h1 className={`font-bold! mb-3 md:mb-4 ${h1Color} ${h1Size}`}>
           {Array.isArray(h1)
             ? h1.map((segment, index) => (
               <span key={index} className={segment.className || ""}>

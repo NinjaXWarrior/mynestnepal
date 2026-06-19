@@ -14,6 +14,7 @@ import SEOScript from "./components/SEOScript";
 import UseCases from "./components/UseCases";
 import TopHeader from "@/components/TopHeader";
 import ComparisonPlansTable from "./components/ComparisonPlansTable";
+import { Suspense } from "react";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -40,7 +41,7 @@ export const metadata = {
 const page = () => {
   return (
     <div className="bg-gradient-to-b from-[#F5F0E5]/50 to-[#F5F0E5]/50">
-      <TopHeader />
+      <TopHeader bgColor="bg-gradient-to-r from-[#1A326D] to-[#045DC3]" />
       <Header />
       <SEOScript />
       <SEOSchema />
@@ -49,14 +50,17 @@ const page = () => {
       <Plans />
       <FeatureAccordian />
       <UseCases />
+      <Suspense>
+
       <ComparisonPlansTable />
+      </Suspense>
       <PowerBiCTA />
       <FeaturesList />
       <PeoplesChoice bgImage="/revamp/microsoft-powerbi/powerbigradient.png" />
       <Why />
       <FAQS />
-      
-   </div>  );
+    </div>
+    );
 };
 
 export default page;

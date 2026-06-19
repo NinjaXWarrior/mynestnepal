@@ -143,7 +143,7 @@ export default function DefenderFeatures() {
 
           {/* Masking gradient layer used exclusively while structure remains truncated */}
           {!showAll && (
-            <div className="absolute bottom-0 left-0 right-0 h-56 bg-gradient-to-t from-[#CDE1FC] via-[#CDE1FC]/30 to-transparent pointer-events-none z-10" />
+            <div className="absolute bottom-0 left-0 right-0 h-56 bg-linear-to-t from-[#C6EBFE] via-[#CDE1FC]/30 to-transparent pointer-events-none z-10" />
           )}
         </div>
 

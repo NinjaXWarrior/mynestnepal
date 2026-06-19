@@ -57,10 +57,10 @@ export const UseCases = () => {
     >
       {/* Header Area */}
       <div className="max-w-7xl mx-auto w-full mb-16">
-        <span className="inline-block bg-gradient-to-r from-[#FFAF0F]/30 to-[#FF7605]/30 text-[#1C1C1C] text-xs md:text-sm font-medium px-3 py-1 rounded-full mb-4">
+        <span className="inline-block bg-gradient-to-r from-[#FFAF0F]/30 to-[#FF7605]/30 text-[#1C1C1C] text-xs md:text-sm font-medium px-3 py-1 rounded-full mb-1">
           Power BI Capabilities
         </span>
-        <h2 className="font-medium tracking-tight text-[#272727]!">
+        <h2 className="font-medium! tracking-tight text-[#272727]!">
           Core Capabilities of Microsoft Power BI
         </h2>
       </div>
@@ -80,13 +80,13 @@ export const UseCases = () => {
 
             {/* Title with left accent border */}
             <div className="border-l-2 border-[#54B2D3] pl-3">
-              <h3 className="text-base lg:text-xl font-semibold leading-snug text-[#212121]">
+              <h3 className="text-base lg:text-xl font-medium leading-snug text-[#212121]">
                 {item.title}
               </h3>
             </div>
 
             {/* Description */}
-            <p className="text-sm lg:text-base leading-relaxed text-[#2B2B2B] font-medium pl-3">
+            <p className="text-sm lg:text-base leading-relaxed text-[#2B2B2B] font-normal pl-3">
               {item.description}
             </p>
           </div>

@@ -1,22 +1,19 @@
-import Testimonials from "@/components/home/Testimonials";
-import CustomizedSolution from "@/components/reusables/CustomizedSolution";
-import Guarantee from "@/components/reusables/Guarantee";
-import TheNestStandard from "@/components/reusables/TheNestStandard";
-import Comparison from "./components/Comparison";
-import Functionality from "./components/Functionality";
-import Hero from "./components/Hero";
-import HostingPlans from "./components/HostingPlans";
-import Workspace from "./components/Workspace";
 import FAQS from "@/components/home/FAQS";
 import Ratings from "@/components/home/Ratings";
-import TrustedBy from "@/components/home/TrustedBy";
+import Comparison from "./components/Comparison";
+import Hero from "./components/Hero";
+import HostingPlans from "./components/HostingPlans";
 
+import TailoredSolutions from "@/components/home/NewTailoredSolutions";
+import PeoplesChoice from "@/components/home/PeoplesChoice";
 import Header from "@/components/layout/header/Header";
-import WebBenefit from "@/components/reusables/WebBenefit";
 import Why from "@/components/reusables/Why";
 import TopHeader from "@/components/TopHeader";
+import DataCenter from "./components/DataCenter";
+import WebHosting from "./components/FeaturedApps";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
+import { Suspense } from "react";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -42,24 +39,25 @@ export const metadata = {
 
 const page = () => {
   return (
-    <div>
+    <div className="">
       <TopHeader />
       <Header />
       <SEOSchema />
       <SEOScript />
       <Hero />
-      <TrustedBy />
+      {/* <TrustedBy /> */}
       <Ratings  />
       <HostingPlans />
-      <Functionality />
-      <Testimonials />
-      <CustomizedSolution />
+      <TailoredSolutions showViewToggle={false}/>
+      {/* <Testimonials /> */}
+      {/* <CustomizedSolution /> */}
+      <Suspense>
+
       <Comparison />
-      <TheNestStandard />
-      <Workspace />
-      <Guarantee />
-      {/* <WebHostingBenefit title={"Benefits of Web Hosting"} /> */}
-      <WebBenefit title={"Benefits of Web Hosting"} /> 
+      </Suspense>
+      <DataCenter />
+      <WebHosting/>
+      <PeoplesChoice trustedText="white" padding="py-18 mb-12 bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] " textClassName={"text-white!"} bgImage="radial-gradient(186.47% 128.92% at 50% 50%, #0953A8 0%, #042142 100%)" />
       <Why />
       <FAQS />
       

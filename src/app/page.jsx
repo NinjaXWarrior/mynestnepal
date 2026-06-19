@@ -40,7 +40,7 @@ export const metadata = {
 
 export default function Home() {
   return (
-    <div className="bg-[#F8F9FA]">
+    <div className="bg-[#F8F9FA]  ">
       <TopHeader />
       <Header />
       <SEOScript />

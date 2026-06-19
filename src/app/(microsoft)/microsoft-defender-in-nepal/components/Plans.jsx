@@ -93,7 +93,7 @@ const Plans = () => {
   }, []);
 
   return (
-    <section className="bg-[#cfe0fc] py-10 sm:py-12 lg:py-16" id="plans">
+    <section className=" py-10 sm:py-12 lg:py-16" id="plans">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="relative overflow-hidden">
           <div className="mx-auto flex max-w-5xl flex-col items-center gap-4 text-center pb-6">
@@ -152,23 +152,7 @@ const Plans = () => {
               </span>
             </div>
           </div>
-            {/* <div className="justify-between flex flex-row items-center py-2 px-1">
-              <div className="flex flex-wrap items-center gap-3">
-                {CONFIG.featureIcons.map((item) => (
-                  <Image
-                    key={item}
-                    src={item}
-                    width={48}
-                    height={48}
-                    alt={item}
-                    className="h-auto w-auto"
-                  />
-                ))}
-              </div>
-              <p className="text-sm my-auto text-gray-600">
-                {CONFIG.pageText.billedText}
-              </p>
-            </div> */}
+            
             <div className="rounded-[24px] border border-white/50 bg-white p-4 shadow-[0_20px_80px_rgba(15,23,42,0.08)] sm:p-6 lg:p-8 divide-y lg:divide-y-0 lg:divide-x divide-slate-200 flex flex-col lg:flex-row relative">
               {Object.entries(CONFIG.plansContent).map(([key, content]) => (
                 <div

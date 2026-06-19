@@ -106,7 +106,7 @@ export default function StaggeredCarousel() {
   }, [isHovered]);
 
   return (
-    <section className="w-full py-4 lg:py-24 lg:pb-10 sm:px-4 overflow-hidden flex flex-col items-center justify-between relative">
+    <section className="w-full py-4 lg:py-10 lg:pb-10 sm:px-4 overflow-hidden flex flex-col items-center justify-between relative">
       {/* Top Section Copy */}
       <div className="flex flex-col items-center justify-center text-center space-y-4 z-10">
         <span className="bg-slate-200 text-slate-700 text-sm font-semibold px-4 py-1.5 rounded-full tracking-wide">

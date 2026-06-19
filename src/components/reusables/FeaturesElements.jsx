@@ -1,8 +1,12 @@
 import Image from "next/image";
 
-const FeaturesElements = ({ badge, items = [] }) => {
+const FeaturesElements = ({ badge, items,bgImage = [] }) => {
   return (
-    <section className="py-8 lg:py-12">
+    <section className="py-8 lg:py-12"
+     style={{
+          backgroundImage: `url(${bgImage})`
+        }}
+    >
       <div className="container">
 
         {/* Title */}

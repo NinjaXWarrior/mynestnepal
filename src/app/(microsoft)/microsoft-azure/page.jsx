@@ -43,7 +43,7 @@ function page() {
         <TopHeader />
         <Header />
         <SEOSchema />
-        <divHero />
+        <MainHero />
         <SEOSchema />
       </GradientWrapper>
       <TrustedBy bgColor="#F4FAFD" />

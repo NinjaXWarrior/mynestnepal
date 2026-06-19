@@ -1,7 +1,6 @@
 import "react-toastify/dist/ReactToastify.css";
 import "./globals.css";
 
-import LenisScrollProvider from "@/components/LenisWrapper";
 import { helvetica } from "@/components/font/helvetica";
 import Footer from "@/components/layout/footer";
 import AdContext from "@/context/AdContext";
@@ -81,7 +80,7 @@ export default function RootLayout({ children }) {
         </noscript>
 
         {/* App Providers */}
-        <LenisScrollProvider>
+        <>
         {/* <OfferContext> */}
           {/* <OfferBar /> */}
           <WhoisContext>
@@ -96,7 +95,7 @@ export default function RootLayout({ children }) {
             </AdContext>
           </WhoisContext>
         {/* </OfferContext> */}
-        </LenisScrollProvider>
+        </>
       </body>
     </html>
   );

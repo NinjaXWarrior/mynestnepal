@@ -1,155 +1,46 @@
-"use client";
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { AnimatePresence, motion } from "framer-motion";
-import gsap from "gsap";
-import { ChevronDown, ChevronUp } from "lucide-react";
-import Image from "next/image";
-import { useCallback, useEffect, useRef, useState } from "react";
+// https://res.cloudinary.com/dltfmxs9j/image/upload/v1781783732/Frame_2147233023-1_ccevfa.webp
 
-const accordionData = [
-  {
-    title: "Secures your internet activity",
-    content:
-      "NordVPN encrypts every connection, whether you’re in the office or working remotely. This protects sensitive data and ensures secure access to internal systems from anywhere.",
-    image: "/images/optimized/nord-vpn/whyvpn1.png",
-  },
-  {
-    title: "Unlocks global business tools and platforms",
-    content:
-      "With NordVPN, your team can access geo-restricted services, SaaS platforms, or client portals securely, no matter where they’re located.",
-    image: "/images/optimized/nord-vpn/whyvpn2.png",
-  },
-  {
-    title: "Boosts your online privacy",
-    content:
-      "NordVPN hides your IP address and browsing activity from trackers, ISPs, and potential threats. Stay anonymous and secure, wherever you are: at home, work, or on the go.",
-    image: "/images/optimized/nord-vpn/whyvpn3.png",
-  },
+import { ImageData } from '@/images/cloudinary';
+import Image from 'next/image';
+import React from 'react';
 
-];
-
-const WhyVPN = () => {
-  const [openIndex, setOpenIndex] = useState(0);
-  const imagecontainerRef = useRef(null);
-  const prevIndexRef = useRef(0);
-
-  const toggleAccordion = useCallback((index) => {
-    setOpenIndex(index);
-  }, []);
-
-  useEffect(() => {
-    if (prevIndexRef.current !== openIndex && prevIndexRef.current !== null) {
-      gsap.fromTo(
-        imagecontainerRef.current,
-        { x: -50, opacity: 0 },
-        {
-          x: 0,
-          opacity: 1,
-          duration: 0.9,
-          ease: "power2.out",
-        }
-      );
-    }
-    prevIndexRef.current = openIndex;
-  }, [openIndex]);
-
+export default function NordVPNPartnerSection() {
   return (
-    <div className="container my-8 md:my-12">
-      <div className="sm:pb-10">
-        <h2
-          className={
-            "text-[22px] md:text-3xl lg:text-[40px] text-center text-[#242424] font-bold sm:leading-10 md:leading-[52px] "
-          }
-        >
-          Why You Should Use A VPN in Nepal?
-        </h2>
-        <p
-          className={
-            "text-[14px] sm:text-lg text-center font-medium text-[#393939] sm:leading-[44px] md:leading-[140%] pt-5 max-w-5xl mx-auto "
-          }
-        >
-          Access the internet freely, securely, and without borders to stay
-          connected to your favorite apps and sites. NordVPN protects your
-          online activity from surveillance, data theft, and insecure networks,
-          giving you true digital privacy and peace of mind in Nepal and beyond.
-        </p>
-      </div>
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-10">
-        <div className="flex justify-center items-end h-full min-h-[300px] md:min-h-[500px]">
-          <div
-            ref={imagecontainerRef}
-            className="relative w-full h-[300px] md:h-full"
-          >
-            <Image
-              src={accordionData[openIndex].image}
-              alt={accordionData[openIndex].title}
-              fill
-              className="object-contain object-bottom"
-              sizes="(max-width: 768px) 100vw, 50vw"
-              priority
-            />
-          </div>
+    <section className=" py-16 px-4 sm:px-6 lg:px-8 flex justify-center items-center min-h-[400px]">
+      <div className="container w-full grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+        
+        {/* Left Side: Orange Badge Card */}
+        <div className="order-2 lg:order-1">
+          <Image
+          src={"https://res.cloudinary.com/dltfmxs9j/image/upload/v1781783732/Frame_2147233023-1_ccevfa.webp"}
+          alt='nest nepal as aws partner'
+          height={900}
+          width={600}
+          />
         </div>
-        <div className="flex flex-col justify-center">
-          <div>
 
-            <div className="space-y-3 md:space-y-6">
-              {accordionData.map((item, index) => (
-                <div
-                  onClick={() => toggleAccordion(index)}
-                  key={index}
-                  className="border-b border-gray-300 pb-3 md:pb-4 cursor-pointer"
-                >
-                  <button
-                    className="flex justify-between items-center w-full"
-                    aria-expanded={openIndex === index}
-                  >
-                    <h3
-                      className={
-                        "font-semibold text-lg md:text-[28px] sm:leading-[42px] text-[#303030] text-left " +
-                        montserratfont
-                      }
-                    >
-                      {item.title}
-                    </h3>
-                    <span className="ml-4">
-                      {openIndex === index ? (
-                        <ChevronUp color="#4580FF" size={24} />
-                      ) : (
-                        <ChevronDown color="#303030" size={24} />
-                      )}
-                    </span>
-                  </button>
-                  <AnimatePresence>
-                    {openIndex === index && (
-                      <motion.div
-                        id={`accordion-content-${index}`}
-                        className="mt-2 overflow-hidden"
-                        initial={{ height: 0, opacity: 0 }}
-                        animate={{ height: "auto", opacity: 1 }}
-                        exit={{ height: 0, opacity: 0 }}
-                        transition={{ duration: 0.3, ease: "easeInOut" }}
-                      >
-                        <p
-                          className={
-                            "font-medium text-[14px] md:text-base leading-[140%] text-[#565656] max-w-2xl " +
-                            dmsansfont
-                          }
-                        >
-                          {item.content}
-                        </p>
-                      </motion.div>
-                    )}
-                  </AnimatePresence>
-                </div>
-              ))}
-            </div>
+        {/* Right Side: Text Content */}
+        <div className="space-y-4 text-left">
+          <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-gray-950">
+            How Nest Nepal became a partner
+          </h2>
+          
+          <div className="space-y-4 text-gray-600 font-medium leading-relaxed  sm:text-lg">
+            <p>
+              Enjoy faster load times and a smoother user experience with Nest Nepal's 
+              strategically placed global and local data centers. Whether you're hosting 
+              a personal website or running a business platform, enjoy faster load times 
+              and a smoother user experience with Nest.
+            </p>
+            <p>
+              We offer reliable web hosting in Nepal with access to local infrastructure, 
+              as well as global data centers in the USA, UK, Singapore, Canada, and more, 
+              so you can deliver the best performance possible.
+            </p>
           </div>
         </div>
+
       </div>
-    </div>
+    </section>
   );
-};
-
-export default WhyVPN;
+}

@@ -31,9 +31,9 @@ const NewHero = () => {
     descColor: "text-gray-800",
     descSize: "text-sm md:text-base xl:text-lg",
     features: [
-      "Real-time business analytics",
-      "KPI performance tracking",
-      "Automated reporting system",
+      "Real-time business analytics data",
+      "KPI performance tracking systems",
+      "Automated reporting system tools"
     ],
     featureIconColor: "#f98c33ff",
 
@@ -58,30 +58,34 @@ const NewHero = () => {
     },
   };
 
-
   return (
-    <section
-      className=""
-    >
-      <div className="container mx-autop grid grid-cols-1 items-center lg:grid-cols-5 pt-4 lg:py-8">
+    <section className="w-full overflow-hidden">
+      {/* CHANGED: Adjusted grid layout to allow right element to flush right.
+        Added "pr-0" on desktop (lg:pr-0) to align the image with the rightmost boundary edge.
+      */}
+      <div className="container mx-auto grid grid-cols-1 items-center lg:grid-cols-5 pt-4 lg:py-8 lg:pr-0">
+        
         {/* Left Content Column */}
-        <div className="lg:col-span-2">
+        <div className="lg:col-span-2 px-4 sm:px-6 lg:px-0">
           <HeroContentLeft {...HERO_LEFT_CONTENT_PROPS} />
         </div>
 
         {/* Right Image Column */}
-        <div className="relative h-fit w-full items-start lg:col-span-3 mb-4 sm:mb-6 lg:mb-0">
-          <div className="w-full max-w-md mx-auto sm:max-w-xl md:max-w-2xl lg:max-w-none">
+        {/* CHANGED: Replaced inner mx-auto rules with ml-auto to pull layout flush against the right hand container boundary */}
+        <div className="relative h-fit w-full flex justify-end lg:col-span-3 mb-4 sm:mb-6 lg:mb-0">
+          <div className="w-full max-w-md ml-auto sm:max-w-xl md:max-w-2xl lg:max-w-full flex justify-end">
             <Image
               src="/revamp/microsoft-powerbi/powerbi.webp"
               width={1400}
               height={745}
               alt="Microsoft 365 Hero Illustration"
               priority
-              className="h-full w-full object-contain scale-110 lg:scale-100"
+              // CHANGED: object-right forces the image asset itself to sit flush against the right margin
+              className="h-full w-full object-contain object-right scale-105 lg:scale-100 origin-right"
             />
           </div>
         </div>
+
       </div>
     </section>
   );

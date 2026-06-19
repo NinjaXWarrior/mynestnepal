@@ -8,15 +8,23 @@ export const PlanTabs = ({
   defaultActive = 0,
   className,
   tabsClassName,
-  billingToggleClassName
+  billingToggleClassName,
+  showTabs = true,
+  headerElement
 }) => {
   const [activeIndex, setActiveIndex] = useState(defaultActive);
 
   return (
     <div className={cn("w-full ", className)}>
-      <div className="flex flex-col-reverse  md:flex-row justify-between items-center ">
+      <div className={cn("flex flex-col-reverse  md:flex-row justify-between items-center ",
+        !showTabs && "mb-4"
+      )}>
         {/* Tab Buttons */}
-      <div className="flex  items-center  translate-y-5 pb-4 bg-white rounded-t-2xl p-2">
+      {
+        showTabs ? (
+          <div className={cn("flex  items-center  pb-4 bg-white rounded-t-2xl p-2",
+            showTabs && " translate-y-5 "
+          )}>
         {tabs.map((tab, idx) => (
           <button
             key={idx}
@@ -36,11 +44,20 @@ export const PlanTabs = ({
         ))}
 
       </div>
+        ):
+        <>
+        {headerElement}
+        </>
+      }
         <BillingToggle buttonClassName={billingToggleClassName}/>
       </div>
 
       {/* Tab Content */}
-      <div role="tabpanel" className="w-full bg-white rounded-2xl rounded-tl-none relative z-10">
+      <div role="tabpanel" className={
+        cn("w-full bg-white rounded-2xl overflow-hidden relative z-10 ",
+          showTabs && " rounded-tl-none ",
+        )
+      }>
         {tabs[activeIndex]?.content}
       </div>
     </div>
