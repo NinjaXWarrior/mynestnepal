@@ -64,7 +64,7 @@ const ServicesSection = () => {
                 </h2>
 
                 {/* Feature Cards Grid */}
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+                <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
                     {SERVICES_DATA.map((service) => (
                         <div
                             key={service.id}

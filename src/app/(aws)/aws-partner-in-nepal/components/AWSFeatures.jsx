@@ -1,6 +1,22 @@
 "use client";
 
-import { AWS_FEATURES_PAGE_DATA } from "../constant";
+const AWS_FEATURES = [
+  {
+    question:"Certified Professionals",
+    answer:"Our certified cloud experts optimize your AWS infrastructure with resource planning and secure network setup for growth. "
+  },
+  {
+    question:"Cloud Migration Setup",
+    answer:"We manage the migration of your business databases to AWS, ensuring safe data transfer and a smooth transition. "
+  },
+  {
+    question:"Local Technical Support",
+    answer:"Our expert support team quickly resolves any technical issues to ensure your systems remain secure and reliable, with dedicated 24/7 local support."
+  },{
+    question:"Local Payment in NPR",
+    answer:"Pay for AWS services in NPR, bypass international transaction fees, avoid dollar card limitations, and enjoy hassle free local billing."
+  }
+]
 
 import GsapFaq from "@/components/reusables/GsapFaq";
 import { ImageData } from "@/images/cloudinary";
@@ -12,8 +28,7 @@ const AWSFeatures = () => {
   return (
     <ReusableGridFAQ
       title={<>Why Choose Nest Nepal as <br className="hidden lg:block"/> Your AWS Partner</>}
-      desc={AWS_FEATURES_PAGE_DATA.desc}
-      data={AWS_FEATURES_PAGE_DATA.features}
+      data={AWS_FEATURES}
       titleClassName="font-medium text-[#F18C46] text-[36px] leading-[46px] bg-white z-[99] "
       faqTitleClassName="text-[#F18C46]"
       buttonText="Learn More"
@@ -29,12 +44,9 @@ export default AWSFeatures;
 
  function ReusableGridFAQ({
   title,
-  desc,
   data,
   titleClassName,
-  buttonClick,
-  buttonText,
-  buttonClassName,
+
   faqTitleClassName,
 }) {
   const [activeIndex, setActiveIndex] = useState(0);
@@ -55,7 +67,7 @@ export default AWSFeatures;
             <GsapFaq
               py="py-2"
               pr="pr-0"
-              data={faqData}
+              data={data}
               contentRefs={contentRefs}
               activeIndex={activeIndex}
               setActiveIndex={setActiveIndex}

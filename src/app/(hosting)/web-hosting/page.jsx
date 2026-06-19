@@ -17,6 +17,7 @@ import Why from "@/components/reusables/Why";
 import TopHeader from "@/components/TopHeader";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
+import TailoredSolutions from "@/components/home/NewTailoredSolutions";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -42,7 +43,7 @@ export const metadata = {
 
 const page = () => {
   return (
-    <div>
+    <div className="bg-[#F8F9FA]">
       <TopHeader />
       <Header />
       <SEOSchema />
@@ -51,9 +52,9 @@ const page = () => {
       <TrustedBy />
       <Ratings  />
       <HostingPlans />
-      <Functionality />
-      <Testimonials />
-      <CustomizedSolution />
+      <TailoredSolutions />
+      {/* <Testimonials /> */}
+      {/* <CustomizedSolution /> */}
       <Comparison />
       <TheNestStandard />
       <Workspace />

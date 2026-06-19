@@ -97,7 +97,7 @@ function NewHero() {
             </div>
           </div>
 
-          <div className="overflow-hidden xl:col-span-6 xl:min-h-150  relative flex justify-center items-center">
+          <div className="overflow-hidden xl:col-span-6 xl:min-h-130  relative flex justify-center items-center">
             <div className="flex relative justify-center items-center 2xl:items-start  h-fit w-full">
 
 

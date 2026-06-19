@@ -1,12 +1,13 @@
 import Image from 'next/image';
+import Link from 'next/link';
 import React from 'react';
 
 export default function ServicesSection() {
   return (
-    <section className=" py-12 px-4 sm:px-6 lg:px-8 text-center min-h-screen flex flex-col justify-center items-center ">
+    <section className=" py-12 px-4 sm:px-6 lg:px-8 text-center  flex flex-col justify-center items-center ">
       
       {/* Badge */}
-      <span className="inline-block bg-[#0067FF24]  text-xs font-semibold px-4 py-1.5 rounded-full mb-4  ">
+      <span className="inline-block bg-[#0067FF24]  text-sm font-semibold px-4 py-1.5 rounded-full mb-4  ">
         Our Features
       </span>
       
@@ -50,12 +51,14 @@ export default function ServicesSection() {
               </p>
             </div>
             
+             <Link href={"/g-suite"}>
             <button className="inline-flex items-center justify-between w-fit px-6 py-3 bg-blue-600 text-white rounded-xl font-semibold text-sm hover:bg-blue-700 transition-colors group">
               Learn More
               <svg className="w-4 h-4 ml-2 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
               </svg>
             </button>
+           </Link>
           </div>
         </div>
 
@@ -88,12 +91,14 @@ export default function ServicesSection() {
               </p>
             </div>
             
+           <Link href={"/google-cloud"}>
             <button className="inline-flex items-center justify-between w-fit px-6 py-3 bg-blue-600 text-white rounded-xl font-semibold text-sm hover:bg-blue-700 transition-colors group">
               Learn More
               <svg className="w-4 h-4 ml-2 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
               </svg>
             </button>
+           </Link>
           </div>
         </div>
 

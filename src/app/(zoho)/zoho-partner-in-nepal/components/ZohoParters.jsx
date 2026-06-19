@@ -26,7 +26,7 @@ export default function ZohoProductsSection() {
         </p>
 
         {/* Product Cards Grid */}
-        <div className="mt-14 grid grid-cols-2 lg:flex gap-2 sm:gap-8 items-center justify-center  flex-wrap">
+        <div className="mt-14 grid grid-cols-2 sm:flex gap-2 sm:gap-8 items-center justify-center  flex-wrap">
           {allProducts.map((product, index) => {
             // Mobile (< sm): Show 4 rows (0-13), rows 3-4 (index 7-13) faded, rest hidden
             // Desktop (>= sm): Show 3 rows (0-20), row 3 (index 14-20) faded, rest hidden

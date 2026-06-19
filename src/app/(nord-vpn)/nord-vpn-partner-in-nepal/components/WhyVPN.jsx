@@ -7,10 +7,10 @@ import React from 'react';
 export default function NordVPNPartnerSection() {
   return (
     <section className=" py-16 px-4 sm:px-6 lg:px-8 flex justify-center items-center min-h-[400px]">
-      <div className="container w-full grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+      <div className="container w-full grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
         
         {/* Left Side: Orange Badge Card */}
-        <div className="">
+        <div className="order-2 lg:order-1">
           <Image
           src={"https://res.cloudinary.com/dltfmxs9j/image/upload/v1781783732/Frame_2147233023-1_ccevfa.webp"}
           alt='nest nepal as aws partner'

@@ -2,15 +2,13 @@ import GradientWrapper from "@/app/(microsoft)/microsoft-office-365/components/G
 import TopHeader from "@/components/TopHeader";
 
 import Header from "@/components/layout/header/Header";
+import OtherPartners from "@/components/reusables/OtherPartners";
 import Why from "@/components/reusables/Why";
 import ProductCarousel from "./components/Carousel";
 import ZohoHeroSection from "./components/Hero";
 import TextMarquee from "./components/TextMarquee";
 import WhyChoose from "./components/WhyChoose";
-import ZohoBenefits from "./components/ZohoBenefits";
-import FeaturedAppsSection from "./components/ZohoFeatures";
 import ZohoProductsSection from "./components/ZohoParters";
-import OtherPartners from "@/components/reusables/OtherPartners";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
