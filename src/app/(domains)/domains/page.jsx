@@ -3,15 +3,18 @@ import NewDomainName from "./components/NewDomainName";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 
-import AboutStats from "@/components/home/AboutStats";
-import PeoplesChoice from "@/components/home/PeoplesChoice";
 import TrustedBy from "@/components/home/TrustedBy";
 
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
+import TopHeader from "@/components/TopHeader";
 import NewHero from './components/NewHero';
-import WhyUs from "./components/WhyUs";
 import SecureSection from "./components/SecureSection";
+import WhyUs from "./components/WhyUs";
+import DomainKnowledgeSection from "./components/DomainKnowledge";
+import TailoredSolutions from "@/components/home/NewTailoredSolutions";
+import CompareDomainPrices from "./components/DomainPrices";
+import WhyWork from "./components/WhyWork";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
@@ -39,19 +42,18 @@ export const metadata = {
 export default async function page() {
   return (
     <>
+    <TopHeader/>
       <Header />
       <SEOSchema />
       <SEOScript />
       <NewHero />
       <TrustedBy />
       <NewDomainName />
-      <AboutStats />
-      <PeoplesChoice />
-      <WhyUs />
-      {/* <Functionality /> */}
-      {/* <CustomizedSolution /> */}
-      {/* <Workspace /> */}
+
+      <CompareDomainPrices/>
+      <WhyWork/>
       <SecureSection />
+      <DomainKnowledgeSection/>
       <Why />
       <FAQS />
       {/* <CompanyStats /> */}
@@ -59,3 +61,4 @@ export default async function page() {
     </>
   );
 }
+

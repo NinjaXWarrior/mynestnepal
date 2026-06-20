@@ -11,16 +11,14 @@ const Started = () => {
         <div className="flex flex-col justify-center p-6">
           <h2
             className={
-              "font-[800] text-[22px] sm:text-3xl md:text-4xl lg:text-[50px] sm:!leading-[120%] text-white max-w-lg " +
-              montserratfont
+              "font-[800] text-[22px] sm:text-3xl md:text-4xl lg:text-[50px] sm:!leading-[120%] text-white max-w-lg " 
             }
           >
             Get started with Nord VPN today
           </h2>
           <p
             className={
-              "py-4 font-normal text-sm sm:text-xl sm:leading-[130%] text-[#FFFFFF] max-w-xl " +
-              dmsansfont
+              "py-4 font-normal text-sm sm:text-xl sm:leading-[130%] text-[#FFFFFF] max-w-xl " 
             }
           >
             Set up auto-connect, customize your settings, and stay encrypted

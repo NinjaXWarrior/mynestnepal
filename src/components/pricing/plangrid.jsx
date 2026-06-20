@@ -41,21 +41,25 @@ export const PlanGrid= ({
           savings={plan.savings}
           className={cardClassName}
         >
-          {plan.features.map((item, index) => (
-            <ul key={index} className="space-y-1 mt-4">
-              {item.divider ? (
-                <div className="min-h-px w-full bg-gray-200" />
-              ) : (
-                <li className="flex items-center justify-start gap-1">
-                  <Check size={18} color="#00A871" strokeWidth={2} />
-                  <div
-                    className={cn(item.bg, "text-sm")}
-                    dangerouslySetInnerHTML={{ __html: item.feature }}
-                  />
-                </li>
-              )}
-            </ul>
-          ))}
+          {plan.features && Array.isArray(plan.features) ? (
+            plan.features.map((item, index) => (
+              <ul key={index} className="space-y-1 mt-4">
+                {item.divider ? (
+                  <div className="min-h-px w-full bg-gray-200" />
+                ) : (
+                  <li className="flex items-center justify-start gap-1">
+                    <Check size={18} color="#00A871" strokeWidth={2} />
+                    <div
+                      className={cn(item.bg, "text-sm")}
+                      dangerouslySetInnerHTML={{ __html: item.feature }}
+                    />
+                  </li>
+                )}
+              </ul>
+            ))
+          ) : plan.children ? (
+            plan.children
+          ) : null}
         </EachPlans>
       ))}
     </div>

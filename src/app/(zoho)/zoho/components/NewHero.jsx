@@ -8,7 +8,7 @@ const NewHero = () => {
     badge: {
       show: true,
       text: "Zoho Workplace in nepal",
-      className: "bg-[#E4252721] text-[#1C1C1C]",
+      className: "bg-[#E4252721] text-sm! font-medium! text-[#1C1C1C]",
     },
 
     // Main Heading (H1)
@@ -60,7 +60,7 @@ const NewHero = () => {
       href: "#contact",
       ariaLabel: "Get a service quotation",
       className:
-        "border-2 border-black text-black hover:border-[#DC2022] hover:text-[#DC2022] active:scale-95 rounded-lg text-xs sm:text-sm md:text-base px-3 py-2 md:px-4 md:py-3 transition-all duration-200",
+        "border-2 border-black text-black  active:scale-95 rounded-lg text-xs sm:text-sm md:text-base px-3 py-2 md:px-4 md:py-3 transition-all duration-200",
     },
   };
 

@@ -40,7 +40,7 @@ function Blogs() {
                 {item.data}
               </h1>
               <p className=" text-sm text-[#707070] ">{item.description}</p>
-              <div className={"py-5 " + dmsansfont}>
+              <div className={"py-5 " }>
                 <button className="text-white text-sm px-5 py-2 bg-black hover:scale-[1.03] duration-300 transition-all ease-in-out rounded-md capitalize">
                   Read full blog
                 </button>

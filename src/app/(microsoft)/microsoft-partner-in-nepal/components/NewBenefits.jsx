@@ -169,7 +169,7 @@ export default function NewBenefits() {
                 <ArrowRight size={24} className="text-white" />
               </span>
               <span
-                className={"text-[#2379F1] text-lg font-bold " + dmsansfont}
+                className={"text-[#2379F1] text-lg font-bold " }
               >
                 Check Features
               </span>

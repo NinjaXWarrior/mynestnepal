@@ -53,7 +53,7 @@ function FAQS() {
       answer: `You can check the availability of a domain name by searching for it on the Whois database. It will give you the status of whether the domain name that you are looking for is available or not. Doing this for multiple domain names over time can help you build a list of available domain names.`,
     },
   ];
-  return <FAQ menuItem={menuItem} />;
+  return <FAQ menuItem={menuItem} containerClass={"pt-0"} />;
 }
 
 export default FAQS;

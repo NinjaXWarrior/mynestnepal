@@ -70,7 +70,7 @@ function NextHero() {
                 </Button>
               </div>
             </div>
-            <div className={"mt-6 sm:mt-10 " + dmsansfont}>
+            <div className={"mt-6 sm:mt-10 " }>
               <div className="flex-wrap md:flex gap-16 text-[#444444]">
                 <div className="flex gap-2">
                   <p className="text-[35px] font-semibold tracking-wide">10k+</p>
@@ -103,7 +103,7 @@ function NextHero() {
             >
               <div className="bg-[#FFFFFF]/60 shadow-md rounded-2xl p-4 flex flex-col items-center text-center max-w-xs border-[1px] border-white backdrop-blur-[16px]">
                 <h2
-                  className={" font-bold text-lg text-[#3D4979] " + dmsansfont}
+                  className={" font-bold text-lg text-[#3D4979] " }
                 >
                   Book a call
                 </h2>

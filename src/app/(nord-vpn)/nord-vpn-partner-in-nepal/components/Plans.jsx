@@ -43,8 +43,7 @@ const Plans = () => {
             <div className="flex flex-col space-y-6">
               <h2
                 className={
-                  "font-bold text-[22px] sm:text-2xl md:text-3xl lg:text-[36px] sm:!leading-[120%] text-white max-w-[486px] " +
-                  montserratfont
+                  "font-bold text-[22px] sm:text-2xl md:text-3xl lg:text-[36px] sm:!leading-[120%] text-white max-w-[486px] " 
                 }
               >
                 Start your online protection with{" "}

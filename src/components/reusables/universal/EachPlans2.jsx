@@ -86,8 +86,7 @@ function EachPlans2({
         >
           <div
             className={
-              `px-5 mt-8 py-1 w-fit font-semibold text-black text-lg leading-[21px] ` +
-              dmsansfont
+              `px-5 mt-8 py-1 w-fit font-semibold text-black text-lg leading-[21px] ` 
             }
           >
             {productTitle}
@@ -104,7 +103,7 @@ function EachPlans2({
             </div>
             <div className="flex flex-col items-start w-full py-2">
               <div className="flex items-end justify-start mb-3">
-                <div className={`text-5xl font-bold ` + dmsansfont}>
+                <div className={`text-5xl font-bold ` }>
                   <span className="text-lg">Rs.</span>
                   {offer && offer === "active" ? (
                     <>
@@ -172,7 +171,7 @@ function EachPlans2({
                 </div>
 
                 <span
-                  className={"text-lg font-medium text-[#707070] " + dmsansfont}
+                  className={"text-lg font-medium text-[#707070] " }
                 >
                   /{duration}
                 </span>
@@ -186,7 +185,7 @@ function EachPlans2({
                   {savings}
                 </span>
               </div>
-              <div className={"mt-4 text-[12.5px] " + dmsansfont}>
+              <div className={"mt-4 text-[12.5px] " }>
                 <div className="text-[#707070] ">
                   {renews ? (
                     <p>{renews}</p>
@@ -256,7 +255,7 @@ function EachPlans2({
               href={buyLink}
               className="py-2 border px-12 text-center mt-1 hover:shadow-lg text-[#007BFF] hover:text-white hover:bg-[#007BFF] border-[#007BFF] transition-all duration-300 ease-in-out w-full rounded-full"
             >
-              <div className={" font-light " + dmsansfont}>{buttonName}</div>
+              <div className={" font-light " }>{buttonName}</div>
             </Link>
 
             <div className="w-full mt-2 flex flex-col">{children}</div>

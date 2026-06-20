@@ -107,7 +107,7 @@ const BenefitCrm = () => {
               </p>
               <p
                 className={
-                  "text-[#252222] mt-2 text-sm sm:text-base " + dmsansfont
+                  "text-[#252222] mt-2 text-sm sm:text-base " 
                 }
               >
                 Tailor dashboards, modules, and fields to fit your workflow, not
@@ -135,7 +135,7 @@ const BenefitCrm = () => {
               </p>
               <p
                 className={
-                  "text-[#252222] text-sm sm:text-base mt-2 " + dmsansfont
+                  "text-[#252222] text-sm sm:text-base mt-2 " 
                 }
               >
                 Break down silos with seamless team collaboration and integrate

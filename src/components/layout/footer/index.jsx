@@ -15,7 +15,7 @@ const footerSections = [
         ],
       },
 
-       {
+      {
         heading: "Partners",
         links: [
           {
@@ -172,11 +172,11 @@ const footerSections = [
           { label: "Windows VPS Hosting", href: "/window-vps" },
         ],
       },
-            {
+      {
         heading: "VPN",
         links: [{ label: "Nord VPN in Nepal", href: "/nord-vpn-in-nepal" }],
       },
-     
+
     ],
   },
   {
@@ -201,7 +201,7 @@ const footerSections = [
         ],
       },
 
-            {
+      {
         heading: "Affiliate Program",
         links: [
           { label: "Join Now", href: "/affiliates" },
@@ -265,10 +265,10 @@ function Footer() {
             />
           </Link>
           <div className="flex items-center justify-start lg:justify-end gap-4">
-            <h3 className="text-white tracking-[0.6px] text-[16px] hidden md:block">
-              Social links
-            </h3>
-            {socialLinks?.map(({ href, src, label, ring }) => (
+            <p className="text-white tracking-[0.6px] text-[16px] hidden md:block">
+              Your Solutions Delivered with Nest Nepal
+            </p>
+            {/* {socialLinks?.map(({ href, src, label, ring }) => (
               <Link
                 key={label}
                 href={href}
@@ -288,7 +288,7 @@ function Footer() {
                   className="object-contain"
                 />
               </Link>
-            ))}
+            ))} */}
           </div>
         </section>
         {/* Main nav grid */}
@@ -301,20 +301,22 @@ function Footer() {
           src={"/images/vertical_nest.png"}
         /> */}
           {footerSections?.map((section, sIdx) => (
-            <div key={sIdx} className="flex flex-col gap-x-6 gap-y-8">
+            <div key={sIdx} className="flex flex-col gap-x-4 gap-y-8">
               {section.groups?.map((group) => (
                 <article key={group.heading}>
-                  <header className="text-[17px] font-bold mb-4 md:mb-5 text-white tracking-[0.8px]">
+                  <header className="text-[16px] font-bold mb-4  text-white tracking-[0.8px]">
                     {group.heading}
                   </header>
-                  <ul className="flex flex-col gap-2 md:gap-3.5">
+                  <ul className="flex flex-col gap-2 md:gap-2">
                     {group.links?.map((link) => (
-                      <li key={link.label}>
+                      <li key={link.label} className="w-fit">
                         <Link
                           href={link.href}
-                          className="text-gray-300 text-[14.5px] hover:text-white transition-colors duration-200 tracking-[0.6px]"
+                          className="text-gray-300 w-fit! group text-[14px] hover:text-white transition-colors duration-200 tracking-[0.6px]"
+
                         >
                           {link.label}
+                          <div className="group-hover:w-full w-0 duration-300 transition-all  h-px bg-white  mt-1"></div>
                         </Link>
                       </li>
                     ))}
@@ -335,20 +337,54 @@ function Footer() {
           </div>
         </div>
         {/* Bottom bar */}
-        <section className="container pt-6 grid lg:grid-cols-10 gap-8 ">
+        <section className="container pt-6 grid lg:grid-cols-10 gap-8 items-end ">
+
           <div className="flex-col space-y-4 text-[14px] lg:col-span-6 leading-5 text-white border-t md:border-t-0 border-gray-100 pt-5 md:pt-0 ">
-            <p className="text-left leading-[160%] tracking-[0.3px]">
-              Copyright © 2020 - {new Date().getFullYear()}, Nest Nepal Business
-              Solutions Pvt. Ltd. Our focus is on delivering exceptional speed,
-              top-notch security, and 24/7 support. We're Nepal's #1 Cloud
-              Service Provider.
-            </p>
-            <p className="text-left leading-[160%] tracking-[0.3px]">
-              Use of this site is governed by our Terms of Service. By
-              continuing, you acknowledge and agree to these terms.
-            </p>
+            <div className="col-span-5">
+              <p className="text-base">Payment Gateways</p>
+
+              <div className="flex items-center gap-2 mt-4">
+                {["/temp/paymentfirst.png", "/temp/payment0.png", "/temp/payment1.png", "/temp/payment2.png", "/temp/payment3.png", "/temp/payment4.png"].map((src) => (
+                  <Image
+                    src={src}
+                    height={40}
+                    width={60}
+                    alt="accepted payments"
+                  />
+
+                ))}
+              </div>
+
+            </div>
+
           </div>
           <div className="lg:col-span-4 flex flex-col items-start lg:items-end justify-start gap-3 md:gap-4">
+            <div className="flex items-center justify-start lg:justify-end gap-4">
+              <p className="text-white tracking-[0.6px] text-[16px] hidden md:block">
+                Social Links
+              </p>
+              {socialLinks?.map(({ href, src, label, ring }) => (
+                <Link
+                  key={label}
+                  href={href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={cn(
+                    "hover:opacity-60 transition-opacity duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 rounded",
+                    ring,
+                  )}
+                  aria-label={label}
+                >
+                  <Image
+                    src={src}
+                    width={22}
+                    height={22}
+                    alt={label}
+                    className="object-contain"
+                  />
+                </Link>
+              ))}
+            </div>
             <nav className="flex items-center gap-5 font-medium text-[14px] text-white">
               {legalLinks?.map(({ label, href }) => (
                 <Link
@@ -360,6 +396,15 @@ function Footer() {
                 </Link>
               ))}
             </nav>
+          </div>
+
+          <div className="lg:col-span-10 flex gap-4 items-center justify-between">
+            <p className="text-left leading-[160%] tracking-[0.3px]">
+              © 2004-2026 Nest Nepal – Launch, grow, and succeed online, supported by AI that puts the power in your hands.
+            </p>
+
+            <p>Prices are listed without VAT</p>
+
           </div>
         </section>
       </section>

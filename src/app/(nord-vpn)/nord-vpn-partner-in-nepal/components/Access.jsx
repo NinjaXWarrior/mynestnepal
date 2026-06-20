@@ -29,16 +29,14 @@ export default function Access() {
           </div>
           <h2
             className={
-              "font-bold text-[22px] md:text-[40px] sm:leading-[130%] text-[#303030] text-center max-w-[750px] mx-auto " +
-              montserratfont
+              "font-bold text-[22px] md:text-[40px] sm:leading-[130%] text-[#303030] text-center max-w-[750px] mx-auto " 
             }
           >
             Access a Safer and Better Internet With VPN in Nepal
           </h2>
           <p
             className={
-              "font-medium text-[14px] md:text-lg sm:leading-[140%] text-[#202020] max-w-[750px] mx-auto py-4 text-center " +
-              dmsansfont
+              "font-medium text-[14px] md:text-lg sm:leading-[140%] text-[#202020] max-w-[750px] mx-auto py-4 text-center " 
             }
           >
             Buy NordVPN with Nest Nepal today. Secure remote access, protect

@@ -24,8 +24,7 @@ const CodingAssistant = () => {
             <div className="text-center mb-2">
               <h2
                 className={
-                  "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] md:leading-[120%] text-white max-w-[985px] mx-auto md:pt-10 " +
-                  montserratfont
+                  "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] md:leading-[120%] text-white max-w-[985px] mx-auto md:pt-10 " 
                 }
               >
                 Simplify Your Microsoft Azure Cloud Journey With Nest Nepal

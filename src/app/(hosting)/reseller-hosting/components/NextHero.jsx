@@ -31,8 +31,7 @@ function NextHero() {
               </p>
               <h1
                 className={
-                  "font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] lg:max-w-[420px] " +
-                  montserratfont
+                  "font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] lg:max-w-[420px] " 
                 }
               >
                 Launch & Grow Your Brand Margin With Nest Nepal
@@ -64,7 +63,7 @@ function NextHero() {
                 </Button>
               </div>
             </div>
-            <div className={"mt-10 " + dmsansfont}>
+            <div className={"mt-10 " }>
               <div className="flex-wrap md:flex gap-16 text-[#547DE2]">
                 <div className="flex gap-2">
                   <p className="text-[35px] font-semibold tracking-wide">10k+</p>
@@ -97,7 +96,7 @@ function NextHero() {
             >
               <div className="bg-[#FFFFFFE5] shadow-md rounded-2xl p-4 flex flex-col items-center text-center max-w-xs">
                 <h2
-                  className={" font-bold text-lg text-[#3D4979] " + dmsansfont}
+                  className={" font-bold text-lg text-[#3D4979] " }
                 >
                   Book a call
                 </h2>

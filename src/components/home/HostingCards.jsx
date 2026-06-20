@@ -51,7 +51,7 @@ export default function HostingCards() {
                 {hostingData.map((card, index) => (
                     <div
                         key={index}
-                        className="bg-white rounded-3xl p-6 flex flex-col justify-between shadow-xl transition-all duration-300  hover:shadow-2xl overflow-hidden "
+                        className="bg-white rounded-3xl hover:bg-gray-200 cursor-pointer p-6 flex flex-col justify-between shadow-xl transition-all duration-300  hover:shadow-2xl overflow-hidden "
                         onMouseEnter={handleCardMouseEnter}
                         onMouseLeave={handleCardMouseLeave}
                     >
@@ -83,7 +83,7 @@ export default function HostingCards() {
                         </div>
 
                         {/* Bottom Visual Mockup Area */}
-                        <div className=" relative w-full h-45 mt-6 flex items-end justify-center bg-gray-50/50 rounded-2xl overflow-hidden p-2">
+                        <div className=" relative w-full h-45 mt-6 flex items-end justify-center  rounded-2xl overflow-hidden mt-3">
                             <div className="w-full h-full ">
                                 <video muted loop src={card.video}></video>
                             </div>

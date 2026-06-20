@@ -13,8 +13,7 @@ const WhatIsGCP = () => {
         <div className="col-span-12 lg:col-span-3">
           <div
             className={
-              "font-bold text-[22px] sm:text-4xl text-center lg:text-start sm:leading-[44px] md:leading-[48px] " +
-              montserratfont
+              "font-bold text-[22px] sm:text-4xl text-center lg:text-start sm:leading-[44px] md:leading-[48px] " 
             }
           >
             <h2>
@@ -88,8 +87,7 @@ const WhatIsGCP = () => {
           </div>
           <div
             className={
-              "text-center font-[300] text-sm sm:text-[16px] leading-[26px] " +
-              dmsansfont
+              "text-center font-[300] text-sm sm:text-[16px] leading-[26px] " 
             }
           >
             Users have the ability to create, edit, and delete various cloud
@@ -113,8 +111,7 @@ const WhatIsGCP = () => {
           </div>
           <div
             className={
-              "text-center font-[300] text-sm sm:text-[16px] leading-[26px] " +
-              dmsansfont
+              "text-center font-[300] text-sm sm:text-[16px] leading-[26px] " 
             }
           >
             Utilize Google Cloud's analytics and machine learning tools,
@@ -138,8 +135,7 @@ const WhatIsGCP = () => {
           </div>
           <div
             className={
-              "text-center font-[300] text-sm sm:text-[16px] leading-[26px] " +
-              dmsansfont
+              "text-center font-[300] text-sm sm:text-[16px] leading-[26px] " 
             }
           >
             It provides tools for monitoring the performance and health of
@@ -163,8 +159,7 @@ const WhatIsGCP = () => {
           </div>
           <div
             className={
-              "text-center font-[300] text-sm sm:text-[16px] leading-[26px] " +
-              dmsansfont
+              "text-center font-[300] text-sm sm:text-[16px] leading-[26px] " 
             }
           >
             Users deploy and manage applications on Google Cloud, utilizing

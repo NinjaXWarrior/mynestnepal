@@ -140,7 +140,7 @@ const FirstSuggestion = () => {
                 </h2>
                 <p
                   className={
-                    "font-medium text-sm sm:text-base leading-6 " + dmsansfont
+                    "font-medium text-sm sm:text-base leading-6 " 
                   }
                 >
                   Productivity and collaboration tools for all the ways we work
@@ -217,7 +217,7 @@ const FirstSuggestion = () => {
                 </h2>
                 <p
                   className={
-                    "font-medium text-sm sm:text-base leading-6 " + dmsansfont
+                    "font-medium text-sm sm:text-base leading-6 " 
                   }
                 >
                   Convert more, build lasting relationships, and grow your

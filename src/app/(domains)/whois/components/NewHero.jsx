@@ -1,8 +1,6 @@
 "use client";
-import Button from "@/components/reusables/Button";
 import { WhoisContexts } from "@/context/WhoisContext";
-import { cn } from "@/lib/utils";
-import { Search } from "lucide-react";
+import { ArrowRight, Search } from "lucide-react";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
 import { useContext, useEffect, useState } from "react";
@@ -18,132 +16,152 @@ function NewHero() {
 
   const handleGetWhoisData = async () => {
     setLoading(true);
-    const data = await fetch(`/api/whois`, {
-      method: "POST",
-      credentials: "include",
-      body: JSON.stringify({
-        domain: domain,
-      }),
-    });
-    if (data.ok) {
-      const parsedData = await data.json();
+    try {
+      const data = await fetch(`/api/whois`, {
+        method: "POST",
+        credentials: "include",
+        body: JSON.stringify({ domain }),
+      });
+      if (data.ok) {
+        const parsedData = await data.json();
 
-      if (parsedData.error && parsedData.error.error_code != 10006) {
-        setLoading(false);
-        return toast.error(parsedData.error.error_message);
+        if (parsedData.error && parsedData.error.error_code !== 10006) {
+          setLoading(false);
+          return toast.error(parsedData.error.error_message);
+        }
+
+        setWhois(parsedData);
+        router.push(`/whois-result?domain=${domain}`);
       }
-
-      setWhois(parsedData);
-      router.push(`/whois-result?domain=${domain}`);
+    } catch (err) {
+      toast.error("Something went wrong");
+    } finally {
       setLoading(false);
     }
   };
 
   useEffect(() => {
     const handleResize = () => {
-      if (window.innerWidth < 780) {
-        setIsMobile(true);
-      } else {
-        setIsMobile(false);
-      }
+      setIsMobile(window.innerWidth < 780);
     };
-
     handleResize();
-
     window.addEventListener("resize", handleResize);
-
     return () => window.removeEventListener("resize", handleResize);
   }, []);
 
   return (
-    <div className="relative  container mx-auto ">
-      <div className="relative  flex flex-col items-center justify-center gap-5 w-full  rounded-none md:rounded-3xl pb-8 md:pb-0 pt-8 px-5 md:px-0 ">
-        <Image
-          src="/images/optimized/whois/whois_cover.png"
-          className=" md:rounded-2xl"
-          fill
-          alt="whois"
-        />
-        <div className=" relative z-2 space-y-8 ">
-          <div className="space-y-2.5 mb-7.5">
-            <p
-              className={cn(
-                "text-[14px] text-white bg-white/10 rounded-full px-3 py-1 font-medium w-fit md:mx-auto leading-6",
-              )}
-            >
-              WHOIS Lookup By Nest Nepal
-            </p>
-            <h2 className="font-bold text-white text-[36px] md:text-[50px] leading-[110%]  tracking-[-3%] text-left md:text-center">
-              WHOIS Lookup By Nest Nepal
-            </h2>
-            <p className=" paragraph text-white text-left md:text-center">
-              Discover Your Domain's Details with Nest Nepal's Whois Lookup!
-            </p>
-          </div>
-          <form
-            onSubmit={(e) => {
-              e.preventDefault();
-              handleGetWhoisData();
-            }}
-            className="w-full pt-8 md:max-w-[600px] mx-auto flex items-center justify-between bg-white pl-3 pr-2 py-1 md:py-0.5  rounded-full  md:min-w-[420px]"
-            style={{
-              boxShadow: "0px 5px 10px rgba(0, 0, 0, 0.05)",
-            }}
-          >
-            <Search className="text-gray-500" />
+    <div className="w-full  py-16 px-4">
+      <div className="container mx-auto flex flex-col items-center">
+        
+        {/* Main Header */}
+        <h1 className="text-[40px] md:text-[54px] font-semibold text-[#1F2937] tracking-tight text-center mb-8">
+          WHOIS Lookup By Nest Nepal
+        </h1>
 
-            <input
-              type="text"
-              value={domain}
-              onChange={(e) => setDomain(e.target.value)}
-              placeholder="Enter a domain name"
-              aria-label="Domain name input"
-              className="w-full py-3 md:py-3.5 px-3 md:px-3.4 text-xs md:text-[14.5px] border-none outline-none rounded-full"
-            />
-            <div>
-              <Button
-                type="submit"
-                aria-busy={loading}
-                aria-label="Search domain"
-                className="bg-linear-to-r from-[#2044ED] to-[#4969FF]  text-white rounded-full!"
-                size="lg"
-              >
-                {" "}
-                {loading ? (
-                  <div className="flex items-center justify-center">
-                    {isMobile ? (
-                      <>
-                        <ClipLoader size={20} color="white" />
-                      </>
-                    ) : (
-                      <>
-                        <ClipLoader size={16} color="white" />
-                      </>
-                    )}
-                  </div>
-                ) : (
-                  <>{"Search"}</>
-                )}
-              </Button>
-            </div>
-          </form>
+        {/* Search Bar Form */}
+        <form
+          onSubmit={(e) => {
+            e.preventDefault();
+            if (domain.trim()) handleGetWhoisData();
+          }}
+          className="w-full max-w-[640px] flex items-center bg-white pl-4 pr-2 py-2 rounded-full border border-gray-200/80 mb-6"
+          style={{ boxShadow: "0px 10px 25px rgba(0, 0, 0, 0.03)" }}
+        >
+          <Search className="text-gray-400 w-5 h-5 flex-shrink-0" />
+          <input
+            type="text"
+            value={domain}
+            onChange={(e) => setDomain(e.target.value)}
+            placeholder="Type the domain you want"
+            aria-label="Domain name input"
+            className="w-full py-2 px-3 text-[15px] text-gray-700 placeholder-gray-400 border-none outline-none bg-transparent"
+          />
+          <button
+            type="submit"
+            disabled={loading}
+            className="bg-[#0044BB] hover:bg-[#0033aa] transition-colors p-3 rounded-full text-white flex items-center justify-center w-11 h-11"
+          >
+            {loading ? (
+              <ClipLoader size={16} color="white" />
+            ) : (
+              <ArrowRight className="w-5 h-5" />
+            )}
+          </button>
+        </form>
+
+        {/* Sub Links */}
+        <div className="flex items-center gap-6 text-[15px] font-medium text-[#104594] mb-16">
+          <a href="#" className="hover:underline flex items-center gap-1">
+            Buy a domain <span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M3.22656 6.5599C3.22656 4.71895 4.71895 3.22656 6.5599 3.22656H7.4974C7.95763 3.22656 8.33073 3.59966 8.33073 4.0599C8.33073 4.52014 7.95763 4.89323 7.4974 4.89323H6.5599C5.63942 4.89323 4.89323 5.63942 4.89323 6.5599V13.3575C4.89323 14.278 5.63942 15.0241 6.5599 15.0241H13.4359C14.3563 15.0241 15.1026 14.278 15.1026 13.3575V12.5001C15.1026 12.0399 15.4756 11.6668 15.9359 11.6668C16.3961 11.6668 16.7692 12.0399 16.7692 12.5001V13.3575C16.7692 15.1985 15.2768 16.6908 13.4359 16.6908H6.5599C4.71895 16.6908 3.22656 15.1985 3.22656 13.3575V6.5599Z" fill="#104594"/>
+  <path d="M15.1015 6.07369L9.96162 11.2136C9.63621 11.539 9.10854 11.539 8.78312 11.2136C8.45771 10.8881 8.45771 10.3605 8.78312 10.0351L13.923 4.89518H11.2474C10.7871 4.89518 10.414 4.52208 10.414 4.06185C10.414 3.60161 10.7871 3.22852 11.2474 3.22852H15.3099C16.1153 3.22852 16.7682 3.88143 16.7682 4.68685V8.74938C16.7682 9.20955 16.3951 9.58272 15.9349 9.58272C15.4746 9.58272 15.1015 9.20955 15.1015 8.74938V6.07369Z" fill="#104594"/>
+</svg></span>
+          </a>
+          <a href="#" className="hover:underline flex items-center gap-1">
+            Domain transfer <span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M3.22656 6.5599C3.22656 4.71895 4.71895 3.22656 6.5599 3.22656H7.4974C7.95763 3.22656 8.33073 3.59966 8.33073 4.0599C8.33073 4.52014 7.95763 4.89323 7.4974 4.89323H6.5599C5.63942 4.89323 4.89323 5.63942 4.89323 6.5599V13.3575C4.89323 14.278 5.63942 15.0241 6.5599 15.0241H13.4359C14.3563 15.0241 15.1026 14.278 15.1026 13.3575V12.5001C15.1026 12.0399 15.4756 11.6668 15.9359 11.6668C16.3961 11.6668 16.7692 12.0399 16.7692 12.5001V13.3575C16.7692 15.1985 15.2768 16.6908 13.4359 16.6908H6.5599C4.71895 16.6908 3.22656 15.1985 3.22656 13.3575V6.5599Z" fill="#104594"/>
+  <path d="M15.1015 6.07369L9.96162 11.2136C9.63621 11.539 9.10854 11.539 8.78312 11.2136C8.45771 10.8881 8.45771 10.3605 8.78312 10.0351L13.923 4.89518H11.2474C10.7871 4.89518 10.414 4.52208 10.414 4.06185C10.414 3.60161 10.7871 3.22852 11.2474 3.22852H15.3099C16.1153 3.22852 16.7682 3.88143 16.7682 4.68685V8.74938C16.7682 9.20955 16.3951 9.58272 15.9349 9.58272C15.4746 9.58272 15.1015 9.20955 15.1015 8.74938V6.07369Z" fill="#104594"/>
+</svg></span>
+          </a>
         </div>
 
-        <div className=" relative mt-12 md:mt-16 ">
-          <Image
-            src="/images/optimized/whois/whois.png"
-            className=" h-auto w-[370px] md:w-[600px] lg:w-[1167px] hidden md:block"
-            height={384}
-            width={674}
-            alt="whois"
-          />
-          <Image
-            src="/images/optimized/whois/mobile_desktop.png"
-            className=" h-auto w-[300px] block md:hidden"
-            height={384}
-            width={300}
-            alt="whois"
-          />
+        {/* Three-Column Feature Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 w-full mt-4">
+          
+          {/* Card 1 */}
+          <div className="bg-gradient-to-b from-[#0B41A8] to-[#062F87] rounded-[24px] p-8 text-center text-white flex flex-col items-center shadow-lg">
+            <div className="w-20 h-20 mb-6 flex items-center justify-center relative">
+              <Image
+              src={"/revamp/whois/search.webp"}
+              height={86}
+              width={86}
+              alt="check domaim"
+              />
+            </div>
+            <h3 className="text-[20px] font-semibold mb-3 leading-snug">
+              Check domain name availability
+            </h3>
+            <p className="text-[16px] text-blue-100/80 leading-relaxed font-medium">
+              Hostinger's Whois search tool helps you check whether your chosen domain name is available. In case it is, you can straightaway employ our <span className="underline cursor-pointer font-normal text-white">domain checker</span> and buy it for your site.
+            </p>
+          </div>
+
+          {/* Card 2 */}
+          <div className="bg-linear-to-b from-[#0B41A8] to-[#062F87] rounded-[24px] p-8 text-center text-white flex flex-col items-center shadow-lg">
+            <div className="w-20 h-20 mb-6 flex items-center justify-center">
+               <Image
+              src={"/revamp/whois/whois.webp"}
+              height={86}
+              width={86}
+              alt="check domaim"
+              />
+            </div>
+            <h3 className="text-[20px] font-semibold mb-3 leading-snug">
+              Find a domain name owner
+            </h3>
+            <p className="text-[16px] text-blue-100/80 leading-relaxed font-medium">
+              If your desired domain name is taken, use our Whois lookup service to find all publicly available information about the current registrar and website owner, including their name and personal contact details.
+            </p>
+          </div>
+
+          {/* Card 3 */}
+          <div className="bg-linear-to-b from-[#0B41A8] to-[#062F87] rounded-[24px] p-8 text-center text-white flex flex-col items-center shadow-lg">
+            <div className="w-20 h-20 mb-6 flex items-center justify-center">
+               <Image
+              src={"/revamp/whois/check.webp"}
+              height={86}
+              width={86}
+              alt="check domaim"
+              />
+            </div>
+            <h3 className="text-[20px] font-semibold mb-3 leading-snug">
+              See the domain expiration date
+            </h3>
+            <p className="text-[16px] text-blue-100/80 leading-relaxed font-medium">
+              Find out when a domain name is due to expire. This will provide you the opportunity to grab a great domain as soon as it becomes available if the current owner decides not to renew.
+            </p>
+          </div>
+
         </div>
       </div>
     </div>

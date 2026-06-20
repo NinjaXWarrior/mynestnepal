@@ -84,7 +84,7 @@ const renderFeatureList = (type) => {
     return (
       <div
         key={idx}
-        className={"flex items-center gap-3 text-sm sm:text-lg text-[#2C2C2C] font-medium " + dmsansfont}
+        className={"flex items-center gap-3 text-sm sm:text-lg text-[#2C2C2C] font-medium " }
       >
         <Icon size={20} color={color} strokeWidth={3} />
         <span>{value}</span>

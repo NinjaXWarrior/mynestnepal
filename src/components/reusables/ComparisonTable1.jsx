@@ -160,7 +160,8 @@ export default function ComparisonTable1({
     headerBg,
     primaryButtonClass,
     textClass,
-    iconClass
+    iconClass,
+    borderClass
 }) {
     const searchParams = useSearchParams();
     const pathname = usePathname();
@@ -360,8 +361,8 @@ export default function ComparisonTable1({
         const applyHighlight = isFeatured && (!lgOnly || isLg);
         return {
             background: applyHighlight ? FEATURED_LIGHT : "transparent",
-            borderLeft: applyHighlight ? FEATURED_BORDER : undefined,
-            borderRight: applyHighlight ? FEATURED_BORDER : undefined,
+            borderLeft: applyHighlight ? borderClass ?? FEATURED_BORDER : undefined,
+            borderRight: applyHighlight ? borderClass ?? FEATURED_BORDER : undefined,
             ...(isSlider
                 ? { width: `${100 / plans.length}%`, flexShrink: 0 }
                 : { flex: "1 1 0", minWidth: 0 }),
@@ -475,12 +476,12 @@ export default function ComparisonTable1({
                                         return (
                                             <div
                                                 key={plan.id}
-                                                className="flex flex-col mt-2"
+                                                className="flex  flex-col mt-2 "
                                                 style={{
-                                                    background: isFeatured && isLg ? FEATURED_LIGHT : NON_FEATURED_BG,
-                                                    borderLeft: isFeatured && isLg ? FEATURED_BORDER : undefined,
-                                                    borderRight: isFeatured && isLg ? FEATURED_BORDER : undefined,
-                                                    borderTop: isFeatured && isLg ? FEATURED_BORDER : undefined,
+                                                    background: isFeatured && isLg ? borderClass ?? FEATURED_LIGHT : NON_FEATURED_BG,
+                                                    borderLeft: isFeatured && isLg ? borderClass ?? FEATURED_BORDER : undefined,
+                                                    borderRight: isFeatured && isLg ? borderClass ?? FEATURED_BORDER : undefined,
+                                                    borderTop: isFeatured && isLg ? borderClass ?? FEATURED_BORDER : undefined,
                                                     borderRadius: isFeatured && isLg ? "6px 6px 0 0" : undefined,
                                                     ...(isSlider
                                                         ? { width: `${100 / plans.length}%`, flexShrink: 0 }
@@ -588,14 +589,14 @@ export default function ComparisonTable1({
                             const isLastSection = sectionIndex === (sections?.length ?? 0) - 1;
 
                             return (
-                                <div key={section.id}>
+                                <div key={section.id} className="">
                                     {/* Section header */}
                                     <div
                                         onClick={(e) => {
                                             if (isDragging.current && Math.abs(dragOffset) > 4) return;
                                             toggleSection(section.id);
                                         }}
-                                        className="flex w-full items-stretch overflow-hidden cursor-pointer select-none"
+                                        className="flex w-full items-stretch overflow-hidden cursor-pointer select-none bg"
                                     >
                                         <div
                                             className="shrink-0 flex rounded-l-md items-center gap-2 px-3 lg:px-4 xl:px-4 py-2 bg-[#F3F4F6] text-black"
@@ -627,8 +628,8 @@ export default function ComparisonTable1({
                                                                     isFeatured && isLg
                                                                         ? `linear-gradient(${FEATURED_DARK}, ${FEATURED_DARK})`
                                                                         : undefined,
-                                                                borderLeft: isFeatured && isLg ? FEATURED_BORDER : undefined,
-                                                                borderRight: isFeatured && isLg ? FEATURED_BORDER : undefined,
+                                                                borderLeft: isFeatured && isLg ? borderClass ?? FEATURED_BORDER : undefined,
+                                                                borderRight: isFeatured && isLg ? borderClass ?? FEATURED_BORDER : undefined,
                                                                 ...(isSlider
                                                                     ? { width: `${100 / plans.length}%`, flexShrink: 0 }
                                                                     : { flex: "1 1 0", minWidth: 0 }),
@@ -672,8 +673,8 @@ export default function ComparisonTable1({
                                                                         className="flex items-center justify-center"
                                                                         style={{
                                                                             background: applyHighlight ? FEATURED_LIGHT : "transparent",
-                                                                            borderLeft: applyHighlight ? FEATURED_BORDER : undefined,
-                                                                            borderRight: applyHighlight ? FEATURED_BORDER : undefined,
+                                                                            borderLeft: applyHighlight ? borderClass ?? FEATURED_BORDER : undefined,
+                                                                            borderRight: applyHighlight ? borderClass ?? FEATURED_BORDER : undefined,
                                                                             borderBottom:
                                                                                 isLastSection && isLastRow && applyHighlight ? "" : undefined,
                                                                             ...(isSlider
@@ -731,9 +732,9 @@ export default function ComparisonTable1({
                                             className="h-full"
                                             style={{
                                                 background: applyHighlight ? FEATURED_LIGHT : "transparent",
-                                                borderLeft: applyHighlight ? FEATURED_BORDER : undefined,
-                                                borderRight: applyHighlight ? FEATURED_BORDER : undefined,
-                                                borderBottom: applyHighlight ? FEATURED_BORDER : undefined,
+                                                borderLeft: applyHighlight ? borderClass ?? FEATURED_BORDER : undefined,
+                                                borderRight: applyHighlight ? borderClass ?? FEATURED_BORDER : undefined,
+                                                borderBottom: applyHighlight ? borderClass ?? FEATURED_BORDER : undefined,
                                                 borderRadius: applyHighlight ? "0 0 6px 6px" : undefined,
                                                 ...(isSlider
                                                     ? { width: `${100 / plans.length}%`, flexShrink: 0 }

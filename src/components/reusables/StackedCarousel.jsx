@@ -100,12 +100,12 @@ export default function StackedCarousel({
         <div className="space-y-2 max-w-xl">
           <div className="flex items-center gap-2">
             {iconHeader && <div className="shrink-0">{iconHeader}</div>}
-            <h2 className="text-2xl md:text-3xl font-bold tracking-tight text-slate-900">
+            <h2 className="text-2xl md:text-[35px] font-bold tracking-tight text-slate-900">
               {title}
             </h2>
           </div>
           {subtitle && (
-            <p className="text-sm md:text-base text-slate-500 font-normal leading-relaxed">
+            <p className="text-sm md:text-base  font-normal leading-relaxed">
               {subtitle}
             </p>
           )}

@@ -31,7 +31,8 @@ export const dropdownBgColorMap = {
     "/zoho-partner-in-nepal/": "bg-gradient-to-b from-[#DDF7F2] to-[#EAF9F5] ",
   "/google-cloud/": "bg-[#EBF1FF]",
 "/zoho-mail/":" bg-linear-to-l from-[#D5DBFD] via-white to-white",
-  default: "bg-[#F0F3F8] shadow! "
+"/":"bg-[#F8F9FA]",
+  default: "bg-white shadow! "
 };
 
 export const dropdownBorderColorMap = {

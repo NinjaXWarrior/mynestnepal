@@ -37,8 +37,7 @@ function Hero() {
               </p>
               <h1
                 className={
-                  "font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] max-w-xl " +
-                  montserratfont
+                  "font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] max-w-xl " 
                 }
               >
                 Elevate Your Productivity with Microsoft Windows

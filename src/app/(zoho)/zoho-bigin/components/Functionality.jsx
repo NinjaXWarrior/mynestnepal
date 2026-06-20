@@ -118,8 +118,7 @@ const Functionality = () => {
           </p>
           <p
             className={
-              "font-[300] text-sm sm:text-base text-center text-[#393939] max-w-[482px] pt-2 " +
-              dmsansfont
+              "font-[300] text-sm sm:text-base text-center text-[#393939] max-w-[482px] pt-2 " 
             }
           >
             Easy deal tracking with drag-and-drop, multi-sales pipeline

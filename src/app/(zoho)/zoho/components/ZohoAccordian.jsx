@@ -57,7 +57,7 @@ const ZohoAccordian = () => {
   };
 
   return (
-    <div className="bg-white">
+    <div className="">
       <div className="container py-[2rem] pb-[4rem]">
         {/* MAIN GRID CONTAINER */}
         <section className="grid grid-cols-1 lg:grid-cols-2 gap-10 xl:gap-16 items-stretch">

@@ -1,6 +1,5 @@
 import PeoplesChoice from '@/components/home/PeoplesChoice'
 import TrustedBy from '@/components/home/TrustedBy'
-import Footer from '@/components/layout/footer'
 import Header from '@/components/layout/header/Header'
 import WhyPromote from './components/Affiliate'
 import FAQ from './components/FAQS'
@@ -8,6 +7,10 @@ import Hero from './components/Hero'
 import SEOSchema from './components/SEOSchema'
 import StepsSection from './components/StepsSection'
 import Workspace from './components/Workspace'
+import TopHeader from '@/components/TopHeader'
+import Why from '@/components/reusables/Why'
+import NestAffiliateSection from './components/ForWho'
+import AffiliateMarketingSection from './components/AffiliateMarketing'
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -34,15 +37,19 @@ export const metadata = {
 const page = () => {
   return (
     <div>
+      <TopHeader/>
       <Header />
       <SEOSchema />
       <Hero />
       <TrustedBy />
       <StepsSection />
-      <WhyPromote />
-      <Workspace />
-      <PeoplesChoice />
-      <FAQ />
+      {/* <WhyPromote />
+      <Workspace /> */}
+      <AffiliateMarketingSection/>
+      <NestAffiliateSection/>
+      <PeoplesChoice trustedText="white" padding="py-18 mb-12 bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] " textClassName={"text-white!"} bgImage="radial-gradient(186.47% 128.92% at 50% 50%, #0953A8 0%, #042142 100%)" />
+      <Why />
+      <FAQ containerClass={"mt-0! pt-0!"} />
       
     </div>
   )

@@ -11,8 +11,7 @@ const KickStart = () => {
         <div className="flex flex-col items-center justify-center gap-3 sm:gap-5 pb-12">
           <h2
             className={
-              "font-bold text-[22px] sm:text-3xl lg:text-4xl sm:leading-[44px] lg:leading-[50px] text-[#242424] text-center max-w-3xl " +
-              montserratfont
+              "font-bold text-[22px] sm:text-3xl lg:text-4xl sm:leading-[44px] lg:leading-[50px] text-[#242424] text-center max-w-3xl " 
             }
           >
             Supercharge your Workflow with AI

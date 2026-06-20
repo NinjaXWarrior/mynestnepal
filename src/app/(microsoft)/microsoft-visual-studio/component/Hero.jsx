@@ -81,8 +81,7 @@ export default function Hero() {
           <Link
             href="#plans"
             className={
-              "bg-linear-to-r from-[#7267D8] to-[#9980FC] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
-              dmsansfont
+              "bg-linear-to-r from-[#7267D8] to-[#9980FC] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " 
             }
           >
             Check Plans

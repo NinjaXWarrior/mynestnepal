@@ -199,7 +199,7 @@ function Plans() {
                   )}
                 </ul>
               ))}
-              <div className={cn(dmsansfont)}>
+              <div >
                 <div className="grid grid-cols-2 gap-4 mt-5">
                   <div className="flex items-center gap-3">
                     <Image
@@ -283,7 +283,7 @@ function Plans() {
                   )}
                 </ul>
               ))}
-              <div className={cn(dmsansfont)}>
+              <div >
                 <div className="grid grid-cols-2 gap-4 mt-5">
                   <div className="flex items-center gap-3">
                     <Image
@@ -371,7 +371,7 @@ function Plans() {
                   )}
                 </ul>
               ))}
-              <div className={cn(dmsansfont)}>
+              <div >
                 <div className="grid grid-cols-2 gap-4 mt-5">
                   <div className="flex items-center gap-3">
                     <Image
@@ -446,7 +446,7 @@ function Plans() {
               buttonName="Buy Now"
               savings={savings}
             >
-              <div className={cn(dmsansfont)}>
+              <div >
                 <div className="mt-8 space-y-4">
                   <div>
                     <h3 className="font-semibold">Storage</h3>
