@@ -78,7 +78,7 @@ export default function ServicesSection() {
           </div>
 
           {/* Card Meta Content */}
-          <div className="px-3 flex-grow flex flex-col justify-between">
+          <div className="px-3 grow flex flex-col justify-between">
             <div>
               <h3 className="text-3xl font-medium  mb-4 tracking-tight">
                 <span className="font-medium text-blue-600">G</span>

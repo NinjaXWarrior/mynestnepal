@@ -1,23 +1,23 @@
 // Theme configuration for navbar based on pathname
 export const buttonBgColorMap = {
-  "/microsoft-partner-in-nepal/":" bg-[#0370C8] ",
-  "/google-partner-in-nepal/":" bg-[#0067FF] ",
+  "/microsoft-partner-in-nepal/": " bg-[#0370C8] ",
+  "/google-partner-in-nepal/": " bg-[#0067FF] ",
   "/aws/": "bg-[#FA8432]",
   "/microsoft-office-ltsc/": " bg-linear-to-l from-[#8176F0] via-[#4F87E2] to-[#0078D4] ",
   "/zoom-partner-in-nepal/": "bg-linear-to-r from-[#1A326D]  to-[#045DC3]",
   "/microsoft-defender-in-nepal/": "bg-[#2A446F]",
   "/zoho-bigin/": "bg-white text-[#11474A]!",
   "/microsoft-power-bi-in-nepal/": "bg-gradient-to-r from-[#FFAF0F] to-[#FF7605]",
-  "/zoho-partner-in-nepal/":" bg-[#0067FF]",
-  "/microsoft-azure/":"bg-[#0078D4]",
+  "/zoho-partner-in-nepal/": " bg-[#0067FF]",
+  "/microsoft-azure/": "bg-[#0078D4]",
   default: "bg-gradient-to-br from-[#1A326D] to-[#045DC3]"
 };
 
 export const secondaryButtonBgColorMap = {
- 
-"/zoom-partner-in-nepal/":" text-white! ",
-"/zoho-bigin/": "text-white!",
 
+  "/zoom-partner-in-nepal/": " text-white! ",
+  "/zoho-bigin/": "text-white!",
+  "/zoom/":" text-white! ",
   default: "bg-transparent"
 };
 
@@ -28,10 +28,11 @@ export const dropdownBgColorMap = {
   "/microsoft-defender-in-nepal/": "bg-[#F0F4F8]",
   "/zoho-bigin/": " bg-gradient-to-b from-[#14684E] to-[#103C46] text-white",
   "/microsoft-power-bi-in-nepal/": "bg-gradient-to-br from-[#FFF9E6] to-[#FFE6CC]",
-    "/zoho-partner-in-nepal/": "bg-gradient-to-b from-[#DDF7F2] to-[#EAF9F5] ",
+  "/zoho-partner-in-nepal/": "bg-gradient-to-b from-[#DDF7F2] to-[#EAF9F5] ",
   "/google-cloud/": "bg-[#EBF1FF]",
-"/zoho-mail/":" bg-linear-to-l from-[#D5DBFD] via-white to-white",
-"/":"bg-[#F8F9FA]",
+  "/zoho-mail/": " bg-linear-to-l from-[#D5DBFD] via-white to-white",
+  "/zoom/":"bg-[#0D1C4D]",
+  "/": "bg-[#F8F9FA]",
   default: "bg-white shadow! "
 };
 
@@ -53,6 +54,7 @@ export const dropdownDescColorMap = {
   "/microsoft-defender-in-nepal/": "text-left text-[12px] font-normal text-[#2A446F]",
   "/zoho-bigin/": "text-left text-[12px] font-normal text-gray-100",
   "/microsoft-power-bi-in-nepal/": "text-left text-[12px] font-normal text-[#CC5E04]",
+  "/zoom/":"text-left text-[12px] font-normal text-white! ",
   default: "text-left text-[12px] font-normal text-gray-500"
 };
 
@@ -64,6 +66,7 @@ export const dropdownHoverBorderColorMap = {
   "/zoho-bigin/": "hover:border-[#14694F]",
   "/microsoft-power-bi-in-nepal/": "hover:border-[#FF7605]",
   "/google-cloud/": "hover:border-[#4285F4]",
+  "/zoom/":" text-white! ",
   default: "hover:border-[#BECAFF]"
 };
 

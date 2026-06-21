@@ -162,7 +162,8 @@ export default function ComparisonTable1({
     tabsContainerClass,
     borderClass,
     secondaryButtonClassName,
-    primaryButtonClassName
+    primaryButtonClassName,
+    containerClassName
 }) {
     const searchParams = useSearchParams();
     const pathname = usePathname();
@@ -382,7 +383,7 @@ export default function ComparisonTable1({
     };
 
     return (
-        <div className="container pt-4 lg:pt-8 pb-5" id="comparePlans">
+        <div className={`container pt-4  lg:pt-8 pb-5 ${containerClassName}`} id="comparePlans">
             <div className="mx-auto">
                 <div className="w-full relative">
                     {/* ── Title ── */}

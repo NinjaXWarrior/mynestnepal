@@ -1,24 +1,20 @@
 import GradientWrapper from '@/app/(microsoft)/microsoft-office-365/components/GradientWrapper'
+import PeoplesChoice from '@/components/home/PeoplesChoice'
+import TrustedBy from '@/components/home/TrustedBy'
 import Footer from '@/components/layout/footer'
 import Header from '@/components/layout/header/Header'
 import Why from '@/components/reusables/Why'
 import TopHeader from '@/components/TopHeader'
-import CTA from './components/CTA'
-import FeatureFAQ from './components/FeatureFAQ'
-import GridSections from './components/GridSections'
-import HeroSection from './components/Hero'
-import WhyChoose from './components/WhyChoose'
-import ZoomPlansBenefits from './components/ZoomBenefits'
-import ZoomServicesSection from './components/ZoomFeatures'
-import TrustedBy from '@/components/home/TrustedBy'
+import { Suspense } from 'react'
 import FAQS from './components/FAQ'
-import PeoplesChoice from '@/components/home/PeoplesChoice'
+import FeatureFAQ from './components/FeatureFAQ'
+import HeroSection from './components/Hero'
+import HostingPlans from './components/Plans'
 import ZoomComparison from './components/ZoomComparison'
+import ZoomServicesSection from './components/ZoomFeatures'
 import ZoomMate from './components/ZoomMate'
 import ZoomServicesSlider from './components/ZoomServicesSlider'
-import Plans from './components/Plans'
-import HostingPlans from './components/Plans'
-import { Suspense } from 'react'
+import WorkspaceFeatures from './components/WorkspaceFeature'
 
 export const metadata = {
     metadataBase: new URL("https://nestnepal.com/"),
@@ -27,12 +23,12 @@ export const metadata = {
 
 export default function Page() {
     return (
-        <main>
+        <div className='w-screen '>
             <GradientWrapper
                 gradientUrl={null}
                 customGradientStyle={{
                     background: "linear-gradient(358deg, #FFF -53.78%, #FFF -20.69%, #E3E2FE -4.15%, #C7C5FD -0.84%, rgba(154, 103, 250, 0.60) 2.47%, rgba(96, 90, 210, 0.80) 15.71%, #264CAB 38.88%, #132864 62.04%, #00031D 124.57%, #00031D 277.14%)",
-                    minHeight: "100vh"
+                    minHeight: ""
                 }}
                 gradientClassName={"opacity-100"}
                 whiteOverlay={false}
@@ -44,22 +40,23 @@ export default function Page() {
                 />
                 <HeroSection />
             </GradientWrapper>
-            <TrustedBy />
+            <TrustedBy showBorder={false} bgColor='bg-[#F8F9FA]' />
             <Suspense fallback={<div>Loading Plans...</div>}>
                 <HostingPlans />
             </Suspense>
-            <ZoomServicesSection />
             <FeatureFAQ />
-            <ZoomComparison />
-            <ZoomMate />
-            <ZoomServicesSlider />
-            {/* <GridSections /> */}
-            {/* <CTA /> */}
-            {/* <ZoomPlansBenefits /> */}
-            <PeoplesChoice />
-            <Why />
+            <ZoomServicesSection />
+            <GradientWrapper gradientUrl='https://res.cloudinary.com/dltfmxs9j/image/upload/v1782041560/Image_u2whz1.png' gradientClassName={"opacity-100"} whiteOverlay={false}>
+                <ZoomComparison />
+                <ZoomMate />
+                <WorkspaceFeatures />
+            </GradientWrapper>
+            <GradientWrapper gradientUrl='https://res.cloudinary.com/dltfmxs9j/image/upload/v1782041560/Image_u2whz1.png' gradientClassName={"opacity-100 object-right"} whiteOverlay={false} >
+                <ZoomServicesSlider />
+                <PeoplesChoice />
+                <Why />
+            </GradientWrapper>
             <FAQS />
-            <Footer />
-        </main>
+        </div>
     )
 }

@@ -5,7 +5,10 @@ import TrustedBy from "@/components/home/TrustedBy";
 import Header from "@/components/layout/header/Header";
 import SecureSectionReusable from "@/components/reusables/SecureSectionReusable";
 import Why from "@/components/reusables/Why";
+import { Suspense } from "react";
+import ComparisonPlansTable from "./components/ComparisonPlansTable";
 import FAQS from "./components/FAQS";
+import FeatureAccordian from "./components/FeatureAccordian";
 import GradientWrapper from "./components/GradientWrapper";
 import NewHero from "./components/NewHero";
 import Plans from "./components/Plans";
@@ -13,9 +16,6 @@ import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import MicrosoftFeatures from "./components/WorkSmart";
 import microsoft365Data from "./constants/microsoft365.json";
-import { Suspense } from "react";
-import FeatureAccordian from "./components/FeatureAccordian";
-import ComparisonPlansTable from "./components/ComparisonPlansTable";
 
 const { tabsData, features1, features } = microsoft365Data;
 

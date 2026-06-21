@@ -10,7 +10,8 @@ export const PlanTabs = ({
   tabsClassName,
   billingToggleClassName,
   showTabs = true,
-  headerElement
+  headerElement,
+  showToggle=true
 }) => {
   const [activeIndex, setActiveIndex] = useState(defaultActive);
 
@@ -49,7 +50,7 @@ export const PlanTabs = ({
         {headerElement}
         </>
       }
-        <BillingToggle buttonClassName={billingToggleClassName}/>
+        {showToggle && <BillingToggle buttonClassName={billingToggleClassName}/>}
       </div>
 
       {/* Tab Content */}

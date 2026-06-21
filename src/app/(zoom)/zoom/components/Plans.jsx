@@ -1,520 +1,242 @@
 "use client";
+
 import EachPlans from "@/components/reusables/universal/EachPlans";
+import { PlanTabs } from "@/components/pricing/PlansTabs";
+import { BillingCycleProvider, useBillingCycle } from "@/context/BillingCycleContext";
 import { cn } from "@/lib/utils";
 import { Check } from "lucide-react";
-import { useSearchParams } from "next/navigation";
-import React, { useEffect, useMemo, useRef, useState } from "react";
+import React, { useEffect, useMemo, useState } from "react";
 import whmcsData from "../../../../../data/whmcs.json";
 
-function HostingPlans() {
-  const searchParams = useSearchParams();
-  let plans = searchParams.get("plans");
-  // const refFrom = searchParams.get("offer");
-  const refFrom = "none";
-
-  const activeOffer = "nestraksha";
-
-  const [billingCycle, setBillingCycle] = React.useState("annually");
-
-  const [updatedPrices, setUpdatedPrices] = React.useState({
-    "zoom-pro": {
-      monthly: 0,
-      annually: 0,
-      triennially: 0,
-    },
-    "zoom-business": {
-      monthly: 0,
-      annually: 0,
-      triennially: 0,
-    },
-    "500-user-addon": {
-      monthly: 0,
-      annually: 0,
-      triennially: 0,
-    },
-    "1000-user-addon": {
-      monthly: 0,
-      annually: 0,
-      triennially: 0,
-    },
-  });
-  const [pageCount, setPageCount] = useState(0);
-  const [activeIndex, setActiveIndex] = useState(0);
-
-  useEffect(() => {
-    const container = ref.current;
-    if (!container) return;
-
-    const updatePageCount = () => {
-      const pages = Math.ceil(container.scrollWidth / container.clientWidth);
-      setPageCount(pages);
-    };
-
-    const handleScroll = () => {
-      if (!container) return;
-      const index = Math.round(container.scrollLeft / container.clientWidth);
-      setActiveIndex(index);
-    };
-
-    updatePageCount();
-    container.addEventListener("scroll", handleScroll);
-    window.addEventListener("resize", updatePageCount);
-
-    return () => {
-      container.removeEventListener("scroll", handleScroll);
-      window.removeEventListener("resize", updatePageCount);
-    };
-  }, []);
-
-  const scrollToSlide = (index) => {
-    if (ref.current) {
-      const width = ref.current.clientWidth;
-      ref.current.scrollTo({
-        left: width * index,
-        behavior: "smooth",
-      });
-    }
-  };
-
-
-  const ref = useRef(null);
-
-  useMemo(() => {
-    const getPrices = async () => {
-      const data = whmcsData.products.product;
-
-      data.map((item) => {
-        if (item.slug === "zoom-pro") {
-          setUpdatedPrices((prev) => ({
-            ...prev,
-            "zoom-pro": {
-              monthly: item.pricing.NPR.monthly,
-              annually: item.pricing.NPR.annually,
-              triennially: item.pricing.NPR.triennially,
-            },
-          }));
-        } else if (item.slug === "zoom-business") {
-          setUpdatedPrices((prev) => ({
-            ...prev,
-            "zoom-business": {
-              monthly: item.pricing.NPR.monthly,
-              annually: item.pricing.NPR.annually,
-              triennially: item.pricing.NPR.triennially,
-            },
-          }));
-        } else if (item.slug === "500-user-addon") {
-          setUpdatedPrices((prev) => ({
-            ...prev,
-            "500-user-addon": {
-              monthly: item.pricing.NPR.monthly,
-              annually: item.pricing.NPR.annually,
-              triennially: item.pricing.NPR.triennially,
-            },
-          }));
-        } else if (item.slug === "1000-user-addon") {
-          setUpdatedPrices((prev) => ({
-            ...prev,
-            "1000-user-addon": {
-              monthly: item.pricing.NPR.monthly,
-              annually: item.pricing.NPR.annually,
-              triennially: item.pricing.NPR.triennially,
-            },
-          }));
-        }
-      });
-    };
-    getPrices();
-  }, []);
-
-  return (
-    <>
-      <section className="mt-16" id="plans">
-        <div className="container">
-          <div className="mx-auto flex flex-col gap-4 items-center pb-10 md:pb-0">
-            <h2
-              className={
-                "text-center font-[700] sm:font-bold text-[22px] sm:text-4xl md:text-5xl sm:items-center mb-0 "
-              }
-              id="plans"
-            >
-              Choose your <span className="text-[#008DFF]">Zoom</span> plan !
-            </h2>
-            <h3
-              className={
-                "text-center text-[#424B57] font-normal text-sm sm:text-base md:text-lg max-w-[700px] sm:mt-2 "
-              }
-            >
-              Tailored Plans to Elevate and Empower Every Aspect of Your Online
-              Presence.
-            </h3>
-          </div>
-          <div className="flex justify-center my-8 gap-4">
-            {pageCount > 1 && (
-              <div
-                className="flex justify-center my-8 gap-4"
-                role="tablist"
-                aria-label="Zoom plan pages"
-              >
-                {Array.from({ length: pageCount }, (_, i) => (
-                  <button
-                    key={i}
-                    onClick={() => scrollToSlide(i)}
-                    aria-label={`Go to page ${i + 1}`}
-                    aria-current={activeIndex === i ? "page" : undefined}
-                    role="tab"
-                    className={`h-2 rounded-full transition-all ${activeIndex === i ? "bg-black w-14" : "bg-black/25 w-8"
-                      }`}
-                  >
-                    <span className="sr-only">
-                      {activeIndex === i
-                        ? `Current page, ${i + 1}`
-                        : `Page ${i + 1}`}
-                    </span>
-                  </button>
-                ))}
-              </div>
-            )}
-          </div>
-          <div
-            onMouseOver={() => {
-              const html = document.querySelector("html");
-              html.style.overscrollBehaviorX = "none";
-
-              const body = document.querySelector("body");
-              body.style.overscrollBehaviorX = "none";
-
-              if (window?.safari) {
-                history.pushState(null, null, location.href);
-                window.onpopstate = function () {
-                  history.go(1);
-                };
-              }
-            }}
-            onMouseOut={() => {
-              const html = document.querySelector("html");
-              html.style.overscrollBehaviorX = "auto";
-
-              const body = document.querySelector("body");
-              body.style.overscrollBehaviorX = "auto";
-            }}
-          >
-            <div
-              className="w-full h-full flex mx-auto overflow-x-scroll"
-              ref={ref}
-              style={{ scrollbarWidth: "none" }}
-            >
-              {" "}
-              <EachPlans
-                height={"min-h-[860px]"}
-                border="border-[2px] border-[#e5e7eb]"
-                featured={true}
-                productTitle="Zoom Pro"
-                productMoto="Enhance collaboration and productivity with Zoom Pro."
-                offer={refFrom === activeOffer ? "active" : "inactive"}
-                price={
-                  billingCycle === "monthly"
-                    ? updatedPrices["zoom-pro"].monthly
-                    : billingCycle === "annually"
-                      ? updatedPrices["zoom-pro"].annually
-                      : updatedPrices["zoom-pro"].triennially
-                }
-                billingCycle={billingCycle}
-                buyLink={`https://myaccount.nestwebhost.com/store/zoom/zoom-pro?billingcycle=${billingCycle === "monthly"
-                    ? "monthly"
-                    : billingCycle === "annually"
-                      ? "annually"
-                      : "triennially"
-                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
-                duration="mo"
-                buttonName={"Buy Now"}
-                savings={"Min. 5 Users or Large Meetings Required*"}
-              >
-                {zoomPro?.map((item, index) => (
-                  <ul key={index} className="space-y-1 mt-4">
-                    {item.divider ? (
-                      <div className="min-h-[1px] w-full bg-gray-200"></div>
-                    ) : (
-                      <li className="flex items-center justify-start gap-1">
-                        <Check
-                          size={18}
-                          color="#00A871"
-                          strokeWidth={2}
-                          className="min-h-[18px] min-w-[18px]"
-                        />
-
-                        <div
-                          className={cn(item.bg, "text-sm")}
-                          dangerouslySetInnerHTML={{
-                            __html: item.feature,
-                          }}
-                        ></div>
-                      </li>
-                    )}
-                  </ul>
-                ))}
-              </EachPlans>
-              <EachPlans
-                border="border-y-[2px] border-[#e5e7eb]"
-                height={"min-h-[860px]"}
-                productTitle="Zoom Business"
-                productMoto="Transform team communication & collaboration with Zoom Business."
-                offer={refFrom === activeOffer ? "active" : "inactive"}
-                price={
-                  billingCycle === "monthly"
-                    ? updatedPrices["zoom-business"].monthly
-                    : billingCycle === "annually"
-                      ? updatedPrices["zoom-business"].annually
-                      : updatedPrices["zoom-business"].triennially
-                }
-                billingCycle={billingCycle}
-                buyLink={`https://myaccount.nestwebhost.com/store/zoom/zoom-business?billingcycle=${billingCycle === "monthly"
-                    ? "monthly"
-                    : billingCycle === "annually"
-                      ? "annually"
-                      : "triennially"
-                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
-                duration="mo"
-                buttonName={"Buy Now"}
-                savings={"Min. 10 Users Required*"}
-              >
-                {zoomBusiness?.map((item, index) => (
-                  <ul key={index} className="space-y-1 mt-4">
-                    {item.divider ? (
-                      <div className="min-h-[1px] w-full bg-gray-200"></div>
-                    ) : (
-                      <li className="flex items-center justify-start gap-1">
-                        <Check
-                          size={18}
-                          color="#00A871"
-                          strokeWidth={2}
-                          className="min-h-[18px] min-w-[18px]"
-                        />
-
-                        <div
-                          className={cn(item.bg, "text-sm")}
-                          dangerouslySetInnerHTML={{
-                            __html: item.feature,
-                          }}
-                        ></div>
-                      </li>
-                    )}
-                  </ul>
-                ))}
-              </EachPlans>
-              <EachPlans
-                border="border-[2px] border-[#e5e7eb]"
-                height={"min-h-[860px]"}
-                productTitle="Large Meetings - 500 Participants"
-                productMoto="Host larger meetings with the Large Meetings add-on for up to 500 participants."
-                offer={refFrom === activeOffer ? "active" : "inactive"}
-                price={
-                  billingCycle === "monthly"
-                    ? updatedPrices["500-user-addon"].monthly
-                    : billingCycle === "annually"
-                      ? updatedPrices["500-user-addon"].annually
-                      : updatedPrices["500-user-addon"].triennially
-                }
-                billingCycle={billingCycle}
-                buyLink={`https://myaccount.nestwebhost.com/store/zoom/500-user-addon?billingcycle=${billingCycle === "monthly"
-                    ? "monthly"
-                    : billingCycle === "annually"
-                      ? "annually"
-                      : "triennially"
-                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
-                duration="mo"
-                buttonName={"Buy Now"}
-                savings={"Zoom Pro or Business Required*"}
-              >
-                {addon500?.map((item, index) => (
-                  <ul key={index} className="space-y-1 mt-4">
-                    {item.divider ? (
-                      <div className="min-h-[1px] w-full bg-gray-200"></div>
-                    ) : (
-                      <li className="flex items-center justify-start gap-1">
-                        <Check
-                          size={18}
-                          color="#00A871"
-                          strokeWidth={2}
-                          className="min-h-[18px] min-w-[18px]"
-                        />
-
-                        <div
-                          className={cn(item.bg, "text-sm")}
-                          dangerouslySetInnerHTML={{
-                            __html: item.feature,
-                          }}
-                        ></div>
-                      </li>
-                    )}
-                  </ul>
-                ))}
-              </EachPlans>
-              <EachPlans
-                height={"min-h-[860px]"}
-                border="border-y-[2px] border-r-[2px] border-[#e5e7eb]"
-                productTitle="Large Meetings - 1000 Participants"
-                productMoto="Expand your reach with the Large Meetings add-on for up to 1000 participants."
-                offer={refFrom === activeOffer ? "active" : "inactive"}
-                price={
-                  billingCycle === "monthly"
-                    ? updatedPrices["1000-user-addon"].monthly
-                    : billingCycle === "annually"
-                      ? updatedPrices["1000-user-addon"].annually
-                      : updatedPrices["1000-user-addon"].triennially
-                }
-                billingCycle={billingCycle}
-                buyLink={`https://myaccount.nestwebhost.com/store/zoom/1000-user-addon?billingcycle=${billingCycle === "monthly"
-                    ? "monthly"
-                    : billingCycle === "annually"
-                      ? "annually"
-                      : "triennially"
-                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
-                duration="mo"
-                buttonName={"Buy Now"}
-                savings={"Zoom Pro or Business Required*"}
-              >
-                {addon1000?.map((item, index) => (
-                  <ul key={index} className="space-y-1 mt-4">
-                    {item.divider ? (
-                      <div className="min-h-[1px] w-full bg-gray-200"></div>
-                    ) : (
-                      <li className="flex items-center justify-start gap-1">
-                        <Check
-                          size={18}
-                          color="#00A871"
-                          strokeWidth={2}
-                          className="min-h-[18px] min-w-[18px]"
-                        />
-
-                        <div
-                          className={cn(item.bg, "text-sm")}
-                          dangerouslySetInnerHTML={{
-                            __html: item.feature,
-                          }}
-                        ></div>
-                      </li>
-                    )}
-                  </ul>
-                ))}
-              </EachPlans>
-            </div>
-          </div>
-        </div>
-      </section>
-    </>
-  );
-}
-
-export default HostingPlans;
-
+// ======================= Feature lists (unchanged) =======================
 const zoomPro = [
-  {
-    feature: "<b>Meetings</b> up to 30 hours per meeting",
-    bg: "",
-  },
-  {
-    feature: "<b>100 Participants</b> per meeting",
-    bg: "",
-  },
-  {
-    feature: "<b>AI Companion</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>Cloud Storage</b> upto 5GB",
-    bg: "",
-  },
-  {
-    feature: "<b>Unlimited</b> Docs",
-    bg: "",
-  },
-  {
-    feature: "<b>Unlimited videos</b> by Clips Plus",
-    bg: "",
-  },
-  {
-    feature: "<b>Mail and Calendar</b>",
-    bg: "",
-  },
-  {
-    divider: true,
-  },
-  {
-    feature: "<b>Free premium apps</b> for 1 year (terms apply)",
-    bg: "bg-[#BBFFAA]",
-  },
+  { feature: "<b>Meetings</b> up to 30 hours per meeting", bg: "" },
+  { feature: "<b>100 Participants</b> per meeting", bg: "" },
+  { feature: "<b>AI Companion</b>", bg: "" },
+  { feature: "<b>Cloud Storage</b> upto 5GB", bg: "" },
+  { feature: "<b>Unlimited</b> Docs", bg: "" },
+  { feature: "<b>Unlimited videos</b> by Clips Plus", bg: "" },
+  { feature: "<b>Mail and Calendar</b>", bg: "" },
 ];
 
 const zoomBusiness = [
-  {
-    feature: "<b>Meetings</b> up to 30 hours per meeting",
-    bg: "",
-  },
-  {
-    feature: "<b>300 Participants</b> per meeting",
-    bg: "",
-  },
-  {
-    feature: "<b>AI Companion</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>Cloud Storage</b> upto 5GB",
-    bg: "",
-  },
-  {
-    feature: "<b>Unlimited</b> Docs",
-    bg: "",
-  },
-  {
-    feature: "<b> Unlimited videos</b> by Clips Plus",
-    bg: "",
-  },
-  {
-    feature: "<b>Mail and Calendar</b>",
-    bg: "",
-  },
-  {
-    divider: true,
-  },
-  {
-    feature: "<b>Free premium apps</b> for 1 year (terms apply)",
-    bg: "bg-[#BBFFAA]",
-  },
-  {
-    feature: "<b>Unlimited</b> Boards in Whiteboard",
-    bg: "bg-[#BBFFAA]",
-  },
-  {
-    feature: "<b>Schedule Meetings</b> with Scheduler",
-    bg: "bg-[#BBFFAA]",
-  },
-  {
-    feature: "<b>Extras</b> SSO, managed domains & more",
-    bg: "bg-[#BBFFAA]",
-  },
+  { feature: "<b>Meetings</b> up to 30 hours per meeting", bg: "" },
+  { feature: "<b>300 Participants</b> per meeting", bg: "" },
+  { feature: "<b>AI Companion</b>", bg: "" },
+  { feature: "<b>Cloud Storage</b> upto 5GB", bg: "" },
+  { feature: "<b>Unlimited</b> Docs", bg: "" },
+  { feature: "<b>Unlimited videos</b> by Clips Plus", bg: "" },
+  { feature: "<b>Mail and Calendar</b>", bg: "" },
 ];
 
 const addon500 = [
-  {
-    feature:
-      "<b>Increase participant capacity</b> to support up to 500 live interactive participants",
-    bg: "",
-  },
-  {
-    feature: "<b>All participants</b> can share their audio, video, and screen",
-    bg: "",
-  },
+  { feature: "<b>Increase participant capacity</b> to support up to 500 live interactive participants", bg: "" },
+  { feature: "<b>All participants</b> can share their audio, video, and screen", bg: "" },
 ];
 
 const addon1000 = [
+  { feature: "<b>Increase participant capacity</b> to support up to 1000 live interactive participants", bg: "" },
+  { feature: "<b>All participants</b> can share their audio, video, and screen", bg: "" },
+];
+
+const featuresBySlug = {
+  "zoom-pro": zoomPro,
+  "zoom-business": zoomBusiness,
+  "500-user-addon": addon500,
+  "1000-user-addon": addon1000,
+};
+
+// ======================= Plan configuration =======================
+const planConfigs = [
   {
-    feature:
-      "<b>Increase participant capacity</b> to support up to 1000 live interactive participants",
-    bg: "",
+    slug: "zoom-pro",
+    title: "Zoom Pro",
+    motto: "Enhance collaboration and productivity with Zoom Pro.",
+    featured: true,
+    savings: "Min. 5 Users or Large Meetings Required*",
   },
   {
-    feature: "<b>All participants</b> can share their audio, video, and screen",
-    bg: "",
+    slug: "zoom-business",
+    title: "Zoom Business",
+    motto: "Transform team communication & collaboration with Zoom Business.",
+    savings: "Min. 10 Users Required*",
+  },
+  {
+    slug: "500-user-addon",
+    title: "Large Meetings - 500 Users",
+    motto: "Host larger meetings with the Large Meetings add-on for up to 500 participants.",
+    savings: "Zoom Pro or Business Required*",
+  },
+  {
+    slug: "1000-user-addon",
+    title: "Large Meetings - 1000 Users",
+    motto: "Expand your reach with the Large Meetings add-on for up to 1000 participants.",
+    savings: "Zoom Pro or Business Required*",
   },
 ];
+
+// ======================= Main Component =======================
+function ZoomPlans() {
+  const refFrom = "none";
+  const activeOffer = "nestraksha";
+
+  const [billingCycle, setBillingCycle] = useState("annually");
+  const [updatedPrices, setUpdatedPrices] = useState({
+    "zoom-pro": { monthly: 0, annually: 0, triennially: 0 },
+    "zoom-business": { monthly: 0, annually: 0, triennially: 0 },
+    "500-user-addon": { monthly: 0, annually: 0, triennially: 0 },
+    "1000-user-addon": { monthly: 0, annually: 0, triennially: 0 },
+  });
+
+  // Fetch prices from JSON (useEffect, not useMemo)
+  useEffect(() => {
+    const data = whmcsData.products.product;
+    setUpdatedPrices(prev => {
+      const next = { ...prev };
+      data.forEach((item) => {
+        if (item.slug in next) {
+          next[item.slug] = {
+            monthly: item.pricing.NPR.monthly,
+            annually: item.pricing.NPR.annually,
+            triennially: item.pricing.NPR.triennially,
+          };
+        }
+      });
+      return next;
+    });
+  }, []);
+
+  // Build the array of plans for the current billing cycle
+  const plans = useMemo(() => {
+    return planConfigs.map((config) => {
+      const prices = updatedPrices[config.slug];
+      const price =
+        billingCycle === "monthly"
+          ? prices.monthly
+          : billingCycle === "annually"
+          ? prices.annually
+          : prices.triennially;
+
+      const buyLink = `https://myaccount.nestwebhost.com/store/zoom/${config.slug}?billingcycle=${billingCycle}${
+        refFrom ? "&promocode=" + refFrom.toUpperCase() : ""
+      }`;
+
+      return {
+        ...config,
+        price,
+        billingCycle,
+        buyLink,
+        offer: refFrom === activeOffer ? "active" : "inactive",
+        features: featuresBySlug[config.slug],
+      };
+    });
+  }, [billingCycle, updatedPrices]);
+
+
+  const headerElement = (
+    <div className="flex gap-4 items-center justify-center flex-wrap">
+      <p className="flex gap-2 items-center">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10.8382 6.51795C11.1341 6.22119 11.1341 5.74004 10.8382 5.44327C10.5423 5.14651 10.0625 5.14651 9.76649 5.44327L7.47109 7.74518L6.45669 6.72784C6.16077 6.43106 5.68098 6.43105 5.38505 6.7278C5.08911 7.02455 5.08909 7.50571 5.38501 7.80248L6.93244 9.3544L6.93524 9.35723C7.23117 9.654 7.71096 9.654 8.00688 9.35723L10.8382 6.51795Z" fill="#9D9EA4" />
+          <path fillRule="evenodd" clipRule="evenodd" d="M1.00313 4.4006C0.957265 3.57273 1.41895 2.80035 2.16866 2.45073L7.01856 0.188965C7.54876 -0.0582929 8.15976 -0.0631121 8.69377 0.175751L13.8024 2.46086C14.5681 2.80335 15.0434 3.58445 14.9969 4.42395L14.991 4.52938C14.7631 8.64456 12.9301 12.7809 9.22471 14.5639C8.6685 14.8316 8.18618 15 7.85317 15C7.51519 15 7.03626 14.8265 6.48985 14.5519C2.94198 12.7689 1.24391 8.74698 1.02378 4.77339L1.00313 4.4006ZM13.4837 4.33964L13.4778 4.44508C13.267 8.2506 11.5897 11.7402 8.56908 13.1937C8.32818 13.3096 8.13375 13.389 7.98661 13.437C7.92403 13.4574 7.88085 13.4685 7.85483 13.4744C7.83022 13.4685 7.7902 13.4578 7.73294 13.4384C7.5912 13.3906 7.40293 13.3108 7.16886 13.1932C4.29874 11.7507 2.74115 8.37464 2.53698 4.68909L2.51633 4.3163C2.50486 4.10933 2.62028 3.91624 2.80771 3.82883L7.65761 1.56707C7.79016 1.50525 7.94291 1.50405 8.07642 1.56377L13.1851 3.84887C13.3765 3.9345 13.4953 4.12977 13.4837 4.33964Z" fill="#9D9EA4" />
+        </svg>
+        <span>30-day money-back guarantee</span>
+      </p>
+      <p className="flex gap-2 items-center">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path fillRule="evenodd" clipRule="evenodd" d="M2.25 6C2.25 2.82436 4.82436 0.25 8 0.25C11.1756 0.25 13.75 2.82436 13.75 6C13.75 6.0479 13.7455 6.09474 13.7369 6.14015C14.4768 6.43355 15 7.15568 15 8V10C15 10.8393 14.483 11.5579 13.75 11.8546V12C13.75 13.7949 12.2949 15.25 10.5 15.25H9.5C9.08579 15.25 8.75 14.9142 8.75 14.5C8.75 14.0857 9.08579 13.75 9.5 13.75H10.5C11.4665 13.75 12.25 12.9665 12.25 12V11.8546C11.517 11.5579 11 10.8393 11 10V8C11 7.15568 11.5232 6.43355 12.2631 6.14015C12.2545 6.09474 12.25 6.0479 12.25 6C12.25 3.65279 10.3472 1.75 8 1.75C5.65279 1.75 3.75 3.65279 3.75 6V6.14538C4.48296 6.44207 5 7.16066 5 8V10C5 11.1045 4.10457 12 3 12C1.89543 12 1 11.1045 1 10V8C1 7.16066 1.51704 6.44207 2.25 6.14538V6ZM3.5 10V8C3.5 7.72386 3.27614 7.5 3 7.5C2.72386 7.5 2.5 7.72386 2.5 8V10C2.5 10.2761 2.72386 10.5 3 10.5C3.27614 10.5 3.5 10.2761 3.5 10ZM13.5 8V10C13.5 10.2761 13.2761 10.5 13 10.5C12.7239 10.5 12.5 10.2761 12.5 10V8C12.5 7.72386 12.7239 7.5 13 7.5C13.2761 7.5 13.5 7.72386 13.5 8Z" fill="#9D9EA4" />
+        </svg>
+        <span>24/7 support</span>
+      </p>
+      <p className="flex gap-2 items-center">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M8.75016 2C8.75016 1.58579 9.08595 1.25 9.50016 1.25H12.5557C12.9699 1.25 13.3057 1.58579 13.3057 2C13.3057 2.41421 12.9699 2.75 12.5557 2.75H11.7471C12.0238 3.00171 12.3374 3.29786 12.6925 3.64647C15.1398 6.04929 15.1398 9.95082 12.6925 12.3536C11.8277 13.2027 10.7722 13.7508 9.66324 13.9979C9.25894 14.0879 8.85817 13.8332 8.76811 13.4289C8.67804 13.0246 8.93278 12.6238 9.33708 12.5338C10.1828 12.3453 10.9843 11.9286 11.6416 11.2833C13.49 9.46841 13.49 6.5317 11.6416 4.71681C11.0562 4.14204 10.6004 3.72757 10.2502 3.42963V5.00003C10.2502 5.41424 9.91437 5.75003 9.50016 5.75003C9.08595 5.75003 8.75016 5.41424 8.75016 5.00003V2Z" fill="#9D9EA4" />
+          <path d="M7.23249 2.57146C7.32256 2.97576 7.06782 3.37653 6.66352 3.46659C5.81776 3.655 5.01625 4.07176 4.35902 4.71705C2.51054 6.53193 2.51054 9.46865 4.35902 11.2836C4.94443 11.8584 5.40023 12.2728 5.75044 12.5708V11.0005C5.75044 10.5863 6.08622 10.2505 6.50044 10.2505C6.91465 10.2505 7.25044 10.5863 7.25044 11.0005V14.0004C7.25044 14.4146 6.91465 14.7504 6.50044 14.7504H3.44488C3.03067 14.7504 2.69488 14.4146 2.69488 14.0004C2.69488 13.5862 3.03067 13.2504 3.44488 13.2504H4.25352C3.97677 12.9987 3.6632 12.7025 3.30813 12.3539C0.860833 9.95106 0.860834 6.04952 3.30813 3.64671C4.1729 2.79765 5.22843 2.24952 6.33736 2.00248C6.74166 1.91241 7.14243 2.16715 7.23249 2.57146Z" fill="#9D9EA4" />
+        </svg>
+        <span>Cancel anytime</span>
+      </p>
+    </div>
+  );
+
+  // ======================= Tab content =======================
+  const plansContent = (
+    <div>
+      <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        {plans.map((plan) => (
+          <EachPlans
+            key={plan.slug}
+            showRenew={false}
+            height=""
+            featured={plan.featured}
+            productTitle={plan.title}
+            productMoto={plan.motto}
+            offer={plan.offer}
+            price={plan.price}
+            billingCycle={plan.billingCycle}
+            buyLink={plan.buyLink}
+            duration="mo"
+            buttonName="Buy Now"
+            savings={plan.savings}
+          >
+            {plan.features.map((item, index) => (
+              <ul key={index} className="space-y-1 mt-4">
+                {item.divider ? (
+                  <div className="min-h-[1px] w-full bg-gray-200"></div>
+                ) : (
+                  <li className="flex items-center justify-start gap-1">
+                    <Check
+                      size={18}
+                      color="#00A871"
+                      strokeWidth={2}
+                      className="min-h-[18px] min-w-[18px]"
+                    />
+                    <div
+                      className={cn(item.bg, "text-sm")}
+                      dangerouslySetInnerHTML={{ __html: item.feature }}
+                    />
+                  </li>
+                )}
+              </ul>
+            ))}
+          </EachPlans>
+        ))}
+      </div>
+    </div>
+  );
+
+  const tabs = [
+    {
+      label: "Zoom Plans",
+      content: plansContent,
+    },
+  ];
+
+  return (
+    <section className="py-6 md:py-16 bg-[#F8F9FA]" id="plans">
+      <BillingCycleProvider>
+        <div className="container">
+          {/* Heading */}
+          <div className="mx-auto flex flex-col gap-4 mb-10 items-center">
+            <h2 className="text-center font-bold text-2xl sm:text-3xl md:text-4xl lg:text-5xl">
+              Choose your <span className="text-[#008DFF]">Zoom</span> plan !
+            </h2>
+            <h3 className="text-center text-[#424B57] text-sm sm:text-lg max-w-[700px]">
+              Tailored Plans to Elevate and Empower Every Aspect of Your Online Presence.
+            </h3>
+          </div>
+
+          {/* Tabs + Content with header and billing toggle */}
+          <PlanTabs
+            showTabs={false}
+            tabs={tabs}
+            className="mt-4"
+            headerElement={headerElement}
+            showToggle={false}
+          />
+        </div>
+      </BillingCycleProvider>
+    </section>
+  );
+}
+
+export default ZoomPlans;

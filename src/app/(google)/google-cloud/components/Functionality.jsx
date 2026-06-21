@@ -1,164 +1,126 @@
 import Image from "next/image";
 
-const Functionality = () => {
+const WorkspacePlan = () => {
   return (
-    <div className="container py-12">
+    <div className="container mb-12">
       <div
         className={
-          "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " 
+          "text-center font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-5xl sm:leading-[44px] md:leading-[50.4px] text-[#242424] py-12 max-w-3xl mx-auto "
         }
       >
-        <h2>Why Choose Google Cloud Console?</h2>
-        <h3
-          className={
-            "font-normal text-sm sm:text-base text-center leading-[22px] text-[#393939] pt-3 sm:pt-5 " 
-          }
-        >
-          Experience these features with our Google Cloud Console Services
-        </h3>
+        <h2>What’s So Great about Google Cloud Console?</h2>
       </div>
-      <div className="grid gap-6 grid-cols-1 lg:grid-rows-2 lg:grid-cols-1">
-        <div className="grid gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
-          <div className="grid bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114] border-[1px] border-[#F5F5F5]">
-            <div className="flex justify-center items-center rounded-t-2xl">
-              <Image
-                src="/images/optimized/google-cloud-console/grid1.png"
-                height={217}
-                width={333}
-                alt="Innovation Hub"
-              />
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div className="grid grid-rows-2 sm:grid-rows-10 gap-6">
+          <div className="sm:row-span-6 relative overflow-hidden flex flex-col justify-between items-center  p-8 rounded-2xl">
+            <div className="absolute inset-0">
+              <div className="h-full w-full relative">
+                <Image
+                  src={"/revamp/google/Background.png"}
+                  fill
+                  alt="bg"
+                  className="object-cover"
+                />
+              </div>
             </div>
-            <div className="p-6 flex flex-col justify-end gap-2">
+            <Image
+              src="/revamp/google/one.webp"
+              height={450}
+              width={350}
+              alt="Compliance"
+              className="relative"
+            />
+            <div className="flex relative flex-col justify-center items-center text-center">
               <p
-                className={
-                  "font-semibold text-lg sm:text-xl text-[#0E0E0E] leading-6 "
-                }
+                className={"font-semibold text-lg sm:text-xl py-4 "}
               >
-                Innovation Hub
+                Smart Calendar & Scheduling Tools
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-lg "
+                  "font-medium text-sm sm:text-base text-[#393939] max-w-xl "
                 }
               >
-                Automate your sales workflow to close deals faster and focus on
-                building relationships.
+                Simplify meetings with smart scheduling, shared calendars, and seamless team coordination.
+
               </p>
             </div>
           </div>
+          <div className="sm:row-span-4 flex flex-col justify-between items-center bg-[#FCE8E6] p-8 rounded-2xl">
+            <Image
+              src="/revamp/google/three.webp"
+              height={350}
+              width={300}
+              alt="Compliance"
+            />
+            <div className="flex flex-col justify-between items-center text-center">
+              <p
+                className={"font-semibold text-lg sm:text-xl py-4 "}
+              >
+                Enterprise-Grade Security & Compliance
+              </p>
+              <p
+                className={
+                  "font-medium text-sm sm:text-base text-[#393939] max-w-xl "
+                }
+              >
+                Advanced protection with GDPR, ISO 27001, HIPAA, and enterprise security compliance support.
 
-          <div className="grid bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114] border-[1px] border-[#F5F5F5]">
-            <div className="flex justify-center items-center rounded-t-2xl">
-              <Image
-                src="/images/optimized/google-cloud-console/grid2.png"
-                height={320}
-                width={600}
-                alt="Data-Driven Decisions"
-              />
-            </div>
-            <div className="p-6 flex flex-col justify-end gap-2">
-              <p
-                className={
-                  "font-semibold text-lg sm:text-xl text-[#0E0E0E] leading-6 "
-                }
-              >
-                Data-Driven Decisions
-              </p>
-              <p
-                className={
-                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-lg "
-                }
-              >
-                Automate your sales workflow to close deals faster and focus on
-                building relationships.
-              </p>
-            </div>
-          </div>
 
-          <div className="grid bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114] border-[1px] border-[#F5F5F5]">
-            <div className="flex justify-center items-center rounded-t-2xl">
-              <Image
-                src="/images/optimized/google-cloud-console/grid3.png"
-                height={230}
-                width={566}
-                alt="Robust Security"
-              />
-            </div>
-            <div className="p-6 flex flex-col justify-end gap-2">
-              <p
-                className={
-                  "font-semibold text-lg sm:text-xl text-[#0E0E0E] leading-6 "
-                }
-              >
-                Robust Security
-              </p>
-              <p
-                className={
-                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-lg "
-                }
-              >
-                Track goals and boost productivity with sales forecasting and
-                territory management
               </p>
             </div>
           </div>
         </div>
-
-        <div className="grid gap-6 grid-cols-1 md:grid-cols-2">
-          <div className="flex flex-col bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114] border-[1px] border-[#F5F5F5]">
-            <div className="flex justify-center items-center rounded-t-2xl">
-              <Image
-                src="/images/optimized/google-cloud-console/grid4.png"
-                height={302}
-                width={770}
-                alt="Global Reach & Scalability"
-                className="rounded-2xl"
-              />
-            </div>
-            <div className="p-6 flex flex-col justify-end gap-2">
+        <div className="grid grid-rows-2 sm:grid-rows-10 gap-6">
+          <div className="sm:row-span-4 flex flex-col justify-between items-center bg-[#FCE8E6] p-8 rounded-2xl">
+            <Image
+              src="/revamp/google/two.webp"
+              height={200}
+              width={300}
+              alt="Flexible Plans"
+              className="lg:scale-110 2xl:scale-125"
+            />
+            <div className="flex flex-col justify-center items-center text-center">
               <p
-                className={
-                  "font-semibold text-lg sm:text-xl text-[#0E0E0E] leading-6 "
-                }
+                className={"font-semibold text-lg sm:text-xl py-4 "}
               >
-                Global Reach & Scalability
+                Flexible Plans for Every Business
+
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-lg "
+                  "font-medium text-sm sm:text-base text-[#393939] max-w-xl "
                 }
               >
-                Tailor Zoho CRM to your business with flexible modules, layouts,
-                and workflows.
+                Scalable Google Workspace plans in Nepal for startups, teams, and growing businesses.
+
+
               </p>
             </div>
           </div>
+          <div className="sm:row-span-6 flex flex-col py-10 justify-between items-center bg-[#FEF7E0]  rounded-2xl">
 
-          <div className="flex flex-col bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114] border-[1px] border-[#F5F5F5]">
-            <div className="flex justify-center md:justify-end items-center rounded-2xl">
-              <Image
-                src="/images/optimized/google-cloud-console/grid5.png"
-                height={253}
-                width={854}
-                alt="AI & ML Integration"
-                className="rounded-2xl"
-              />
-            </div>
-            <div className="p-6 flex flex-col justify-end gap-2">
+            <Image
+              src="/revamp/google/four.webp"
+              height={1200}
+              width={600}
+              alt="Security Controls"
+              className="w-full object-cover "
+            />
+            <div className="flex flex-col px-8 justify-center items-center text-center">
               <p
-                className={
-                  "font-semibold text-lg sm:text-xl text-[#0E0E0E] leading-6 "
-                }
+                className={"font-semibold text-lg sm:text-xl py-4 "}
               >
-                AI & ML Integration
+                Advanced Admin Controls & User Management
+
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-lg "
+                  "font-medium text-sm sm:text-base text-[#393939] max-w-xl "
                 }
               >
-                Connect seamlessly with your favorite tools through powerful
-                integrations with various tools.
+                Manage users, permissions, devices, and security settings from one powerful admin dashboard.
+
               </p>
             </div>
           </div>
@@ -168,4 +130,4 @@ const Functionality = () => {
   );
 };
 
-export default Functionality;
+export default WorkspacePlan;

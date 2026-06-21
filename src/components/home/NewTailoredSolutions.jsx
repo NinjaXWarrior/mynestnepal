@@ -188,7 +188,7 @@ export default function TailoredSolutions({
     >
       <div
         ref={parentRef}
-        className="relative mt-16 overflow-hidden mx-auto bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] text-white py-20 px-4 sm:px-6 lg:px-8 flex flex-col items-center justify-center"
+        className="relative  overflow-hidden mx-auto bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] text-white py-20 px-4 sm:px-6 lg:px-8 flex flex-col items-center justify-center"
         style={{ zIndex: 10, isolation: "isolate" }}
       >
         {/* Header */}

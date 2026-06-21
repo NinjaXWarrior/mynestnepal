@@ -101,7 +101,7 @@ export default function CybersecurityEverydaySection() {
 
   return (
     <section
-      className="bg-white py-16 select-none overflow-hidden"
+      className=" py-16 select-none overflow-hidden"
       tabIndex={0}
       aria-label="Cybersecurity features carousel"
     >
@@ -114,95 +114,85 @@ export default function CybersecurityEverydaySection() {
           </h2>
         </div>
 
-        {/* Sliding Viewport Container */}
+{/* MOBILE GRID */}
+<div className="grid grid-cols-1 sm:grid-cols-2 gap-6 md:hidden">
+  {features.map((item, index) => (
+    <FeatureCard key={index} item={item} />
+  ))}
+</div>
+
+{/* DESKTOP SLIDER */}
+<div className="hidden md:block">
+  <div
+    ref={trackRef}
+    className="overflow-hidden -mx-3 px-3"
+    style={{ cursor: isDragging ? "grabbing" : "grab" }}
+    onMouseDown={handlePointerDown}
+    onMouseMove={handlePointerMove}
+    onMouseUp={handlePointerUp}
+    onMouseLeave={handlePointerUp}
+    onTouchStart={handlePointerDown}
+    onTouchMove={handlePointerMove}
+    onTouchEnd={handlePointerUp}
+  >
+    <div
+      className="flex"
+      style={{
+        transform: `translateX(calc(-${baseTranslateX}% + ${dragOffsetPercent}%))`,
+        transition: isDragging
+          ? "none"
+          : "transform 500ms cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+        willChange: "transform",
+      }}
+    >
+      {features.map((item, index) => (
         <div
-          ref={trackRef}
-          className="overflow-hidden -mx-3 px-3"
-          style={{ cursor: isDragging ? 'grabbing' : 'grab' }}
-          onMouseDown={handlePointerDown}
-          onMouseMove={handlePointerMove}
-          onMouseUp={handlePointerUp}
-          onMouseLeave={handlePointerUp}
-          onTouchStart={handlePointerDown}
-          onTouchMove={handlePointerMove}
-          onTouchEnd={handlePointerUp}
+          key={index}
+          className="w-1/4 px-3 shrink-0 flex"
         >
-          <div
-            className="flex"
-            style={{
-              transform: `translateX(-${baseTranslateX - dragOffsetPercent}%)`,
-              transition: isDragging ? 'none' : 'transform 500ms cubic-bezier(0.25, 0.46, 0.45, 0.94)',
-              willChange: 'transform',
-            }}
-          >
-            {features.map((item, index) => (
-              <div
-                key={index}
-                className="w-1/4 px-3 shrink-0 flex"
-              >
-                <div className="bg-[#FAFAFB] border border-[#E9ECF0] rounded-2xl overflow-hidden flex flex-col hover:shadow-md transition-all duration-300 w-full">
-                  
-                  {/* Visual Wrapper - Added 'relative' class for Next.js image tracking */}
-                  <div className="relative min-h-60 w-full shrink-0 overflow-hidden">
-                    <Image
-                      src={item.visual}
-                      alt={item.title}
-                      fill
-                      sizes="(max-w-768px) 100vw, 25vw"
-                      className="object-cover pointer-events-none"
-                      draggable={false}
-                    />
-                  <div className="absolute bottom-0 left-0 right-0 h-5 bg-gradient-to-t from-[#FAFAFB] to-transparent pointer-events-none" />
-                  </div>
-
-                  {/* Text */}
-                  <div className="p-5 flex flex-col flex-grow mt-5">
-                    <h3 className="text-xl font-bold text-[#2A2A2D] mb-3 tracking-tight">
-                      {item.title}
-                    </h3>
-                    <p className="text-[#4F5054] text-sm leading-5.5">
-                      {item.description}
-                    </p>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
+          <FeatureCard item={item} />
         </div>
+      ))}
+    </div>
+  </div>
 
-        {/* Timeline Progress Bar + Controls */}
-        <div className="mt-10 flex flex-col items-center space-y-5">
-          <div className="w-full h-[3px] bg-gray-200 rounded-full relative overflow-hidden">
-            <div
-              className="absolute top-0 left-0 h-full bg-[#005CFF] rounded-full"
-              style={{
-                width: `${barWidthPercent}%`,
-                transform: `translateX(${currentTranslation * (100 / barWidthPercent)}%)`,
-                transition: 'transform 500ms cubic-bezier(0.25, 0.46, 0.45, 0.94)',
-              }}
-            />
-          </div>
+  {/* Timeline Progress Bar + Controls */}
+  <div className="mt-10 flex flex-col items-center space-y-5">
+    <div className="w-full h-[3px] bg-gray-200 rounded-full relative overflow-hidden">
+      <div
+        className="absolute top-0 left-0 h-full bg-[#005CFF] rounded-full"
+        style={{
+          width: `${barWidthPercent}%`,
+          transform: `translateX(${
+            currentTranslation * (100 / barWidthPercent)
+          }%)`,
+          transition:
+            "transform 500ms cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+        }}
+      />
+    </div>
 
-          {/* Arrows */}
-          <div className="flex space-x-3">
-            <button
-              onClick={prev}
-              disabled={currentIndex === 0}
-              aria-label="Previous"
-              className="w-10 h-10 rounded-full bg-[#005CFF] text-white flex items-center justify-center shadow-sm hover:bg-[#004BD6] transition-colors duration-200 disabled:opacity-30 disabled:cursor-not-allowed"
-            >
-              <ChevronLeft className="w-5 h-5" />
-            </button>
-            <button
-              onClick={next}
-              disabled={currentIndex === maxIndex}
-              aria-label="Next"
-              className="w-10 h-10 rounded-full bg-[#005CFF] text-white flex items-center justify-center shadow-sm hover:bg-[#004BD6] transition-colors duration-200 disabled:opacity-30 disabled:cursor-not-allowed"
-            >
-              <ChevronRight className="w-5 h-5" />
-            </button>
-          </div>
-        </div>
+    <div className="flex space-x-3">
+      <button
+        onClick={prev}
+        disabled={currentIndex === 0}
+        aria-label="Previous"
+        className="w-10 h-10 rounded-full bg-[#005CFF] text-white flex items-center justify-center shadow-sm hover:bg-[#004BD6] transition-colors duration-200 disabled:opacity-30 disabled:cursor-not-allowed"
+      >
+        <ChevronLeft className="w-5 h-5" />
+      </button>
+
+      <button
+        onClick={next}
+        disabled={currentIndex === maxIndex}
+        aria-label="Next"
+        className="w-10 h-10 rounded-full bg-[#005CFF] text-white flex items-center justify-center shadow-sm hover:bg-[#004BD6] transition-colors duration-200 disabled:opacity-30 disabled:cursor-not-allowed"
+      >
+        <ChevronRight className="w-5 h-5" />
+      </button>
+    </div>
+  </div>
+</div>
 
         {/* 24/7 Support Banner */}
         <div className="mt-10 w-full bg-[#F7F7F8] border border-[#E3EDFA] rounded-2xl p-6 md:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
@@ -229,3 +219,32 @@ export default function CybersecurityEverydaySection() {
     </section>
   );
 }
+
+
+
+
+const FeatureCard = ({ item }) => (
+  <div className="bg-[#FAFAFB] border border-[#E9ECF0] rounded-2xl overflow-hidden flex flex-col hover:shadow-md transition-all duration-300 h-full">
+    <div className="relative min-h-60 w-full shrink-0 overflow-hidden">
+      <Image
+        src={item.visual}
+        alt={item.title}
+        fill
+        sizes="(max-width: 768px) 100vw, 25vw"
+        className="object-cover pointer-events-none"
+        draggable={false}
+      />
+      <div className="absolute bottom-0 left-0 right-0 h-5 bg-gradient-to-t from-[#FAFAFB] to-transparent pointer-events-none" />
+    </div>
+
+    <div className="p-5 flex flex-col flex-grow mt-5">
+      <h3 className="text-xl font-bold text-[#2A2A2D] mb-3 tracking-tight">
+        {item.title}
+      </h3>
+
+      <p className="text-[#4F5054] text-sm leading-5.5">
+        {item.description}
+      </p>
+    </div>
+  </div>
+);
