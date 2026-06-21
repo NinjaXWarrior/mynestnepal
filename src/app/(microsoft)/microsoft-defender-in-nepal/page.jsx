@@ -46,7 +46,6 @@ const page = () => {
       background: "url(https://res.cloudinary.com/dltfmxs9j/image/upload/v1781843348/Microsoft_Defender_qoyihd.webp) lightgray 50% / cover no-repeat"
     }}
     >
-
     <TopHeader />
       <Header />
       <SEOScript />

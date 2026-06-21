@@ -2,11 +2,8 @@ import AWSFeatures from "./components/AWSFeatures";
 import FAQS from "./components/FAQS";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
-import WhatAreAWS from "./components/WhatAreAWS";
 import Workspace from "./components/Workspace";
-
 import PeoplesChoice from "@/components/home/PeoplesChoice";
-
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
 import TopHeader from "@/components/TopHeader";
@@ -30,9 +27,9 @@ export const metadata = {
   },
 
   openGraph: {
-    title: "Managed AWS Services  in Nepal | AWS Cloud Hosting - Nest Nepal",
-    description:
-      "Explore top-notch Managed AWS Services in Nepal with Nest Nepal. Elevate online presence with AWS Cloud Hosting solutions to meet your business needs.",
+  title: "Managed AWS Services in Nepal | AWS Cloud Experts - Nest Nepal",
+     description:
+    "Leverage the power of AWS with local expertise in Nepal. Nest Nepal offers AWS migration, cloud management, infrastructure optimization, security, and ongoing support.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
     url: "aws/",
@@ -49,9 +46,6 @@ export default async function page() {
         <SEOScript />
         <NewHero />
         <TrustedBy />
-        {/* <TextMarquee /> */}
-        {/* <WhyChoose /> */}
-        {/* <WhatAreAWS /> */}
         <AWSManagedServices />
         <Functionality />
         <Workspace />
@@ -60,7 +54,6 @@ export default async function page() {
         <PeoplesChoice />
         <Why />
         <FAQS />
-        
       </GradientWrapper>
     </>
   );

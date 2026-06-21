@@ -27,7 +27,7 @@ function RightLeft(props) {
         />
       </Suspense>
       <div className=" grid lg:grid-cols-2 justify-around gap-8 lg:items-center h-full w-full">
-        
+
         {/* Left Side: Dynamic Image Shell */}
         <div className={`order-1 lg:order-0 right-image relative w-full   h-full! flex! justify-center items-center  ${props.imageContainerClass} mx-auto lg:mx-0`}>
           <Image
@@ -54,26 +54,26 @@ function RightLeft(props) {
             </div>
           )}
         </div>
-        
+
         {/* Right Side: Copywriting Engine */}
         <div className="order-0 lg:order-1 mt-6 lg:mt-0 left-text w-full  flex flex-col justify-center items-start">
           {props.subtitle && (
             <div
               className={cn(
-                "font-medium text-base sm:text-[16px] ps-0.5 text-left w-full text-[#2347EF]",
+                "font-medium text-sm sm:text-[16px] ps-0.5 text-left w-full text-[#2347EF]",
                 props.subtitleClass,
               )}
             >
               {props.subtitle}
             </div>
           )}
-          <h3 className="title text-[22px] text-[#0A1616] sm:text-3xl md:text-4xl font-bold text-left !leading-tight sm:!leading-[44px] md:!leading-[52px] mt-2 max-w-2xl">
+          <h3 className="title text-[28px] text-[#0A1616] sm:text-3xl md:text-[40px] font-medium text-left !leading-tight sm:!leading-[44px] md:!leading-[52px] mt-2 max-w-2xl">
             {props.title}
           </h3>
-          <div className=" sm:text-lg font-normal text-left !leading-[28px] max-w-[650px] text-[#0A1616] mt-2">
+          <div className="text-sm sm:text-base font-normal text-left !leading-[28px] max-w-[650px] text-[#0A1616] mt-2">
             {props.des}
           </div>
-          
+
           {props.points && (
             <div className="text-[14px] sm:text-[16px] mt-3">
               {props.points.map((point, index) => (

@@ -34,12 +34,16 @@ const AWSFeatures = () => {
   return (
     <ReusableGridFAQ
       title="Scale your enterprise with AWS services built for growth."
-      desc="Explore the AWS capabilities that help your team scale, collaborate, and deliver more reliable cloud experiences."
+      desc="Grow faster with scalable AWS cloud infrastructure built for modern enterprises."
       data={FEATURES_DATA}
       titleClassName="font-medium text-[#F18C46] text-[36px] leading-[54px] bg-white z-[99] "
       faqTitleClassName="text-[#F18C46]"
       buttonText="Get Started"
-      buttonClassName={"bg-[#F18C46]"}
+      buttonClassName={"bg-[#F18C46] hover:bg-[#F18C46]"}
+      buttonClick={(e) => {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }}
     />
   );
 };

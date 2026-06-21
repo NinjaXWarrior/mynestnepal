@@ -19,21 +19,21 @@ import HoverButton from '../ui/HoverButton';
  * cardBgTo        {string}   Collapsed card gradient end color              (default: #F47E32)
  * supportBgIcon   {string}   Support icon background color                  (default: #FFF3E9)
  *
- * autoPlayMs      {number}   Milliseconds per slide                         (default: 5000)
+ * autoPlayMs      {number}   Milliseconds per slide                          (default: 5000)
  * descDelay       {number}   Ms to wait before fading description in        (default: 300)
  *
  * items           {Array}    Array of card objects:
- *   - id          {string}   Display number / label e.g. "01"
- *   - title       {string}   Card title
- *   - description {string}   Card body text (shown when expanded)
- *   - icon        {string}   Path passed to next/image src
+ * - id          {string}   Display number / label e.g. "01"
+ * - title       {string}   Card title
+ * - description {string}   Card body text (shown when expanded)
+ * - icon        {string}   Path passed to next/image src
  *
  * supportTitle    {string}   Footer banner heading                          (default: "24/7 support")
  * supportDesc     {string|ReactNode}  Footer banner body text
- * supportLink     {string}   Footer banner anchor href                      (default: "#support")
+ * supportLink     {string}   Footer banner anchor href                      (default: #support)
  * supportLinkText {string}   Footer banner anchor label                     (default: "Support Center")
  * supportIcon     {string}   Footer banner icon src
- * ctaLabel        {string}   Footer CTA button text                         (default: "Learn More")
+ * ctaLabel        {string}   Footer CTA button text                          (default: "Learn More")
  * onCtaClick      {function} Footer CTA button onClick handler
  * ──────────────────────────────────────────────────────────────────
  */
@@ -68,9 +68,11 @@ const ExpandingCardsSection = ({
   supportIcon = '/images/optimized/aws/chat.svg',
   ctaLabel = 'Learn More',
   onCtaClick,
+  id
 }) => {
   const [activeIndex, setActiveIndex] = useState(0);
   const [visibleDesc, setVisibleDesc] = useState(0);
+  const [isLargeScreen, setIsLargeScreen] = useState(true);
   const autoPlayRef = useRef(() => { });
 
   const handleNext = () =>
@@ -78,6 +80,20 @@ const ExpandingCardsSection = ({
 
   const handlePrev = () =>
     setActiveIndex((prev) => (prev === 0 ? items.length - 1 : prev - 1));
+
+  // Detect screen size to control auto-play
+  useEffect(() => {
+    const handleResize = () => {
+      // 1024px matches Tailwind's default lg breakpoint
+      setIsLargeScreen(window.innerWidth >= 1024);
+    };
+
+    // Set initial layout value
+    handleResize();
+
+    window.addEventListener('resize', handleResize);
+    return () => window.removeEventListener('resize', handleResize);
+  }, []);
 
   // Delay description fade-in until card has expanded
   useEffect(() => {
@@ -90,9 +106,12 @@ const ExpandingCardsSection = ({
   });
 
   useEffect(() => {
+    // Only run the interval if screen size is lg or greater
+    if (!isLargeScreen) return;
+
     const interval = setInterval(() => autoPlayRef.current(), autoPlayMs);
     return () => clearInterval(interval);
-  }, [activeIndex, autoPlayMs]);
+  }, [activeIndex, autoPlayMs, isLargeScreen]);
 
   // Build the heading with the highlighted segment
   const renderHeading = () => {
@@ -117,9 +136,9 @@ const ExpandingCardsSection = ({
   );
 
   return (
-    <div className="flex py-10 flex-col justify-between items-center select-none">
+    <div className="flex py-10 flex-col justify-between items-center select-none" id={id}>
       {/* ── Header ── */}
-      <div className="container text-center mt-4 mb-10  mx-auto">
+      <div className="container text-center mb-10  mx-auto">
         {renderHeading()}
         <p className="text-sm md:text-base mx-auto text-[#313131] mt-2 max-w-2xl">{subheading}</p>
       </div>
@@ -185,8 +204,8 @@ const ExpandingCardsSection = ({
                     {/* Description — Waits for the card to finish expanding before showing */}
                     <div
                       className={`overflow-hidden transition-all duration-300  ${isExpanded
-                          ? 'max-h-40 opacity-100 mt-2 visible delay-500'
-                          : 'max-h-0 opacity-0 invisible delay-0'
+                        ? 'max-h-40 opacity-100 mt-2 visible delay-500'
+                        : 'max-h-0 opacity-0 invisible delay-0'
                         }`}
                     >
                       {/* A robust minimum width prevents text layout engines from recalculating text line breaks during container shifts */}
@@ -268,8 +287,8 @@ const ExpandingCardsSection = ({
         </div>
 
         {/* ── Footer Support Banner ── */}
-        <div className="w-full bg-white rounded-2xl p-6 md:p-8 flex flex-col sm:flex-row items-center justify-between gap-6 shadow-sm border border-gray-50 mt-4 mb-4">
-          <div className="flex flex-col sm:flex-row items-center sm:items-start gap-4 text-center sm:text-left">
+        <div className="w-full bg-white rounded-2xl p-6 md:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 shadow-sm border border-gray-50 mt-4 mb-4">
+          <div className="flex flex-col sm:flex-row items-start gap-4 text-left">
             <div
               className="p-3 rounded-full"
               style={{ backgroundColor: supportBgIcon, color: accentColor }}
@@ -292,7 +311,6 @@ const ExpandingCardsSection = ({
           <HoverButton
             onClick={onCtaClick}
             style={{ backgroundColor: accentColor }}
-            onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = accentHover)}
             onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = accentColor)}
             className="text-white font-medium text-base px-6 py-3 rounded-xl transition-colors shrink-0"
           >
@@ -305,38 +323,3 @@ const ExpandingCardsSection = ({
 };
 
 export default ExpandingCardsSection;
-
-
-/* ─────────────────────────────────────────────────────────────────────────────
-   USAGE EXAMPLES
-   ─────────────────────────────────────────────────────────────────────────────
-
-  1) Default (AWS theme — identical to original):
-     <ExpandingCardsSection />
-
-  2) Custom brand colors:
-     <ExpandingCardsSection
-       highlightColor="#6366F1"
-       accentColor="#6366F1"
-       accentHover="#4F46E5"
-       cardBgFrom="#A5B4FC"
-       cardBgTo="#6366F1"
-       supportBgIcon="#EEF2FF"
-     />
-
-  3) Fully custom content:
-     <ExpandingCardsSection
-       heading="Our Core Capabilities"
-       headingHighlight="Core Capabilities"
-       subheading="Everything your team needs to ship faster."
-       items={[
-         { id: '01', title: 'Security', description: 'Zero-trust security...', icon: '/icons/shield.svg' },
-         { id: '02', title: 'Scaling',  description: 'Auto-scale workloads...', icon: '/icons/bolt.svg' },
-       ]}
-       supportTitle="Talk to an expert"
-       supportDesc="Our engineers are available Mon–Fri, 9am–6pm EST."
-       ctaLabel="Book a Call"
-       onCtaClick={() => router.push('/contact')}
-       autoPlayMs={4000}
-     />
-   ───────────────────────────────────────────────────────────────────────────── */

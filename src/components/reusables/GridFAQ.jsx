@@ -24,7 +24,7 @@ export default function ReusableGridFAQ({
   }));
 
   return (
-    <section className="w-full bg-white text-zinc-900 py-8 md:py-24  sm:px-8 lg:px-16 selection:bg-blue-50">
+    <section className="w-full bg-white text-zinc-900 py-8 md:py-12 sm:px-8 lg:px-16 selection:bg-blue-50">
       <div className="container mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-start">
           <div className="space-y-6 lg:sticky lg:top-0 ">

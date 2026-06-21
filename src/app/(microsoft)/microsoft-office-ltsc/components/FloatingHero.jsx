@@ -142,7 +142,7 @@ const FloatingIconsHero = React.forwardRef(({ className, title, subtitle, ctaTex
           <h1 className="max-w-5xl xl:leading-18! md:mx-auto xl:text-[60px]!">
             {title}
           </h1>
-          <p className="mt-6 max-w-xl md:mx-auto text-base xl:text-xl text-muted-foreground">
+          <p className="mt-6 max-w-xl md:mx-auto text-base xl:text-lg text-muted-foreground">
             {subtitle}
           </p>
 

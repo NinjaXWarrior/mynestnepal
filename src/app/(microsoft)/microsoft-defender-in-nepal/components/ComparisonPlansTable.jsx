@@ -11,7 +11,7 @@
           slugs={COMPARISON_SLUGS["microsoft-defender"]}
           sections={MICROSOFT_DEFENDER_SECTIONS}
           billingOptions={BILLING_CONFIGS["microsoft-defender"]}
-          headerBg="bg-[#CDE1FC]"
+          headerBg="bg-[#C7EAFE]"
         />  
      </>
    )

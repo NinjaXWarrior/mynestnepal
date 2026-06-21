@@ -60,7 +60,7 @@ const AWSProduct = () => {
         <h3
           className={
             "font-normal text-sm sm:text-base text-center leading-[22px] text-[#393939] pt-5 "}>
-          Supercharge your Amazon Cloud Experience — now just a click away!
+          Access all AWS services with ease, including compute, storage, and networking.
         </h3>
       </div>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
