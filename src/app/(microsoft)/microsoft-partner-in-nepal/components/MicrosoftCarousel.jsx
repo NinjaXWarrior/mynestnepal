@@ -2,8 +2,8 @@
 
 import React, { useState, useEffect, useRef } from "react";
 import Image from "next/image";
-import HoverButton from "@/components/ui/HoverButton";
 import Link from "next/link";
+
 
 export default function MicrosoftCarousel() {
   const [activeIndex, setActiveIndex] = useState(3); // Centered default (Zoho CRM)
@@ -20,16 +20,22 @@ export default function MicrosoftCarousel() {
       accentColor: "bg-[#0078D4]", // Microsoft Blue
       description:
         "Boost productivity with Microsoft's cloud-based suite of apps, including Outlook, Word, Excel, Teams, and OneDrive. Work, collaborate, and communicate securely from anywhere.",
+      bg: "/revamp/microsoft/365.png",
+      link: "/microsoft-office-365"
     },
     {
       id: "microsoft-copilot",
       title: "Microsoft Copilot",
       image: "/revamp/microsoft-partner/copilot.webp",
-      bgImage: "/revamp/microsoft-partner/powerbi-bg.webp",
+      bgImage: "/revamp/microsoft/copilot.png",
       textColor: "text-slate-900",
       accentColor: "bg-gradient-to-r from-[#2884FF] to-[#A342FF]", // Copilot Gradient theme
       description:
         "Enhance productivity with AI-powered assistance across Microsoft applications. Copilot helps automate tasks, generate content, analyze data, and streamline everyday work.",
+      bg: "/revamp/microsoft/copilot.png",
+      link: "/microsoft-copilot-in-nepal"
+
+
     },
     {
       id: "microsoft-azure",
@@ -40,6 +46,10 @@ export default function MicrosoftCarousel() {
       accentColor: "bg-[#008AD7]", // Azure Blue
       description:
         "Build, deploy, and scale applications with Microsoft's powerful cloud platform. Azure provides flexible, secure, and reliable infrastructure for businesses of all sizes.",
+      bg: "/revamp/microsoft/defender.png",
+      link: "/microsoft-azure"
+
+
     },
     {
       id: "microsoft-defender",
@@ -50,6 +60,11 @@ export default function MicrosoftCarousel() {
       accentColor: "bg-[#107C41]", // Security/Defender Deep Green
       description:
         "Protect your business from cyber threats with advanced endpoint, identity, and email security. Microsoft Defender helps safeguard devices, users, and data with enterprise-grade protection.",
+      bg: "/revamp/microsoft/defender.png",
+      link: "/microsoft-defender-in-nepal"
+
+
+
     },
     {
       id: "microsoft-power-bi",
@@ -60,6 +75,10 @@ export default function MicrosoftCarousel() {
       accentColor: "bg-[#F2C811]", // Power BI Yellow
       description:
         "Connect your business databases to create interactive dashboards, visual reports, and automated summaries that support faster decision-making.",
+      bg: "/revamp/microsoft/powerbi.png",
+      link: "/microsoft-power-bi-in-nepal"
+
+
     }
   ];
 
@@ -83,7 +102,8 @@ export default function MicrosoftCarousel() {
   }, [isHovered]);
 
   return (
-    <section className="w-full py-4 lg:pt-5 lg:pb-20 sm:px-4 overflow-hidden flex flex-col items-center justify-between relative" id="microsoft-services">
+    <section className="w-full py-4 lg:pt-5 lg:pb-20 sm:px-4 overflow-x-hidden overflow-y-visible flex flex-col items-center justify-between relative" id="microsoft-services">
+      <div className="absolute inset-0 bg-linear-to-b from-white"></div>
       {/* Top Section Copy */}
       <div className="flex flex-col items-center justify-center text-center space-y-4 z-10">
         <span className="bg-slate-200 text-slate-700 text-sm font-semibold px-4 py-1.5 rounded-full tracking-wide">
@@ -132,13 +152,21 @@ export default function MicrosoftCarousel() {
                     "transform 1s cubic-bezier(0.22, 1, 0.36, 1), opacity 1s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 1s cubic-bezier(0.22, 1, 0.36, 1)",
                   willChange: "transform, opacity",
                 }}
-                className={`absolute top-0 w-112.5 h-112.5 ${product.textColor} rounded-[28px] pt-6 px-5 xl:px-8 xl:pt-8 flex flex-col justify-between overflow-hidden  border-white/10 cursor-pointer select-none`}
+                className={`absolute top-0 w-112.5 h-112.5 ${product.textColor} rounded-[28px] pt-6 xl:pt-8 flex flex-col justify-between overflow-hidden  border-white/10 cursor-pointer select-none`}
               >
                 {/* Card Header Info */}
-                <div className="space-y-3">
-                  <h3 className="text-xl md:text-2xl font-bold tracking-tight">
-                    {product.title}
-                  </h3>
+                <div className="space-y-3  px-5 xl:px-8 ">
+                  <div className="flex justify-between items-center flex-wrap gap-4">
+                    <h3 className="text-xl font-bold tracking-tight">
+                      {product.title}
+                    </h3>
+                    <Link href={product.link}>
+                      <button className="flex gap-2 items-center text-lg hover:scale-105 duration-200 transition-all">Get Started <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <path d="M0.74451 7.6922L14.6406 7.6922M7.69257 14.6403L14.6406 7.6922L7.69257 0.74414" stroke="#1E1E1E" stroke-width="1.48887" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                      </button>
+                    </Link>
+                  </div>
                   <p className="leading-relaxed">
                     {product.description}
                   </p>
@@ -146,7 +174,7 @@ export default function MicrosoftCarousel() {
 
                 {/* Dynamic Inner Simulated Workspace Dashboards */}
                 <div
-                  className={`${index !== 6 && "w-[108%] sm:translate-x-10"} h-56 text-slate-700 border-t border-x border-slate-200/50 flex items-center justify-center`}
+                  className={`${index !== 6 && "w-[100%] "} h-56 text-slate-700 border-t border-x border-slate-200/50 flex items-center justify-center`}
                 >
                   {product.image ? (
                     <div className="w-full h-full flex items-center justify-center">
@@ -155,7 +183,7 @@ export default function MicrosoftCarousel() {
                         alt={product.title}
                         width={520}
                         height={460}
-                        className={`${index !== 6 ? "h-80 sm:h-70 w-[120%] object-cover object-left" : "h-60 object-contain -translate-y-5 object-center"}`}
+                        className={`${index !== 6 ? "h-80 sm:h-70 w-[100%] object-contain object-center" : "h-60 object-contain -translate-y-5 object-center"}`}
                       />
                     </div>
                   ) : (
@@ -183,9 +211,14 @@ export default function MicrosoftCarousel() {
             >
               {/* Card Header Info */}
               <div className="space-y-3">
-                <h3 className="text-xl font-bold tracking-tight">
-                  {product.title}
-                </h3>
+                <div className="flex justify-between items-center flex-wrap gap-4">
+                  <h3 className="text-xl font-bold tracking-tight">
+                    {product.title}
+                  </h3>
+                  <button className="hover:scale-105 duration-200 transition-all flex gap-2 items-center">Get Started <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                    <path d="M0.74451 7.6922L14.6406 7.6922M7.69257 14.6403L14.6406 7.6922L7.69257 0.74414" stroke="#1E1E1E" stroke-width="1.48887" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg></button>
+                </div>
                 <p className="leading-relaxed text-sm">
                   {product.description}
                 </p>

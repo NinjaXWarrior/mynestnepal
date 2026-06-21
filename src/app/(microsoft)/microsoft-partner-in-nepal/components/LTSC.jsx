@@ -31,15 +31,15 @@ export default function LTSC() {
         <div className="lg:col-span-6 flex flex-col justify-center space-y-6">
           <div>
             <span className="text-[#0370C8] font-medium text-sm md:text-base tracking-wide block mb-2">
-             Enterprise Cloud
+              Enterprise Cloud
             </span>
             <h2 className="">
-             Microsoft Azure
+              Microsoft Azure
             </h2>
           </div>
 
           <p className="text-[#0A1616] leading-relaxed text-base md:text-lg max-w-xl">
-Microsoft Azure is built for organizations that need flexible cloud infrastructure to scale applications with global reach and enterprise-grade security. It is ideal for businesses that prefer a pay-as-you-go model without investing in physical hardware.          </p>
+            Microsoft Azure is built for organizations that need flexible cloud infrastructure to scale applications with global reach and enterprise-grade security. It is ideal for businesses that prefer a pay-as-you-go model without investing in physical hardware.          </p>
 
           {/* Feature Checklist (Refactored to map clean list-items inside a single container) */}
           <ul className="flex flex-col gap-2">
@@ -80,87 +80,14 @@ Microsoft Azure is built for organizations that need flexible cloud infrastructu
         {/* Right Floating Apps Panel */}
         <div className="lg:col-span-6 flex justify-center lg:justify-end w-full">
           <div
-            className="relative w-full max-w-lg aspect-[4/3] bg-cover bg-center bg-no-repeat rounded-3xl p-2 sm:p-8 overflow-hidden flex items-center justify-center"
-            style={{
-              backgroundImage: `url("/revamp/microsoft-partner/bg.webp")`
-            }}
+            className="relative w-full  bg-cover bg-center bg-no-repeat rounded-3xl  overflow-hidden flex items-center justify-center"
           >
-            {/* Soft inner glow meshes */}
-            <div className="absolute top-10 right-10 w-32 h-32 bg-pink-200/30 rounded-full blur-2xl pointer-events-none" />
-            <div className="absolute bottom-10 left-10 w-32 h-32 bg-blue-200/30 rounded-full blur-2xl pointer-events-none" />
-
-            {/* Simulated Icon Grid layout */}
-            <div className="relative w-full h-full">
-              {/* OneNote (Top Left) */}
-              <div className="absolute top-[12%] left-[8%] sm:top-[20%] sm:left-[10%] transform rotate-[-4deg] hover:scale-105 transition-transform duration-300 w-[65px] h-[65px] sm:w-[90px] sm:h-[90px]">
-                <Image
-                  src="/revamp/microsoft-partner/onenote.svg"
-                  alt="Microsoft OneNote"
-                  fill
-                  className="object-contain"
-                />
-              </div>
-
-              {/* Word (Top Right / Center Top) */}
-              <div className="absolute top-[6%] left-[36%] sm:top-[10%] sm:right-[30%] sm:left-auto transform rotate-[6deg] hover:scale-105 transition-transform duration-300 w-[65px] h-[65px] sm:w-[90px] sm:h-[90px]">
-                <Image
-                  src="/revamp/microsoft-partner/word.svg"
-                  alt="Microsoft Word"
-                  fill
-                  className="object-contain"
-                />
-              </div>
-
-              {/* PowerPoint (Center Left) */}
-              <div className="absolute top-[38%] left-[34%] sm:top-[40%] sm:left-[35%] transform rotate-[2deg] hover:scale-105 transition-transform duration-300 w-[65px] h-[65px] sm:w-[90px] sm:h-[90px]">
-                <Image
-                  src="/revamp/microsoft-partner/powerpoint.svg"
-                  alt="Microsoft PowerPoint"
-                  fill
-                  className="object-contain"
-                />
-              </div>
-
-              {/* Excel (Center Right) */}
-              <div className="absolute top-[30%] right-[6%] sm:top-[35%] sm:right-[10%] transform rotate-[-5deg] hover:scale-105 transition-transform duration-300 w-[65px] h-[65px] sm:w-[90px] sm:h-[90px]">
-                <Image
-                  src="/revamp/microsoft-partner/excel.svg"
-                  alt="Microsoft Excel"
-                  fill
-                  className="object-contain"
-                />
-              </div>
-
-              {/* Defender Shield (Bottom Left) */}
-              <div className="absolute bottom-[2%] left-[4%] sm:bottom-[5%] sm:left-[5%] transform rotate-[8deg] hover:scale-105 transition-transform duration-300 w-[65px] h-[65px] sm:w-[90px] sm:h-[90px]">
-                <Image
-                  src="/revamp/microsoft-partner/defender.svg"
-                  alt="Microsoft Defender"
-                  fill
-                  className="object-contain"
-                />
-              </div>
-
-              {/* Teams (Bottom Center) */}
-              <div className="absolute bottom-[2%] left-[42%] sm:bottom-[5%] sm:left-[45%] transform rotate-[-3deg] hover:scale-105 transition-transform duration-300 w-[65px] h-[65px] sm:w-[90px] sm:h-[90px]">
-                <Image
-                  src="/revamp/microsoft-partner/teams.svg"
-                  alt="Microsoft Teams"
-                  fill
-                  className="object-contain"
-                />
-              </div>
-
-              {/* Notebook / Secondary OneNote (Bottom Right) */}
-              <div className="absolute bottom-[2%] right-[4%] sm:bottom-[5%] sm:right-[5%] transform rotate-[5deg] hover:scale-105 transition-transform duration-300 w-[65px] h-[65px] sm:w-[90px] sm:h-[90px]">
-                <Image
-                  src="/revamp/microsoft-partner/onenote.svg"
-                  alt="Microsoft OneNote Alternate"
-                  fill
-                  className="object-contain"
-                />
-              </div>
-            </div>
+            <Image
+              src={"/revamp/microsoft/Frame 2147232669.webp"}
+              alt='microsoft azure'
+              height={1200}
+              width={1200}
+            />
           </div>
         </div>
 

@@ -37,7 +37,7 @@ const page = () => {
   return (
     <div className="bg-[#FFF8F3]">
       <GradientWrapper
-        gradientUrl="/images/optimized/microsoft-partner/hero-bg.png"
+        gradientUrl="https://res.cloudinary.com/dltfmxs9j/image/upload/v1782025996/miscrosoft_partner_in_nepal_sbvk0n.webp"
         gradientClassName={"opacity-100"}
         whiteOverlay={false}
       >
@@ -51,16 +51,17 @@ const page = () => {
           desktopNavHoverClassName="hover:text-[#353535]/80"
         />
         <Hero />
-      </GradientWrapper>
-      <SEOSchema />
+         <SEOSchema />
       <TextMarquee />
-      <GradientWrapper gradientUrl="/images/optimized/microsoft-partner/why-choose-bg.png" gradientClassName={"opacity-100"} >
+      <GradientWrapper gradientUrl="/images/optimized/microsoft-partner/why-choose-bg.png" gradientClassName={"opacity-100"}  >
         <WhyChooseUs />
       </GradientWrapper>
       <MicrosoftCarousel />
       <LTSC />
       <Why />
       <OtherPartners />
+      </GradientWrapper>
+     
 
     </div>
     );
