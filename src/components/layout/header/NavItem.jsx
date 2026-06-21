@@ -28,10 +28,10 @@ const NavItem = React.memo(({
           </div>
         </div>
         <div className="flex flex-col items-start justify-start gap-[2px]">
-          <div className="text-left font-medium">{menuName}</div>
-          <div className={descColor}>
+          <h3 className="text-left  font-medium">{menuName}</h3>
+          <p className={descColor}>
             {menuDesc}
-          </div>
+          </p>
         </div>
       </button>
     </Link>

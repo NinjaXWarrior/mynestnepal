@@ -2,11 +2,8 @@
 
 import EachPlans from "@/components/reusables/universal/EachPlans";
 import { cn } from "@/lib/utils";
-import { Check } from "lucide-react";
-import { useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import whmcsData from "../../../data/whmcs.json";
-import { dmsansfont } from "../font/dmsans";
 
 function Plans() {
   const refFrom = "none";
@@ -157,7 +154,7 @@ function Plans() {
     <>
       <section
         ref={reference}
-        className="my-16 sm:mb-0 flex justify-between f items-start"
+        className="py-16 sm:mb-0 flex justify-between f items-start"
       >
         <div className="container mx-auto">
           <div className="mx-auto flex flex-col gap-2 sm:gap-2 items-center">

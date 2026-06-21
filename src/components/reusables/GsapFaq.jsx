@@ -39,7 +39,7 @@ const GsapFaq = ({ setActiveIndex, activeIndex, contentRefs, data, py, pr , titl
             onClick={() => toggleFAQ(index)}
             className={`w-full flex justify-between items-center  transition-colors cursor-pointer ${py || "py-1.5 sm:py-2"} `}
           >
-            <span className={`text-start   text-lg md:text-[24px] leading-[125%] sm:leading-9 cursor-pointer tracking-[0px] ${titleClassName || ""}`}>
+            <span className={`text-start font-medium  text-lg md:text-[24px] leading-[125%] sm:leading-9 cursor-pointer tracking-[0px] ${titleClassName || ""}`}>
               {faq.question}
             </span>
             <ChevronUp

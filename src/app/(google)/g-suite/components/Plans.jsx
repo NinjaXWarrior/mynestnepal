@@ -1,14 +1,11 @@
 "use client";
 
 import Image from "next/image";
-import React, { useRef, useState, useMemo } from "react";
+import { useMemo, useRef, useState } from "react";
 
-import whmcsData from "../../../../../data/whmcs.json";
-import { poppinsfont } from "@/components/font/poppins";
 import EachPlans from "@/components/reusables/universal/EachPlans";
-import { cn } from "@/lib/utils";
-import { dmsansfont } from "@/components/font/dmsans";
 import { useEffect } from "react";
+import whmcsData from "../../../../../data/whmcs.json";
 import { GoogleWorkspaceWord } from "./NewHero";
 
 function Plans() {
@@ -109,13 +106,12 @@ function Plans() {
 
   return (
     <section
-      className="pt-6 sm:pt-16 relative max-w-[100vw] overflow-hidden"
-
+      className=" sm:py-16 relative max-w-[100vw] overflow-hidden"
       id="plans"
     >
 
       <div className="container relative z-30 mx-auto">
-        <div className="mx-auto flex flex-col gap-4 items-center">
+        <div className="mx-auto flex flex-col gap-1 items-center">
           <h2
             className={
               "" 
@@ -171,13 +167,14 @@ function Plans() {
           }}
         >
           <div
-            className="w-full h-full flex mx-auto overflow-x-scroll"
+            className="w-full bg-white rounded-2xl h-full flex mx-auto overflow-x-scroll"
             ref={ref}
             style={{ scrollbarWidth: "none" }}
           >
             <EachPlans
-              height={"min-h-[1150px] bg-white!"}
-              border="border-[2px] border-[#e5e7eb]"
+              height={""}
+              activeBtn="bg-[#1A73E8]"
+              border=""
               productTitle="Business Starter"
               productMoto="Look professional with a personalised email"
               renewOption={"different"}
@@ -194,14 +191,14 @@ function Plans() {
               buttonName={"Buy Now"}
               savings={
                 billingCycle === "monthly"
-                  ? "with a 1-mo term (No Savings)"
+                  ? "No Savings"
                   : billingCycle === "annually"
-                    ? "with a 1-yr term (25% savings)"
+                    ? "25% savings"
                     : ""
               }
             >
               <div >
-                <div className="mt-8 space-y-5">
+                <div className="mt-2 space-y-3">
                   <div>
                     <h3 className="font-semibold">Storage</h3>
                     <ul className="space-y-3 mt-2">
@@ -371,8 +368,9 @@ function Plans() {
               </div>
             </EachPlans>
             <EachPlans
-              border="border-y-[2px] border-[#e5e7eb]"
-              height={"min-h-[1150px] bg-white!"}
+              border=""
+              height={""}
+              activeBtn="bg-[#1A73E8]"
               productTitle="Business Standard"
               productMoto="Get all the tools your team needs to collaborate"
               renewOption={"different"}
@@ -389,14 +387,14 @@ function Plans() {
               buttonName={"Buy Now"}
               savings={
                 billingCycle === "monthly"
-                  ? "with a 1-mo term (No Savings)"
+                  ? "No Savings"
                   : billingCycle === "annually"
-                    ? "with a 1-yr term (25% savings)"
+                    ? "25% savings"
                     : ""
               }
             >
               <div >
-                <div className="mt-8 space-y-5">
+                <div className="mt-2 space-y-3">
                   <div>
                     <h3 className="font-semibold">Storage</h3>
                     <ul className="space-y-3 mt-2">
@@ -566,10 +564,11 @@ function Plans() {
               </div>
             </EachPlans>
             <EachPlans
-              border="border-[2px] border-[#e5e7eb]"
-              height={"min-h-[1150px] bg-white!"}
+              border=""
+              height={""}
+              activeBtn="bg-[#1A73E8]"
               productTitle="Business Plus"
-              productMoto="Get the right set of tools for your growing online business"
+              productMoto="Get the right set of tools for your growing  business"
               renewOption={"different"}
               price={
                 billingCycle === "monthly"
@@ -585,14 +584,14 @@ function Plans() {
               featured={true}
               savings={
                 billingCycle === "monthly"
-                  ? "with a 1-mo term (No Savings)"
+                  ? "No Savings"
                   : billingCycle === "annually"
-                    ? "with a 1-yr term (25% savings)"
+                    ? "25% savings"
                     : ""
               }
             >
               <div >
-                <div className="mt-8 space-y-5">
+                <div className="mt-2 space-y-3">
                   <div>
                     <h3 className="font-semibold">Storage</h3>
                     <ul className="space-y-3 mt-2">
@@ -762,8 +761,10 @@ function Plans() {
               </div>
             </EachPlans>
             <EachPlans
-              height={"min-h-[1150px] bg-white!"}
-              border="border-y-[2px] border-r-[2px] border-[#e5e7eb]"
+              height={""}
+              activeBtn="bg-[#1A73E8]"
+              inActiveBtn="text-[#1A73E8]"
+              border=""
               productTitle="Enterprise"
               productMoto="Use intelligent, cloud-based apps to collaborate"
               renewOption={"different"}
@@ -772,10 +773,10 @@ function Plans() {
               duration="user/mo"
               buttonName="Get A Quotation"
               renews="Our team will contact you with a custom quote as per your requirements."
-              savings="contact us for a custom quote"
+              savings="Contact for Quotation"
             >
               <div >
-                <div className="mt-8 space-y-5">
+                <div className="mt-2 space-y-3">
                   <div>
                     <h3 className="font-semibold">Storage</h3>
                     <ul className="space-y-3 mt-2">

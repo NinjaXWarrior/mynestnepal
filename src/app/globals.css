@@ -381,11 +381,17 @@ button {
 }
 
 h2 {
-  @apply text-[28px] lg:text-[40px] font-[700] tracking-[-0.8px] text-[#242424];
+  @apply text-[28px] lg:text-[36px] font-semibold tracking-[-0.8px] text-[#242424] 
 }
 
 h1 {
-  @apply text-[30px] lg:text-[40px] xl:text-[48px]  leading-[110%]! xl:leading-[120%]  tracking-[-0.01em]  font-bold;
+    @apply  text-[30px] lg:text-[40px] xl:text-[44px]  leading-[110%]! xl:leading-[120%]  tracking-[-0.01em]  font-bold;
+  }
+
+
+
+.button-gradient {
+background: #242424;
 }
 
 .button-gradient {

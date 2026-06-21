@@ -171,7 +171,7 @@ function Hero() {
                       className="object-contain"
                     />
                   </div>
-                  <p className="text-[#0067B8] font-bold leading-6 sm:leading-7 lg:leading-[110%] text-sm sm:text-base lg:text-[20px] xl:text-2xl pt-[10px] sm:pt-[14px] xl:pt-[18px]">
+                  {/* <p className="text-[#0067B8] font-bold leading-6 sm:leading-7 lg:leading-[110%] text-sm sm:text-base lg:text-[20px] xl:text-2xl pt-[10px] sm:pt-[14px] xl:pt-[18px]">
                     TRUSTED BY
                   </p>
                   
@@ -205,7 +205,7 @@ function Hero() {
                         Websites Hosted
                       </span>
                     </div>
-                  </div>
+                  </div> */}
                 </div>
               </div>
               

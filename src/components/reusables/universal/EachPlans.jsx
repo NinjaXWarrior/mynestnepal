@@ -19,7 +19,8 @@ function EachPlans({
   primaryColor = "",
   chevronColor = "border-[#2267ee]",
   activeBtn = " bg-gradient-to-r from-[#1A326D] to-[#045DC3] ",
-  inActiveBtn = "border-[#DADCE0] text-[#045DC3]"
+  inActiveBtn = "border-[#DADCE0] text-[#045DC3]",
+  showRenew = true
 }) {
   const currentDate = new Date();
 
@@ -71,7 +72,7 @@ function EachPlans({
     <>
       <div
         className={
-          ` ${border} md:mb-8 flex flex-col w-auto min-w-[330px] md:min-w-[330px] ${height} transition-all duration-500 ease-in-out h-full ` 
+          ` ${border} md:mb-4 flex flex-col w-auto min-w-[330px] md:min-w-[330px] ${height} transition-all duration-500 ease-in-out h-full `
         }
       >
         {/* <div
@@ -84,16 +85,18 @@ function EachPlans({
         </div> */}
         <div
           className={
-            `px-5 mt-4 py-1 flex justify-between items-center w-full font-semibold text-black  text-xl leading-[21px] `           }
+            `px-5 mt-4 py-1 flex justify-between items-center w-full font-semibold text-black  text-xl leading-[21px] `}
         >
           {productTitle}
 
-                 <span
-                className={
-                  "bg-[#E6F4EA] text-[#217B40] font-medium text-sm px-2 py-0.5 rounded-full "                 }
-              >
-                {savings}
-              </span>
+          {showRenew && (
+            <span
+              className={
+                "bg-[#E6F4EA] text-[#217B40] font-medium text-sm px-2 py-0.5 rounded-full "}
+            >
+              {savings}
+            </span>
+          )}
         </div>
 
 
@@ -105,50 +108,50 @@ function EachPlans({
         >
           <div
             className={
-              "text-[14px] pt-3 pb-1 text-[#393939]  leading-6 "             }
+              "text-[14px] pt-3 pb-1 text-[#393939]  leading-6 "}
           >
             {productMoto}
           </div>
 
-          
+
           <div className="flex flex-col items-start w-full pb-2">
             <div className="flex items-end flex-wrap justify-start mb-3">
-              <div className={`text-[30px] font-semibold ` }>
+              <div className={`text-[30px] font-semibold `}>
                 <span className="text-lg">Rs.</span>
                 {offer && offer === "active" ? (
                   <>
                     {price && !isNaN(price)
                       ? parseInt(
-                          billingCycle === "monthly"
-                            ? parseInt(price) - parseInt(price) * 0.1
-                            : billingCycle === "semiannually"
+                        billingCycle === "monthly"
+                          ? parseInt(price) - parseInt(price) * 0.1
+                          : billingCycle === "semiannually"
                             ? (parseInt(price) - parseInt(price) * 0.1) / 6
                             : billingCycle === "annually"
-                            ? (parseInt(price) - parseInt(price) * 0.1) / 12
-                            : billingCycle === "biennially"
-                            ? (parseInt(price) - parseInt(price) * 0.1) / 24
-                            : billingCycle === "triennially"
-                            ? (parseInt(price) - parseInt(price) * 0.1) / 36
-                            : parseInt(price) - parseInt(price) * 0.1
-                        )
+                              ? (parseInt(price) - parseInt(price) * 0.1) / 12
+                              : billingCycle === "biennially"
+                                ? (parseInt(price) - parseInt(price) * 0.1) / 24
+                                : billingCycle === "triennially"
+                                  ? (parseInt(price) - parseInt(price) * 0.1) / 36
+                                  : parseInt(price) - parseInt(price) * 0.1
+                      )
                       : price}
                   </>
                 ) : (
                   <>
                     {price && !isNaN(price)
                       ? parseInt(
-                          billingCycle === "monthly"
-                            ? parseInt(price)
-                            : billingCycle === "semiannually"
+                        billingCycle === "monthly"
+                          ? parseInt(price)
+                          : billingCycle === "semiannually"
                             ? parseInt(price) / 6
                             : billingCycle === "annually"
-                            ? parseInt(price) / 12
-                            : billingCycle === "biennially"
-                            ? parseInt(price) / 24
-                            : billingCycle === "triennially"
-                            ? parseInt(price) / 36
-                            : parseInt(price)
-                        )
+                              ? parseInt(price) / 12
+                              : billingCycle === "biennially"
+                                ? parseInt(price) / 24
+                                : billingCycle === "triennially"
+                                  ? parseInt(price) / 36
+                                  : parseInt(price)
+                      )
                       : price}
                   </>
                 )}
@@ -157,18 +160,18 @@ function EachPlans({
                     <s>
                       {price && !isNaN(price)
                         ? parseInt(
-                            billingCycle === "monthly"
-                              ? parseInt(price)
-                              : billingCycle === "semiannually"
+                          billingCycle === "monthly"
+                            ? parseInt(price)
+                            : billingCycle === "semiannually"
                               ? parseInt(price) / 6
                               : billingCycle === "annually"
-                              ? parseInt(price) / 12
-                              : billingCycle === "biennially"
-                              ? parseInt(price) / 24
-                              : billingCycle === "triennially"
-                              ? parseInt(price) / 36
-                              : parseInt(price)
-                          )
+                                ? parseInt(price) / 12
+                                : billingCycle === "biennially"
+                                  ? parseInt(price) / 24
+                                  : billingCycle === "triennially"
+                                    ? parseInt(price) / 36
+                                    : parseInt(price)
+                        )
                         : price}
                     </s>
                   )}
@@ -176,81 +179,76 @@ function EachPlans({
               </div>
 
               <span
-                className={"text-[#5F6368] pb-1.5  text-sm font-normal leading-[22px] tracking-[0.2px] " }
+                className={"text-[#5F6368] pb-1.5  text-sm font-normal leading-[22px] tracking-[0.2px] "}
               >
                 /{duration}
-              </span> 
+              </span>
               <span className="pb-1.5">&nbsp; &nbsp; - </span>
               <p className="text-[#5F6368] ml-2 pb-1.5  text-sm font-normal leading-[22px] tracking-[0.2px]">
-                      {` Rs.${
-                        billingCycle === "monthly"
-                          ? offer && offer === "active"
-                            ? parseInt(price) - parseInt(price) * 0.1
-                            : parseInt(price)
-                          : billingCycle === "annually"
-                          ? offer && offer === "active"
-                            ? parseInt(price) - parseInt(price) * 0.1
-                            : parseInt(price)
-                          : offer && offer === "active"
-                          ? parseInt(price) - parseInt(price) * 0.1
-                          : parseInt(price)
-                      } today.`}
-                    </p>
+                {` Rs.${billingCycle === "monthly"
+                    ? offer && offer === "active"
+                      ? parseInt(price) - parseInt(price) * 0.1
+                      : parseInt(price)
+                    : billingCycle === "annually"
+                      ? offer && offer === "active"
+                        ? parseInt(price) - parseInt(price) * 0.1
+                        : parseInt(price)
+                      : offer && offer === "active"
+                        ? parseInt(price) - parseInt(price) * 0.1
+                        : parseInt(price)
+                  } today.`}
+              </p>
             </div>
 
 
 
-          <Link
-            href={buyLink}
-            className={`py-2 border px-12 rounded-full text-center mt-1 hover:shadow-lg  hover:opacity-90  transition-all duration-300 ease-in-out w-full ${featured ? `${primaryColor} text-white border-0 ${activeBtn} ` : `bg-transparent  ${inActiveBtn}`}`}
-          >
-            <div className={" font-semibold " }>{buttonName}</div>
-          </Link>
-           
-            <div className={" text-[14px] bg-[#BBFFAA] mt-4 px-2 " }>
+            <Link
+              href={buyLink}
+              className={`py-2 border px-12 rounded-full text-center mt-1 hover:shadow-lg  hover:opacity-90  transition-all duration-300 ease-in-out w-full ${featured ? `${primaryColor} text-white border-0 ${activeBtn} ` : `bg-transparent  ${inActiveBtn}`}`}
+            >
+              <div className={" font-semibold "}>{buttonName}</div>
+            </Link>
+
+            <div className={" text-[14px] bg-[#BBFFAA] mt-4 px-2 "}>
               <div className="text-[#1D1D1D] ">
                 {renews ? (
                   <p>{renews}</p>
                 ) : (
                   <>
                     <p className="py-1.5">
-                      {`Renews at ${
-                        offer && offer === "active"
+                      {`Renews at ${offer && offer === "active"
                           ? "different"
                           : renewOption
-                          ? renewOption
-                          : "same"
-                      } price on ${
-                        billingCycle === "monthly"
+                            ? renewOption
+                            : "same"
+                        } price on ${billingCycle === "monthly"
                           ? dateAfter1Month.getDate()
                           : billingCycle === "semiannually"
-                          ? dateAfter6Months.getDate()
-                          : billingCycle === "annually"
-                          ? dateAfter1Year.getDate()
-                          : billingCycle === "biennially"
-                          ? dateAfter2Years.getDate()
-                          : dateAfter3Years.getDate()
-                      } ${
-                        billingCycle === "monthly"
+                            ? dateAfter6Months.getDate()
+                            : billingCycle === "annually"
+                              ? dateAfter1Year.getDate()
+                              : billingCycle === "biennially"
+                                ? dateAfter2Years.getDate()
+                                : dateAfter3Years.getDate()
+                        } ${billingCycle === "monthly"
                           ? months[dateAfter1Month.getMonth()]
                           : billingCycle === "semiannually"
-                          ? months[dateAfter6Months.getMonth()]
-                          : billingCycle === "annually"
-                          ? months[dateAfter1Year.getMonth()]
-                          : billingCycle === "biennially"
-                          ? months[dateAfter2Years.getMonth()]
-                          : months[dateAfter3Years.getMonth()]
-                      }, ${
-                        billingCycle === "monthly"
+                            ? months[dateAfter6Months.getMonth()]
+                            : billingCycle === "annually"
+                              ? months[dateAfter1Year.getMonth()]
+                              : billingCycle === "biennially"
+                                ? months[dateAfter2Years.getMonth()]
+                                : months[dateAfter3Years.getMonth()]
+                        }, ${billingCycle === "monthly"
                           ? dateAfter1Month.getFullYear()
                           : billingCycle === "semiannually"
-                          ? dateAfter6Months.getFullYear()
-                          : billingCycle === "annually"
-                          ? dateAfter1Year.getFullYear()
-                          : billingCycle === "biennially"
-                          ? dateAfter2Years.getFullYear()
-                          : dateAfter3Years.getFullYear()
-                      }.`}
+                            ? dateAfter6Months.getFullYear()
+                            : billingCycle === "annually"
+                              ? dateAfter1Year.getFullYear()
+                              : billingCycle === "biennially"
+                                ? dateAfter2Years.getFullYear()
+                                : dateAfter3Years.getFullYear()
+                        }.`}
                     </p>
                   </>
                 )}

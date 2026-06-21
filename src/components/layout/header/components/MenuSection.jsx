@@ -44,7 +44,7 @@ const MenuSection = React.memo(({
 
       {section.subsection && (
         <>
-          <p className="text-[14px] text-gray-600 font-medium pt-4 mb-4 px-5">
+          <p className="text-[14px] text-gray-500 font-medium pt-4 mb-4 px-5">
             {section.subsection.title}
           </p>
           <ul className="space-y-2">

@@ -31,7 +31,7 @@ function ServiceCard({ item, index }) {
   return (
     <div
       ref={cardRef}
-      className={`flex flex-col items-start space-y-4 transition-all duration-700 ease-out transform ${isVisible
+      className={`flex flex-col items-center justify-center sm:justify-start text-center sm:text-left sm:items-start space-y-4 transition-all duration-700 ease-out transform ${isVisible
           ? 'opacity-100 translate-y-0'
           : 'opacity-0 translate-y-12'
         }`}
@@ -263,7 +263,7 @@ export default function ZoomServicesSection() {
   const visibleServices = showAll ? services : services.slice(0, 9);
 
   return (
-    <section id='services' className="bg-white py-16 px-6 md:px-16 lg:px-24 select-none">
+    <section id='services' className="bg-white py-10 pb-4 px-6 md:px-16 lg:px-24 select-none">
       <div className="container">
 
         {/* Header Title Section */}
@@ -275,7 +275,7 @@ export default function ZoomServicesSection() {
 
         {/* Dynamic Grid Layout Wrapper with explicit height limit transitions */}
         <div
-          className={`grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-14 gap-y-16 relative transition-all duration-500 ease-in-out ${showAll ? 'max-h-[3000px]' : 'max-h-[1600px] md:max-h-[800px] lg:max-h-[620px] overflow-hidden'
+          className={`grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-14 gap-y-16 relative transition-all duration-500 ease-in-out ${showAll ? 'max-h-[3000px]' : 'max-h-[1600px] md:max-h-[800px] lg:max-h-[620px] overflow-hidden'
             }`}
         >
           {visibleServices.map((item, index) => (

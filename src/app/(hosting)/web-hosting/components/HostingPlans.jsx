@@ -1,15 +1,13 @@
 // app/hosting/page.tsx (or your path)
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
+import { useEffect, useMemo, useState } from "react";
 import whmcsData from "../../../../../data/whmcs.json";
 
-import { schoolbellFont } from "@/components/font/schoolbell";
-import Image from "next/image";
+import AdditionalPurchases from "@/app/(zoho)/zoho-crm/component/Additional";
 import { PlanTabs } from "@/components/pricing/PlansTabs";
 import { PlanGrid } from "@/components/pricing/plangrid";
-import AdditionalPurchases from "@/app/(zoho)/zoho-crm/component/Additional";
 import { BillingCycleProvider } from "@/context/BillingCycleContext";
 
 // ==========================================
@@ -218,15 +216,11 @@ function HostingPlans() {
     {
       label: "Web Hosting Plans",
       content: <PlanGrid plans={plans} />,
-    },
-    {
-      label: "Additional Purchases",
-      content: <AdditionalPurchases />, // your existing AdditionalPurchases component
-    },
+    }
   ];
 
   return (
-    <section className="pt-16 bg-[#F8F9FA]" id="plans">
+    <section className="py-16 bg-[#F8F9FA]" id="plans">
       <BillingCycleProvider>
       <div className="container">
         {/* Heading */}

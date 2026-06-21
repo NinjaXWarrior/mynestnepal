@@ -1,21 +1,18 @@
-import PeoplesChoice from "@/components/home/PeoplesChoice";
 import TrustedBy from "@/components/home/TrustedBy";
-
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
+import TopHeader from "@/components/TopHeader";
+import Comparison from "./components/Comparison";
 import FAQS from "./components/FAQS";
+import GoogleWorkspaceUI from "./components/GoogleWorkSpaceSection";
 import NewHero from "./components/NewHero";
 import Plans from "./components/Plans";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
-import Workspaces from "./components/Workspace";
-import WorkspaceCarousel from "./components/WorkSpaceCarousel";
-import WorkspacePlan from "./components/WorkspacePlan";
-import Comparison from "./components/Comparison";
-import WorkspaceSegment from "./components/WorkSpaceSegment";
 import WorkAIComponent from "./components/WorkAIComponent";
-import GoogleWorkSpaceSection from "./components/GoogleWorkSpaceSection";
-import WorkspaceProducts from "./components/WorkspaceProducts";
+import WorkspaceDemo from "./components/WorkspaceDemo";
+import WorkspacePlan from "./components/WorkspacePlan";
+import BusinessBenefits from "./components/BusinessBenefit";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -41,25 +38,23 @@ export const metadata = {
 
 export default async function page() {
   return (
-    <>
+    <div className="bg-[#EBF1FF]">
+      <TopHeader />
       <Header />
       <SEOScript />
       <SEOSchema />
       <NewHero />
       <TrustedBy />
       <Plans />
+      <BusinessBenefits />
+      <Comparison />
+      <WorkspaceDemo />
+      <GoogleWorkspaceUI />
       <WorkspacePlan />
-      <GoogleWorkSpaceSection />
-      <WorkspaceProducts />
-      <Comparison/>
-      {/* <WorkspaceCarousel /> */}
-      {/* <Workspaces /> */}
-      <WorkspaceSegment />
       <WorkAIComponent />
-      <PeoplesChoice />
       <Why />
       <FAQS />
-      
-    </>
+
+    </div>
   );
 }

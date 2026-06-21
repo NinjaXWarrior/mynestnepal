@@ -182,10 +182,10 @@ const Accordion = ({
               <div
                 key={index}
                 onClick={() => toggleAccordion(index)}
-                className="pt-6 pb-6 cursor-pointer transition-all duration-500 first:pt-0"
+                className="py-3 md:py-6 cursor-pointer transition-all duration-500 first:pt-0"
               >
                 <div 
-                  className="flex items-stretch gap-5 pl-4"
+                  className="flex items-stretch gap-5 md:pl-4"
                   style={{
                     borderLeft: isDesktop && isOpen ? `4px solid ${activeBarColor}` : '4px solid transparent'
                   }}
@@ -195,7 +195,7 @@ const Accordion = ({
                       className="flex justify-between items-center w-full focus:outline-none"
                       aria-expanded={isOpen}
                     >
-                      <h3 className={cn("text-[18px] lg:text-[20px] leading-[120%] text-left font-semibold tracking-tight", textColor)}>
+                      <h3 className={cn("text-[16px] lg:text-[20px] leading-[120%] text-left font-semibold tracking-tight", textColor)}>
                         {item.title}
                       </h3>
                       <span className="ml-4 shrink-0">
@@ -207,8 +207,8 @@ const Accordion = ({
                     <div
                       ref={(el) => (contentRefs.current[index] = el)}
                       className={cn(
-                        "overflow-hidden transition-all duration-300 lg:transition-none",
-                        !isDesktop && (isOpen ? "max-h-[1000px] opacity-100" : "max-h-0 opacity-0")
+                        "overflow-hidden transition-all duration-500 ease-in-out lg:transition-none",
+                        !isDesktop && (isOpen ? "max-h-[2000px] opacity-100" : "max-h-0 opacity-0")
                       )}
                       style={isDesktop ? { display: "none", height: 0, opacity: 0 } : undefined}
                     >
@@ -218,7 +218,7 @@ const Accordion = ({
 
                       {/* MOBILE/TABLET ONLY: Image displayed directly inside its item block */}
                       {!isDesktop && isOpen && (
-                        <div className={cn("mt-6 w-full rounded-xl overflow-hidden shadow-sm", imageBg)}>
+                        <div className={cn("mt-6 w-full rounded-xl overflow-hidden shadow-sm transition-all duration-500 ease-in-out", imageBg)}>
                           <div className="relative w-full h-52 sm:h-72">
                             <Image
                               src={item.image}
@@ -361,7 +361,7 @@ const AccordionSection = ({
 
   return (
     <section
-      className={cn("relative container sm:mx-auto rounded-none sm:rounded-[30px] my-12 overflow-hidden", textColor, className)}
+      className={cn("relative container sm:mx-auto rounded-none! sm:rounded-[30px]! my-12 overflow-hidden", textColor, className)}
     >
       {background && <SectionBackground background={background} />}
 
@@ -374,7 +374,7 @@ const AccordionSection = ({
               {badge}
             </span>
           )}
-          <h2 className={cn("mt-6 lg:leading-tight font-bold text-2xl lg:text-4xl tracking-tight", textColor)}>{title}</h2>
+          <h2 className={cn("mt-6 lg:leading-tight font-semibold! text-2xl lg:text-4xl tracking-tight", textColor)}>{title}</h2>
           {description && <p className="mt-2 text-sm opacity-80 max-w-2xl">{description}</p>}
         </div>
 

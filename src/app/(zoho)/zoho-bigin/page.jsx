@@ -2,7 +2,6 @@ import GradientWrapper from "@/app/(microsoft)/microsoft-office-365/components/G
 import TopHeader from "@/components/TopHeader";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
 import TrustedBy from "@/components/home/TrustedBy";
-
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
 import AllInOne from "./components/AllInOne";
@@ -18,7 +17,6 @@ import WhyLtsc from "./components/ZohoFeatures";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
-
   title: "Bigin CRM | Simple & Easy-To-Use CRM by Zoho in Nepal",
   keywords:
     "simple crm, crm pricing, crm for startups, bigin login, bigin zoho, bigin crm, bigin dashboard, nest nepal zoho services, nest nepal zoho support, zoho alternatives free, zoho bigin crm nepal, zoho bigin pricing nepal, zoho bigin services kathmandu, zoho partner kathmandu, zoho distributor kathmandu, zoho partners, zoho alternatives, zoho mail, zoho workspace, affordable crm for startups in nepal, zoho authorized partner nepal, best crm for nepali businesses, simple mobile crm, simple crm system, zoho authorized partners, zoho consulting partner, best sales crm for startups​, official zoho reseller nepal.",
@@ -27,7 +25,6 @@ export const metadata = {
   alternates: {
     canonical: "zoho-bigin/",
   },
-
   openGraph: {
     title: "Bigin CRM | Simple & Easy-To-Use CRM by Zoho in Nepal",
     description:

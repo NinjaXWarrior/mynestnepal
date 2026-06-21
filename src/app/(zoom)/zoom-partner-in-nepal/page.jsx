@@ -1,17 +1,13 @@
 import GradientWrapper from "@/app/(microsoft)/microsoft-office-365/components/GradientWrapper";
 
 import Header from "@/components/layout/header/Header";
+import OtherPartners from "@/components/reusables/OtherPartners";
 import Why from "@/components/reusables/Why";
 import TopHeader from "@/components/TopHeader";
-import CTA from "./components/CTA";
-import FeatureFAQ from "./components/FeatureFAQ";
-import GridSections from "./components/GridSections";
 import HeroSection from "./components/Hero";
 import TextMarquee from "./components/TextMarquee";
 import WhyChoose from "./components/WhyChoose";
-import ZoomPlansBenefits from "./components/ZoomBenefits";
 import ZoomServicesSection from "./components/ZoomFeatures";
-import OtherPartners from "@/components/reusables/OtherPartners";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),

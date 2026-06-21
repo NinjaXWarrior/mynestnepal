@@ -77,6 +77,7 @@ const DesktopNav = ({
           handleNavbarContentState={handleNavbarContentState}
           currentDropdownDescColor={dropdownDescColor}
           currentDropdownHoverBorder={dropdownHoverBorder}
+           desktopNavTextClassName={desktopNavTextClassName}
         />
       </div>
 

@@ -44,7 +44,7 @@ const TrustedBy = ({ bgColor = "", showBorder=true }) => {
 
   return (
     <section className={`${bgColor}`}>
-      <div className=" p-2 lg:p-4 mt-4 container">
+      <div className=" p-2 lg:p-4 pt-4 container">
       {showBorder && <div className="h-0.5 w-full mb-3 lg:mb-0 bg-linear-to-r from-gray-50/50 via-gray-200 to-gray-50/50"/>}
         <div className=" flex justify-center">
           <div className="w-full lg:divide-x-2 divide-[#36415331] flex flex-col lg:flex-row items-center">

@@ -1,15 +1,12 @@
 "use client";
 
-import React, { useEffect, useState, useMemo } from "react";
 import { useBillingCycle } from "@/context/BillingCycleContext";
+import { useEffect, useMemo, useState } from "react";
 import whmcsData from "../../../../../data/whmcs.json";
 
-import { dmsansfont } from "@/components/font/dmsans";
-import { cn } from "@/lib/utils";
-import Image from "next/image";
-import { Check } from "lucide-react";
 import { PlanGrid } from "@/components/pricing/plangrid";
 import { PlanTabs } from "@/components/pricing/PlansTabs";
+import { Check } from "lucide-react";
 import AdditionalPurchases from "../../zoho-crm/component/Additional";
 
 // ---------- Feature arrays (same as original, unchanged) ----------

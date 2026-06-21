@@ -75,15 +75,12 @@ const FloatingIcon = ({
 
 const HeroSection = () => {
   const HERO_LEFT_CONTENT_PROPS = {
-    // Badge Pill 
     badge: {
       show: true,
       text: "Zoom in Nepal",
       className:
         "bg-[#FFFFFF24] text-white",
     },
-
-    // Main Heading (H1)
     h1: [
       {
         text: "Zoom Partner in Nepal for Collaboration ",
@@ -96,9 +93,7 @@ const HeroSection = () => {
       }
     ],
     h1Color: "text-gray-900",
-    h1Size: "text-xl sm:text-2xl md:text-3xl! xl:text-[40px]!",
-
-    // Description Paragraph
+    h1Size: "",
     description:
       "Host private video meetings and improve team communication using unified collaboration tools.",
     descColor: "text-white",
@@ -110,8 +105,6 @@ const HeroSection = () => {
     ],
     featureTextColor: "text-white",
     featureIconColor: "#ffffff",
-
-    // Primary Call-to-Action Button
     primaryBtn: {
       show: true,
       text: "Check Plans",
@@ -120,8 +113,6 @@ const HeroSection = () => {
       className:
         "bg-white text-black  active:scale-95 rounded-lg text-xs sm:text-sm md:text-base px-4 py-2 md:px-6 md:py-3 shadow-sm transition-all duration-200",
     },
-
-    // Secondary Call-to-Action Button
     secondaryBtn: {
       show: true,
       text: "Get a Quotation",
@@ -137,14 +128,14 @@ const HeroSection = () => {
     <section
       className=""
     >
-      <div className="container mx-autop grid grid-cols-1 items-center lg:grid-cols-5 pt-4 lg:py-8">
+      <div className="container mx-autop grid grid-cols-1 pb-6 lg:pb-0 items-center lg:grid-cols-5  pt-4 lg:py-8">
         {/* Left Content Column */}
         <div className="lg:col-span-2">
           <HeroContentLeft {...HERO_LEFT_CONTENT_PROPS} />
         </div>
 
         {/* Right Image Column */}
-        <div className="relative h-fit w-full items-start lg:col-span-3 mb-4 sm:mb-6 lg:mb-0">
+        <div className="relative mt-6 lg:mt-0 h-fit w-full items-start lg:col-span-3 mb-4 sm:mb-6 lg:mb-0">
           <div className="w-full max-w-md mx-auto sm:max-w-xl md:max-w-2xl lg:max-w-none">
             <Image
               src="/revamp/zoom/hero.webp"

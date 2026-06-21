@@ -7,7 +7,7 @@ import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import "./NewHero.css";
 
-export const GoogleWorkspaceWord = ({ className = " ", workspaceClassName = "workspace " , showWorkspace = true }) => (
+export const GoogleWorkspaceWord = ({ className = " ", workspaceClassName = "workspace ", showWorkspace = true }) => (
   <>
     <span className={className}>
       <span className="g">G</span>
@@ -50,10 +50,7 @@ function NewHero() {
   return (
     <div className="relative overflow-hidden">
 
-      <div className="absolute left-gradient top-[25%] -translate-x-[40%]"/>
 
-
-      <div className="absolute right-0 right-gradient top-[25%] translate-x-[40%]"/>
 
       <Modal
         isModalOpen={isModalOpen}
@@ -63,13 +60,21 @@ function NewHero() {
       />
       <section className="  relative">
 
+
+<div className="w-[30vw] h-[45vh] rounded-full blur-[100px] bg-[linear-gradient(90deg,rgba(33,123,254,0.3)_5.18%,rgba(7,142,251,0.3)_31.68%,rgba(172,135,235,0.3)_54.88%,rgba(238,77,93,0.3)_96.92%)] absolute top-1/2 -translate-y-1/2 left-[-20%]"/>
+
+<div className="w-[30vw] h-[45vh] rounded-full blur-[100px] bg-[linear-gradient(90deg,rgba(33,123,254,0.3)_5.18%,rgba(7,142,251,0.3)_31.68%,rgba(172,135,235,0.3)_54.88%,rgba(238,77,93,0.3)_96.92%)] absolute top-1/2  -translate-y-1/2 right-[-20%]"/>
+
         <div className="relative z-3 h-full!   flex flex-col lg:flex-row gap-8  2xl:gap-14 container items-center py-4 sm:py-0    overflow-clip ">
           <div className="flex flex-col justify-center w-full lg:flex-1 gap-4">
-            <span className="  bg-[#4385F324] px-4  py-1 rounded-full font-semibold w-fit">
+            <span className=" px-4  py-1 rounded-full font-semibold w-fit"
+              style={{
+                background: "linear-gradient(90deg, rgba(33, 123, 254, 0.30) -142.06%, rgba(7, 142, 251, 0.30) -12.46%, rgba(172, 135, 235, 0.30) 101%, rgba(238, 77, 93, 0.30) 306.6%), rgba(255, 255, 255, 0.48)"
+              }}>
               Google Workspace
             </span>
             <h1 className={" max-w-lg leading-[110%]! "}>
-             Boost Productivity with  <GoogleWorkspaceWord /> <br className="hidden lg:block"/> in Nepal
+              Boost Productivity with  <GoogleWorkspaceWord /> <br className="hidden lg:block" /> in Nepal
             </h1>
 
             <p
@@ -77,7 +82,7 @@ function NewHero() {
                 "text-[14px] md:text-[18px] leading-[150%] tracking-normal font-normal max-w-lg 2xl:max-w-xl"
               }
             >
-             Experience seamless communication, secure cloud storage, and real-time collaboration with Google Workspace for businesses in Nepal. 
+              Experience seamless communication, secure cloud storage, and real-time collaboration with Google Workspace for businesses in Nepal.
             </p>
 
             <ul className=" space-y-4">
@@ -87,7 +92,7 @@ function NewHero() {
                   className="flex gap-x-1.5 items-center font-normal text-[16px]  "
                 >
                   <button className=" bg-[#4285f4] rounded-full text-white p-1 ">
-                    <Check className="size-[12px]" />
+                    <Check className="size-3" />
                   </button>
 
                   <span className="">{item.title}</span>
@@ -119,11 +124,12 @@ function NewHero() {
 
             <div className="mx-auto">
               <Image
-                src="/revamp/google/hero.webp"
+                src="https://res.cloudinary.com/dltfmxs9j/image/upload/v1782019024/googleworkspace_xm0q3j.webp"
                 alt="ellipse"
                 width={700}
                 height={700}
-                className="lg:min-h-[400px]  object-contain lg:min-w-[650px]"
+                loading="eager"
+                className="lg:min-h-100  object-contain lg:min-w-162.5"
               />
             </div>
           </div>
