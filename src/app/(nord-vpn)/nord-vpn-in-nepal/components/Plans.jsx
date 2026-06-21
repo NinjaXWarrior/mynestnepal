@@ -28,17 +28,17 @@ const Plans = () => {
 
   // Features updated to match the image context
   const features = [
-    "Always know what you have left to spend or save",
-    "Get better insights with reports & real-time alerts",
-    "Make informed decisions about your investment portfolio",
-    "Plan for the future with projected cash flows",
-  ];
+    "Watch home shows and sports from abroad",
+    "Shield against hackers on unsecured networks (like public Wi-Fi)",
+    "Reduce online tracking by hiding your IP address",
+    "Fast browsing, stronger security - your data stays always private."
+  ]
 
   return (
     <div className="container my-10 " id="plans"
     >
-      <div className="flex flex-col items-center rounded-2xl py-16"
-      style={{
+      <div className="flex flex-col items-center rounded-xl sm:rounded-2xl pt-10 sm:pt-16 pb-0 sm:pb-16 px-0 sm:px-16"
+        style={{
           backgroundImage: `
             url('/revamp/nord-vpn/plans-bg.webp')
           `,
@@ -46,19 +46,18 @@ const Plans = () => {
           backgroundPosition: "center",
           backgroundRepeat: "no-repeat"
         }}
-        >
+      >
         {/* Header Section */}
         <div className="text-center space-y-3 mb-10">
           <h2 className={`text-white!`}>
-            Get Nord VPN with Nest Nepal
+            Get NordVPN with Nest Nepal
           </h2>
           <p className={`text-white! text-sm md:text-base max-w-2xl mx-auto`}>
-            Tailored Plans to Elevate and Empower Every Aspect of Your Online Presence
+            Get NordVPN with strong security and reliable performance.
           </p>
         </div>
 
-        {/* Pricing Card */}
-        <div className="w-full max-w-4xl bg-white rounded-2xl shadow-xl p-8 md:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center border border-blue-500/20">
+        <div className="w-full max-w-4xl bg-white rounded-xl  sm:rounded-2xl shadow-xl p-4 sm:p-8 md:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center border-gradient-blue sm:border-0!">
 
           {/* Left Side: Product Info and Pricing */}
           <div className="lg:col-span-6 flex flex-col space-y-8 justify-between h-full lg:border-r lg:border-gray-100 lg:pr-4">
@@ -81,30 +80,30 @@ const Plans = () => {
                     <Image
                       src="/revamp/nord-vpn/mobile.svg"
                       alt="Icon"
-                      width={10}
-                      height={10}
+                      width={18}
+                      height={18}
                       className="object-cover"
                     />
                     Mobile</span>
                   <span className="flex items-center gap-1">
                     <Image
-                      src="/revamp/nord-vpn/world.svg"
+                      src="/revamp/nord-vpn/desktop.svg"
                       alt="Icon"
-                      width={16}
-                      height={16}
+                      width={18}
+                      height={18}
                       className="object-cover"
-                    /> Web</span>
+                    /> Desktop</span>
                 </div>
               </div>
             </div>
 
             <div className="pt-4">
               <div className="flex items-baseline text-[#18181F]">
-                <span className="text-[54px] font-bold tracking-tight mr-2">Rs.</span>
-                <span className="text-[54px] font-bold tracking-tight">
+                <span className="text-[28px] sm:text-[50px] font-bold tracking-tight mr-2">Rs.</span>
+                <span className="text-[28px] sm:text-[50px] font-bold tracking-tight">
                   {plan.price.toLocaleString()}
                 </span>
-                <span className="text-[#18181F99] ml-2 text-base font-medium">/ year</span>
+                <span className="text-[#18181F99] ml-2 text-base font-medium">/user/month</span>
               </div>
               <p className="text-[13px] text-[#494949CC]">Billed annually</p>
             </div>
@@ -124,27 +123,28 @@ const Plans = () => {
             </ul>
 
             {/* Action Buttons */}
-            <div className="flex flex-col sm:flex-row items-center gap-4 pt-2">
+            <div className="flex flex-col sm:flex-row justify-between items-center gap-4 pt-2">
               <Link
                 href="https://myaccount.nestwebhost.com/store/nordvpn/nordvpn-standard"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full sm:w-auto bg-[#E12D19] hover:bg-[#c82413] text-white font-semibold px-8 py-3 rounded-xl transition-all duration-200 text-center shadow-lg shadow-red-500/20"
+                className="w-full sm:w-auto bg-[#E12D19] text-white font-normal px-8 py-3 rounded-xl transition-all duration-200 text-center shadow-lg shadow-red-500/20"
               >
-                Get started
+                Buy Now
               </Link>
-              <Link
-                href="#contact"
-                className="w-full sm:w-auto text-[#1E293B] hover:text-black font-semibold px-6 py-3 transition-colors duration-200 text-center text-sm"
+              <a
+                href="tel:+977 9815111199"
+                className="w-full sm:w-auto text-[#000000] text-base font-normal px-6 py-3 transition-colors duration-200 text-center"
               >
                 Talk to Sales
-              </Link>
+              </a>
             </div>
           </div>
 
         </div>
       </div>
     </div>
+    // </div>
   );
 };
 

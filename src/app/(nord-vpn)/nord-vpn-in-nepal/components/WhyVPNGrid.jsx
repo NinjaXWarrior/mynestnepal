@@ -10,7 +10,7 @@ const WhyVPNGrid = () => {
         {
             id: 'scam-protection',
             title: 'Scam & Phishing Protection',
-            description: 'Automatically block fake websites and malicious links before they load. NordVPN warns you when a site tries to steal your passwords or personal information. Stay safe from fraudulent banking sites, fake shopping portals, and email scams.',
+            description: 'Block fake websites and malicious links before they load. NordVPN warns you when a site tries to steal your passwords or personal information. Stay safe from fraudulent banking sites, fake shopping portals, and email scams.',
             imageSrc: '/revamp/nord-vpn/service1.png',
             imageAlt: 'Scam and phishing protection mockup',
             bgColor: 'bg-[#1D1E20]',
@@ -39,8 +39,8 @@ const WhyVPNGrid = () => {
     const cardsData = [
         {
             id: "global",
-            title: "Global access",
-            description: "9,400+ VPN servers covering 212+ locations — there’s always one nearby for the fastest connection.",
+            title: "Global Server Access",
+            description: "Connect to thousands of secure servers worldwide for fast, private, and unrestricted internet access.",
             linkText: "NordVPN’s servers",
             linkHref: "#servers",
             // Simple custom inline SVG icon matching your blueprint
@@ -52,18 +52,19 @@ const WhyVPNGrid = () => {
         },
         {
             id: "privacy",
-            title: "Privacy",
-            description: "NordVPN offers protection from surveillance, cyberthreats, and dangerous Wi-Fi networks.",
+            title: "Online Privacy",
+            description: "Protect your personal information from tracking, surveillance, and unsecured networks with encrypted connections.",
             linkText: "Tracking prevention",
             linkHref: "#privacy-info",
         },
         {
             id: "security",
-            title: "Security",
+            title: "Advanced Security",
             description: (
                 <>
-                    Use NordVPN on <span className="font-bold text-gray-900">up to 10 devices</span> at the same time <span className="font-bold text-gray-900">or install it on your Wi-Fi router</span> for a 360° home network protection.
+                    Secure your devices against cyber threats with powerful encryption and built-in security features.
                 </>
+
             ),
             linkText: "Secure encryption",
             linkHref: "#security-info",
@@ -71,22 +72,14 @@ const WhyVPNGrid = () => {
     ];
 
     return (
-        <div className="w-full bg-[#F5F8FC] py-16">
+        <div className="w-full bg-[#F5F8FC] py-8 md:py-16">
             <div className="container">
 
                 {/* --- Top Header Line --- */}
                 <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-10">
                     <h2 className="text-[#1E293B]">
-                        Why you should use a VPN
+                        Why Choose NordVPN?
                     </h2>
-                    <Link
-                        href="https://myaccount.nestwebhost.com/store/nordvpn/nordvpn-standard"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="w-fit bg-[#E12D19] hover:bg-[#c82413] text-white font-semibold px-6 py-2.5 rounded-xl transition-all duration-200 text-center shadow-md"
-                    >
-                        Get NordVPN
-                    </Link>
                 </div>
 
                 {/* --- Main Content Split Grid --- */}
@@ -105,15 +98,8 @@ const WhyVPNGrid = () => {
                                     </div>
                                     <h3 className="text-[22px] font-bold text-[#2A2A2D] mb-2">{card.title}</h3>
                                     <p className="text-sm md:text-base text-[#4F5054] leading-relaxed max-w-xl">
-                                        <span className="font-bold">
-                                            9,400+ VPN servers covering 212+ locations</span> — there’s always one nearby for the fastest connection.
+                                       {card.description}
                                     </p>
-                                </div>
-                                <div className="mt-4">
-                                    <Link href={card.linkHref} className="inline-flex items-center gap-1 text-[#3E5FFF] font-semibold hover:text-blue-700 text-sm md:text-base transition-colors group">
-                                        {card.linkText}                                            <CirclePlus color="#3E5FFF" className="w-5 h-5" />
-
-                                    </Link>
                                 </div>
                             </div>
                         ))}
@@ -129,12 +115,7 @@ const WhyVPNGrid = () => {
                                         </p>
 
                                     </div>
-                                    <div className="mt-6">
-                                        <Link href={card.linkHref} className="inline-flex items-center gap-1 text-[#3E5FFF] font-semibold hover:text-blue-700 text-base transition-colors group">
-                                            {card.linkText}
-                                            <CirclePlus color="#3E5FFF" className="w-5 h-5" />
-                                        </Link>
-                                    </div>
+                                   
                                 </div>
                             ))}
                         </div>
@@ -161,8 +142,8 @@ const WhyVPNGrid = () => {
 
                 </div>
 
-              {/* --- Bottom Row: Feature Cards Grid --- */}
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch mt-20">
+                {/* --- Bottom Row: Feature Cards Grid --- */}
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch mt-12 md:mt-20">
                     {SERVICES_DATA.map((service) => (
                         <div
                             key={service.id}

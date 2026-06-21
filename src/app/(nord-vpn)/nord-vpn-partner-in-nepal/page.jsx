@@ -1,14 +1,10 @@
-
 import Header from "@/components/layout/header/Header";
 import Hero from "./components/Hero";
 import Why from "@/components/reusables/Why";
-import Workspace from "./components/Workspace"
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import TextMarquee from "./components/TextMarquee";
 import WhyChoose from "./components/WhyChoose";
-import HowNordVpnHelps from "./components/HowNordVpnHelps";
-import NordVPNServicesGrid from "./components/NordVPNServicesGrid";
 import ServicesSection from "./components/ServicesSection";
 import TopHeader from '@/components/TopHeader'
 import GradientWrapper from "./components/GradientWrapper";
@@ -40,12 +36,8 @@ export const metadata = {
 
 const page = () => {
   return (
-    <div
-    // style={{
-    //   background:"linear-gradient(0deg, #FFF 0%, #FFF 100%)"
-    // }}
-    >
-    <GradientWrapper>
+    <div>
+      <GradientWrapper>
         <TopHeader bgColor='' textColor='#fff' wrapperClassName="border-b border-white/40" />
         <Header
           desktopNavTextClassName="text-[#fff]"
@@ -61,10 +53,8 @@ const page = () => {
       <WhyChoose />
       <NordVPNPartnerSection />
       <ServicesSection />
-    
-      <Why  containerClass="lg:pb-0"/>
+      <Why containerClass="lg:pb-0" />
       <OtherPartners />
-      
     </div>
   );
 };

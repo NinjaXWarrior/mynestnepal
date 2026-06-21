@@ -35,14 +35,13 @@ export default function Access() {
               "font-bold text-[22px] md:text-[40px] sm:leading-[130%] text-[#303030] text-center max-w-[750px] mx-auto "
             }
           >
-            All-in-one digital security solution
-            with premium VPN features
+            All-in-one digital security solution with premium VPN features
           </h2>
           <p
             className={
               "font-medium text-[14px] md:text-lg sm:leading-[140%] text-[#202020] max-w-[750px] mx-auto py-4 text-center "
             }
-          >The most advanced VPN and a next-generation antivirus — all in one digital security app.
+          >Protect your online activity with advanced VPN security, threat protection, and privacy tools designed for everyday digital safety.
           </p>
           <div className="flex flex-col mt-3 gap-3 sm:gap-6">
 
@@ -54,16 +53,6 @@ export default function Access() {
             >
               Get NordVPN
             </Button>
-
-            <div className="flex items-center gap-1">
-              <Image
-                src={"/revamp/nord-vpn/tick.svg"}
-                alt="mountain"
-                width={16}
-                height={16}
-              />
-              <p>30-day money-back guarantee</p>
-            </div>
           </div>
         </div>
       </div>
