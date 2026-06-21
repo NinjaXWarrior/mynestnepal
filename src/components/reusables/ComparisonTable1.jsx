@@ -159,9 +159,10 @@ export default function ComparisonTable1({
     customPeriod,
     headerBg,
     primaryButtonClass,
-    textClass,
-    iconClass,
-    borderClass
+    tabsContainerClass,
+    borderClass,
+    secondaryButtonClassName,
+    primaryButtonClassName
 }) {
     const searchParams = useSearchParams();
     const pathname = usePathname();
@@ -405,7 +406,7 @@ export default function ComparisonTable1({
                                     Select Plan
                                 </div>
 
-                                <div className="flex flex-col xl:flex-row-reverse w-full bg-[#ebeaf8] p-1 rounded-sm"
+                                <div className={` flex flex-col xl:flex-row-reverse w-full bg-[#ebeaf8] p-1 rounded-sm ${tabsContainerClass}`}
 
                                 >
                                     {billingOptions.map((option) => (
@@ -546,7 +547,7 @@ export default function ComparisonTable1({
                                                         rel="noopener noreferrer"
                                                         className={cn(
                                                             "w-full rounded-3xl py-2 lg:py-3 text-sm font-bold transition-colors text-center block border border-gray-200",
-                                                            isFeatured ? "text-white" : "text-black"
+                                                            isFeatured ? "text-white " + primaryButtonClassName : "text-black " + secondaryButtonClassName
                                                         )}
                                                         title={`Buy ${plan.name} with ${billing} billing`}
                                                         aria-label={`Buy ${plan.name} with ${billing} billing`}

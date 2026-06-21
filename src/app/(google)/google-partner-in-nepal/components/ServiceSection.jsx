@@ -13,7 +13,7 @@ export default function ServicesSection() {
       </span>
 
       {/* Headings */}
-      <h2 className="text-4xl sm:text-[44px]! font-bold tracking-tight text-slate-900 mb-4">
+      <h2 className="text-4xl sm:text-[40px]! font-medium! tracking-tight text-slate-900 mb-4">
         What Services Do We Provide?
 
       </h2>
@@ -39,7 +39,7 @@ export default function ServicesSection() {
           {/* Card Meta Content */}
           <div className="px-3 flex-grow flex flex-col justify-between">
             <div>
-              <h3 className="text-3xl font-normal text-zinc-700 mb-4 tracking-tight">
+              <h3 className="text-3xl font-medium text-zinc-700 mb-4 tracking-tight">
                 <span className="font-medium text-blue-600">G</span>
                 <span className="font-medium text-red-500">o</span>
                 <span className="font-medium text-yellow-500">o</span>
@@ -80,7 +80,7 @@ export default function ServicesSection() {
           {/* Card Meta Content */}
           <div className="px-3 flex-grow flex flex-col justify-between">
             <div>
-              <h3 className="text-3xl font-normal  mb-4 tracking-tight">
+              <h3 className="text-3xl font-medium  mb-4 tracking-tight">
                 <span className="font-medium text-blue-600">G</span>
                 <span className="font-medium text-red-500">o</span>
                 <span className="font-medium text-yellow-500">o</span>

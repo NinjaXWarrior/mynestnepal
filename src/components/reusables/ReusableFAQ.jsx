@@ -374,7 +374,7 @@ const AccordionSection = ({
               {badge}
             </span>
           )}
-          <h2 className={cn("mt-6 lg:leading-tight font-bold text-2xl lg:text-4xl tracking-tight", textColor)}>{title}</h2>
+          <h2 className={cn("mt-6 lg:leading-tight font-semibold! text-2xl lg:text-4xl tracking-tight", textColor)}>{title}</h2>
           {description && <p className="mt-2 text-sm opacity-80 max-w-2xl">{description}</p>}
         </div>
 

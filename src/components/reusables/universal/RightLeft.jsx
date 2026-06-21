@@ -67,7 +67,7 @@ function RightLeft(props) {
               {props.subtitle}
             </div>
           )}
-          <h3 className="title text-[22px] text-[#0A1616] sm:text-3xl md:text-4xl font-bold text-left !leading-tight sm:!leading-[44px] md:!leading-[52px] mt-2 max-w-2xl">
+          <h3 className="title text-[22px] text-[#0A1616] sm:text-3xl md:text-4xl font-semibold! text-left !leading-tight sm:!leading-[44px] md:!leading-[52px] mt-2 max-w-2xl">
             {props.title}
           </h3>
           <div className=" sm:text-lg font-normal text-left !leading-[28px] max-w-[650px] text-[#0A1616] mt-2">

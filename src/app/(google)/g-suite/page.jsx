@@ -38,7 +38,7 @@ export const metadata = {
 
 export default async function page() {
   return (
-    <>
+    <div className="bg-[#EBF1FF]">
       <TopHeader />
       <Header />
       <SEOScript />
@@ -55,6 +55,6 @@ export default async function page() {
       <Why />
       <FAQS />
 
-    </>
+    </div>
   );
 }

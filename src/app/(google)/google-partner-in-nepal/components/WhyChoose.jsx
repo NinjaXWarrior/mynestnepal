@@ -55,13 +55,13 @@ export default AWSFeatures;
       <div className="container mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
 
-          <div className="space-y-6 lg:sticky lg:top-0 ">
-            <Image
+          <div className="space-y-6 bg-gray-100 w-full h-full rounded-2xl minh-90 lg:sticky lg:top-0 ">
+            {/* <Image
             src={ImageData.aws.whyChoose}
             height={1200}
             width={600}
             alt="why choose"
-            />
+            /> */}
           </div>
           <div className="w-full space-y-8">
             <h2 className={cn(titleClassName, "bg-transparent!")}>{title}</h2>

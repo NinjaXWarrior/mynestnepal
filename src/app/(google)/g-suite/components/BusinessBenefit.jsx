@@ -1,5 +1,3 @@
-import React from 'react';
-import { Mail, ListTodo, MonitorSmartphone, ShieldCheck, UserPlus, ArrowLeftRight } from 'lucide-react';
 
 export default function BusinessBenefits() {
     const benefits = [
@@ -135,7 +133,7 @@ export default function BusinessBenefits() {
                 <h2 className="text-3xl md:text-4xl! font-normal tracking-tight mb-5">
                     Business benefits
                 </h2>
-                <p className="text-base md:text-lg text-[#3F3F3F] leading-relaxed">
+                <p className="text-base md:text-lg text-[#3F3F3F] leading-relaxed font-medium">
                     Consolidate your apps into one secure suite. Get helpful, personalized AI-first apps for work.
                 </p>
             </div>
@@ -150,12 +148,12 @@ export default function BusinessBenefits() {
                         </div>
 
                         {/* Title */}
-                        <h3 className="text-2xl font-medium text-[#1f1f1f] mb-3 leading-snug">
+                        <h3 className="text-2xl font-medium text-[#1f1f1f] mb-3 ">
                             {benefit.title}
                         </h3>
 
                         {/* Description */}
-                        <p className="text-[18px] text-[#3c4043] leading-relaxed ">
+                        <p className="text-[18px] text-[#3c4043]  ">
                             {benefit.description}
                         </p>
                     </div>
