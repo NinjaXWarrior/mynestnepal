@@ -14,6 +14,7 @@ import WorkspacePlan from "./components/WorkspacePlan";
 import Comparison from "./components/Comparison";
 import WorkspaceSegment from "./components/WorkSpaceSegment";
 import WorkAIComponent from "./components/WorkAIComponent";
+import TopHeader from "@/components/TopHeader";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -40,6 +41,7 @@ export const metadata = {
 export default async function page() {
   return (
     <>
+      <TopHeader />
       <Header />
       <SEOScript />
       <SEOSchema />
@@ -48,14 +50,14 @@ export default async function page() {
       <Plans />
       <WorkspacePlan />
       <PeoplesChoice />
-      <Comparison/>
-      {/* <WorkspaceCarousel /> */}
-      {/* <Workspaces /> */}
-      <WorkspaceSegment />
+      <Comparison />
+      {/* <WorkspaceCarousel />
+      <Workspaces />
+      <WorkspaceSegment /> */}
       <WorkAIComponent />
       <Why />
       <FAQS />
-      
+
     </>
   );
 }

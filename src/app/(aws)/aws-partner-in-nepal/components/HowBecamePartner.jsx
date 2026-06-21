@@ -4,7 +4,7 @@ import React from 'react';
 
 export default function AWSPartnerSection() {
   return (
-    <section className=" py-16 px-4 sm:px-6 lg:px-8 flex justify-center items-center min-h-[400px]">
+    <section className=" py-6 px-4 sm:px-6 lg:px-8 flex justify-center items-center ">
       <div className="container w-full grid  grid-cols-1 lg:grid-cols-2 lg: gap-8 items-center">
         
         {/* Left Side: Orange Badge Card */}
@@ -20,20 +20,17 @@ export default function AWSPartnerSection() {
         {/* Right Side: Text Content */}
         <div className="space-y-4 text-left ">
           <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-gray-950">
-            How Nest Nepal became a partner
+            How did Nest Nepal become a partner for NordVPN?
           </h2>
           
           <div className="space-y-4 text-gray-600 font-medium leading-relaxed  sm:text-lg">
             <p>
-              Enjoy faster load times and a smoother user experience with Nest Nepal's 
-              strategically placed global and local data centers. Whether you're hosting 
-              a personal website or running a business platform, enjoy faster load times 
-              and a smoother user experience with Nest.
+              Nest Nepal joined the AWS Partner Network (APN) to address localized cloud adoption barriers in Nepal. Many developers and organisations struggle to build natively on AWS due to the absence of direct local payment gateways. Nest Nepal resolved this by connecting its infrastructure directly to the global AWS environment, allowing us to officially onboard users and link accounts through the centralised partner portal.
+
             </p>
             <p>
-              We offer reliable web hosting in Nepal with access to local infrastructure, 
-              as well as global data centers in the USA, UK, Singapore, Canada, and more, 
-              so you can deliver the best performance possible.
+             Today, Nest Nepal functions as a localised managed AWS service provider across the region. We combine Amazon's global cloud tools with local NPR billing support and hands-on architectural guidance. Our team provides on-the-ground technical assistance for Nepalese enterprises migrating to the cloud. This strategic evolution turned us into a vital bridge for businesses seeking secure and scalable cloud infrastructure.
+
             </p>
           </div>
         </div>

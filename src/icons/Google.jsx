@@ -1,3 +1,5 @@
+import Image from "next/image"
+
 export const GoogleIcon = (props) => {
     return (
         <svg {...props} xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 16 16">
@@ -8,5 +10,17 @@ export const GoogleIcon = (props) => {
                 <path fill="#43a047" d="M4.255 9.322q1.23 3.057 4.51 2.854a3.94 3.94 0 0 0 1.718-.626q1.148.812 2.202 1.74a6.62 6.62 0 0 1-4.027 1.684a6.4 6.4 0 0 1-1.02 0Q3.82 14.524 2 11.116z" opacity={0.993}></path>
             </g>
         </svg>
+    )
+}
+
+export const GeminiIcon = ({ className }) => {
+    return (
+        <Image
+            src={"https://res.cloudinary.com/dltfmxs9j/image/upload/v1782020695/14550163_dyhrcm.webp"}
+            height={50}
+            width={50}
+            alt="google gemini"
+            className={className}
+        />
     )
 }

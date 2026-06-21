@@ -50,7 +50,7 @@ function NewHero() {
   return (
     <div className="relative overflow-hidden">
 
-      <div className="absolute left-gradient top-[25%] -translate-x-[40%]"/>
+      <div className="absolute left-gradient top-[25%] translate-x-[-40%]"/>
 
 
       <div className="absolute right-0 right-gradient top-[25%] translate-x-[40%]"/>
@@ -87,7 +87,7 @@ function NewHero() {
                   className="flex gap-x-1.5 items-center font-normal text-[16px]  "
                 >
                   <button className=" bg-[#4285f4] rounded-full text-white p-1 ">
-                    <Check className="size-[12px]" />
+                    <Check className="size-3" />
                   </button>
 
                   <span className="">{item.title}</span>
@@ -119,11 +119,11 @@ function NewHero() {
 
             <div className="mx-auto">
               <Image
-                src="/revamp/google/hero.webp"
+                src="https://res.cloudinary.com/dltfmxs9j/image/upload/v1782019024/googleworkspace_xm0q3j.webp"
                 alt="ellipse"
                 width={700}
                 height={700}
-                className="lg:min-h-[400px]  object-contain lg:min-w-[650px]"
+                className="lg:min-h-100  object-contain lg:min-w-162.5"
               />
             </div>
           </div>
