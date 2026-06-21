@@ -42,7 +42,7 @@ const Star = () => {
                 {item.isTrustpilot ? (
                   <p
                     className={
-                      " text-sm leading-4 text-[#191919]  " + dmsansfont
+                      " text-sm leading-4 text-[#191919]  " 
                     }
                   >
                     TrustScore <span className="font-bold">{item.score}</span> |{" "}
@@ -51,7 +51,7 @@ const Star = () => {
                 ) : (
                   <p
                     className={
-                      " text-sm leading-4 text-[#123455]  " + dmsansfont
+                      " text-sm leading-4 text-[#123455]  " 
                     }
                   >
                     <b> {item.score}</b> | <b>{item.reviews} </b>Reviews

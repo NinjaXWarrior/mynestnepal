@@ -1,11 +1,12 @@
 
 import Header from "@/components/layout/header/Header";
-import HeaderReverse from "@/components/layout/headerReverse/HeaderReverse";
-import React from "react";
+import TopHeader from "@/components/TopHeader";
 
 const Layout = ({ children }) => {
   return (
     <div>
+      
+      <TopHeader />
       <Header />
       {children}
       

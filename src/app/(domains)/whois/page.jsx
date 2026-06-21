@@ -1,11 +1,11 @@
-import FAQS from "./components/FAQS";
-import SEOSchema from "./components/SEOSchema";
-import NewHero from "./components/NewHero";
-import WhoIs from "./components/WhoIs";
 import Header from "@/components/layout/header/Header";
+import FAQS from "./components/FAQS";
+import NewHero from "./components/NewHero";
+import SEOSchema from "./components/SEOSchema";
+import WhoIs from "./components/WhoIs";
 
-import TrustedBy from "@/components/home/TrustedBy";
 import Why from "@/components/reusables/Why";
+import TopHeader from "@/components/TopHeader";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -32,10 +32,10 @@ export const metadata = {
 export default async function page() {
   return (
     <>
+    <TopHeader/>
       <Header />
       <SEOSchema />
       <NewHero />
-      <TrustedBy />
       <WhoIs />
       <Why />
       <FAQS />

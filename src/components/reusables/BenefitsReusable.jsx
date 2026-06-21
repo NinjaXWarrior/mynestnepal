@@ -12,7 +12,7 @@ const BenefitsReusable = ({
   return (
     <div className="container my-12">
       <div
-        className={"flex flex-col items-center justify-center " + dmsansfont}
+        className={"flex flex-col items-center justify-center " }
       >
         <div className="text-center font-montserrat font-bold text-[22px] sm:text-4xl md:leading-[50.4px] text-[#242424]">
           <div>

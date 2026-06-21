@@ -77,7 +77,7 @@ const Functionality = () => {
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base leading-6 pt-2 " + dmsansfont
+                  "font-[300] text-sm sm:text-base leading-6 pt-2 " 
                 }
               >
                 Simplify the process of launching Python applications without

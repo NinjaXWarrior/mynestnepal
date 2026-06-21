@@ -32,8 +32,7 @@ const BeginJourney = () => {
             <div className="text-center mb-2">
               <h2
                 className={
-                  "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] md:leading-[120%] text-white max-w-[735px] mx-auto pt-4 " +
-                  montserratfont
+                  "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] md:leading-[120%] text-white max-w-[735px] mx-auto pt-4 " 
                 }
               >
                 Begin Your Data Analytics Journey With Nest Nepal

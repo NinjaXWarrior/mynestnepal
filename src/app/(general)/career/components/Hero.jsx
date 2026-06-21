@@ -51,7 +51,7 @@ const exampleImages = [
     link: "https://unsplash.com/photos/a-table-topped-with-two-wine-glasses-and-plates-Ig0gRAHspV0",
     title: "A table topped with two wine glasses and plates",
   },
-    {
+  {
     url: "/revamp/about/two.webp",
     author: "Branislav Rodman",
     link: "https://unsplash.com/photos/a-black-and-white-photo-of-a-woman-brushing-her-teeth-r1SjnJL5tf0",
@@ -80,22 +80,22 @@ const Preview = () => {
         <h1 className=" z-50 max-w-3xl xl:text-[56px]!">
           Kickstart Your Career <br className="hidden lg:block" /> with Nest Nepal
         </h1>
-      <div className="flex gap-4 items-center">
-           <HoverButton
-                  href="#plans"
-                  aria-label="View available web hosting plans"
-                  className="rounded-lg bg-gradient-to-br! from-[#1A326D] to-[#045DC3] text-white"
-                  variant="default"
-                >
-                  View Plans
-                </HoverButton>
-        <button className=" w-fit z-50 hover:scale-110 transition-transform bg-[#D4E1FF] text-black rounded-full py-3  px-4 cursor-pointer">
-          About Nest Nepal
-        </button>
-      </div>
+        <div className="flex gap-4 items-center">
+          <HoverButton
+            href="#plans"
+            aria-label="View available web hosting plans"
+            className="rounded-lg bg-gradient-to-br! from-[#1A326D] to-[#045DC3] text-white"
+            variant="default"
+          >
+            View Plans
+          </HoverButton>
+          <button className=" w-fit z-50 hover:scale-110 transition-transform bg-[#D4E1FF] text-black rounded-full py-3  px-4 cursor-pointer">
+            About Nest Nepal
+          </button>
+        </div>
       </motion.div>
 
-      <Floating sensitivity={-1} className="overflow-hidden">
+      <Floating sensitivity={-1} className="overflow-hidden pointer-events-none">
         <FloatingElement depth={0.5} className="top-[20%] left-[11%]">
           <motion.img
             initial={{ opacity: 0 }}

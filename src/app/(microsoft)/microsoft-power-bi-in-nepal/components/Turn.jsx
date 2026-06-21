@@ -32,8 +32,7 @@ const Turn = () => {
           </p>
           <div
             className={
-              "font-bold text-[22px] sm:text-[40px] sm:leading-[130%] text-[#303030] " +
-              montserratfont
+              "font-bold text-[22px] sm:text-[40px] sm:leading-[130%] text-[#303030] " 
             }
           >
             Turn Complex Data Into{" "}

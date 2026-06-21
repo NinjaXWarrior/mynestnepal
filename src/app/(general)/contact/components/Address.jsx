@@ -16,7 +16,7 @@ const Address = () => {
         </div>
         <div
           className={
-            "flex flex-col justify-center gap-2 sm:gap-3 py-5 " + dmsansfont
+            "flex flex-col justify-center gap-2 sm:gap-3 py-5 " 
           }
         >
           <h2 className="font-bold text-3xl sm:text-4xl sm:leading-[44px] md:leading-[50.4px] text-[#242424] ">

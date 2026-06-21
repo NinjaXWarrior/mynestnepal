@@ -48,26 +48,13 @@ const SecureSection = () => {
         }
         link="#"
         list={features}
-        image={"/images/optimized/domains/domain_secure1.svg"}
+        image={"/revamp/domains/Background.webp"}
         linkShow={false}
         btnShow={true}
         btn_link={
           "https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
         }
         btnText="Buy a Domain"
-      />
-      <DomainSecureSection
-        list={features2}
-        link={"#"}
-        linkShow={false}
-        image={"/images/optimized/domains/domain_secure2.svg"}
-        title={"Establish Authority with Local Domain Names"}
-        content={
-          "Boost your online presence with Nepal domain extensions. Register a .np domain or other local TLDs to build trust, credibility, and a strong local identity for your business."
-        }
-        btnShow={true}
-        btn_link={"https://api.whatsapp.com/send?phone=9779815111199"}
-        btnText="Contact Us"
       />
     </div>
   );

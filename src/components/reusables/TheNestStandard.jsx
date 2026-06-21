@@ -69,7 +69,7 @@ function TheNestStandard() {
                     </div>
                     <p
                       className={
-                        "text-white text-sm sm:text-base " + dmsansfont
+                        "text-white text-sm sm:text-base " 
                       }
                     >
                       {item.text}

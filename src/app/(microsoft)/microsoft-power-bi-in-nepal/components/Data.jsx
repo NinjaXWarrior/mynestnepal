@@ -56,7 +56,7 @@ const Data = () => {
             <h3 className={"font-semibold text-lg md:text-[22px] leading-tight text-[#303030] "}>
               {feature.title}
             </h3>
-            <p className={"text-sm md:text-base font-medium text-[#565656] leading-[140%] " + dmsansfont}>
+            <p className={"text-sm md:text-base font-medium text-[#565656] leading-[140%] " }>
               {feature.description}
             </p>
           </div>

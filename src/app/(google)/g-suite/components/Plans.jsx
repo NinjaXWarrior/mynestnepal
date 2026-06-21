@@ -200,7 +200,7 @@ function Plans() {
                     : ""
               }
             >
-              <div className={cn(dmsansfont)}>
+              <div >
                 <div className="mt-8 space-y-5">
                   <div>
                     <h3 className="font-semibold">Storage</h3>
@@ -395,7 +395,7 @@ function Plans() {
                     : ""
               }
             >
-              <div className={cn(dmsansfont)}>
+              <div >
                 <div className="mt-8 space-y-5">
                   <div>
                     <h3 className="font-semibold">Storage</h3>
@@ -591,7 +591,7 @@ function Plans() {
                     : ""
               }
             >
-              <div className={cn(dmsansfont)}>
+              <div >
                 <div className="mt-8 space-y-5">
                   <div>
                     <h3 className="font-semibold">Storage</h3>
@@ -774,7 +774,7 @@ function Plans() {
               renews="Our team will contact you with a custom quote as per your requirements."
               savings="contact us for a custom quote"
             >
-              <div className={cn(dmsansfont)}>
+              <div >
                 <div className="mt-8 space-y-5">
                   <div>
                     <h3 className="font-semibold">Storage</h3>

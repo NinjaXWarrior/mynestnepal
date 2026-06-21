@@ -38,8 +38,7 @@ const WebBenefit = ({ title }) => {
           />
           <p
             className={
-              "text-[#3A0A5A] font-medium tracking-wide text-[18px] sm:text-[20px] " +
-              dmsansfont
+              "text-[#3A0A5A] font-medium tracking-wide text-[18px] sm:text-[20px] " 
             }
           >
             Focus on growing business
@@ -61,8 +60,7 @@ const WebBenefit = ({ title }) => {
         <div className="bg-[#FFF9E6] rounded-lg h-full overflow-hidden min-h-auto">
           <div
             className={
-              "font-medium text-[18px] sm:text-[20px] leading-[25px] tracking-wide text-[#5A4B00] p-10 text-center " +
-              dmsansfont
+              "font-medium text-[18px] sm:text-[20px] leading-[25px] tracking-wide text-[#5A4B00] p-10 text-center " 
             }
           >
             Enhanced Security and Protection
@@ -125,8 +123,7 @@ const WebBenefit = ({ title }) => {
         <div className="col-span-1 sm:col-span-2 bg-linear-to-r from-[#B4CCE7] to-[#E4F1FF] grid grid-cols-1 sm:grid-cols-2 rounded-lg">
           <div
             className={
-              "text-[#000076] font-semibold sm:text-xl leading-5 sm:leading-6 tracking-wide flex justify-center items-center px-10 sm:px-20 py-6 lg:max-w-7" +
-              dmsansfont
+              "text-[#000076] font-semibold sm:text-xl leading-5 sm:leading-6 tracking-wide flex justify-center items-center px-10 sm:px-20 py-6 lg:max-w-7" 
             }
           >
             Reliable Uptime. Guarantee.**

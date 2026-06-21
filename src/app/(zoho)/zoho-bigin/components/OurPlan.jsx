@@ -60,7 +60,7 @@ function OurPlan() {
               </li>
             </ul>
             <p
-              className={"text-sm text-[#535353] font-normal mt-6 " + dmsansfont}
+              className={"text-sm text-[#535353] font-normal mt-6 " }
             >
               Local taxes (VAT, GST, etc.) will be charged in addition to the
               prices mentioned.

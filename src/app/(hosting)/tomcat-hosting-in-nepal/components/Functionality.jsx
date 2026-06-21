@@ -45,7 +45,7 @@ const Functionality = () => {
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base leading-6 pt-2 " + dmsansfont
+                  "font-[300] text-sm sm:text-base leading-6 pt-2 " 
                 }
               >
                 Nest Nepal simplifies with a 1-click install, offering over 150
@@ -78,7 +78,7 @@ const Functionality = () => {
               </p>
               <p
                 className={
-                  "font-[300]text-sm sm:text-base leading-6 pt-2 " + dmsansfont
+                  "font-[300]text-sm sm:text-base leading-6 pt-2 " 
                 }
               >
                 Delivers blazing-fast performance, with seamless connectivity
@@ -186,7 +186,7 @@ const Functionality = () => {
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base  pt-2 max-w-sm " + dmsansfont
+                  "font-[300] text-sm sm:text-base  pt-2 max-w-sm " 
                 }
               >
                 Secure your website with a free SSL certificate, ensuring

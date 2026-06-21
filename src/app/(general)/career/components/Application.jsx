@@ -61,7 +61,7 @@ export default function ApplicationJourney() {
         </h2>
         <p
           className={
-            "text-lg lg:text-[24px] mt-2 !leading-[140%] " + dmsansfont
+            "text-lg lg:text-[24px] mt-2 !leading-[140%] " 
           }
         >
           Hear what our employees have to say about Nest Nepal

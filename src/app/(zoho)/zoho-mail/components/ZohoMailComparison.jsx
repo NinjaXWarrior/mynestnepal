@@ -3,15 +3,13 @@
 import ComparisonSection from "@/components/reusables/ReusableComparison";
 import { useState } from "react";
 
-// ─── Billing cycle helpers ────────────────────────────────────────────────────
+// ─── Billing helper (same as your mail example) ──────────────────────────────
 function getRenewalDate(billingCycle) {
   const now = new Date();
   const d = new Date(now);
-
   if (billingCycle === "monthly") d.setMonth(d.getMonth() + 1);
   else if (billingCycle === "annually") d.setFullYear(d.getFullYear() + 1);
   else if (billingCycle === "triennially") d.setFullYear(d.getFullYear() + 3);
-
   return d.toLocaleDateString("en-US", {
     day: "numeric",
     month: "long",
@@ -19,178 +17,156 @@ function getRenewalDate(billingCycle) {
   });
 }
 
-// ─── Static plan data ─────────────────────────────────────────────────────────
-const CRM_PLANS = [
+// ─── Static plan data (converted from your earlier Zoho Page design) ────────
+const ZOHO_PAGE_PLANS = [
   {
-    planName: "CRM Standard",
+    planName: "Starter",
     price: {
-      monthly: 1200,
-      annually: 11520,
-      triennially: 25920,
+      monthly: 500,         // example: ₹500/mo
+      annually: 4800,       // ₹400/mo
+      triennially: 10800,   // ₹300/mo
     },
-    planLink:
-      "https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-thikka",
+    planLink: "#",
     features: [
-      "1",
-      "5 GB",
-      "Unlimited",
-      "Weekly",
-      "10",
-      "✓",
-      "10",
-      "✓",
-      "✓",
-      "✓",
-      "✓",
-      "✓",
-      "✓",
-      "Single",
-      "✓",
-      "2 GB",
-      "-",
-      "-",
-      "-",
-      "-",
+      "1",              // Landing Pages
+      "-",              // Pop-ups & Sticky Bars
+      "-",              // Custom Domain
+      "✓",              // SSL Certificate
+      "500",            // Subscribers
+      "✓",              // Drag & Drop Editor
+      "-",              // A/B Testing
+      "✓",              // Countdown Timer
+      "Basic",          // Built-in Analytics
+      "-",              // Custom Code
+      "Basic",          // Email Marketing
+      "-",              // Zoho CRM Sync
+      "-",              // Payment Gateways
+      "-",              // Webhooks & API
+      "-",              // Zapier Integration
+      "-",              // 24/7 Chat Support
+      "-",              // Phone Support
+      "-",              // 99.9% Uptime SLA
+      "✓",              // GDPR Compliance
+      "-",              // Team Accounts
     ],
   },
   {
-    planName: "CRM lorem",
+    planName: "Professional",
     price: {
-      monthly: 2400,
-      annually: 23040,
-      triennially: 51840,
+      monthly: 1500,
+      annually: 14400,
+      triennially: 32400,
     },
-    planLink:
-      "https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-ramro",
+    planLink: "#",
     features: [
-      "5",
-      "Unlimited",
-      "Unlimited",
-      "Daily",
-      "30",
-      "✓",
-      "50",
-      "✓",
-      "✓",
-      "✓",
-      "✓",
-      "✓",
-      "✓",
-      "Single",
-      "✓",
-      "2 GB",
-      "-",
-      "-",
-      "✓",
-      "-",
+      "10",             // Landing Pages
+      "✓",              // Pop-ups & Sticky Bars
+      "✓",              // Custom Domain
+      "✓",              // SSL Certificate
+      "10,000",         // Subscribers
+      "✓",              // Drag & Drop Editor
+      "-",              // A/B Testing
+      "✓",              // Countdown Timer
+      "Basic",          // Built-in Analytics
+      "✓",              // Custom Code
+      "Basic",          // Email Marketing
+      "✓",              // Zoho CRM Sync
+      "-",              // Payment Gateways
+      "-",              // Webhooks & API
+      "✓",              // Zapier Integration
+      "✓",              // 24/7 Chat Support
+      "-",              // Phone Support
+      "✓",              // 99.9% Uptime SLA
+      "✓",              // GDPR Compliance
+      "-",              // Team Accounts
     ],
   },
   {
-    planName: "CRM lorem",
+    planName: "Business",
     price: {
-      monthly: 4800,
-      annually: 46080,
-      triennially: 103680,
+      monthly: 2500,
+      annually: 24000,
+      triennially: 54000,
     },
-    planLink:
-      "https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-babaal",
+    planLink: "#",
     features: [
-      "Unlimited",
-      "Unlimited",
-      "Unlimited",
-      "Daily",
-      "Unlimited",
-      "Unlimited",
-      "Unlimited",
+      "50",             // Landing Pages
       "✓",
       "✓",
       "✓",
+      "50,000",
       "✓",
+      "✓",              // A/B Testing
       "✓",
+      "Advanced",        // Analytics
       "✓",
-      "Multiple",
+      "Advanced",        // Email Marketing
       "✓",
-      "2 GB",
-      "✓",
+      "✓",              // Payment Gateways
+      "-",              // Webhooks & API
       "✓",
       "✓",
       "-",
+      "✓",
+      "✓",
+      "✓",              // Team Accounts
     ],
   },
   {
-    planName: "CRM lorem",
+    planName: "Enterprise",
     price: {
-      monthly: 8000,
-      annually: 76800,
-      triennially: 172800,
+      monthly: 5000,
+      annually: 48000,
+      triennially: 108000,
     },
-    planLink:
-      "https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-babaal",
+    planLink: "#",
     features: [
-      "Unlimited",
-      "Unlimited",
-      "Unlimited",
-      "Daily",
-      "Unlimited",
-      "Unlimited",
-      "Unlimited",
+      "Unlimited",      // Landing Pages
       "✓",
       "✓",
       "✓",
+      "Unlimited",      // Subscribers
       "✓",
       "✓",
       "✓",
-      "Multiple",
+      "Advanced",
       "✓",
-      "4 GB",
-      "✓",
-      "✓",
+      "Advanced",
       "✓",
       "✓",
+      "✓",              // Webhooks & API
+      "✓",
+      "✓",
+      "✓",              // Phone Support
+      "✓",
+      "✓",
+      "✓",              // Team Accounts
     ],
   },
 ];
 
-const CRM_FEATURES = [
-  // "Websites",
-  // "NVMe SSD Storage",
-  // "Bandwidth",
-  // "Backups",
-  // "MySQL Databases",
-  // "Free SSL Certificate",
-  // "Email Accounts",
-  // "cPanel + 1-Click Install",
-  // "Managed WordPress",
-  // "Multiple PHP Versions",
-  // "PHP, Node.js & Python Support",
-  // "Free Website Migration",
-  // "24/7 Support",
-  // "Data Centers",
-  // "99.9% Uptime",
-  // "LVE RAM",
-  // "Free .COM/.NET/.ORG Domain",
-  // "Anycast Nameservers",
-  // "SSH Access",
-  // "Google Workspace Account",
-  "Lorem ipsum",
-  "Lorem ipsum",
-  "Lorem ipsum",
-  "Lorem ipsum",
-  "Lorem ipsum",
-  "Lorem ipsum",
-  "Lorem ipsum",
-  "Lorem ipsum",
-  "Lorem ipsum",
-  "Lorem ipsum",
-  "Lorem ipsum",
-  "Lorem ipsum",
-  "Lorem ipsum",
-  "Lorem ipsum",
-  "Lorem ipsum",
-  "Lorem ipsum",
-  "Lorem ipsum",
-  "Lorem ipsum",
-  "Lorem ipsum",
+// Flat list of feature labels (in the same order as the arrays above)
+const ZOHO_PAGE_FEATURES = [
+  "Landing Pages",
+  "Pop-ups & Sticky Bars",
+  "Custom Domain",
+  "SSL Certificate",
+  "Subscribers",
+  "Drag & Drop Editor",
+  "A/B Testing",
+  "Countdown Timer",
+  "Built-in Analytics",
+  "Custom Code (HTML/CSS/JS)",
+  "Email Marketing Integration",
+  "Zoho CRM Sync",
+  "Payment Gateways",
+  "Webhooks & API Access",
+  "Zapier Integration",
+  "24/7 Chat Support",
+  "Phone Support",
+  "99.9% Uptime SLA",
+  "GDPR Compliance",
+  "Team Accounts",
 ];
 
 const BILLING_CYCLES = [
@@ -211,23 +187,22 @@ const TERM_LABEL_MAP = {
   triennially: "3 Year",
 };
 
-// ─── Page ─────────────────────────────────────────────────────────────────────
-export default function ZohoMailComparison() {
+// ─── Page component ──────────────────────────────────────────────────────────
+export default function ZohoPageComparison() {
   const [billingCycle, setBillingCycle] = useState("annually");
 
   return (
     <div>
-      {/* The reusable comparison section */}
       <ComparisonSection
-        plans={CRM_PLANS}
-        features={CRM_FEATURES}
+        plans={ZOHO_PAGE_PLANS}
+        features={ZOHO_PAGE_FEATURES}
         billingCycle={billingCycle}
-        currencySymbol="रू."
+        currencySymbol="रू."        // or "$" / "₹"
         savingsMap={SAVINGS_MAP}
         termLabelMap={TERM_LABEL_MAP}
         renewalDateString={getRenewalDate(billingCycle)}
-        headerTitle="Lorem"
-        colsOnDesktop={3}
+        headerTitle="Zoho Pages"
+        colsOnDesktop={4}           // adjust as needed
         colsOnMobile={1}
         buttonLabel="Select Plan"
         buttonClassName="hover:bg-[#E42527] hover:border-[#E42527]"

@@ -162,7 +162,7 @@ function NewHero() {
               />
             </div>
 
-            <div className={"flex-1 " + dmsansfont}>
+            <div className={"flex-1 " }>
               <h2 className="text-sm font-bold">Book Appointment</h2>
               <p className="text-[12px] font-medium mt-2 mb-3 text-[#393939]">
                 Speak with our experts about your goals.

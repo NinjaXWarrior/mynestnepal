@@ -10,8 +10,7 @@ function NewBenefit({ title }) {
         <div className="text-center">
           <h2
             className={
-              "text-[22px] sm:text-4xl font-bold sm:leading-[44px] md:leading-[48px] " +
-              montserratfont
+              "text-[22px] sm:text-4xl font-bold sm:leading-[44px] md:leading-[48px] " 
             }
           >
             {title ? title : "Benefits of Python Hosting"}
@@ -34,7 +33,7 @@ function NewBenefit({ title }) {
               </p>
               <p
                 className={
-                  "text-[#252222] mt-1 text-sm sm:text-base " + dmsansfont
+                  "text-[#252222] mt-1 text-sm sm:text-base " 
                 }
               >
                 Seamless Teamwork with Instant Updates
@@ -57,7 +56,7 @@ function NewBenefit({ title }) {
               </p>
               <p
                 className={
-                  "text-[#252222] mt-1 text-sm sm:text-base " + dmsansfont
+                  "text-[#252222] mt-1 text-sm sm:text-base " 
                 }
               >
                 Avoid launching unapproved content
@@ -81,7 +80,7 @@ function NewBenefit({ title }) {
               </p>
               <p
                 className={
-                  "text-[#252222] mt-1 text-sm sm:text-base " + dmsansfont
+                  "text-[#252222] mt-1 text-sm sm:text-base " 
                 }
               >
                 Avoid launching unapproved content
@@ -104,7 +103,7 @@ function NewBenefit({ title }) {
               </p>
               <p
                 className={
-                  "text-[#252222] mt-1 text-sm sm:text-base " + dmsansfont
+                  "text-[#252222] mt-1 text-sm sm:text-base " 
                 }
               >
                 Each deploy gets its own unique link. Rollback to any previous
@@ -128,7 +127,7 @@ function NewBenefit({ title }) {
               </p>
               <p
                 className={
-                  "text-[#252222] mt-1 text-sm sm:text-base " + dmsansfont
+                  "text-[#252222] mt-1 text-sm sm:text-base " 
                 }
               >
                 Pages optimized for fast performance.

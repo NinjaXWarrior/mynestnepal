@@ -336,8 +336,7 @@ const Hero = ({ job_id }) => {
             <div className="mt-10">
               <h3
                 className={
-                  "font-bold text-[22px] sm:text-3xl lg:text-[40px] leading-[130%] text-black " +
-                  montserratfont
+                  "font-bold text-[22px] sm:text-3xl lg:text-[40px] leading-[130%] text-black " 
                 }
               >
                 Additional Requirements

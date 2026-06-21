@@ -179,8 +179,7 @@ export default function HowToMigrate() {
               </p>
               <h3
                 className={
-                  "text-[22px] sm:text-3xl leading-10 lg:text-[38px] text-black font-bold " +
-                  montserratfont
+                  "text-[22px] sm:text-3xl leading-10 lg:text-[38px] text-black font-bold " 
                 }
               >
                 {steps[currentStep].title}

@@ -1,6 +1,5 @@
 import PeoplesChoice from "@/components/home/PeoplesChoice";
 import TrustedBy from "@/components/home/TrustedBy";
-
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
 import FAQS from "./components/FAQS";
@@ -13,6 +12,9 @@ import ZohoAccordian from "./components/ZohoAccordian";
 import ZohoCarousel from "./components/ZohoCarousel";
 import ZohoComparison from "./components/ZohoComparison";
 import ZohoTools from "./components/ZohoTools";
+import DashboardCustomizer from "./components/DragableSection";
+import { BillingCycleProvider } from "@/context/BillingCycleContext";
+import { Suspense } from "react";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -38,22 +40,34 @@ export const metadata = {
 
 export default async function page() {
   return (
-    <>
+    <div
+      style={{
+        background: "linear-gradient(0deg, rgba(245, 247, 215, 0.20) 0%, rgba(245, 247, 215, 0.20) 100%)"
+      }}
+    >
       <Header />
       <SEOScript />
       <SEOSchema />
       <NewHero />
       <TrustedBy />
-      <Plans />
+      <BillingCycleProvider>
+        <Suspense>
+
+          <Plans />
+        </Suspense>
+      </BillingCycleProvider>
       <TeamCollaboration />
       <ZohoTools />
+      <DashboardCustomizer />
       <ZohoAccordian />
-      <ZohoComparison />
+      <Suspense>
+        <ZohoComparison />
+      </Suspense>
       <ZohoCarousel />
-      <PeoplesChoice />
-      <Why />
+      <PeoplesChoice bgColor="#FDF6F2" />
+      <Why containerClass="md:mb-0!" />
       <FAQS />
-      
-    </>
+
+    </div>
   );
 }

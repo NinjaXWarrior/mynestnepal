@@ -1,4 +1,3 @@
-import HoverButton from '@/components/ui/HoverButton';
 import Image from 'next/image';
 import Link from 'next/link';
 import React from 'react';
@@ -190,15 +189,25 @@ z"/>
   ];
 
   return (
-    <section className="relative w-full   flex items-center overflow-hidden px-6 py-8 md:px-16 lg:px-24 r ">
+    <section className="relative w-full min-h-[650px] md:min-h-[720px]  flex items-center overflow-hidden px-6 py-8 md:px-16 lg:px-24 r ">
 
-
+      {/* <div className="absolute inset-0">
+        <div className="h-full w-full relative">
+          <Image
+            src="/revamp/zoho/gradient.webp"
+            alt="Zoho Partners Background"
+            layout="fill"
+            objectFit="cover"
+            className="object-cover  select-none pointer-events-none"
+          />
+        </div>
+      </div> */}
 
       <div className="container mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
 
         {/* Left Side: Content Column */}
         <div className="lg:col-span-6 flex flex-col items-start space-y-6">
-          <span className="bg-white/48  px-4 py-1.5 rounded-full text-xs font-bold text-gray-700  border-white/80 tracking-wide ">
+          <span className="bg-white/60 backdrop-blur-md px-4 py-1.5 rounded-full text-xs font-bold text-gray-700 border border-white/80 tracking-wide shadow-sm">
             Partners
           </span>
 
@@ -213,18 +222,18 @@ z"/>
           {/* Action Buttons */}
           <div className="flex flex-wrap gap-4 pt-2 w-full sm:w-auto">
             <a href="https://wa.me/+9779815111199">
-            <HoverButton className="bg-[#0067FF]  text-white font-semibold   transition  text-center w-full sm:w-auto text-sm">
+            <button className="bg-[#0061FF] hover:bg-blue-700 text-white font-semibold px-7 py-3 rounded-xl transition  text-center w-full sm:w-auto text-sm">
               Talk to an Expert 
-            </HoverButton>
+            </button>
             </a>
             <a href="#all-products">
 
-            <HoverButton variant='outline' className=" text-[#202020]! border border-[#202020]! font-semibold   transition text-center w-full sm:w-auto text-sm flex items-center justify-center gap-2">
+            <button className="bg-white/40 hover:bg-white/60 active:bg-white/80 text-gray-800 font-semibold px-7 py-3.5 rounded-xl border border-gray-300 transition text-center w-full sm:w-auto text-sm flex items-center justify-center gap-2">
               Explore  Products
               <svg className="w-3.5 h-3.5 text-gray-600" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
               </svg>
-            </HoverButton>
+            </button>
             </a>
           </div>
 

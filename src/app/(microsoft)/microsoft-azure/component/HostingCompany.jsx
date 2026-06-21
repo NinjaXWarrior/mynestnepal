@@ -46,12 +46,12 @@ const HostingCompany = () => {
           >
             <div
               className={
-                "py-2 flex justify-between w-full outline-none " + dmsansfont
+                "py-2 flex justify-between w-full outline-none " 
               }
             >
               <input
                 placeholder="Search Knowledgebase"
-                className={"outline-none w-full " + dmsansfont}
+                className={"outline-none w-full " }
                 value={knowledgebaseSearch}
                 onChange={(e) => setKnowledgebaseSearch(e.target.value)}
               />

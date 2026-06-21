@@ -107,14 +107,14 @@ function EachPlans({
               </span>
             </div>
 
-            <span className={"text-lg font-medium text-[#707070] " + dmsansfont}>
+            <span className={"text-lg font-medium text-[#707070] " }>
               /{duration}
             </span>
           </div>
           <div className="flex items-center justify-center w-full">
             <span
               className={
-                "text-[#242424] font-medium text-sm px-2 py-0.5 " + dmsansfont
+                "text-[#242424] font-medium text-sm px-2 py-0.5 " 
               }
             >
               {savings}
@@ -122,8 +122,7 @@ function EachPlans({
           </div>
           <div
             className={
-              "text-[14.5px] py-3 text-[#939393] font-light leading-6 text-center " +
-              dmsansfont
+              "text-[14.5px] py-3 text-[#939393] font-light leading-6 text-center " 
             }
           >
             {productMoto}
@@ -132,7 +131,7 @@ function EachPlans({
             href={buyLink}
             className="py-2 border-2 px-12 text-center mt-1 hover:shadow-lg bg-red-600 text-white hover:text-white hover:bg-red-500 hover:border-red-500 border-red-600 rounded-xl transition-all duration-300 ease-in-out w-full"
           >
-            <div className={"font-semibold " + dmsansfont}>{buttonName}</div>
+            <div className={"font-semibold " }>{buttonName}</div>
           </Link>
         </div>
         <div

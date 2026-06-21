@@ -44,8 +44,7 @@ const Functionality = () => {
           </div>
           <p
             className={
-              "font-[300] text-sm sm:text-base text-[#393939] text-center py-6 px-4 " +
-              dmsansfont
+              "font-[300] text-sm sm:text-base text-[#393939] text-center py-6 px-4 " 
             }
           >
             Work from desktop, mobile, or tablet with a seamless experience.
@@ -179,8 +178,7 @@ const Functionality = () => {
           </div>
           <p
             className={
-              "font-[300] text-sm sm:text-base text-[#393939] text-center py-6 px-4 max-w-[560px] mx-auto " +
-              dmsansfont
+              "font-[300] text-sm sm:text-base text-[#393939] text-center py-6 px-4 max-w-[560px] mx-auto " 
             }
           >
             Secure business email with Zoho Mail, plus chat and video calls via

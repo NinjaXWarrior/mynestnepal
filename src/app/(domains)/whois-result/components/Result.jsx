@@ -72,7 +72,7 @@ const Result = () => {
                   >
                     <Globe /> Domain Information
                   </div>
-                  <table className={"whois-data " + dmsansfont}>
+                  <table className={"whois-data " }>
                     <tr>
                       <td>
                         <div className="px-8">
@@ -179,7 +179,7 @@ const Result = () => {
                   >
                     <User /> Registrant Contact
                   </div>
-                  <table className={"whois-data " + dmsansfont}>
+                  <table className={"whois-data " }>
                     <tr>
                       <td>
                         <div className="px-8">
@@ -290,7 +290,7 @@ const Result = () => {
                   >
                     <Lock /> Administrative Contact
                   </div>
-                  <table className={"whois-data " + dmsansfont}>
+                  <table className={"whois-data " }>
                     <tr>
                       <td>
                         <div className="px-8">
@@ -401,7 +401,7 @@ const Result = () => {
                   >
                     <Settings /> Technical Contact
                   </div>
-                  <table className={"whois-data " + dmsansfont}>
+                  <table className={"whois-data " }>
                     <tr>
                       <td>
                         <div className="px-8">
@@ -513,7 +513,7 @@ const Result = () => {
                 >
                   RAW WHOIS Data
                 </div>
-                <table className={" " + dmsansfont}>
+                <table className={" " }>
                   <tr>
                     <td>
                       <div className="px-8">
