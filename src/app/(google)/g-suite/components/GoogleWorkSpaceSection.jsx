@@ -1,7 +1,7 @@
 "use client";
 import React, { useState } from 'react';
 
-export default function OfficeLTSCSection() {
+export default function GoogleWorkSpaceSection() {
   const [isPlaying, setIsPlaying] = useState(true);
 
   return (

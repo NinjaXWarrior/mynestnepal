@@ -1,0 +1,103 @@
+"use client"
+import Image from 'next/image';
+import Link from 'next/link';
+import React, { useState } from 'react';
+import Modal from "@/components/reusables/Modal";
+import HoverButton from '@/components/ui/HoverButton';
+
+export default function WorkspaceProducts() {
+    const [isModalOpen, setIsModalOpen] = useState(false);
+    const [activeTab, setActiveTab] = useState("default");
+
+    // Array matching the SVG files visible in your directory structure
+    const appIcons = [
+        { name: "Copilot", src: "/revamp/microsoft-365/copilot.svg" },
+        { name: "Excel", src: "/revamp/microsoft-365/excel.svg" },
+        { name: "PowerPoint", src: "/revamp/microsoft-365/powerpoint.svg" },
+        { name: "Outlook", src: "/revamp/microsoft-365/outlook.svg" },
+        { name: "OneNote", src: "/revamp/microsoft-365/onenote.svg" },
+        { name: "Defender", src: "/revamp/microsoft-365/defender.svg" },
+        { name: "OneDrive", src: "/revamp/microsoft-365/onedrive.svg" },
+        { name: "Clipchamp", src: "/revamp/microsoft-365/clipchamp.svg" },
+        { name: "Designer", src: "/revamp/microsoft-365/designer.svg" },
+        { name: "Planner", src: "/revamp/microsoft-365/planner.svg" },
+        { name: "Teams", src: "/revamp/microsoft-365/teams.svg" },
+        { name: "Word", src: "/revamp/microsoft-365/word.svg" }
+    ];
+    return (
+        <>
+            <Modal
+                isModalOpen={isModalOpen}
+                setIsModalOpen={setIsModalOpen}
+                activeTab={activeTab}
+                setActiveTab={setActiveTab}
+            />
+            <section className="py-12 px-4 sm:px-6 lg:px-8 ">
+                <div className="container mx-auto text-center">
+
+                    <h2 className="text-3xl sm:text-4xl lg:text-5xl font-semibold text-slate-900 tracking-tight">
+                        Get the Full Microsoft 365 Experience
+                    </h2>
+                    <p className="mt-6 max-w-3xl mx-auto text-base sm:text-lg text-slate-600 font-normal leading-relaxed">
+                        Bring together productivity, collaboration, communication, and AI-powered capabilities in one powerful platform.
+                    </p>
+
+                    {/* Dynamically Rendered App Icon Row */}
+                    <div className="mt-10 mb-6 flex flex-wrap justify-center items-center gap-6 lg:gap-8 mx-auto">
+                        {appIcons.map((icon, idx) => (
+                            <div key={idx} className="flex flex-col items-center justify-center min-w-[65px]">
+                                <div className="relative w-10 h-10 transition-transform duration-200 hover:scale-110">
+                                    <Image
+                                        src={icon.src}
+                                        alt={`${icon.name} icon`}
+                                        fill
+                                        className="object-contain"
+                                    />
+                                </div>
+                                <span className="text-xs text-slate-600 mt-2 font-medium">
+                                    {icon.name}
+                                </span>
+                            </div>
+                        ))}
+                    </div>
+
+                    <div className="flex flex-wrap gap-3 md:gap-4 items-center justify-center mx-auto mb-5 mt-4 md:mb-6 lg:mb-8">
+                        <HoverButton
+                            href="/microsoft-partner-in-nepal"
+                            className={`inline-flex items-center justify-center font-medium text-xs sm:text-sm md:text-base px-4 py-2 md:px-5 md:py-2.5 rounded bg-[#0067b8]`}
+                        >
+                            Learn More
+                        </HoverButton>
+
+                        {/* 3. Button triggers the local state directly */}
+                        <HoverButton
+                            type="button"
+                            variant="outline"
+                            onClick={() => setIsModalOpen(true)}
+                            className={`inline-flex items-center justify-center font-medium text-xs sm:text-sm md:text-base gap-1.5 md:gap-2 px-4 py-2 md:px-5 md:py-2.5 rounded  border border-slate-300 transition-colors}`}
+                        >
+                            <span className="flex items-center gap-2">
+                                Request Pricing
+                                <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="16"
+                                    height="16"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    strokeWidth="2"
+                                    strokeLinecap="round"
+                                    strokeLinejoin="round"
+                                    className="lucide lucide-move-up-right w-3.5 h-3.5 md:w-4 md:h-4"
+                                >
+                                    <path d="M13 5H19V11" />
+                                    <path d="M19 5L5 19" />
+                                </svg>
+                            </span>
+                        </HoverButton>
+                    </div>
+                </div>
+            </section>
+        </>
+    );
+}
