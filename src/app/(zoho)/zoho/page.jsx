@@ -14,6 +14,7 @@ import ZohoComparison from "./components/ZohoComparison";
 import ZohoTools from "./components/ZohoTools";
 import DashboardCustomizer from "./components/DragableSection";
 import { BillingCycleProvider } from "@/context/BillingCycleContext";
+import { Suspense } from "react";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -39,10 +40,10 @@ export const metadata = {
 
 export default async function page() {
   return (
-    <div 
-    style={{
-      background:"linear-gradient(0deg, rgba(245, 247, 215, 0.20) 0%, rgba(245, 247, 215, 0.20) 100%)"
-    }}
+    <div
+      style={{
+        background: "linear-gradient(0deg, rgba(245, 247, 215, 0.20) 0%, rgba(245, 247, 215, 0.20) 100%)"
+      }}
     >
       <Header />
       <SEOScript />
@@ -50,19 +51,23 @@ export default async function page() {
       <NewHero />
       <TrustedBy />
       <BillingCycleProvider>
-        
-      <Plans />
+        <Suspense>
+
+          <Plans />
+        </Suspense>
       </BillingCycleProvider>
       <TeamCollaboration />
       <ZohoTools />
       <DashboardCustomizer />
       <ZohoAccordian />
-      <ZohoComparison />
+      <Suspense>
+        <ZohoComparison />
+      </Suspense>
       <ZohoCarousel />
-      <PeoplesChoice bgColor="#FDF6F2"/>
-      <Why containerClass="md:mb-0!"/>
+      <PeoplesChoice bgColor="#FDF6F2" />
+      <Why containerClass="md:mb-0!" />
       <FAQS />
-      
+
     </div>
   );
 }
