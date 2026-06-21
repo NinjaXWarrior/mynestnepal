@@ -123,6 +123,7 @@ function NewHero() {
                 alt="ellipse"
                 width={700}
                 height={700}
+                loading="eager"
                 className="lg:min-h-100  object-contain lg:min-w-162.5"
               />
             </div>

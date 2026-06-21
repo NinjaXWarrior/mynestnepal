@@ -1,20 +1,18 @@
-import PeoplesChoice from "@/components/home/PeoplesChoice";
 import TrustedBy from "@/components/home/TrustedBy";
-
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
+import TopHeader from "@/components/TopHeader";
+import Comparison from "./components/Comparison";
 import FAQS from "./components/FAQS";
+import GoogleWorkspaceUI from "./components/GoogleWorkSpaceSection";
 import NewHero from "./components/NewHero";
 import Plans from "./components/Plans";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
-import Workspaces from "./components/Workspace";
-import WorkspaceCarousel from "./components/WorkSpaceCarousel";
-import WorkspacePlan from "./components/WorkspacePlan";
-import Comparison from "./components/Comparison";
-import WorkspaceSegment from "./components/WorkSpaceSegment";
 import WorkAIComponent from "./components/WorkAIComponent";
-import TopHeader from "@/components/TopHeader";
+import WorkspaceDemo from "./components/WorkspaceDemo";
+import WorkspacePlan from "./components/WorkspacePlan";
+import BusinessBenefits from "./components/BusinessBenefit";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -48,12 +46,11 @@ export default async function page() {
       <NewHero />
       <TrustedBy />
       <Plans />
-      <WorkspacePlan />
-      <PeoplesChoice />
+      <BusinessBenefits />
       <Comparison />
-      {/* <WorkspaceCarousel />
-      <Workspaces />
-      <WorkspaceSegment /> */}
+      <WorkspaceDemo />
+      <GoogleWorkspaceUI />
+      <WorkspacePlan />
       <WorkAIComponent />
       <Why />
       <FAQS />

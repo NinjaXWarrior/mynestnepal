@@ -71,7 +71,7 @@ function EachPlans({
     <>
       <div
         className={
-          ` ${border} md:mb-8 flex flex-col w-auto min-w-[330px] md:min-w-[330px] ${height} transition-all duration-500 ease-in-out h-full ` 
+          ` ${border} md:mb-4 flex flex-col w-auto min-w-[330px] md:min-w-[330px] ${height} transition-all duration-500 ease-in-out h-full ` 
         }
       >
         {/* <div

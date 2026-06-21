@@ -9,13 +9,13 @@ import React from 'react';
 const featureData = {
   "features": [
     {
-      "point": "Long-term stability with fixed feature set and no frequent updates."
+      "point": "High-performance computing with virtual machines and secure cloud storage"
     },
     {
-      "point": "Full offline access to Word, Excel, PowerPoint, and Outlook."
+      "point": "Seamless integration with hybrid networks, databases, and AI analytics tools."
     },
     {
-      "point": "Ideal for enterprise, education, and regulated industries."
+      "point": "Ideal for developers, scaling startups, and remote business operations."
     }
   ]
 };
@@ -31,16 +31,15 @@ export default function LTSC() {
         <div className="lg:col-span-6 flex flex-col justify-center space-y-6">
           <div>
             <span className="text-[#0370C8] font-medium text-sm md:text-base tracking-wide block mb-2">
-              Offline Productivity
+             Enterprise Cloud
             </span>
             <h2 className="">
-              Office LTSC
+             Microsoft Azure
             </h2>
           </div>
 
           <p className="text-[#0A1616] leading-relaxed text-base md:text-lg max-w-xl">
-            Office LTSC is built for organizations that need stable Microsoft Office applications with full offline access and long-term reliability. It is ideal for businesses that prefer a controlled and predictable software environment.
-          </p>
+Microsoft Azure is built for organizations that need flexible cloud infrastructure to scale applications with global reach and enterprise-grade security. It is ideal for businesses that prefer a pay-as-you-go model without investing in physical hardware.          </p>
 
           {/* Feature Checklist (Refactored to map clean list-items inside a single container) */}
           <ul className="flex flex-col gap-2">

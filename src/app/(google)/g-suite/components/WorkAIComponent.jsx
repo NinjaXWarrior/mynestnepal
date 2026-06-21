@@ -11,7 +11,7 @@ const cardData = [
     mediaType: "image",
     mediaUrl: "/revamp/google/ai1.webp",
     icon: (
-      <GeminiIcon className={"size-4"}/>
+      <GeminiIcon className={"size-4"} />
     ),
   },
   {
@@ -81,7 +81,7 @@ const cardData = [
         <g clip-path="url(#clip0_58966_103548)">
           <path d="M8.28251 8.19768C7.76836 7.84246 7.76143 7.08505 8.26903 6.7205L12.4223 3.73776C13.0201 3.30854 13.8528 3.7349 13.8528 4.47085V10.325C13.8528 11.0534 13.0351 11.4813 12.4358 11.0673L8.28251 8.19768Z" fill="url(#paint0_linear_58966_103548)" />
           <path d="M0.601562 5.34593C0.601562 3.5164 2.08476 2.0332 3.91429 2.0332H8.73281C9.56446 2.0332 10.2386 2.70734 10.2386 3.53899V10.9173C10.2386 11.749 9.56446 12.4231 8.73281 12.4231H2.10735C1.2757 12.4231 0.601562 11.749 0.601562 10.9173V5.34593Z" fill="url(#paint1_radial_58966_103548)" />
-          <mask id="mask0_58966_103548" style={{maskType:"luminance"}} maskUnits="userSpaceOnUse" x="0" y="2" width="11" height="11">
+          <mask id="mask0_58966_103548" style={{ maskType: "luminance" }} maskUnits="userSpaceOnUse" x="0" y="2" width="11" height="11">
             <path d="M0.601562 5.34593C0.601562 3.5164 2.08476 2.0332 3.91429 2.0332H8.73281C9.56446 2.0332 10.2386 2.70734 10.2386 3.53899V10.9173C10.2386 11.749 9.56446 12.4231 8.73281 12.4231H2.10735C1.2757 12.4231 0.601562 11.749 0.601562 10.9173V5.34593Z" fill="white" />
           </mask>
           <g mask="url(#mask0_58966_103548)">
@@ -126,7 +126,7 @@ const cardData = [
     icon: (
       <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 15 15" fill="none">
         <g clip-path="url(#clip0_58966_103572)">
-          <mask id="mask0_58966_103572" style={{maskType:"luminance"}} maskUnits="userSpaceOnUse" x="0" y="0" width="15" height="15">
+          <mask id="mask0_58966_103572" style={{ maskType: "luminance" }} maskUnits="userSpaceOnUse" x="0" y="0" width="15" height="15">
             <path d="M14.4556 0H0V14.4556H14.4556V0Z" fill="white" />
           </mask>
           <g mask="url(#mask0_58966_103572)">
@@ -153,7 +153,7 @@ const cardData = [
     mediaUrl: "/revamp/google/ai6.webp",
     icon: (
       <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 15 15" fill="none">
-        <mask id="mask0_58966_103596" style={{maskType:"alpha"}} maskUnits="userSpaceOnUse" x="2" y="0" width="11" height="14">
+        <mask id="mask0_58966_103596" style={{ maskType: "alpha" }} maskUnits="userSpaceOnUse" x="2" y="0" width="11" height="14">
           <path d="M9.81171 13.8525H4.63677C3.96338 13.8525 3.62676 13.8525 3.35971 13.7468C3.16844 13.671 2.99472 13.5569 2.84926 13.4115C2.70381 13.266 2.5897 13.0923 2.51398 12.901C2.4082 12.6339 2.4082 12.2972 2.4082 11.6239V2.83013C2.4082 2.15674 2.4082 1.82012 2.51391 1.55299C2.58964 1.36173 2.70377 1.18801 2.84924 1.04255C2.9947 0.897093 3.16844 0.782986 3.35971 0.707269C3.62684 0.601563 3.96346 0.601562 4.63677 0.601562H7.52788L11.6532 4.72689C11.7783 4.85195 11.8408 4.91451 11.8889 4.98513C11.9583 5.08734 12.006 5.20271 12.0291 5.32409C12.045 5.40803 12.045 5.49733 12.0449 5.67599C12.0422 9.35899 12.0406 9.39528 12.0405 11.6214C12.0405 12.2964 12.0405 12.634 11.9347 12.9011C11.859 13.0923 11.7449 13.266 11.5994 13.4115C11.454 13.5569 11.2803 13.6711 11.089 13.7468C10.8219 13.8525 10.4852 13.8525 9.81171 13.8525Z" fill="#3186FF" />
         </mask>
         <g mask="url(#mask0_58966_103596)">
@@ -188,26 +188,7 @@ export default function WorkAIComponent() {
         {/* Header */}
         <div className="flex items-center gap-3 mb-10">
           <div className="relative w-8 h-8 flex items-center justify-center">
-            <svg viewBox="0 0 24 24" fill="none" className="w-8 h-8">
-              <path
-                d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z"
-                style={{ fill: "url(#gemini-spark-grad)" }}
-              />
-              <defs>
-                <linearGradient
-                  id="gemini-spark-grad"
-                  x1="0%"
-                  y1="0%"
-                  x2="100%"
-                  y2="100%"
-                >
-                  <stop offset="0%" stopColor="#4285F4" />
-                  <stop offset="40%" stopColor="#9b51e0" />
-                  <stop offset="70%" stopColor="#ea4335" />
-                  <stop offset="100%" stopColor="#fbbc05" />
-                </linearGradient>
-              </defs>
-            </svg>
+            <GeminiIcon />
           </div>
 
           <h2 className="text-2xl md:text-3xl lg:text-4xl font-normal text-slate-800 tracking-tight">
