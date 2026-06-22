@@ -24,9 +24,9 @@ export const metadata = {
   },
 
   openGraph: {
-    title: "NordVPN in Nepal | Secure, Private & Ultra-Fast Connection",
+  title: "Nord VPN Partner in Nepal | Trusted Local Partner | Nest Nepal",
     description:
-      "Protect your data with NordVPN in Nepal. Official licenses from Nest Nepal, optimized with local payment options for streaming, remote work, and cybersecurity.",
+      "Get NordVPN in Nepal with secure setup, dedicated support, and enterprise-grade protection from Nest Nepal. Encrypt your connection, access global content, and work safely from anywhere.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
     url: "nord-vpn-in-nepal/",

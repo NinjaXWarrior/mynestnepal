@@ -1,4 +1,6 @@
+import HoverButton from '@/components/ui/HoverButton';
 import Image from 'next/image';
+import Link from 'next/link';
 import React from 'react';
 
 // 1. Extract content data (Updated with your new copywriting)
@@ -6,7 +8,7 @@ const SERVICES_DATA = [
     {
         id: 'scam-protection',
         title: 'Scam & Phishing Protection',
-        description: 'Automatically block fake websites and malicious links before they load. NordVPN warns you when a site tries to steal your passwords or personal information. Stay safe from fraudulent banking sites, fake shopping portals, and email scams.',
+        description: 'Block fake websites and malicious links before they load. NordVPN warns you when a site tries to steal your passwords or personal information. Stay safe from fraudulent banking sites, fake shopping portals, and email scams.',
         imageSrc: '/revamp/nord-vpn/service1.png',
         imageAlt: 'Scam and phishing protection mockup',
         bgColor: 'bg-[#1D1E20]',
@@ -34,32 +36,55 @@ const SERVICES_DATA = [
 
 const ServicesSection = () => {
     return (
-        <section className="pb-10 lg:pb-16 relative z-20">
-           <div className="size-137.5 blur-[120px] absolute top-1/2 -translate-y-[40%] left-[-20%]"
-           style={{
-            background:"linear-gradient(148deg, rgba(171, 222, 250, 0.43) 64.76%, rgba(255, 255, 255, 0.43) 90.6%, rgba(255, 234, 220, 0.43) 114.94%)"
-           }}
-           ></div>
+        /* FIX: Added overflow-hidden to clip absolute blurs spilling off-screen */
+        <section className="pb-10 lg:pb-16 relative z-20 overflow-hidden">
+            <div className="size-137.5 blur-[120px] absolute top-1/2 -translate-y-[40%] left-[-20%]"
+                style={{
+                    background: "linear-gradient(148deg, rgba(171, 222, 250, 0.43) 64.76%, rgba(255, 255, 255, 0.43) 90.6%, rgba(255, 234, 220, 0.43) 114.94%)"
+                }}
+            ></div>
 
             <div className="size-137.5 blur-[120px] absolute top-1/2 -translate-y-[20%] right-[-20%]"
-           style={{
-            background:"linear-gradient(148deg, rgba(171, 222, 250, 0.43) 64.76%, rgba(255, 255, 255, 0.43) 90.6%, rgba(255, 234, 220, 0.43) 114.94%)"
-           }}
-           ></div>
+                style={{
+                    background: "linear-gradient(148deg, rgba(171, 222, 250, 0.43) 64.76%, rgba(255, 255, 255, 0.43) 90.6%, rgba(255, 234, 220, 0.43) 114.94%)"
+                }}
+            ></div>
 
             <div className="container relative z-20">
-
-                {/* Top Feature Tag */}
-                <div className="flex justify-center mb-4">
-                    <span className="bg-[#0066FE] text-white text-xs font-semibold px-4 py-1.5 rounded-full shadow-sm">
+                {/* top section  */}
+                <div className="flex flex-col items-center justify-center text-center space-y-4 z-10 mb-12">
+                    <span className="bg-[#0067FF42] text-[#191919] text-sm font-medium px-4 py-1.5 rounded-full tracking-wide">
                         Our Services
                     </span>
+                    <h2 className="">What’s included in a NordVPN Subscription?</h2>
+                    {/* <Link href="#all-products"> */}
+                        <HoverButton
+                        href="/nord-vpn-in-nepal/"
+                        className="bg-[#0066FF]  hover:bg-[#0066FF] text-white font-medium rounded-md flex! items-center gap-2 transition active:scale-95">
+                            <div className="flex gap-2 items-center">
+                                Explore all products
+                                <span className="i-2">
+                                    <svg
+                                        xmlns="http://www.w3.org/2000/svg"
+                                        width="24"
+                                        height="24"
+                                        className="shrink-0size-5"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                    >
+                                        <path
+                                            d="M4.96326 11.9109L18.8594 11.9109M11.9113 18.859L18.8594 11.9109L11.9113 4.96289"
+                                            stroke="currentColor"
+                                            strokeWidth="1.48887"
+                                            strokeLinecap="round"
+                                            strokeLinejoin="round"
+                                        />
+                                    </svg>
+                                </span>
+                            </div>
+                        </HoverButton>
+                    {/* </Link> */}
                 </div>
-
-                {/* Heading */}
-                <h2 className="text-3xl md:text-4xl font-bold text-center text-[#18191C] mb-14 tracking-tight">
-                   Features Included in Your NordVPN Subscription
-                </h2>
 
                 {/* Feature Cards Grid */}
                 <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
