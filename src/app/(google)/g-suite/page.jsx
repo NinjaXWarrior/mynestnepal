@@ -15,6 +15,7 @@ import WorkspacePlan from "./components/WorkspacePlan";
 import BusinessBenefits from "./components/BusinessBenefit";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
 import GoogleWorkspaceFeatures from "./components/GoogleWorkspaceFeatures";
+import { Suspense } from "react";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -49,7 +50,10 @@ export default async function page() {
       <TrustedBy />
       <Plans />
       <BusinessBenefits />
+      <Suspense>
+
       <Comparison />
+      </Suspense>
       <WorkspaceDemo />
       <GoogleWorkspaceUI />
       <GoogleWorkspaceFeatures />

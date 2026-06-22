@@ -9,7 +9,7 @@ const HoverButton = ({
   ...props
 }) => {
   const baseStyles =
-    "px-6 py-3 inline-block overflow-hidden relative rounded-md transition-colors duration-300 text-center hover:scale-105 transition-all duration-100 flex gap-2 items-center";
+    "px-4 py-2 sm:px-6 sm:py-3 text-sm sm:text-base inline-block overflow-hidden relative rounded-md transition-colors duration-300 text-center hover:scale-105 transition-all duration-100 flex gap-2  font-medium";
 
   const variantStyles = {
     primary: 'bg-blue-600 text-white ',

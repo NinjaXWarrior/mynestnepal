@@ -225,8 +225,7 @@ function Plans() {
               />
               <div
                 className={
-                  `hidden xl:block absolute top-0 -right-[140px] lg:-right-[175px] h-[40px] object-contain text-[#707070] lg:text-[18px] ` +
-                  schoolbellFont
+                  `hidden xl:block absolute top-0 -right-[140px] lg:-right-[175px] h-[40px] object-contain text-[#707070] lg:text-[18px] ` 
                 }
               >
                 Flat{" "}

@@ -8,7 +8,6 @@ import Image from "next/image";
 import whmcsData from "../../../../../data/whmcs.json";
 import { useMemo } from "react";
 import { useSearchParams } from "next/navigation";
-import { schoolbellFont } from "@/components/font/schoolbell";
 import { Check } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -210,8 +209,7 @@ function HostingPlans() {
                 />
                 <div
                   className={
-                    `hidden lg:block absolute top-0 -right-[140px] lg:-right-[175px] h-[40px] object-contain text-[#707070] lg:text-[18px] ` +
-                    schoolbellFont
+                    `hidden lg:block absolute top-0 -right-[140px] lg:-right-[175px] h-[40px] object-contain text-[#707070] lg:text-[18px] ` 
                   }
                 >
                   Flat{" "}

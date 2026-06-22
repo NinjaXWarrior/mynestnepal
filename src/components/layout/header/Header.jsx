@@ -24,7 +24,7 @@ function Header({ desktopNavTextClassName, desktopNavHoverClassName }) {
       width: 190,
       height: 195,
     },
-  
+
     "/zoho/": {
       src: "/images/optimized/header/zohowp.png",
       alt: "Zoho authorized partner Nest Nepal",
@@ -43,7 +43,7 @@ function Header({ desktopNavTextClassName, desktopNavHoverClassName }) {
       width: 190,
       height: 195,
     },
-      "/zoho-bigin/": {
+    "/zoho-bigin/": {
       src: "/images/optimized/header/zoho-white.png",
       alt: "Zoho authorized partner Nest Nepal",
       width: 190,
@@ -153,8 +153,10 @@ function Header({ desktopNavTextClassName, desktopNavHoverClassName }) {
     },
   };
 
-  const isNordVPNPage = pathname === "/nord-vpn-partner-in-nepal/" || "/nord-vpn-in-nepal";
-
+  const isNordVPNPage = pathname ===
+    "/nord-vpn-partner-in-nepal/" ||
+    pathname === "/nord-vpn-in-nepal/" ||
+    pathname === "/zoom-partner-in-nepal/";
   return (
     <div className="w-full z-[999]  py-3  top-0 header">
       <header className="container">
@@ -204,8 +206,7 @@ function Header({ desktopNavTextClassName, desktopNavHoverClassName }) {
               xmlns="http://www.w3.org/2000/svg"
               viewBox="0 0 24 24"
               fill="currentColor"
-              className={`w-8 h-8 lg:hidden ml-auto! cursor-pointer ${
-                isNordVPNPage ? "text-white" : ""}`}
+              className={`w-8 h-8 lg:hidden ml-auto! cursor-pointer ${isNordVPNPage ? "text-white" : ""}`}
               id="nav-open-btn"
             >
               <path

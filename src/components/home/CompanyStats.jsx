@@ -2,16 +2,13 @@ import { cn } from "@/lib/utils";
 import { MessageCircle } from "lucide-react";
 import Image from "next/image";
 // import Image from "../CloudflareImage";
-import React from "react";
-import { dmsansfont } from "../font/dmsans";
 import Button from "../reusables/Button";
 
 const CompanyStats = () => {
   return (
-    <div
+    <divZ
       className={cn(
-        "bg-linear-to-r from-[#1818B3] to-[#1818B3] mt-12 relative overflow-hidden ",
-        dmsansfont
+        "bg-linear-to-r from-[#1818B3] to-[#1818B3] mt-12 relative overflow-hidden "
       )}
     >
       <div className="container p-10 flex flex-col gap-2 items-center justify-center">
@@ -69,7 +66,7 @@ const CompanyStats = () => {
           alt=""
         />
       </div>
-    </div>
+    </divZ>
   );
 };
 

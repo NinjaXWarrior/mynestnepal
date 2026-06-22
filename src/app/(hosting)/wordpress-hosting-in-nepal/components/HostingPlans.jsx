@@ -1,17 +1,13 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
-import { useRef } from "react";
+import React, { useEffect, useRef, useState } from "react";
 
-import Image from "next/image";
-import whmcsData from "../../../../../data/whmcs.json";
 import { useMemo } from "react";
-import { schoolbellFont } from "@/components/font/schoolbell";
-import EachPlans from "@/components/reusables/universal/EachPlans";
+import whmcsData from "../../../../../data/whmcs.json";
 
-import { Check } from "lucide-react";
-import { cn } from "@/lib/utils";
 import EachPlans2 from "@/components/reusables/universal/EachPlans2";
+import { cn } from "@/lib/utils";
+import { Check } from "lucide-react";
 
 function HostingPlans() {
   const [billingCycle, setBillingCycle] = React.useState("triennially");
@@ -205,8 +201,7 @@ function HostingPlans() {
                 />
                 <div
                   className={
-                    `hidden lg:block absolute top-0 -right-[140px] lg:-right-[175px] h-[40px] object-contain text-[#707070] lg:text-[18px] ` +
-                    schoolbellFont
+                    `hidden lg:block absolute top-0 -right-[140px] lg:-right-[175px] h-[40px] object-contain text-[#707070] lg:text-[18px] `
                   }
                 >
                   Flat 70% off on <br /> Tri-annually Plan

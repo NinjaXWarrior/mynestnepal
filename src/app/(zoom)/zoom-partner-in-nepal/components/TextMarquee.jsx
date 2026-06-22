@@ -5,6 +5,7 @@ const marqueeItems = [
   "Authorized Zoom Partner",
   "Professional Zoom Services",
   "Digital Communication Partner",
+  "Seamless Virtual Collaboration"
 ];
 
 export default function TextMarquee() {

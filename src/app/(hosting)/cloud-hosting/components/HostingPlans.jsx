@@ -1,20 +1,15 @@
 "use client";
 
-import { useEffect, useRef } from "react";
-import { useState } from "react";
-import Image from "next/image";
-import whmcsData from "../../../../../data/whmcs.json";
-import { useMemo } from "react";
-import { useSearchParams } from "next/navigation";
-import { Check } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { Check } from "lucide-react";
+import Image from "next/image";
+import { useEffect, useMemo, useRef, useState } from "react";
+import whmcsData from "../../../../../data/whmcs.json";
 
 
 import EachPlans from "@/components/reusables/universal/EachPlans";
-import { schoolbellFont } from "@/components/font/schoolbell";
 
 function HostingPlans() {
-  const searchParams = useSearchParams();
 
   const refFrom = "none";
 
@@ -209,8 +204,7 @@ function HostingPlans() {
                 />
                 <div
                   className={
-                    `hidden lg:block absolute top-0 -right-[140px] lg:-right-[175px] h-[40px] object-contain text-[#707070] lg:text-[18px] ` +
-                    schoolbellFont
+                    `hidden lg:block absolute top-0 -right-[140px] lg:-right-[175px] h-[40px] object-contain text-[#707070] lg:text-[18px] ` 
                   }
                 >
                   Flat{" "}

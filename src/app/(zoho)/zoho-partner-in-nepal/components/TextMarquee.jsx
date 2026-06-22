@@ -5,6 +5,7 @@ const marqueeItems = [
   "Certified Zoho Partner",
   "Smart CRM Solutions",
   "Business Automation Partner ",
+  "Local Zoho Experts"
 ];
 
 export default function TextMarquee() {

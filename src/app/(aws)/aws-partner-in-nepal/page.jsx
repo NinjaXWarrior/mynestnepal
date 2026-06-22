@@ -18,7 +18,6 @@ export const metadata = {
 const page = () => {
   return (
     <main className='bg-[#FFEFE2]'>
-
         <TopHeader bgColor='linear-gradient(90deg, #FFEDD3 -41.6%, #ED963B 103.58%)' textColor='#323232'/>
         <Header />
         <Hero />
@@ -28,8 +27,6 @@ const page = () => {
         <AWSProduct />
         <Why />
         <OtherPartners />
-
-
     </main>
   );
 }

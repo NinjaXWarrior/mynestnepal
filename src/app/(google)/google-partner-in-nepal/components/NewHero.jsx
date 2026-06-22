@@ -10,32 +10,29 @@ import HoverButton from "@/components/ui/HoverButton";
 import { MoveUpRight } from "lucide-react";
 
 const GOOGLE_PRODUCTS = [
-  { name: "Gmail", icon: "/revamp/google/gbadge1.svg", link: "/g-suite/" },
-  { name: "Gdrive", icon: "/revamp/google/gbadge2.svg", link: "/g-suite/" },
-  { name: "GMeet", icon: "/revamp/google/gbadge3.svg", link: "/g-suite/" },
-  { name: "Gemini", icon: "/revamp/google/gbadge4.svg", link: "/g-suite/" },
-  { name: "GDocs", icon: "/revamp/google/gbadge5.svg", link: "/g-suite/" },
+  { name: "Google Workspace", icon: "/revamp/google/google.svg", link: "/g-suite/" },
+  { name: "Google Cloud Console", icon: "/revamp/google/google-cloud.svg", link: "/google-cloud/" },
 ];
 
 export default function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
 
   return (
-    <section className="relative w-full flex items-center overflow-hidden  py-4  lg:py-10">
-      <Image
+    <section className="relative w-full flex items-center overflow-hidden py-4 lg:py-6">
+      {/* <Image
         src="/revamp/google/gradient.webp"
         alt="Background Pattern"
         fill
         quality={80}
         priority={true} // Changed to true since it's a critical above-the-fold background
         className="object-cover object-center -z-10 pointer-events-none"
-      />
+      /> */}
 
       {/* Parent Grid Container */}
       <div className="container mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 lg:items-stretch items-center relative z-10">
         {/* Left Side: Content Column */}
         <div className="lg:col-span-6 flex flex-col items-start space-y-2 md:space-y-6">
-          <span className="g-partner-hero px-4 py-1.5 rounded-full text-xs font-bold text-gray-700 border-white/80 tracking-wide shadow-sm">
+          <span className="g-partner-hero px-4 py-1.5 rounded-full text-sm font-medium text-[#000000] border-white/80 tracking-wide shadow-sm">
             Google Partner
           </span>
 
@@ -43,7 +40,7 @@ export default function NewHero() {
             Nepal's Trusted Google Partner - Smart Productivity & Collaboration
           </h1>
 
-          <p className="text-[#282828] md:text-lg leading-relaxed max-w-xl font-normal antialiased">
+          <p className="text-[#282828] md:text-lg leading-relaxed max-w-xl font-normal">
             Being an authorized Google Partner in Nepal, Nest Nepal provides
             seamless Workspace migrations, expert cloud consulting, and 24/7
             local support for businesses.
@@ -53,13 +50,13 @@ export default function NewHero() {
           <Modal isModalOpen={isModalOpen} setIsModalOpen={setIsModalOpen} />
 
           {/* THE BUTTON FIX: Changed from flex-wrap to flex-row and stripped w-full on mobile items */}
-          <div className="flex flex-row items-center gap-4 pt-2 w-full">
+          <div className="flex flex-wrap items-start justify-start gap-4 pt-2 w-full">
             <a
               href="/g-suite#plans"
-              className="flex-1 sm:flex-initial"
+              className="sm:flex-initial"
               rel="noopener noreferrer"
             >
-              <HoverButton className="bg-[#0061FF] hover:bg-blue-700 text-white font-semibold rounded-lg transition text-center text-sm px-4 py-2.5 w-full whitespace-nowrap">
+              <HoverButton className="bg-[#0061FF] hover:bg-[#0061FF] text-white rounded-lg transition text-center w-full ">
                 View Plans
               </HoverButton>
             </a>
@@ -68,7 +65,7 @@ export default function NewHero() {
               variant="outline"
               onClick={() => setIsModalOpen(true)}
               aria-label="Get a quotation"
-              className="flex-1 sm:flex-initial text-gray-700 font-semibold rounded-lg border border-gray-500 transition text-sm flex items-center justify-center gap-2 px-4 py-2.5 whitespace-nowrap"
+              className="flex-initial text-[#202020] rounded-lg border border-[#202020] transition flex items-center justify-center gap-2"
             >
               <span className="flex items-center justify-center gap-2">
                 <span>Get a quotation</span>
@@ -78,8 +75,8 @@ export default function NewHero() {
           </div>
 
           {/* Bottom Products Row */}
-          <div className="pt-6 space-y-3 w-full">
-            <p className="uppercase font-bold tracking-wider text-gray-700 text-sm">
+          <div className="pt-2 space-y-3 w-full">
+            <p className="uppercase font-bold tracking-wider text-[#282828] text-sm sm:text-base">
               All of our Google Products
             </p>
 

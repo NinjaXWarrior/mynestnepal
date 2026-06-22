@@ -6,6 +6,7 @@ import Button from "@/components/reusables/Button";
 import Modal from "@/components/reusables/Modal";
 import Image from "next/image";
 import { ImageData } from "@/images/cloudinary";
+import HoverButton from "@/components/ui/HoverButton";
 
 const productIcons = [
   {
@@ -239,38 +240,58 @@ export default function HeroSection() {
         setActiveTab={setActiveTab}
       />
       <section className=" ">
-        <div className="relative w-full h-full  pb-12 flex items-center overflow-hidden  pt-8  text-white">
+        <div className="relative w-full h-full  pb-12 flex items-center overflow-hidden pt-2 text-white">
           <div className="container mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 xl:gap-16 items-center relative z-10">
             {/* Left Content Column */}
             <div className="lg:col-span-6 flex flex-col items-start space-y-6">
               <span className="bg-white/10 backdrop-blur-md px-4 py-1.5 rounded-full text-sm font-medium border border-white/10 tracking-wide">
-                Zoom Partners
+                Zoom Partner
               </span>
 
               <h1 className=" tracking-tight ">
-              Nepal's Leading Zoom Partner - Secure Business Communication
+                Nepal's Leading Zoom Partner - Secure Business Communication
               </h1>
 
               <p className="text-slate-200  text-base md:text-lg leading-relaxed max-w-xl">
-As an authorized Zoom partner, Nest Nepal simplifies business communication by providing end-to-end platform setup, licensing services, and 24/7 local support.               </p>
+                As an authorized Zoom partner, Nest Nepal simplifies business communication by providing end-to-end platform setup, licensing services, and 24/7 local support.               </p>
 
-              <div className="flex flex-wrap gap-4 pt-2 w-full sm:w-auto">
-                <a href="/zoom/#plans" className="w-full sm:w-auto">
-                  <Button className="bg-[#ffffff] text-black  font-semibold px-7 py-4 rounded-lg transition text-center w-full sm:w-auto text-sm">
-                    View Plans
-                  </Button>
-                </a>
-                <Button
-                  onClick={() => setIsModalOpen(true)}
-                  variant="outline"
-                  className=" text-white! border-white! w-full sm:w-auto"
+               <div className="flex flex-wrap gap-3 md:gap-4 items-start justify-start mb-5 mt-2">
+                <HoverButton
+                  href="/zoom/#plans"
+                  className="inline-flex items-center justify-center font-medium text-sm sm:text-base px-4 py-2 sm:px-5 sm:py-2.5 rounded-md bg-[#ffffff] text-[#010420]"
                 >
-                  Get a Quotation
-                </Button>
+                  View Plans
+                </HoverButton>
+
+                <HoverButton
+                  type="button"
+                  variant="outline"
+                  onClick={() => setIsModalOpen(true)}
+                  className="inline-flex items-start sm:items-center justify-center font-medium text-sm md:text-base gap-1.5 md:gap-2 px-4 py-2 sm:px-5 sm:py-2.5 rounded-md border text-white! border-white!"
+                >
+                  <span className="flex items-center gap-2">
+                    Get Quotation
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      className="lucide lucide-move-up-right w-3.5 h-3.5 md:w-4 md:h-4"
+                    >
+                      <path d="M13 5H19V11" />
+                      <path d="M19 5L5 19" />
+                    </svg>
+                  </span>
+                </HoverButton>
               </div>
 
               <div className="pt-6 space-y-3 w-full">
-                <p className=" uppercase font-bold tracking-wider text-white">
+                <p className=" uppercase font-bold tracking-wider text-sm sm:text-base text-white">
                   All of our Zoom Products
                 </p>
                 <div className="flex items-center">
@@ -295,8 +316,11 @@ As an authorized Zoom partner, Nest Nepal simplifies business communication by p
 
             {/* Right Dashboard Graphics Column */}
             <div className="lg:col-span-6 relative w-full  select-none">
-              <Image width={1200} height={1200} src={ImageData.zoom.partnerHero} alt="" className="lg:scale-120 xl:-translate-x-5" />
-              
+              <Image width={1200} height={1200}
+              //  src={ImageData.zoom.partnerHero} 
+               src="/revamp/zoom-partner/hero.webp"
+              alt="" className="lg:scale-120 xl:-translate-x-5" />
+
             </div>
           </div>
         </div>

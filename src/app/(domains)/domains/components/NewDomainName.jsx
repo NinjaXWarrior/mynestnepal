@@ -67,8 +67,7 @@ function NewDomainNames() {
         <div className="flex mb-12 flex-col justify-center items-center text-center text-white">
           <h2
             className={
-              "text-3xl md:text-[40px] text-white! font-semibold tracking-tight mb-4 " +
-              montserratfont
+              "text-3xl md:text-[40px] text-white! font-semibold tracking-tight mb-4 " 
             }
           >
             Choose from the most popular domains

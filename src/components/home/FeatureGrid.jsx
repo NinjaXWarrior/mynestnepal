@@ -1,6 +1,5 @@
-import Image from "next/image";
-import { poppinsfont } from "../font/poppins";
 import homeData from "@/data/home.json";
+import Image from "next/image";
 
 const WhyWork = () => {
   const { title, subtitle, cards } = homeData.why_work;

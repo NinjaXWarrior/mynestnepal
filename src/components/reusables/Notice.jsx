@@ -1,6 +1,5 @@
 import { X } from "lucide-react";
-import React, { useState } from "react";
-import { poppinsfont } from "../font/poppins";
+import { useState } from "react";
 
 export default function Notice() {
   const [isVisible, setIsVisible] = useState(true);

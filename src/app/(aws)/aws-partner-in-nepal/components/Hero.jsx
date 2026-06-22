@@ -15,7 +15,7 @@ const Hero = () => {
     // Main Heading (H1)
     h1: [
       {
-        text: "Nepal's Most Reliable AWS Partner - Scalable and Secure Cloud Solutions",
+        text: "Authorized AWS Partner in Nepal - Cloud Infrastructure & Management",
       },
     ],
     h1Color: "text-gray-900",
@@ -23,7 +23,7 @@ const Hero = () => {
 
     // Description Paragraph
     description:
-      "Nest Nepal is an official AWS Partner in Nepal helping businesses migrate to the cloud, manage AWS services, and reduce infrastructure costs. Local support included.",
+      "As an official AWS Partner in Nepal, Nest Nepal supports businesses to move to the cloud, ensuring exceptional application performance and data integrity backed by 24/7 local support.",
     descColor: "text-gray-800",
     descSize: "text-sm md:text-base xl:text-lg",
 
@@ -53,33 +53,33 @@ const Hero = () => {
     {
       name: "Aws product",
       icon: "/revamp/aws/icon1.webp",
-      link: "/microsoft-office-ltsc/",
+      link: "/aws/",
     },
     {
       name: "Aws product",
       icon: "/revamp/aws/icon2.webp",
-      link: "/microsoft-office-ltsc/",
+      link: "/aws/",
     },
     {
       name: "Aws product",
       icon: "/revamp/aws/icon3.webp",
-      link: "/microsoft-office-ltsc/",
+      link: "/aws/",
     },
     {
       name: "Aws product",
       icon: "/revamp/aws/icon4.webp",
-      link: "/microsoft-office-ltsc/",
+      link: "/aws/",
     },
     {
       name: "Aws product",
       icon: "/revamp/aws/icon5.webp",
-      link: "/microsoft-office-ltsc/",
+      link: "/aws/",
     },
   ];
 
   return (
     <section className="container">
-      <div className="grid grid-cols-1 items-center lg:grid-cols-5">
+      <div className="grid grid-cols-1 mt-2 lg:grid-cols-5">
         {/* Left Content Column */}
         <div className="lg:col-span-2">
           <HeroContentLeft {...HERO_LEFT_CONTENT_PROPS} />
