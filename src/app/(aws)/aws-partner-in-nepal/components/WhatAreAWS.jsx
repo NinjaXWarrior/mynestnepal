@@ -1,9 +1,5 @@
 import Image from "next/image";
 import React from "react";
-
-import { poppinsfont } from "@/components/font/poppins";
-import { montserratfont } from "@/components/font/montserrat";
-import { dmsansfont } from "@/components/font/dmsans";
 import { WHAT_ARE_AWS_DATA } from "../constant";
 
 

@@ -54,8 +54,7 @@ const SecureSection = () => {
         image={"/images/optimized/zoho/zohosecure1.png"}
         title={"Seamless Collaboration with Zoho Meetings"}
         content={
-          "Zoho Meetings is an ideal platform for bridging communication and collaboration gaps. It enhances efficiency by offering a rich set of tools to connect users, colleagues, clients, and teams, boosting productivity and ensuring smooth operations."
-        }
+          "Zoho Meetings is an ideal platform for bridging communication and collaboration gaps. It enhances efficiency by offering a rich set of tools to connect users, colleagues, clients, and teams, boosting productivity and ensuring smooth operations."}
         btnShow={true}
         btn_link={"https://api.whatsapp.com/send?phone=9779815111199"}
         btnText="Contact Now"
@@ -66,8 +65,7 @@ const SecureSection = () => {
         reverse=" flex-col lg:flex-row-reverse"
         title={"Unleash the Power of Zoho Connect"}
         content={
-          "Zoho Connect is a team collaboration platform that helps keep teams engaged and productive. It combines messaging, task management, and file sharing into one unified space, streamlining communication and collaboration."
-        }
+          "Zoho Connect is a team collaboration platform that helps keep teams engaged and productive. It combines messaging, task management, and file sharing into one unified space, streamlining communication and collaboration."}
         link="#"
         list={features2}
         image={"/images/optimized/zoho/zohosecure2.png"}

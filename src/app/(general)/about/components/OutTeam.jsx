@@ -40,7 +40,7 @@ export default function OurTeam() {
   ];
 
   return (
-    <section className="w-full container mx-auto px-4 xl:px-0 py-12 bg-white sm:px-6 lg:px-8">
+    <section className="w-full container mx-auto px-4  py-12 bg-white sm:px-6 lg:px-8">
       {/* Page Heading */}
       <div className="text-center mb-10">
         <h1 className="text-4xl md:text-5xl font-normal text-gray-900 tracking-tight">

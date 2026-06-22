@@ -79,8 +79,7 @@ function LearnMoreButton({ href, dark = true }) {
         inline-flex items-center px-4 py-1.5 md:py-2 text-[10px] md:text-[16px] rounded-full border text-sm font-medium transition-all duration-200
         ${dark
           ? "border-white text-white hover:bg-white hover:text-black"
-          : "border-black text-black hover:bg-black hover:text-white"
-        }
+          : "border-black text-black hover:bg-black hover:text-white"}
       `}
     >
       Learn more

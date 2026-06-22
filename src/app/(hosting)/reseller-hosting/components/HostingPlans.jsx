@@ -2,7 +2,7 @@
 
 import React, { useEffect } from "react";
 import { useRef } from "react";
-import { poppinsfont } from "@/components/font/poppins";
+
 import "./style.css";
 import { useState } from "react";
 import { useMemo } from "react";
@@ -10,7 +10,7 @@ import whmcsData from "../../../../../data/whmcs.json";
 import { useSearchParams } from "next/navigation";
 import EachPlans from "@/components/reusables/universal/EachPlans";
 import { Check } from "lucide-react";
-import { dmsansfont } from "@/components/font/dmsans";
+
 import { cn } from "@/lib/utils";
 
 function HostingPlans() {

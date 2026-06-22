@@ -1,7 +1,5 @@
 "use client";
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
+
 import { gsap } from "gsap";
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
@@ -215,8 +213,7 @@ export default function HowToMigrate() {
                         </p>
                         <p
                           className={
-                            "text-[#646464] text-sm max-w-[340px] mt-1 " +
-                            dmsansfont
+                            "text-[#646464] text-sm max-w-[340px] mt-1 " 
                           }
                         >
                           {point.description}

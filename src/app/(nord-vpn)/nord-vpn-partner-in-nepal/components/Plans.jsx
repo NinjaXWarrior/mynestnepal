@@ -1,7 +1,7 @@
 "use client";
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
+
+
+
 import { Check } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";

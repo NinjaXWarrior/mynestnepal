@@ -1,10 +1,9 @@
 "use client";
 
 import Image from "next/image";
-import { useMemo, useRef, useState } from "react";
+import { useMemo, useState } from "react";
 
 import EachPlans from "@/components/reusables/universal/EachPlans";
-import { useEffect } from "react";
 import whmcsData from "../../../../../data/whmcs.json";
 import { GoogleWorkspaceWord } from "./NewHero";
 
@@ -29,45 +28,7 @@ function Plans() {
 
 
 
-  const ref = useRef(null);
 
-  const [pageCount, setPageCount] = useState(0);
-  const [activeIndex, setActiveIndex] = useState(0);
-
-  useEffect(() => {
-    const container = ref.current;
-    if (!container) return;
-
-    const updatePageCount = () => {
-      const pages = Math.ceil(container.scrollWidth / container.clientWidth);
-      setPageCount(pages);
-    };
-
-    const handleScroll = () => {
-      if (!container) return;
-      const index = Math.round(container.scrollLeft / container.clientWidth);
-      setActiveIndex(index);
-    };
-
-    updatePageCount();
-    container.addEventListener("scroll", handleScroll);
-    window.addEventListener("resize", updatePageCount);
-
-    return () => {
-      container.removeEventListener("scroll", handleScroll);
-      window.removeEventListener("resize", updatePageCount);
-    };
-  }, []);
-
-  const scrollToSlide = (index) => {
-    if (ref.current) {
-      const width = ref.current.clientWidth;
-      ref.current.scrollTo({
-        left: width * index,
-        behavior: "smooth",
-      });
-    }
-  };
 
   useMemo(() => {
     const getPrices = async () => {
@@ -106,12 +67,12 @@ function Plans() {
 
   return (
     <section
-      className=" sm:py-16 relative max-w-[100vw] overflow-hidden"
+      className="py-12 sm:py-16 relative max-w-[100vw] overflow-hidden"
       id="plans"
     >
 
-      <div className="container relative z-30 mx-auto">
-        <div className="mx-auto flex flex-col gap-1 items-center">
+      <div className="container relative z-30  mx-auto">
+        <div className="mx-auto flex flex-col text-center sm:text-left gap-1 items-center">
           <h2
             className={
               "" 
@@ -129,48 +90,7 @@ function Plans() {
 
           </h3>
         </div>
-        <div className="flex justify-center my-8 gap-4">
-          {pageCount > 1 && (
-            <div className="flex justify-center my-8 gap-4">
-              {Array.from({ length: pageCount }, (_, i) => (
-                <button
-                  key={i}
-                  onClick={() => scrollToSlide(i)}
-                  className={`h-2 rounded-full transition-all ${activeIndex === i ? "bg-black w-14" : "bg-black/25 w-8"
-                    }`}
-                />
-              ))}
-            </div>
-          )}
-        </div>
-        <div
-          onMouseOver={() => {
-            const html = document.querySelector("html");
-            html.style.overscrollBehaviorX = "none";
-
-            const body = document.querySelector("body");
-            body.style.overscrollBehaviorX = "none";
-
-            if (window?.safari) {
-              history.pushState(null, null, location.href);
-              window.onpopstate = function () {
-                history.go(1);
-              };
-            }
-          }}
-          onMouseOut={() => {
-            const html = document.querySelector("html");
-            html.style.overscrollBehaviorX = "auto";
-
-            const body = document.querySelector("body");
-            body.style.overscrollBehaviorX = "auto";
-          }}
-        >
-          <div
-            className="w-full bg-white rounded-2xl h-full flex mx-auto overflow-x-scroll"
-            ref={ref}
-            style={{ scrollbarWidth: "none" }}
-          >
+        <div className="grid grid-cols-1 bg-white rounded-2xl xl:p-4 md:grid-cols-2 xl:grid-cols-4 mt-6 gap-6 mx-auto">
             <EachPlans
               height={""}
               activeBtn="bg-[#1A73E8]"
@@ -946,7 +866,6 @@ function Plans() {
                 </div>
               </div>
             </EachPlans>
-          </div>
         </div>
       </div>
     </section>

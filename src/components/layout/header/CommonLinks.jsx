@@ -11,7 +11,7 @@ import {
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { poppinsfont } from "@/components/font/poppins";
+
 import dynamic from "next/dynamic";
 
 const DropdownMenuContent = dynamic(

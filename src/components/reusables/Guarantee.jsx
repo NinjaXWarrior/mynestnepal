@@ -1,5 +1,5 @@
-import { dmsansfont } from "@/components/font/dmsans";
-import { poppinsfont } from "@/components/font/poppins";
+
+
 import Image from "next/image";
 // import Image from "../CloudflareImage";
 
@@ -23,12 +23,12 @@ const Guarantee = () => {
               </span>
             </p>
             <h2
-              className={`${poppinsfont} font-bold text-[22px] md:text-[32px] lg:text-[42px] sm:leading-[44px] text-[#00050C]`}
+              className={` font-bold text-[22px] md:text-[32px] lg:text-[42px] sm:leading-[44px] text-[#00050C]`}
             >
               14-day money back guarantee
             </h2>
             <div
-              className={`${dmsansfont} font-normal text-sm sm:text-[16px] text-[#00050C] mt-2 max-w-[680px] leading-7`}
+              className={` font-normal text-sm sm:text-[16px] text-[#00050C] mt-2 max-w-[680px] leading-7`}
             >
               Fully explore the features, performance, and assess our customer
               support. If we do not meet your expectations, ask for a refund &

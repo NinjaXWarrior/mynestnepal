@@ -1,9 +1,9 @@
 import React from "react";
 import { Check, X } from "lucide-react";
 import Image from "next/image";
-import { poppinsfont } from "@/components/font/poppins";
-import { montserratfont } from "@/components/font/montserrat";
-import { dmsansfont } from "@/components/font/dmsans";
+
+
+
 
 const featureList = [
   {
@@ -103,7 +103,7 @@ const Turn = () => {
             Why It Matters
           </span>
         </p>
-        <h2 className={"text-[22px] sm:text-3xl md:text-[40px] font-bold text-[#303030] !leading-[130%] mt-5 max-w-[897px] mx-auto " + montserratfont}>
+        <h2 className={"text-[22px] sm:text-3xl md:text-[40px] font-bold text-[#303030] !leading-[130%] mt-5 max-w-[897px] mx-auto " }>
           Antivirus Blocks Viruses.{" "}
           <span className="bg-linear-to-r from-[#303030] to-[#4580FF] text-transparent bg-clip-text">
             NordVPN Blocks

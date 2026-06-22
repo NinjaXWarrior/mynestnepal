@@ -77,8 +77,7 @@ const ReviewTab = () => {
 const ReviewCard = ({ item, isLast }) => {
   return (
     <div
-      className={`flex justify-center items-center px-2 my-0 md:my-4 bg-white ${isLast ? "" : "lg:border-r-2 lg:pr-8 border-gray-100"
-        }`}
+      className={`flex justify-center items-center px-2 my-0 md:my-4 bg-white ${isLast ? "" : "lg:border-r-2 lg:pr-8 border-gray-100"}`}
     >
       <div className="flex gap-3 items-end md:items-center">
         <Image

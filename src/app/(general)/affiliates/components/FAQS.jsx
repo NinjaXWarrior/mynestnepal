@@ -36,7 +36,7 @@ const menuItem = [
 import FAQ from "@/components/reusables/FAQ";
 
 function FAQS({containerClass}) {
-  return <FAQ containerClass={"lg:py-0! pt-0 pb-16! mb-16"} menuItem={menuItem} />;
+  return <FAQ containerClass={"lg:py-0! pt-0 pb-12 sm:pb-16! "} menuItem={menuItem} />;
 }
 
 export default FAQS;

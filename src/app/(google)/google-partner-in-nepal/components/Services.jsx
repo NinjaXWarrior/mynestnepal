@@ -1,8 +1,8 @@
-import { poppinsfont } from "@/components/font/poppins";
+
 import Image from "next/image";
 import React from "react";
 import { Check } from "lucide-react";
-import { dmsansfont } from "@/components/font/dmsans";
+
 
 const Services = () => {
   const services = [
@@ -61,7 +61,7 @@ const Services = () => {
                 >
                   {service.title}
                 </p>
-                <div className="font-dmsans font-medium text-base leading-7 text-[#5a5b61] py-2">
+                <div className=" font-medium text-base leading-7 text-[#5a5b61] py-2">
                   {service.points.map((point, idx) => (
                     <div key={idx} className="flex items-start gap-4 pb-2">
                       <div
@@ -71,8 +71,7 @@ const Services = () => {
                       </div>
                       <p
                         className={
-                          "max-w-[263px] font-medium text-sm sm:text-base text-[#5A5B61] " +
-                          dmsansfont
+                          "max-w-[263px] font-medium text-sm sm:text-base text-[#5A5B61] " 
                         }
                       >
                         {point}

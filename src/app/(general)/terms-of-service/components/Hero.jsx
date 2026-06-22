@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import { poppinsfont } from "@/components/font/poppins";
+
 import tosData from "./tosData.json";
 import Link from "next/link";
 import { useEffect } from "react";

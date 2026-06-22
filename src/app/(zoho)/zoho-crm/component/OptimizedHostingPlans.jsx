@@ -1,7 +1,7 @@
 "use client";
 
-import { dmsansfont } from "@/components/font/dmsans";
-import { poppinsfont } from "@/components/font/poppins";
+
+
 import EachPlans from "@/components/reusables/universal/EachPlans";
 import { useBillingCycle } from "@/context/BillingCycleContext";
 import { cn } from "@/lib/utils";
@@ -127,7 +127,7 @@ function OptimizedHostingPlans() {
       <div className="container mx-auto">
         <div className="mx-auto flex flex-col gap-2 sm:gap-4 items-center">
           <h2
-            className={`text-center font-bold md:font-bold text-[22px] sm:text-4xl md:text-5xl sm:items-center mb-0 ${poppinsfont}`}
+            className={`text-center font-bold md:font-bold text-[22px] sm:text-4xl md:text-5xl sm:items-center mb-0 `}
             id="plans"
           >
             Choose the Best{" "}
@@ -137,7 +137,7 @@ function OptimizedHostingPlans() {
             for Your Business
           </h2>
           <h3
-            className={`text-center text-[#424B57] font-normal text-sm sm:text-base md:text-lg max-w-190 md:mt-2 ${poppinsfont}`}
+            className={`text-center text-[#424B57] font-normal text-sm sm:text-base md:text-lg max-w-190 md:mt-2 `}
           >
             Find the perfect plan to simplify your sales operations and accelerate deal closures.
           </h3>

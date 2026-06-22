@@ -1,7 +1,7 @@
 "use client";
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
+
+
+
 import Button from "@/components/reusables/Button";
 import Modal from "@/components/reusables/Modal";
 import { ChevronRight } from "lucide-react";
@@ -28,8 +28,7 @@ const Hero = () => {
               <div className="flex flex-col gap-6 max-w-2xl py-12 xl:pt-0 ">
                 <h1
                   className={
-                    "font-bold lg:text-[45px] md:text-[50px] sm:text-[45px] text-[22px] lg:leading-[48px] text-[#0B0D0F] " +
-                    montserratfont
+                    "font-bold lg:text-[45px] md:text-[50px] sm:text-[45px] text-[22px] lg:leading-[48px] text-[#0B0D0F] " 
                   }
                 >
                   CRM In Nepal - Automate Your Business Operations Easily
@@ -86,8 +85,7 @@ const Hero = () => {
                         />
                         <p
                           className={
-                            "text-xs leading-5 text-[#404040] pt-2 max-w-52 " +
-                            poppinsfont
+                            "text-xs leading-5 text-[#404040] pt-2 max-w-52 " 
                           }
                         >
                           Manage customers, automate workflows, and more with a
@@ -110,8 +108,7 @@ const Hero = () => {
                         />
                         <p
                           className={
-                            "text-xs leading-5 text-[#404040] pt-2 max-w-52 " +
-                            poppinsfont
+                            "text-xs leading-5 text-[#404040] pt-2 max-w-52 " 
                           }
                         >
                           Simplify your sales, track your leads & customize your

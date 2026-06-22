@@ -1,4 +1,4 @@
-import { poppinsfont } from "@/components/font/poppins";
+
 import Link from "next/link";
 import React from "react";
 

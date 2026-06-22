@@ -1,5 +1,5 @@
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
+
+
 import Image from "next/image";
 
 const OurTeam = () => {

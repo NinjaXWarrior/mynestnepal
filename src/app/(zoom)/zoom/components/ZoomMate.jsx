@@ -4,35 +4,36 @@ import React from 'react';
 
 export default function ZoomMate() {
   return (
-    <section className=" py-12 px-6 md:py-16 md:px-16 lg:px-24 select-none">
-      <div className="max-w-[1280px] mx-auto flex flex-col items-center text-center">
+    <section className=" py-12 max-w-screen px-6 md:py-16 md:px-16 lg:px-24 select-none">
+      <div className="max-w-7xl mx-auto flex flex-col items-center text-center">
         
-        <div className="flex gap-2 items-center">
+        <div className="flex  sm:gap-2 sm:items-center">
           {/* Top AI Sparkle Icon Element */}
-        <div className=" flex items-center justify-center">
-          <Image
-          src="/revamp/zoom/zoommate.svg"
-          alt='google gemini ai'
-          width={40}
-          height={40}
-          />
+        <div className=" flex sm:items-center justify-center">
+         
         </div>
 
         {/* Section Heading Title */}
         <h2 className="text-3xl md:text-4xl lg:text-[42px] font-bold text-[#0E1114] tracking-tight leading-tight max-w-2xl">
-          Meet ZoomMate, your AI teammate
+           <Image
+          src="/revamp/zoom/zoommate.svg"
+          alt='google gemini ai'
+          width={40}
+          height={40}
+          className='inline pr-2'
+          /> Meet ZoomMate, your AI teammate
         </h2>
         </div>
 
         {/* Supporting Subtitle Description */}
-        <p className="mt-4 text-[#525A65] text-sm md:text-[16px] font-normal leading-relaxed max-w-2xl">
+        <p className="mt-4 text-[#525A65] text-[16px] font-normal leading-relaxed max-w-2xl">
           ZoomMate analyzes, learns, and acts on your conversations to complete your work.
         </p>
 
       
 
         {/* Video Player Display Presentation Layer */}
-        <div className="mt-14 w-full max-w-250 aspect-[16/10] md:aspect-[16/9] rounded-3xl overflow-hidden shadow-md border border-[#F0F4F9] bg-gradient-to-tr from-[#E3EDFA] via-[#F4EBF7] to-[#FBECEE] relative group">
+        <div className="mt-14 w-full max-w-250 aspect-video rounded-3xl overflow-hidden shadow-md border border-[#F0F4F9] bg-linear-to-tr from-[#E3EDFA] via-[#F4EBF7] to-[#FBECEE] relative group">
           <video
             className="w-full h-full object-cover opacity-90 transition-opacity duration-500 group-hover:opacity-100"
             src="https://assets.mixkit.co/videos/preview/mixkit-abstract-laser-lights-background-loop-41740-large.mp4"

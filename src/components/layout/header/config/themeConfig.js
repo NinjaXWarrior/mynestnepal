@@ -15,9 +15,9 @@ export const buttonBgColorMap = {
 
 export const secondaryButtonBgColorMap = {
 
-  "/zoom-partner-in-nepal/": " text-white! ",
-  "/zoho-bigin/": "text-white!",
-  "/zoom/":" text-white! ",
+  "/zoom-partner-in-nepal/": " sm:text-white! ",
+  "/zoho-bigin/": "sm:text-white!",
+  "/zoom/":" sm:text-white! ",
   default: "bg-transparent"
 };
 
@@ -26,7 +26,7 @@ export const dropdownBgColorMap = {
   "/microsoft-office-ltsc/": "bg-gradient-to-br from-[#F0EDFF] via-[#EDF5FF] to-[#E6F2FF]",
   "/zoom-partner-in-nepal/": "bg-gradient-to-br from-[#0C1B4C] to-[#11235C]",
   "/microsoft-defender-in-nepal/": "bg-[#F0F4F8]",
-  "/zoho-bigin/": " bg-gradient-to-b from-[#14684E] to-[#103C46] text-white",
+  "/zoho-bigin/": " bg-gradient-to-b from-[#14684E] to-[#103C46] sm:text-white",
   "/microsoft-power-bi-in-nepal/": "bg-gradient-to-br from-[#FFF9E6] to-[#FFE6CC]",
   "/zoho-partner-in-nepal/": "bg-gradient-to-b from-[#DDF7F2] to-[#EAF9F5] ",
   "/google-cloud/": "bg-[#EBF1FF]",
@@ -39,7 +39,7 @@ export const dropdownBgColorMap = {
 export const dropdownBorderColorMap = {
   "/aws/": "border-t-[#FA8432]",
   "/microsoft-office-ltsc/": "border-t-[#4F87E2]",
-  "/zoom-partner-in-nepal/": "border-t-0 text-white",
+  "/zoom-partner-in-nepal/": "border-t-0 sm:text-white",
   "/microsoft-defender-in-nepal/": "border-t-[#2A446F]",
   "/zoho-bigin/": "border-b-1 border-t-0! border-[#fff]!",
   "/zoho-partner-in-nepal/": "border-b-1 border-t-0! border-[#fff]!",
@@ -54,7 +54,7 @@ export const dropdownDescColorMap = {
   "/microsoft-defender-in-nepal/": "text-left text-[12px] font-normal text-[#2A446F]",
   "/zoho-bigin/": "text-left text-[12px] font-normal text-gray-100",
   "/microsoft-power-bi-in-nepal/": "text-left text-[12px] font-normal text-[#CC5E04]",
-  "/zoom/":"text-left text-[12px] font-normal text-white! ",
+  "/zoom/":"text-left text-[12px] font-normal sm:text-white! ",
   default: "text-left text-[12px] font-normal text-gray-500"
 };
 
@@ -66,7 +66,7 @@ export const dropdownHoverBorderColorMap = {
   "/zoho-bigin/": "hover:border-[#14694F]",
   "/microsoft-power-bi-in-nepal/": "hover:border-[#FF7605]",
   "/google-cloud/": "hover:border-[#4285F4]",
-  "/zoom/":" text-white! ",
+  "/zoom/":" sm:text-white! ",
   default: "hover:border-[#BECAFF]"
 };
 

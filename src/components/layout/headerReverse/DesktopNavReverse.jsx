@@ -1,6 +1,6 @@
 "use client";
 
-import { poppinsfont } from "@/components/font/poppins";
+
 import MenuBanner from "@/components/reusables/header/MenuBanner";
 import { NavbarMenuContexts } from "@/context/NavbarMenuContext";
 import { OfferContexts } from "@/context/OfferContext";
@@ -249,8 +249,7 @@ const DesktopNavReverse = () => {
                     <div>
                       <p
                         className={cn(
-                          "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
-                          poppinsfont
+                          "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit"
                         )}
                       >
                         Transfer & Migration
@@ -444,8 +443,7 @@ const DesktopNavReverse = () => {
                     <div>
                       <p
                         className={cn(
-                          "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
-                          poppinsfont
+                          "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit"
                         )}
                       >
                         Hosting Options
@@ -520,8 +518,7 @@ const DesktopNavReverse = () => {
                     <div>
                       <p
                         className={cn(
-                          "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
-                          poppinsfont
+                          "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit"
                         )}
                       >
                         Code Based
@@ -658,8 +655,7 @@ const DesktopNavReverse = () => {
                     <div>
                       <p
                         className={cn(
-                          "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
-                          poppinsfont
+                          "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit"
                         )}
                       >
                         Business
@@ -724,8 +720,7 @@ const DesktopNavReverse = () => {
                     <div className="w-4/4 col-span-1">
                       <p
                         className={cn(
-                          "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
-                          poppinsfont
+                          "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit"
                         )}
                       >
                         Google
@@ -786,8 +781,7 @@ const DesktopNavReverse = () => {
                     <div className="w-4/4 col-span-1">
                       <p
                         className={cn(
-                          "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
-                          poppinsfont
+                          "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit"
                         )}
                       >
                         Microsoft
@@ -869,8 +863,7 @@ const DesktopNavReverse = () => {
                     <div className="w-4/4 col-span-1">
                       <p
                         className={cn(
-                          "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
-                          poppinsfont
+                          "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit"
                         )}
                       >
                         Zoho

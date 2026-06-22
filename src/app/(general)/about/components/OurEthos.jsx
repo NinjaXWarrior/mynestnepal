@@ -1,5 +1,5 @@
-import { dmsansfont } from "@/components/font/dmsans";
-import { poppinsfont } from "@/components/font/poppins";
+
+
 import Image from "next/image";
 
 const Core = () => {

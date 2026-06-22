@@ -16,9 +16,9 @@ const Why = ({
   const [knowledgebaseSearch, setKnowledgebaseSearch] = useState("");
 
   return (
-    <div className={`container  sm:p-8 lg:p-10 mb-12 md:mb-16 xl:px-0 ${containerClass}`}>
+    <div className={`container  sm:p-8 lg:p-10 mb-12 md:mb-12  ${containerClass}`}>
 
-      <div className="relative w-full  pb-8 rounded-3xl sm:min-h-75 md:min-h-112.5 lg:min-h-100 2xl:min-h-105 py-7 md:py-10 lg:py-12 overflow-hidden px-4 content-start sm:content-center bg-linear-to-br from-[#1057DD] to-[#247CEF]">
+      <div className="relative w-full  pb-8 rounded-3xl sm:min-h-75 md:min-h-112.5 lg:min-h-100 2xl:min-h-105 py-7 md:py-10 lg:py-12 overflow-hidden px-4 content-start sm:content-center bg-linear-to-br sm:bg-transparent from-[#1057DD] to-[#247CEF]">
         <Image
           src={ImageData.home.why}
           alt="Home banner background"

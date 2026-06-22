@@ -1,5 +1,5 @@
 import React from "react";
-import { montserratfont } from "@/components/font/montserrat";
+
 
 const ComparisonHeader = () => {
   return (

@@ -19,8 +19,7 @@ const DomainSecureSection = ({
 }) => {
   return (
     <div
-      className={`flex justify-between items-center flex-col gap-8 lg:gap-10 2xl:gap-16 ${reverse && "lg:flex-row-reverse"
-        } lg:flex-row`}
+      className={`flex justify-between items-center flex-col gap-8 lg:gap-10 2xl:gap-16 ${reverse && "lg:flex-row-reverse"} lg:flex-row`}
     >
       <div className="w-full lg:w-[50%] flex flex-col gap-5">
         <h3 className="font-bold text-[28px] sm:text-[32px] 2xl:text-[40px] leading-[110%] lg:leading-[120%] tracking-[0px] xl:max-w-[500px] 2xl:max-w-2xl">

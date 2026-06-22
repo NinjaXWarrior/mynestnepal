@@ -3,13 +3,13 @@
 import EachPlans from "@/components/reusables/universal/EachPlans";
 import { useEffect, useRef } from "react";
 import { useState } from "react";
-import { poppinsfont } from "@/components/font/poppins";
+
 import whmcsData from "../../../../../data/whmcs.json";
 import { useMemo } from "react";
 import { useSearchParams } from "next/navigation";
 import { Check } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { dmsansfont } from "@/components/font/dmsans";
+
 
 function HostingPlans() {
   const searchParams = useSearchParams();

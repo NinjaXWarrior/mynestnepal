@@ -1,9 +1,9 @@
 import React from "react";
 import Image from "next/image";
 import { LineChart, Link, Users } from "lucide-react";
-import { poppinsfont } from "@/components/font/poppins";
-import { montserratfont } from "@/components/font/montserrat";
-import { dmsansfont } from "@/components/font/dmsans";
+
+
+
 import "@/components/css/main.css";
 
 const Data = () => {
@@ -33,7 +33,7 @@ const Data = () => {
         <p className={"font-semibold text-sm md:text-base leading-7 text-[#FEBE3A] "}>
           Data Analysis
         </p>
-        <h2 className={"font-bold text-[22px] md:text-[40px] leading-[130%] text-[#303030] max-w-[640px] mt-2 " + montserratfont}>
+        <h2 className={"font-bold text-[22px] md:text-[40px] leading-[130%] text-[#303030] max-w-[640px] mt-2 " }>
           Visualizations,{" "}
           <span className="data-text-gradient">Report Server,</span> & Cloud
           Integration

@@ -1,6 +1,6 @@
 "use client";
 
-import { GoogleIcon } from "@/icons/Google";
+import { GoogleIcon } from "@/icons/google/Google";
 import { Microsoft365Icon } from "@/icons/microsoft";
 import { ZohoMailIcon } from "@/icons/Zoho";
 import Image from "next/image";
@@ -120,7 +120,7 @@ useEffect(() => {
 }, []);
 
   return (
-    <section className="py-16 xl:px-0 container text-gray-900">
+    <section className="py-16  container text-gray-900">
       {/* Top Header Section */}
       <div className=" border-gray-100 pb-10 mb-16">
         <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight text-slate-900 max-w-xl">

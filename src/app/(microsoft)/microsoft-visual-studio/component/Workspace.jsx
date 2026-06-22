@@ -1,5 +1,5 @@
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
+
+
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import RightLeft from "@/components/reusables/universal/RightLeft";
 
@@ -19,7 +19,7 @@ function optimize() {
         {/* 
         <h1
           className={
-            "font-montserrat font-bold text-4xl py-4 text-center  " 
+            " font-bold text-4xl py-4 text-center  " 
           }
         >
           <span className="text-[#1818B3]">Adobe</span> Product with Nest Nepal

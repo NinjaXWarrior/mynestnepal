@@ -1,5 +1,5 @@
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
+
+
 import Button from "@/components/reusables/Button";
 import Image from "next/image";
 
@@ -20,8 +20,7 @@ const WeDoHosting = () => {
             </p>
             <h2
               className={
-                "font-bold text-3xl md:text-4xl lg:text-[50px] leading-[44px] md:leading-[50px] max-w-xl " +
-                montserratfont
+                "font-bold text-3xl md:text-4xl lg:text-[50px] leading-[44px] md:leading-[50px] max-w-xl " 
               }
             >
               Hosting? Yup, We Do That Too.

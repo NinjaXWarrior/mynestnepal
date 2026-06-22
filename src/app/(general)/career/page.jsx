@@ -10,7 +10,6 @@ import Opening from "./components/Opening";
 import "./components/Scrollbar.css";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
-import TopHeader from "@/components/TopHeader";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),

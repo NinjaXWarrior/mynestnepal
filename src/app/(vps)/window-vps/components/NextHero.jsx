@@ -1,8 +1,8 @@
 "use client";
 
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
+
+
+
 import Modal from "@/components/reusables/Modal";
 import { MoveUpRight, Phone } from "lucide-react";
 import Image from "next/image";

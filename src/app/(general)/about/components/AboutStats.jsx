@@ -51,8 +51,7 @@ const AboutStats = ({
   return (
     <div
       ref={containerRef} // Fixed: Attached the ref here
-      className={`relative ${gradient || "bg-linear-to-r from-[#042c50] via-[#072e53] to-[#083256]"
-        }`}
+      className={`relative ${gradient || "bg-linear-to-r from-[#042c50] via-[#072e53] to-[#083256]"}`}
     >
       <Image
         fill

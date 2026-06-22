@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { montserratfont } from "@/components/font/montserrat";
+
 
 
 
@@ -36,8 +36,7 @@ function CompareDomainPrices() {
         {/* Title Heading */}
         <h2
           className={
-            "text-3xl md:text-[40px] font-bold text-center text-[#111111] mb-12 tracking-tight " +
-            montserratfont
+            "text-3xl md:text-[40px] font-bold text-center text-[#111111] mb-12 tracking-tight " 
           }
         >
           Compare domain extension prices

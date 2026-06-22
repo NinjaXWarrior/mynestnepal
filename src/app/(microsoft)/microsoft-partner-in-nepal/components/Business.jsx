@@ -70,8 +70,7 @@ const Business = () => {
     <div className="container py-12">
       <div
         className={
-          "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#12141D] text-center pb-12 max-w-[1200px] mx-auto overflow-hidden "
-        }
+          "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#12141D] text-center pb-12 max-w-[1200px] mx-auto overflow-hidden "}
       >
         <h2>How Power BI Helps Nepali Businesses Make Smarter Decisions?</h2>
         <h3

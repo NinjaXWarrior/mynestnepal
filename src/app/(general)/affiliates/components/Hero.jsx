@@ -58,13 +58,13 @@ const Hero = () => {
                 variant="outline"
                 className="px-6 py-3 rounded-md font-medium flex items-center gap-1"
               >
-                Get A Quotation <span className="text-xs">↗</span>
+                Get A Quotation 
               </Button>
             </div>
           </div>
 
           {/* Right Column Image */}
-          <div className="hidden lg:flex justify-end items-center">
+          <div className=" lg:flex justify-end items-center">
             <Image
               height={700}
               width={700}

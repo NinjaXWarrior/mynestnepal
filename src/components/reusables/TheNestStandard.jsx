@@ -1,8 +1,8 @@
 import Image from "next/image";
 
 import Button from "./Button";
-import { poppinsfont } from "@/components/font/poppins";
-import { dmsansfont } from "@/components/font/dmsans";
+
+
 
 const features = [
   {

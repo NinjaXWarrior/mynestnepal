@@ -153,16 +153,14 @@ function ReusableGridFAQ({
         style={{
           borderRadius: "648px",
           background: "linear-gradient(148deg, rgba(109, 112, 210, 0.43) 64.76%, rgba(255, 255, 255, 0.43) 90.6%, rgba(255, 234, 220, 0.43) 114.94%)",
-          filter: " blur(100px)"
-        }}
+          filter: " blur(100px)"}}
       ></div>
 
             <div className="size-50 2xl:size-90 absolute -right-[10%] top-[10%]"
         style={{
           borderRadius: "648px",
           background: "linear-gradient(148deg, rgba(109, 112, 210, 0.43) 64.76%, rgba(255, 255, 255, 0.43) 90.6%, rgba(255, 234, 220, 0.43) 114.94%)",
-          filter: " blur(100px)"
-        }}
+          filter: " blur(100px)"}}
       ></div>
 
 

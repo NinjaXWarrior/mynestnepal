@@ -1,7 +1,7 @@
 "use client";
 
-import { dmsansfont } from "@/components/font/dmsans";
-import { poppinsfont } from "@/components/font/poppins";
+
+
 import Button from "@/components/reusables/Button";
 import Image from "next/image";
 import React from "react";

@@ -1,6 +1,6 @@
 "use client";
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
+
+
 import { cn } from "@/lib/utils";
 import Image from "next/image";
 import Modal from "@/components/reusables/Modal";
@@ -24,16 +24,14 @@ function NewHero() {
           <div className="static md:absolute top-2 md:top-10 md:right-[50%] md:translate-x-[50%] md:bottom-[50%] md:translate-y-[50%] flex flex-col items-center justify-center gap-3 sm:gap-5 w-full xl:w-auto max-w-3xl p-5 xl:p-0 bg-white">
             <h1
               className={cn(
-                "text-[22px] sm:text-[22px] md:text-4xl text-[#141415] font-[800] md:max-w-lg text-center sm:leading-10 md:leading-[52px]",
-                montserratfont
+                "text-[22px] sm:text-[22px] md:text-4xl text-[#141415] font-[800] md:max-w-lg text-center sm:leading-10 md:leading-[52px]"
               )}
             >
               Migrate to Nest: Your New Digital Home Awaits!
             </h1>
             <div
               className={cn(
-                "text-[14px] sm:text-[16px] text-center md:max-w-lg font-normal leading-6 md:leading-7",
-                dmsansfont
+                "text-[14px] sm:text-[16px] text-center md:max-w-lg font-normal leading-6 md:leading-7"
               )}
             >
               Nest Nepal is here to make your website migration process smooth,

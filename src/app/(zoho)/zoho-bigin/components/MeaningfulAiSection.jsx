@@ -40,9 +40,7 @@ export default function MeaningfulAiSection() {
       cardBgColor="#031d17"
       accentColor="#34d399"
       className="container"
-      onTabChange={(index, feature) => {
-        console.log('Switched to:', feature.tabTitle);
-      }}
+      onTabChange={(index, feature) => null}
     />
   );
 }

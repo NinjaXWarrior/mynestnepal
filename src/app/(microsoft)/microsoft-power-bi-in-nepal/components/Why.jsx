@@ -1,6 +1,6 @@
 "use client";
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
+
+
 import { AnimatePresence, motion } from "framer-motion";
 import { ChevronDown, ChevronUp } from "lucide-react";
 import Image from "next/image";
@@ -82,8 +82,7 @@ const Why = () => {
           <div>
             <h2
               className={
-                "font-bold text-[22px] md:text-[40px] leading-[130%] text-[#303030] mb-6 md:mb-8 " +
-                montserratfont
+                "font-bold text-[22px] md:text-[40px] leading-[130%] text-[#303030] mb-6 md:mb-8 " 
               }
             >
               Why Power BI
@@ -101,8 +100,7 @@ const Why = () => {
                   >
                     <h3
                       className={
-                        "font-semibold text-lg md:text-[28px] sm:leading-[42px] text-[#303030] text-left " +
-                        montserratfont
+                        "font-semibold text-lg md:text-[28px] sm:leading-[42px] text-[#303030] text-left " 
                       }
                     >
                       {item.title}
@@ -127,8 +125,7 @@ const Why = () => {
                       >
                         <p
                           className={
-                            "font-medium text-[14px] md:text-base leading-[140%] text-[#565656] max-w-2xl " +
-                            dmsansfont
+                            "font-medium text-[14px] md:text-base leading-[140%] text-[#565656] max-w-2xl " 
                           }
                         >
                           {item.content}

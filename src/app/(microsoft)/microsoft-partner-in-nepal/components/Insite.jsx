@@ -1,8 +1,8 @@
 "use client";
 import Image from "next/image";
-import { poppinsfont } from "@/components/font/poppins";
-import { montserratfont } from "@/components/font/montserrat";
-import { dmsansfont } from "@/components/font/dmsans";
+
+
+
 import Modal from "@/components/reusables/Modal";
 import { useState } from "react";
 import Button from "@/components/reusables/Button";

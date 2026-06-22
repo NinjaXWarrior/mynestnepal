@@ -8,8 +8,8 @@ import { useMemo } from "react";
 import { useSearchParams } from "next/navigation";
 import { Check } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { poppinsfont } from "@/components/font/poppins";
-import { dmsansfont } from "@/components/font/dmsans";
+
+
 import EachPlans from "@/components/reusables/universal/EachPlans";
 import { schoolbellFont } from "@/components/font/schoolbell";
 

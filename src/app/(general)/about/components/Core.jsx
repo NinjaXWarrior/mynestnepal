@@ -1,6 +1,6 @@
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
+
+
+
 import Image from "next/image";
 import React from "react";
 
@@ -12,8 +12,7 @@ const Core = () => {
           <div className="lg:row-span-2">
             <h2
               className={
-                "font-semibold text-[22px] sm:text-3xl md:text-4xl lg:text-5xl leading-[44px] text-[#2F2F2F] " +
-                montserratfont
+                "font-semibold text-[22px] sm:text-3xl md:text-4xl lg:text-5xl leading-[44px] text-[#2F2F2F] " 
               }
             >
               Our Core Values

@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import { poppinsfont } from "@/components/font/poppins";
+
 import ppData from "./ppData.json";
 import Link from "next/link";
 import { useEffect } from "react";
@@ -72,8 +72,7 @@ const Hero = () => {
                   {currentIndex < ppData.length - 1 ? (
                     <div
                       className={
-                        "font-medium text-[12px] text-[#707070] hover:text-[#1818B3] cursor-pointer transition-all ease-in-out duration-300 flex items-center justify-start " +
-                        poppinsfont
+                        "font-medium text-[12px] text-[#707070] hover:text-[#1818B3] cursor-pointer transition-all ease-in-out duration-300 flex items-center justify-start " 
                       }
                       onClick={() => setCurrentIndex(currentIndex + 1)}
                     >
@@ -89,8 +88,7 @@ const Hero = () => {
                   {currentIndex !== null && (
                     <div
                       className={
-                        "font-medium text-[12px] text-[#707070] flex items-center justify-center underline " +
-                        poppinsfont
+                        "font-medium text-[12px] text-[#707070] flex items-center justify-center underline " 
                       }
                     >
                       Updated on:{" "}
@@ -102,8 +100,7 @@ const Hero = () => {
                   {currentIndex > 0 ? (
                     <div
                       className={
-                        "font-medium text-[12px] text-[#707070] hover:text-[#1818B3] cursor-pointer transition-all ease-in-out duration-300 flex items-center justify-start md:justify-end " +
-                        poppinsfont
+                        "font-medium text-[12px] text-[#707070] hover:text-[#1818B3] cursor-pointer transition-all ease-in-out duration-300 flex items-center justify-start md:justify-end " 
                       }
                       onClick={() => setCurrentIndex(currentIndex - 1)}
                     >

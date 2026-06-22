@@ -30,8 +30,7 @@ const SecureSectionReusable = ({
       {/* Text content — always row 1 on mobile, col 1 or col 2 on desktop via order */}
       <div
         className={`w-full flex flex-col gap-5 row-start-1 ${
-          reverse ? "lg:col-start-2" : "lg:col-start-1"
-        }`}
+          reverse ? "lg:col-start-2" : "lg:col-start-1"}`}
       >
         <p
           className={`${tagColor ? tagColor : "text-[#2267EE]"} -mb-2 text-[14px] font-medium tracking-wide`}
@@ -91,8 +90,7 @@ const SecureSectionReusable = ({
 
       <div
         className={`row-start-2 lg:row-start-1 ${
-          reverse ? "lg:col-start-1" : "lg:col-start-2"
-        }`}
+          reverse ? "lg:col-start-1" : "lg:col-start-2"}`}
       >
         <Image
           quality={95}

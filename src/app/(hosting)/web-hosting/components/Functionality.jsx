@@ -1,5 +1,5 @@
-import { dmsansfont } from "@/components/font/dmsans";
-import { poppinsfont } from "@/components/font/poppins";
+
+
 import Image from "next/image";
 import React from "react";
 
@@ -8,8 +8,7 @@ const Functionality = () => {
     <div className="container py-12">
       <h2
         className={
-          "text-center font-bold text-[22px] sm:text-3xl md:text-4xl leading-[44px] md:leading-[50.4px] text-[#242424] pb-12 " +
-          dmsansfont
+          "text-center font-bold text-[22px] sm:text-3xl md:text-4xl leading-[44px] md:leading-[50.4px] text-[#242424] pb-12 " 
         }
       >
         All Web Hosting Plans consist of

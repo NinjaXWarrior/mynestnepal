@@ -398,7 +398,7 @@ function Footer() {
             </nav>
           </div>
 
-          <div className="lg:col-span-10 flex gap-4 items-center justify-between">
+          <div className="lg:col-span-10 flex gap-4 items-center flex-wrap justify-between">
             <p className="text-left leading-[160%] tracking-[0.3px]">
               © 2004-2026 Nest Nepal – Launch, grow, and succeed online, supported by AI that puts the power in your hands.
             </p>

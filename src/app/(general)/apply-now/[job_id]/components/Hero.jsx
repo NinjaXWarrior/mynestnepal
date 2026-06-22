@@ -15,9 +15,9 @@ import { useState } from "react";
 import { useRef } from "react";
 import { useEffect } from "react";
 import { toast } from "react-toastify";
-import { poppinsfont } from "@/components/font/poppins";
-import { montserratfont } from "@/components/font/montserrat";
-import { dmsansfont } from "@/components/font/dmsans";
+
+
+
 import Image from "next/image";
 
 const Hero = ({ job_id }) => {
@@ -270,26 +270,26 @@ const Hero = ({ job_id }) => {
           </div>
 
           <h1
-            className={`mt-6 text-[22px] sm:text-3xl lg:text-[32px] font-extrabold leading-tight text-black ${montserratfont}`}
+            className={`mt-6 text-[22px] sm:text-3xl lg:text-[32px] font-extrabold leading-tight text-black `}
           >
             {jobData[jobIndex].post}
           </h1>
 
           <div className="mt-4 flex items-center gap-2">
             <Clock4 />{" "}
-            <p className={`text-base sm:text-lg font-medium ${poppinsfont}`}>
+            <p className={`text-base sm:text-lg font-medium `}>
               {jobData[jobIndex].type} | {jobData[jobIndex].location}
             </p>
           </div>
           <div className="mt-4 flex items-center gap-2">
             <MapPin />{" "}
-            <p className={`text-base sm:text-lg font-medium ${poppinsfont}`}>
+            <p className={`text-base sm:text-lg font-medium `}>
               {jobData[jobIndex].location}
             </p>
           </div>
           <div className="mt-4 flex items-center gap-2">
             <IndianRupee />
-            <p className={`text-base sm:text-lg font-medium ${poppinsfont}`}>
+            <p className={`text-base sm:text-lg font-medium `}>
               {jobData[jobIndex].salary || "Not specified"}
             </p>
           </div>
@@ -297,8 +297,7 @@ const Hero = ({ job_id }) => {
           <div className="mt-10">
             <p
               className={
-                "font-bold text-[22px] sm:text-3xl lg:text-[32px] !leading-[130%] text-black " +
-                montserratfont
+                "font-bold text-[22px] sm:text-3xl lg:text-[32px] !leading-[130%] text-black " 
               }
             >
               About this role
@@ -315,8 +314,7 @@ const Hero = ({ job_id }) => {
           <div className="mt-10">
             <h3
               className={
-                "font-bold text-[22px] sm:text-3xl lg:text-[32px] leading-[130%] text-black " +
-                montserratfont
+                "font-bold text-[22px] sm:text-3xl lg:text-[32px] leading-[130%] text-black " 
               }
             >
               Key Responsibilities
@@ -370,11 +368,11 @@ const Hero = ({ job_id }) => {
 
         <div className="lg:col-span-4 self-start">
           <div className="sticky top-10 bg-[#F5F5F5] p-6 rounded-lg">
-            <h2 className={`text-2xl font-bold ${poppinsfont}`}>
+            <h2 className={`text-2xl font-bold `}>
               Apply for this role
             </h2>
 
-            <label className={`block mt-6 text-sm font-medium ${poppinsfont}`}>
+            <label className={`block mt-6 text-sm font-medium `}>
               Full Name *
               <input
                 type="text"
@@ -390,7 +388,7 @@ const Hero = ({ job_id }) => {
               />
             </label>
 
-            <label className={`block mt-4 text-sm font-medium ${poppinsfont}`}>
+            <label className={`block mt-4 text-sm font-medium `}>
               Email Address *
               <input
                 type="email"
@@ -408,7 +406,7 @@ const Hero = ({ job_id }) => {
 
             <div className="flex gap-4">
               <label
-                className={`block mt-4 text-sm font-medium ${poppinsfont} w-full`}
+                className={`block mt-4 text-sm font-medium  w-full`}
               >
                 Phone Number
                 <input
@@ -425,7 +423,7 @@ const Hero = ({ job_id }) => {
                 />
               </label>
               <label
-                className={`block mt-4 text-sm font-medium ${poppinsfont} w-full`}
+                className={`block mt-4 text-sm font-medium  w-full`}
               >
                 Country/Region *
                 <input
@@ -444,7 +442,7 @@ const Hero = ({ job_id }) => {
             </div>
 
             <div className="mt-4">
-              <p className={`text-sm font-medium ${poppinsfont}`}>
+              <p className={`text-sm font-medium `}>
                 Cover Letter
               </p>
               <div
@@ -480,7 +478,7 @@ const Hero = ({ job_id }) => {
             </div>
 
             <div className="mt-4">
-              <p className={`text-sm font-medium ${poppinsfont}`}>
+              <p className={`text-sm font-medium `}>
                 Upload CV *
               </p>
               <div

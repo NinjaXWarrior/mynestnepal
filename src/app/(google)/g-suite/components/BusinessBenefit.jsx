@@ -122,14 +122,15 @@ export default function BusinessBenefits() {
     ];
 
     return (
-        <section className="w-full container  py-12 px-6 md:px-12 lg:px-12 text-[#1f1f1f]"
+      <section className="container mb-10 sm:mb-0">
+          <div className="w-full container px-6 xl:px-10 py-12  text-[#1f1f1f]"
             style={{
                 borderRadius: "16px",
                 background: "linear-gradient(90deg, rgba(33, 123, 254, 0.21) 5.18%, rgba(7, 142, 251, 0.21) 31.68%, rgba(172, 135, 235, 0.21) 54.88%, rgba(238, 77, 93, 0.21) 96.92%)"
             }}
         >
             {/* Header */}
-            <div className="text-center max-w-2xl mx-auto mb-16">
+            <div className="text-center max-w-2xl mx-auto mb-4 sm:mb-10 lg:mb-16">
                 <h2 className="text-3xl md:text-4xl! font-normal tracking-tight mb-5">
                     Business benefits
                 </h2>
@@ -159,6 +160,7 @@ export default function BusinessBenefits() {
                     </div>
                 ))}
             </div>
-        </section>
+        </div>
+      </section>
     );
 }

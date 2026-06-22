@@ -1,6 +1,4 @@
 import Image from "next/image";
-import { dmsansfont } from "../font/dmsans";
-import { poppinsfont } from "../font/poppins";
 
 const BenefitsReusable = ({
   title,
@@ -14,7 +12,7 @@ const BenefitsReusable = ({
       <div
         className={"flex flex-col items-center justify-center " }
       >
-        <div className="text-center font-montserrat font-bold text-[22px] sm:text-4xl md:leading-[50.4px] text-[#242424]">
+        <div className="text-center  font-bold text-[22px] sm:text-4xl md:leading-[50.4px] text-[#242424]">
           <div>
             All{" "}
             <span

@@ -1,9 +1,9 @@
 "use client";
 import React, { useState } from "react";
 import Image from "next/image";
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
+
+
+
 import Button from "@/components/reusables/Button";
 import { Search } from "lucide-react";
 
@@ -15,17 +15,17 @@ const HostingCompany = () => {
       <div className="bg-gradient-to-br from-[#237AEE] to-[#3B58CE] rounded-2xl pt-6 sm:pt-10 md:pt-12">
         <div className="text-center space-y-2 p-6">
           <p
-            className={`font-medium text-sm sm:text-base lg:leading-[22.4px] text-white/50 ${poppinsfont}`}
+            className={`font-medium text-sm sm:text-base lg:leading-[22.4px] text-white/50 `}
           >
             Book a demo
           </p>
           <h2
-            className={`font-bold text-[22px] sm:text-[28px] md:text-[38px] lg:leading-[44px] text-white ${montserratfont}`}
+            className={`font-bold text-[22px] sm:text-[28px] md:text-[38px] lg:leading-[44px] text-white `}
           >
             We’re not just another hosting company
           </h2>
           <p
-            className={`font-normal text-lg leading-[28.4px] text-white max-w-[780px] mx-auto pb-8 ${dmsansfont}`}
+            className={`font-normal text-lg leading-[28.4px] text-white max-w-[780px] mx-auto pb-8 `}
           >
             Nest Nepal stands out as your localized support for everything
             cloud, domains, software & more. Join the 10000+ today and begin

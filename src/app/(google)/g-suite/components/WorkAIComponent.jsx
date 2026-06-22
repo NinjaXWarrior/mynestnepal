@@ -1,6 +1,6 @@
 import React from "react";
 import Image from "next/image";
-import { GeminiIcon } from "@/icons/Google";
+import { GeminiIcon } from "@/icons/google/Google";
 
 const cardData = [
   {
@@ -186,12 +186,12 @@ export default function WorkAIComponent() {
     <div className="w-full bg-transparent  antialiased container">
       <div className="w-full mx-auto py-8 ">
         {/* Header */}
-        <div className="flex items-center gap-3 mb-10">
+        <div className="flex sm:items-center gap-3 mb-10">
           <div className="relative w-8 h-8 flex items-center justify-center">
             <GeminiIcon />
           </div>
 
-          <h2 className="text-2xl md:text-3xl lg:text-4xl font-normal text-slate-800 tracking-tight">
+          <h2 className="text-2xl md:text-3xl lg:text-4xl font-normal text-[#202124]! tracking-tight">
             AI built for how you actually work
           </h2>
         </div>

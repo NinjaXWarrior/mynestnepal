@@ -1,4 +1,4 @@
-import { poppinsfont } from "@/components/font/poppins";
+
 import Image from "next/image";
 // import Image from "../CloudflareImage";
 import Link from "next/link";

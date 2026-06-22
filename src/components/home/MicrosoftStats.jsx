@@ -53,8 +53,7 @@ const MicrosoftStats = ({
   return (
     <div
       ref={containerRef}
-      className={`relative ${gradient || "bg-linear-to-r from-[#042c50] via-[#072e53] to-[#083256]"
-        }`}
+      className={`relative ${gradient || "bg-linear-to-r from-[#042c50] via-[#072e53] to-[#083256]"}`}
     >
       {/* Desktop Image */}
       <Image

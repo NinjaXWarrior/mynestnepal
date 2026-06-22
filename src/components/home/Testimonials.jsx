@@ -8,7 +8,7 @@
 // import { ChevronLeft } from "lucide-react";
 // import { ChevronRight } from "lucide-react";
 // import { useRef } from "react";
-// import { dmsansfont } from "@/components/font/dmsans";
+// 
 
 // const TestimonialsData = [
 //   {
@@ -81,7 +81,7 @@
 //                     />
 //                   </div>
 //                   <blockquote
-//                     className={`${dmsansfont} text-[20px] md:text-[28px] font-medium md:max-w-[800px] w-full md:line-clamp-5`}
+//                     className={` text-[20px] md:text-[28px] font-medium md:max-w-[800px] w-full md:line-clamp-5`}
 //                   >
 //                     {item.quote}
 //                   </blockquote>
@@ -97,10 +97,10 @@
 //                     />
 //                   </div>
 //                   <div className="relative w-full">
-//                     <div className={`${dmsansfont} text-[19px] font-bold`}>
+//                     <div className={` text-[19px] font-bold`}>
 //                       {item.name}
 //                     </div>
-//                     <div className={`${dmsansfont} text-[18px] font-medium`}>
+//                     <div className={` text-[18px] font-medium`}>
 //                       {item.designation}
 //                     </div>
 //                   </div>

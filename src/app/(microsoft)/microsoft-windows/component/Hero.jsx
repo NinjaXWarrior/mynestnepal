@@ -1,8 +1,8 @@
 "use client";
 
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
+
+
+
 import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -177,7 +177,7 @@ function Hero() {
                   <div className="lg:max-w-45 py-4 flex flex-col items-start justify-center">
                     <h2
                       className={
-                        "font-semibold text-lg leading-6 " + montserratfont
+                        "font-semibold text-lg leading-6 " 
                       }
                     >
                       Book an{" "}
@@ -194,8 +194,7 @@ function Hero() {
                       <button
                         onClick={() => setIsModalOpen(true)}
                         className={
-                          "bg-linear-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
-                          dmsansfont
+                          "bg-linear-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " 
                         }
                       >
                         Check Plans

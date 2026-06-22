@@ -1,4 +1,4 @@
-import { poppinsfont } from "@/components/font/poppins";
+
 import MenuItem from "@/components/reusables/header/MenuItem";
 import { cn } from "@/lib/utils";
 import Image from "next/image";
@@ -27,8 +27,7 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
     <>
       <nav
         className={`fixed top-0 left-0 h-full px-4 py-8 bg-white text-xl font-medium w-full md:w-[500px] z-50 transition duration-300 shadow-lg ${
-          isActive ? "" : "-translate-x-full"
-        }`}
+          isActive ? "" : "-translate-x-full"}`}
         id="nav"
         ref={ref}
       >
@@ -243,8 +242,7 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
               <div>
                 <p
                   className={cn(
-                    "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
-                    poppinsfont
+                    "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit"
                   )}
                 >
                   Hosting Options
@@ -327,8 +325,7 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
               <div>
                 <p
                   className={cn(
-                    "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
-                    poppinsfont
+                    "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit"
                   )}
                 >
                   Code Based
@@ -470,8 +467,7 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
               <div>
                 <p
                   className={cn(
-                    "text-[13px] text-[#5870E1] font-medium mt-8 mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
-                    poppinsfont
+                    "text-[13px] text-[#5870E1] font-medium mt-8 mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit"
                   )}
                 >
                   Business
@@ -566,8 +562,7 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
               <div>
                 <p
                   className={cn(
-                    "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
-                    poppinsfont
+                    "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit"
                   )}
                 >
                   Google

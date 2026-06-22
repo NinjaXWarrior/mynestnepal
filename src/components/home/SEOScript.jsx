@@ -131,12 +131,10 @@ const SEOScript = () => {
         "reviewRating": {
           "@type": "Rating",
           "ratingValue": "4.7",
-          "bestRating": "5"
-        },
+          "bestRating": "5"},
         "author": {
           "@type": "Organization",
-          "name": "Nest Nepal"
-        }
+          "name": "Nest Nepal"}
       },
       "aggregateRating": {
         "@type": "AggregateRating",

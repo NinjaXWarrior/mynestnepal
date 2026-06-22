@@ -1,5 +1,5 @@
-import { dmsansfont } from "@/components/font/dmsans";
-import { poppinsfont } from "@/components/font/poppins";
+
+
 import { cn } from "@/lib/utils";
 import Link from "next/link";
 
@@ -73,7 +73,6 @@ function EachPlans2({
           <div
             className={cn(
               "bg-[#007BFF] w-full uppercase font-medium rounded-t-2xl text-white text-[12.5px] px-6 pt-2 pb-6 text-center absolute left-1/2 -translate-x-1/2 z-0 -top-7",
-              dmsansfont,
             )}
           >
             Most Popular

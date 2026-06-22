@@ -53,11 +53,11 @@ export default function MissionVisionSection() {
           </ul>
 
 
-          <div className="mt-8 flex gap-4 items-center">
-            <HoverButton type="button" className="bg-linear-to-tr from-[#1A326D] via-[#045DC3] to-[#286EF1]" onClick={() => setIsModalOpen(true)}>
+          <div className="mt-8 flex gap-4 flex-wrap items-center">
+            <HoverButton type="button" className="bg-linear-to-tr w-full sm:w-fit from-[#1A326D] via-[#045DC3] to-[#286EF1]" onClick={() => setIsModalOpen(true)}>
               View Open Position
             </HoverButton>
-              <HoverButton type="button" className="bg-[#D4E1FF] text-black rounded-full " onClick={() => setIsModalOpen(true)}>
+              <HoverButton type="button" className="bg-[#D4E1FF] w-full sm:w-fit text-black rounded-full " onClick={() => setIsModalOpen(true)}>
               View Open Position
             </HoverButton>
           </div>

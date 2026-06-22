@@ -15,7 +15,7 @@ import {
 
 import { useEffect } from "react";
 import Link from "next/link";
-import { poppinsfont } from "@/components/font/poppins";
+
 import { useContext } from "react";
 import { NavbarMenuContexts } from "@/context/NavbarMenuContext";
 

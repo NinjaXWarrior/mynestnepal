@@ -1,5 +1,5 @@
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
+
+
 import Button from "@/components/reusables/Button";
 import Image from "next/image";
 
@@ -23,8 +23,7 @@ export default function Transform() {
       </h2>
       <p
         className={
-          "font-medium text-[14px] md:text-lg leading-[140%] text-[#202020] max-w-[837px] mx-auto py-4 text-center " +
-          dmsansfont
+          "font-medium text-[14px] md:text-lg leading-[140%] text-[#202020] max-w-[837px] mx-auto py-4 text-center " 
         }
       >
         Flexible Power BI Pro and Premium options designed to grow with your

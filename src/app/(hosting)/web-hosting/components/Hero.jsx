@@ -27,7 +27,7 @@ function NewHero() {
 
         <div className="container grid lg:grid-cols-2 xl:grid-cols-10 gap-10 2xl:gap-10 items-center ">
           <div className="xl:col-span-4 h-fit flex flex-col pt-4 sm:pt-8  ">
-            <div className="max-w-xl">
+            <div className="lg:max-w-xl">
               <span className="home-badge  font-medium px-3 py-1 rounded-full flex w-fit mb-4">
                 {HeroData.hero.badge}
               </span>

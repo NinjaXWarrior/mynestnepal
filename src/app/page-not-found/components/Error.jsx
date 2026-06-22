@@ -1,7 +1,7 @@
 "use client";
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
+
+
+
 
 import Header from "@/components/layout/header/Header";
 import Image from "next/image";
@@ -48,8 +48,7 @@ const Error = () => {
             </h1>
             <p
               className={
-                "text-xl md:text-2xl lg:text-3xl font-medium text-[#6E82B7] max-w-xl " +
-                montserratfont
+                "text-xl md:text-2xl lg:text-3xl font-medium text-[#6E82B7] max-w-xl " 
               }
             >
               Oops... The page you were looking for doesn’t exist. Visit our

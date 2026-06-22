@@ -70,8 +70,7 @@ const FeatureCard = memo(function FeatureCard({
       {/* Image container */}
       <div
         className={`h-60 flex items-center justify-center overflow-hidden relative transition-transform duration-300 group-hover:-translate-y-1 ${
-          imageWrapperClassName ?? ""
-        }`}
+          imageWrapperClassName ?? ""}`}
       >
         <div className="relative w-full h-full">
           <Image

@@ -1,8 +1,8 @@
 "use client";
 
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
+
+
+
 import Image from "next/image";
 import Modal from "@/components/reusables/Modal";
 import { useState } from "react";
@@ -30,8 +30,7 @@ function NewHero() {
             </p>
             <h1
               className={
-                "font-bold sm:font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] " +
-                montserratfont
+                "font-bold sm:font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] " 
               }
             >
               Grow your Business with Nest Nepal.

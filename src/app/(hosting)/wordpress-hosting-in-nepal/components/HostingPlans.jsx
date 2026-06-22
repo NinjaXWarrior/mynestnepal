@@ -2,13 +2,13 @@
 
 import React, { useEffect, useState } from "react";
 import { useRef } from "react";
-import { poppinsfont } from "@/components/font/poppins";
+
 import Image from "next/image";
 import whmcsData from "../../../../../data/whmcs.json";
 import { useMemo } from "react";
 import { schoolbellFont } from "@/components/font/schoolbell";
 import EachPlans from "@/components/reusables/universal/EachPlans";
-import { dmsansfont } from "@/components/font/dmsans";
+
 import { Check } from "lucide-react";
 import { cn } from "@/lib/utils";
 import EachPlans2 from "@/components/reusables/universal/EachPlans2";

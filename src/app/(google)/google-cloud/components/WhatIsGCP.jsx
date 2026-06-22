@@ -1,9 +1,9 @@
 import Image from "next/image";
 import React from "react";
 
-import { poppinsfont } from "@/components/font/poppins";
-import { montserratfont } from "@/components/font/montserrat";
-import { dmsansfont } from "@/components/font/dmsans";
+
+
+
 import { GoogleWorkspaceWord } from "../../g-suite/components/NewHero";
 
 const WhatIsGCP = () => {
@@ -81,7 +81,7 @@ const WhatIsGCP = () => {
             />
           </div>
           <div
-            className={"text-center font-semibold text-[20px] " + montserratfont}
+            className={"text-center font-semibold text-[20px] " }
           >
             Manage Resources
           </div>
@@ -105,7 +105,7 @@ const WhatIsGCP = () => {
             />
           </div>
           <div
-            className={"text-center font-semibold text-[20px] " + montserratfont}
+            className={"text-center font-semibold text-[20px] " }
           >
             Analyze Data
           </div>
@@ -129,7 +129,7 @@ const WhatIsGCP = () => {
             />
           </div>
           <div
-            className={"text-center font-semibold text-[20px] " + montserratfont}
+            className={"text-center font-semibold text-[20px] " }
           >
             Monitor Services
           </div>
@@ -153,7 +153,7 @@ const WhatIsGCP = () => {
             />
           </div>
           <div
-            className={"text-center font-semibold text-[20px] " + montserratfont}
+            className={"text-center font-semibold text-[20px] " }
           >
             Deploy Applications
           </div>

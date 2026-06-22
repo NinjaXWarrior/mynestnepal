@@ -133,7 +133,7 @@ export default function WebHosting() {
   const isSingleItem = filteredPlatforms.length === 1;
 
   return (
-    <section className="   xl:px-0 py-6 md:py-12 space-y-18 container  antialiased">
+    <section className="    py-6 md:py-12 space-y-18 container  antialiased">
       <div className=" container grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
 
         {/* Left Column: Content */}

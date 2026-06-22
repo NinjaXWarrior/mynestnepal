@@ -6,8 +6,8 @@ import { ArrowRight, ArrowLeft } from "lucide-react";
 
 import whmcsData from "../../../../../data/whmcs.json";
 
-import { poppinsfont } from "@/components/font/poppins";
-import { montserratfont } from "@/components/font/montserrat";
+
+
 import {
   dateAfter1Month,
   dateAfter1Year,
@@ -224,7 +224,7 @@ function Comparison() {
       <div className="mt-16 flex flex-col">
         <div className="grid grid-cols-2 lg:grid-cols-4 lg:gap-10">
           <div className="flex flex-col">
-            <span className={`text-[#707070] text-[18px] ${poppinsfont}`}>
+            <span className={`text-[#707070] text-[18px] `}>
               Plan
             </span>
             <div className="flex items-center justify-start gap-4 mt-3">
@@ -277,7 +277,7 @@ function Comparison() {
               >
                 <div className="flex flex-col items-start justify-center">
                   <span
-                    className={`text-[#707070] text-[18px] font-normal ${poppinsfont}`}
+                    className={`text-[#707070] text-[18px] font-normal `}
                   >
                     {plan.planName}
                   </span>
@@ -301,7 +301,7 @@ function Comparison() {
                   </div>
 
                   <p
-                    className={`text-[14px] font-normal text-[#707070] mt-4 ${montserratfont}`}
+                    className={`text-[14px] font-normal text-[#707070] mt-4 `}
                   >
                     {`You pay Rs. ${
                       plan.price[billingCycle]
@@ -339,7 +339,7 @@ function Comparison() {
                   </p>
                   <Link
                     href={plan.planLink}
-                    className={`mt-5 text-center flex items-center justify-center w-full bg-[#242424] text-white rounded font-[500] py-2.5 ${poppinsfont} hover:scale-105 transition-all ease-in-out duration-300`}
+                    className={`mt-5 text-center flex items-center justify-center w-full bg-[#242424] text-white rounded font-[500] py-2.5  hover:scale-105 transition-all ease-in-out duration-300`}
                   >
                     Select Plan
                   </Link>
@@ -348,12 +348,12 @@ function Comparison() {
             ))}
         </div>
         <div className="w-full bg-[#FAFAFA] py-3 px-4 mt-6">
-          <span className={`text-[#707070] text-[18px] ${poppinsfont}`}>
+          <span className={`text-[#707070] text-[18px] `}>
             Features
           </span>
         </div>
         <div
-          className={`w-full gap-5 divide-y text-[#242424] text-[16px] max-h-[480px] overflow-y-scroll ${poppinsfont}`}
+          className={`w-full gap-5 divide-y text-[#242424] text-[16px] max-h-[480px] overflow-y-scroll `}
         >
           {features.map((feature, feature_index) => (
             <div className="grid grid-cols-2 lg:grid-cols-4 px-4 py-3.5 ">

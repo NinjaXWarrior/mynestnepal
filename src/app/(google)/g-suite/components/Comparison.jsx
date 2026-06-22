@@ -33,7 +33,7 @@ const COMPARISON_SLUGS = {
 const BILLING_CONFIGS = {
   "google-workspace": [
     { label: "Annually", value: "annually", divisor: 12 },
-    { label: "Monthly", value: "monthly", divisor: 1 }
+    // { label: "Monthly", value: "monthly", divisor: 1 }
   ]
 };
 

@@ -1,6 +1,6 @@
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
+
+
+
 import Image from "next/image";
 
 const OfficePlan = () => {
@@ -11,8 +11,7 @@ const OfficePlan = () => {
           <div>
             <h2
               className={
-                "font-bold text-[22px] sm:text-4xl sm:leading-[44px] lg:leading-[50px] text-[#242424] text-center " +
-                montserratfont
+                "font-bold text-[22px] sm:text-4xl sm:leading-[44px] lg:leading-[50px] text-[#242424] text-center " 
               }
             >
               All{" "}

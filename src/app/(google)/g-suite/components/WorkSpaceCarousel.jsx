@@ -71,8 +71,7 @@ const WorkSpaceCarousel = () => {
           </>
         }
         gradient={
-          "linear-gradient(90deg, #226DB4 0%, #F9B21D 40%, #1EB059 70%, #F2253B 100%)"
-        }
+          "linear-gradient(90deg, #226DB4 0%, #F9B21D 40%, #1EB059 70%, #F2253B 100%)"}
         slides={slides}
       />
     </div>

@@ -1,5 +1,5 @@
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
+
+
 import Image from "next/image";
 function Choose() {
   return (
@@ -17,7 +17,7 @@ function Choose() {
           </div>
           <div>
             <div className="flex flex-col justify-center items-start h-full xl:max-w-xl">
-              <h2 className={"font-bold text-[22px] sm:text-4xl sm:leading-[44px] md:leading-[50px] text-[#242424] py-1 " + montserratfont}>Choose your data center for faster load times</h2>
+              <h2 className={"font-bold text-[22px] sm:text-4xl sm:leading-[44px] md:leading-[50px] text-[#242424] py-1 " }>Choose your data center for faster load times</h2>
               <p className={"font-normal text-sm sm:text-base md:leading-6 text-[#707070] py-3 " }>
                 We provide unparalleled global reach to our web hosting service
                 buyers. We offer superior web hosting solutions with robust data

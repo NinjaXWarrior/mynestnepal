@@ -1,7 +1,7 @@
 "use client";
 
-import { dmsansfont } from "@/components/font/dmsans";
-import { poppinsfont } from "@/components/font/poppins";
+
+
 import gsap from "gsap";
 import Image from "next/image";
 import { useEffect, useRef } from "react";

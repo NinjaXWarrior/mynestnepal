@@ -29,23 +29,19 @@ export default function MicrosoftFeatures() {
         {
             title: "Project Management",
             description: "Organize tasks, coordinate team collaboration, and manage project timelines seamlessly with Microsoft Planner and To Do.",
-            image: "/revamp/microsoft/create.webp"
-        },
+            image: "/revamp/microsoft/create.webp"},
         {
             title: "Create Business Documents",
             description: "Write proposals, reports, and business documents with Microsoft Word while keeping everything organized and easy to access.",
-            image: "/revamp/microsoft/files.webp"
-        },
+            image: "/revamp/microsoft/files.webp"},
         {
             title: "Fast Slide Creation",
             description: "Turn notes, ideas, and meeting summaries into professional PowerPoint presentations in just a few clicks.",
-            image: "/revamp/microsoft/Slides.webp"
-        },
+            image: "/revamp/microsoft/Slides.webp"},
         {
             title: "Smart Data Analysis",
             description: "Organize financial records, track sales performance, and transform complex data into clear insights with powerful Excel tools.",
-            image: "/revamp/microsoft/Brainstorm.webp"
-        }
+            image: "/revamp/microsoft/Brainstorm.webp"}
     ];
 
     return (

@@ -282,8 +282,7 @@
           "src": "/images/optimized/home/why1.png",
           "width": 600,
           "height": 324,
-          "alt": "Local Partner"
-        }
+          "alt": "Local Partner"}
       },
       "websites_hosted": {
         "stat": "10,000 +",
@@ -292,16 +291,14 @@
           "src": "/images/optimized/home/why2.png",
           "width": 140,
           "height": 124,
-          "alt": "website hosted"
-        }
+          "alt": "website hosted"}
       },
       "girl": {
         "image": {
           "src": "/images/optimized/home/why3.png",
           "width": 400,
           "height": 524,
-          "alt": "girl"
-        }
+          "alt": "girl"}
       },
       "trusted_partner": {
         "title": "Your trusted partner for websites, emails & more.",
@@ -309,23 +306,20 @@
           "src": "/images/optimized/home/why4.png",
           "width": 230,
           "height": 524,
-          "alt": "trusted partner"
-        }
+          "alt": "trusted partner"}
       },
       "logo": {
         "image": {
           "src": "/images/optimized/home/why5.png",
           "width": 250,
           "height": 524,
-          "alt": "nestnepal"
-        }
+          "alt": "nestnepal"}
       },
       "cloud_solutions": {
         "title": "Everything your business needs first — cloud solutions, domains, VPS and more.",
         "bgImage": {
           "src": "/revamp/home/Frame.webp",
-          "alt": "Cloud solutions and VPS illustration"
-        }
+          "alt": "Cloud solutions and VPS illustration"}
       },
       "security": {
         "title": "Free SSL, daily backups, DDoS protection, and industry-grade security measures to keep your data safe.",
@@ -333,8 +327,7 @@
           "src": "/images/optimized/home/why7.png",
           "width": 600,
           "height": 324,
-          "alt": "Free SSL"
-        }
+          "alt": "Free SSL"}
       }
     }
   },

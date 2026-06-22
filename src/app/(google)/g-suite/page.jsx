@@ -13,6 +13,8 @@ import WorkAIComponent from "./components/WorkAIComponent";
 import WorkspaceDemo from "./components/WorkspaceDemo";
 import WorkspacePlan from "./components/WorkspacePlan";
 import BusinessBenefits from "./components/BusinessBenefit";
+import PeoplesChoice from "@/components/home/PeoplesChoice";
+import GoogleWorkspaceFeatures from "./components/GoogleWorkspaceFeatures";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -50,8 +52,10 @@ export default async function page() {
       <Comparison />
       <WorkspaceDemo />
       <GoogleWorkspaceUI />
+      <GoogleWorkspaceFeatures />
       <WorkspacePlan />
       <WorkAIComponent />
+      <PeoplesChoice/>
       <Why />
       <FAQS />
 

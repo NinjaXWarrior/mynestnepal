@@ -55,8 +55,7 @@ const SEOScript = () => {
             "value": 1,
             "unitCode": "MON"
           },
-          "url": "https://nestnepal.com/zoho/"
-        },
+          "url": "https://nestnepal.com/zoho/"},
         {
           "@type": "Offer",
           "name": "Mail Lite 10GB Monthly Plan",
@@ -68,8 +67,7 @@ const SEOScript = () => {
             "value": 1,
             "unitCode": "MON"
           },
-          "url": "https://nestnepal.com/zoho/"
-        },
+          "url": "https://nestnepal.com/zoho/"},
         {
           "@type": "Offer",
           "name": "Workplace Standard Monthly Plan",
@@ -81,8 +79,7 @@ const SEOScript = () => {
             "value": 1,
             "unitCode": "MON"
           },
-          "url": "https://nestnepal.com/zoho/"
-        },
+          "url": "https://nestnepal.com/zoho/"},
         {
           "@type": "Offer",
           "name": "Workplace Professional Monthly Plan",
@@ -94,8 +91,7 @@ const SEOScript = () => {
             "value": 1,
             "unitCode": "MON"
           },
-          "url": "https://nestnepal.com/zoho/"
-        }
+          "url": "https://nestnepal.com/zoho/"}
       ]
     },
     {
@@ -123,8 +119,7 @@ const SEOScript = () => {
             "value": 12,
             "unitCode": "ANN"
           },
-          "url": "https://nestnepal.com/zoho/"
-        },
+          "url": "https://nestnepal.com/zoho/"},
         {
           "@type": "Offer",
           "name": "Mail Lite 10GB Annual Plan",
@@ -141,8 +136,7 @@ const SEOScript = () => {
             "value": 12,
             "unitCode": "ANN"
           },
-          "url": "https://nestnepal.com/zoho/"
-        },
+          "url": "https://nestnepal.com/zoho/"},
         {
           "@type": "Offer",
           "name": "Workplace Standard Annual Plan",
@@ -159,8 +153,7 @@ const SEOScript = () => {
             "value": 12,
             "unitCode": "ANN"
           },
-          "url": "https://nestnepal.com/zoho/"
-        },
+          "url": "https://nestnepal.com/zoho/"},
         {
           "@type": "Offer",
           "name": "Workplace Professional Annual Plan",
@@ -177,8 +170,7 @@ const SEOScript = () => {
             "value": 12,
             "unitCode": "ANN"
           },
-          "url": "https://nestnepal.com/zoho/"
-        }
+          "url": "https://nestnepal.com/zoho/"}
       ]
     }
   ]

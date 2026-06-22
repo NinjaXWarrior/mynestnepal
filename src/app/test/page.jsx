@@ -6,12 +6,12 @@ export default function HoverButtonExamples() {
   return (
     <div className="flex gap-4 p-8">
       {/* Primary variant */}
-      <HoverButton variant="primary" onClick={() => console.log('Primary clicked')}>
+      <HoverButton variant="primary" onClick={() => null}>
         View Plans
       </HoverButton>
 
       {/* Outline variant */}
-      <HoverButton variant="outline" onClick={() => console.log('Outline clicked')}>
+      <HoverButton variant="outline" oonClick={() => null}>
         View Plans
       </HoverButton>
 

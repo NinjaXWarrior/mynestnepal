@@ -1,7 +1,7 @@
 "use client";
 
-import { dmsansfont } from "@/components/font/dmsans";
-import { poppinsfont } from "@/components/font/poppins";
+
+
 import { CheckCircle } from "lucide-react";
 import Image from "next/image";
 

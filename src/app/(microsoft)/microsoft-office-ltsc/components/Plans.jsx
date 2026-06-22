@@ -5,7 +5,7 @@ import whmcsData from "../../../../../data/whmcs.json";
 import Image from "next/image";
 import EachPlans from "./EachPlans";
 import { cn } from "@/lib/utils";
-import { dmsansfont } from "@/components/font/dmsans";
+
 import { Check } from "lucide-react";
 
 function Plans() {

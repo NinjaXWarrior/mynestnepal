@@ -1,6 +1,6 @@
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
+
+
+
 import Image from "next/image";
 
 function WindowVPS() {
@@ -8,13 +8,13 @@ function WindowVPS() {
     <>
       <div className="container my-12">
         <h2
-          className={`text-center text-[28px] md:text-[36px] lg:text-[40px] font-bold leading-[36px] md:leading-[44px] mb-4 text-black ${montserratfont}`}
+          className={`text-center text-[28px] md:text-[36px] lg:text-[40px] font-bold leading-[36px] md:leading-[44px] mb-4 text-black `}
         >
           Benefits of Windows VPS Hosting with Nest Nepal
         </h2>
 
         <p
-          className={`text-center text-[14px] md:text-[16px] lg:text-lg font-normal leading-[24px] max-w-2xl mx-auto text-[#707070] mb-12 ${poppinsfont}`}
+          className={`text-center text-[14px] md:text-[16px] lg:text-lg font-normal leading-[24px] max-w-2xl mx-auto text-[#707070] mb-12 `}
         >
           A reliable and efficient choice for businesses, developers, and
           enterprises needing robust hosting solutions in their personal OS.
@@ -24,12 +24,12 @@ function WindowVPS() {
           <div className="bg-[#D5D5FF] rounded-[20px] grid xl:grid-cols-2 relative">
             <div className="p-6">
               <h3
-                className={`text-lg md:text-[24px] font-bold leading-[140%] text-black mb-2 ${poppinsfont}`}
+                className={`text-lg md:text-[24px] font-bold leading-[140%] text-black mb-2 `}
               >
                 Reliable Infrastructure & Support
               </h3>
               <p
-                className={`text-sm md:text-[16px] font-normal leading-[140%] text-black ${dmsansfont}`}
+                className={`text-sm md:text-[16px] font-normal leading-[140%] text-black `}
               >
                 Enjoy 24/7 hosting support in Nepal and a server uptime
                 guarantee from a trusted Nepali hosting company.
@@ -49,12 +49,12 @@ function WindowVPS() {
           <div className="bg-[#FFF5E6] rounded-[20px] flex flex-col">
             <div className="p-6">
               <h3
-                className={`text-lg md:text-[24px] font-bold leading-[140%] text-black mb-2 ${poppinsfont}`}
+                className={`text-lg md:text-[24px] font-bold leading-[140%] text-black mb-2 `}
               >
                 Full Control and Customization
               </h3>
               <p
-                className={`text-sm md:text-[16px] font-normal leading-[140%] text-black max-w-[408px] ${dmsansfont}`}
+                className={`text-sm md:text-[16px] font-normal leading-[140%] text-black max-w-[408px] `}
               >
                 Get complete root access with Linux VPS, NVMe VPS, or SSD VPS
                 servers.
@@ -74,12 +74,12 @@ function WindowVPS() {
           <div className="bg-[#E6F3FF] rounded-[20px] flex flex-col">
             <div className="p-6">
               <h3
-                className={`text-lg md:text-[24px] font-bold leading-[140%] text-black mb-2 ${poppinsfont}`}
+                className={`text-lg md:text-[24px] font-bold leading-[140%] text-black mb-2 `}
               >
                 Affordable & Scalable Options
               </h3>
               <p
-                className={`text-sm md:text-[16px] font-normal leading-[140%] text-black max-w-[435px] ${dmsansfont}`}
+                className={`text-sm md:text-[16px] font-normal leading-[140%] text-black max-w-[435px] `}
               >
                 From affordable to premium cloud VPS hosting, easily scale your
                 resources as your traffic grows.
@@ -99,12 +99,12 @@ function WindowVPS() {
           <div className="bg-[#D5F6C2] rounded-[20px] grid xl:grid-cols-2 relative">
             <div className="p-6">
               <h3
-                className={`text-lg md:text-[24px] font-bold leading-[140%] text-black mb-2 ${poppinsfont}`}
+                className={`text-lg md:text-[24px] font-bold leading-[140%] text-black mb-2 `}
               >
                 Enhanced Security and Data Protection
               </h3>
               <p
-                className={`text-sm md:text-[16px] font-normal leading-[140%] text-black ${dmsansfont}`}
+                className={`text-sm md:text-[16px] font-normal leading-[140%] text-black `}
               >
                 Keep your data safe with our government-integrated data center
                 in Nepal and secure local web servers.

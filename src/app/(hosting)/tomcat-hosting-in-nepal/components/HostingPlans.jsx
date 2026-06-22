@@ -2,7 +2,7 @@
 
 import React, { useEffect } from "react";
 import { useState } from "react";
-import { poppinsfont } from "@/components/font/poppins";
+
 import whmcsData from "../../../../../data/whmcs.json";
 import { useMemo } from "react";
 import "@/components/css/main.css";
@@ -10,7 +10,7 @@ import { useRef } from "react";
 import EachPlans from "@/components/reusables/universal/EachPlans";
 import { Check } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { dmsansfont } from "@/components/font/dmsans";
+
 
 function HostingPlans() {
   const [billingCycle, setBillingCycle] = useState("annually");

@@ -36,8 +36,7 @@ const SEOScript = () => {
         "eligibleDuration": {
           "@type": "QuantitativeValue",
           "value": 12,
-          "unitCode": "MON"
-        },
+          "unitCode": "MON"},
         "discount": "50% Savings",
         "url": "https://nestnepal.com/zoho-bigin/"
       },
@@ -50,8 +49,7 @@ const SEOScript = () => {
         "eligibleDuration": {
           "@type": "QuantitativeValue",
           "value": 12,
-          "unitCode": "MON"
-        },
+          "unitCode": "MON"},
         "discount": "50% Savings",
         "url": "https://nestnepal.com/zoho-bigin/"
       },
@@ -64,8 +62,7 @@ const SEOScript = () => {
         "eligibleDuration": {
           "@type": "QuantitativeValue",
           "value": 12,
-          "unitCode": "MON"
-        },
+          "unitCode": "MON"},
         "discount": "50% Savings",
         "url": "https://nestnepal.com/zoho-bigin/"
       }

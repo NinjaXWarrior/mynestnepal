@@ -12,13 +12,11 @@ const SEOScript = () => {
         "image": "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ea7085ec-6936-4b54-5dea-b2139c6a7000/public",
         "brand": {
           "@type": "Brand",
-          "name": "Nest Nepal"
-        },
+          "name": "Nest Nepal"},
         "aggregateRating": {
           "@type": "AggregateRating",
           "ratingValue": "4.7",
-          "reviewCount": "7860"
-        }
+          "reviewCount": "7860"}
       }
       
       `,

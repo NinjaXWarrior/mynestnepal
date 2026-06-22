@@ -1,4 +1,4 @@
-import { poppinsfont } from "@/components/font/poppins";
+
 import Button from "@/components/reusables/Button";
 import Image from "next/image";
 const TrustedCrm = () => {

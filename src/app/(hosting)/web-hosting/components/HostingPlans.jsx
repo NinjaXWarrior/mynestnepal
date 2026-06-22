@@ -196,8 +196,7 @@ function HostingPlans() {
             : "70% Savings";
 
         const buyLink = `https://myaccount.nestwebhost.com/store/web-hosting/${config.slug}?billingcycle=${billingCycle}${
-          refFrom ? "&promocode=" + refFrom.toUpperCase() : ""
-        }`;
+          refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`;
 
         return {
           ...config,

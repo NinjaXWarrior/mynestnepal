@@ -1,8 +1,8 @@
 "use client";
 
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
+
+
+
 import Modal from "@/components/reusables/Modal";
 import Image from "next/image";
 import { useState } from "react";
@@ -31,8 +31,7 @@ function Hero() {
             </p>
             <h1
               className={
-                "font-bold sm:font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] " +
-                montserratfont
+                "font-bold sm:font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] " 
               }
             >
               <span className="bg-linear-to-r from-[#1F43ED] to-[#4969FF] bg-clip-text text-transparent">
@@ -158,7 +157,7 @@ function Hero() {
               <div className="lg:max-w-45 py-3 flex flex-col items-start justify-center">
                 <h2
                   className={
-                    "font-semibold text-lg leading-6 " + montserratfont
+                    "font-semibold text-lg leading-6 " 
                   }
                 >
                   Book an{" "}

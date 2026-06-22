@@ -26,8 +26,7 @@ export default function FeatureCarousel({
 
   return (
     <section
-      className={`relative w-full overflow-hidden py-[4.5rem] ${bgImage ? "" : "bg-[#EBF3FF]"
-        }`}
+      className={`relative w-full overflow-hidden py-[4.5rem] ${bgImage ? "" : "bg-[#EBF3FF]"}`}
     >
       <div className="container">
         {bgImage && (

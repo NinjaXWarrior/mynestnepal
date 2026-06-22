@@ -1,6 +1,6 @@
 "use client";
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
+
+
 import { AnimatePresence, motion } from "framer-motion";
 import gsap from "gsap";
 import { ChevronDown, ChevronUp } from "lucide-react";
@@ -107,8 +107,7 @@ const WhyVPN = () => {
                   >
                     <h3
                       className={
-                        "font-semibold text-lg md:text-[28px] sm:leading-[42px] text-[#303030] text-left " +
-                        montserratfont
+                        "font-semibold text-lg md:text-[28px] sm:leading-[42px] text-[#303030] text-left " 
                       }
                     >
                       {item.title}
@@ -133,8 +132,7 @@ const WhyVPN = () => {
                       >
                         <p
                           className={
-                            "font-medium text-[14px] md:text-base leading-[140%] text-[#565656] max-w-2xl " +
-                            dmsansfont
+                            "font-medium text-[14px] md:text-base leading-[140%] text-[#565656] max-w-2xl " 
                           }
                         >
                           {item.content}

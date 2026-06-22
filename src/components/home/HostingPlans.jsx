@@ -3,7 +3,7 @@
 import EachPlans from "@/components/reusables/universal/EachPlans";
 import { useEffect, useRef } from "react";
 import { useState } from "react";
-import { poppinsfont } from "@/components/font/poppins";
+
 import Image from "next/image";
 import whmcsData from "../../../data/whmcs.json";
 import { useMemo } from "react";

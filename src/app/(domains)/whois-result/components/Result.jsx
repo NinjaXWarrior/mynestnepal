@@ -3,14 +3,14 @@
 import React from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect } from "react";
-import { poppinsfont } from "@/components/font/poppins";
+
 import { Globe } from "lucide-react";
 import { User } from "lucide-react";
 import { Lock } from "lucide-react";
 import { Settings } from "lucide-react";
 import Link from "next/link";
 import { WhoisContexts } from "@/context/WhoisContext";
-import { dmsansfont } from "@/components/font/dmsans";
+
 
 const Result = () => {
   const searchParams = useSearchParams();

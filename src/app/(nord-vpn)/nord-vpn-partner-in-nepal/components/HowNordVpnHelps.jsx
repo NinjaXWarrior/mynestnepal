@@ -7,33 +7,27 @@ const NORD_FEATURES_DATA = {
         {
             id: "secure-encryption",
             title: "Secure Online Protection",
-            description: "Protect sensitive business data and internet activity with advanced VPN encryption that helps keep communications private and secure."
-        },
+            description: "Protect sensitive business data and internet activity with advanced VPN encryption that helps keep communications private and secure."},
         {
             id: "kill-switch",
             title: "Automatic Connection Protection",
-            description: "Maintain security even during unexpected network interruptions. If the VPN connection is lost, your internet traffic remains protected from accidental exposure."
-        },
+            description: "Maintain security even during unexpected network interruptions. If the VPN connection is lost, your internet traffic remains protected from accidental exposure."},
         {
             id: "split-tunneling",
             title: "Flexible Traffic Routing",
-            description: "Choose which applications use the VPN connection and which access the internet directly, giving you greater control over performance and security."
-        },
+            description: "Choose which applications use the VPN connection and which access the internet directly, giving you greater control over performance and security."},
         {
             id: "double-vpn",
             title: "Enhanced Privacy Layers",
-            description: "Benefit from additional security options designed for users who require stronger protection for confidential business activities and online communications."
-        },
+            description: "Benefit from additional security options designed for users who require stronger protection for confidential business activities and online communications."},
         {
             id: "smart-play",
             title: "Safe Access to Global Content",
-            description: "Enjoy secure access to online services and content while traveling or working remotely, without complicated configuration requirements."
-        },
+            description: "Enjoy secure access to online services and content while traveling or working remotely, without complicated configuration requirements."},
         {
             id: "private-dns",
             title: "Private DNS Security",
-            description: "Reduce the risk of DNS monitoring and enhance privacy by routing DNS requests through secure channels instead of exposing them to third parties."
-        }
+            description: "Reduce the risk of DNS monitoring and enhance privacy by routing DNS requests through secure channels instead of exposing them to third parties."}
     ]
 };
 

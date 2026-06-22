@@ -44,8 +44,7 @@ const Plans = () => {
           `,
           backgroundSize: "cover",
           backgroundPosition: "center",
-          backgroundRepeat: "no-repeat"
-        }}
+          backgroundRepeat: "no-repeat"}}
       >
         {/* Header Section */}
         <div className="text-center space-y-3 mb-10">

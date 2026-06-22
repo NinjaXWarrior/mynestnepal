@@ -51,8 +51,7 @@ const SEOScript = () => {
           "priceCurrency": "NPR",
           "priceValidUntil": "2025-12-31",
           "itemCondition": "https://schema.org/NewCondition",
-          "availability": "https://schema.org/InStock"
-        },
+          "availability": "https://schema.org/InStock"},
         {
           "@type": "Offer",
           "name": "Python Standard - Annual",
@@ -62,8 +61,7 @@ const SEOScript = () => {
           "priceCurrency": "NPR",
           "priceValidUntil": "2025-12-31",
           "itemCondition": "https://schema.org/NewCondition",
-          "availability": "https://schema.org/InStock"
-        },
+          "availability": "https://schema.org/InStock"},
         {
           "@type": "Offer",
           "name": "Python Advanced - Annual",
@@ -73,8 +71,7 @@ const SEOScript = () => {
           "priceCurrency": "NPR",
           "priceValidUntil": "2025-12-31",
           "itemCondition": "https://schema.org/NewCondition",
-          "availability": "https://schema.org/InStock"
-        },
+          "availability": "https://schema.org/InStock"},
         {
           "@type": "Offer",
           "name": "Python Ultimate - Annual",
@@ -84,8 +81,7 @@ const SEOScript = () => {
           "priceCurrency": "NPR",
           "priceValidUntil": "2025-12-31",
           "itemCondition": "https://schema.org/NewCondition",
-          "availability": "https://schema.org/InStock"
-        }
+          "availability": "https://schema.org/InStock"}
       ]
     },
     {
@@ -106,8 +102,7 @@ const SEOScript = () => {
           "priceCurrency": "NPR",
           "priceValidUntil": "2025-12-31",
           "itemCondition": "https://schema.org/NewCondition",
-          "availability": "https://schema.org/InStock"
-        },
+          "availability": "https://schema.org/InStock"},
         {
           "@type": "Offer",
           "name": "Python Standard - Tri-Annual",
@@ -117,8 +112,7 @@ const SEOScript = () => {
           "priceCurrency": "NPR",
           "priceValidUntil": "2025-12-31",
           "itemCondition": "https://schema.org/NewCondition",
-          "availability": "https://schema.org/InStock"
-        },
+          "availability": "https://schema.org/InStock"},
         {
           "@type": "Offer",
           "name": "Python Advanced - Tri-Annual",
@@ -128,8 +122,7 @@ const SEOScript = () => {
           "priceCurrency": "NPR",
           "priceValidUntil": "2025-12-31",
           "itemCondition": "https://schema.org/NewCondition",
-          "availability": "https://schema.org/InStock"
-        },
+          "availability": "https://schema.org/InStock"},
         {
           "@type": "Offer",
           "name": "Python Ultimate - Tri-Annual",
@@ -139,8 +132,7 @@ const SEOScript = () => {
           "priceCurrency": "NPR",
           "priceValidUntil": "2025-12-31",
           "itemCondition": "https://schema.org/NewCondition",
-          "availability": "https://schema.org/InStock"
-        }
+          "availability": "https://schema.org/InStock"}
       ]
     }
   ]

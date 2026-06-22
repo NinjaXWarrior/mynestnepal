@@ -1,21 +1,18 @@
 "use client";
 
-import Link from "next/link";
-import Image from "next/image";
-import { X } from "lucide-react";
 import { AnimatePresence, motion } from "framer-motion";
-import React, { useContext, useEffect, useState, useRef } from "react";
+import { X } from "lucide-react";
+import Image from "next/image";
+import Link from "next/link";
+import { useContext, useEffect, useRef, useState } from "react";
 
 import OfferTimer from "./OfferTimer";
 
 import { AdContexts } from "@/context/AdContext";
-import { useCallback } from "react";
-import { dmsansfont } from "../font/dmsans";
-import { Phone } from "lucide-react";
-import { ArrowUpRight } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { montserratfont } from "../font/montserrat";
+import { ArrowUpRight, Phone } from "lucide-react";
 import { useRouter } from "next/navigation";
+import { useCallback } from "react";
 
 const OfferModal = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -153,16 +150,14 @@ const OfferModal = () => {
                 <div className="p-10 xl:p-14 h-full flex flex-col items-center justify-start text-center xl:col-span-3">
                   <div
                     className={cn(
-                      "font-semibold text-[#222121] text-xl",
-                      montserratfont
+                      "font-semibold text-[#222121] text-xl"
                     )}
                   >
                     Remaining Time
                   </div>
                   <div
                     className={cn(
-                      "mt-6 bg-linear-to-r from-[#1f43ed] to-[#4969ff] text-transparent bg-clip-text font-black text-4xl",
-                      montserratfont
+                      "mt-6 bg-linear-to-r from-[#1f43ed] to-[#4969ff] text-transparent bg-clip-text font-black text-4xl"
                     )}
                   >
                     <OfferTimer timerRef={timerRef} />

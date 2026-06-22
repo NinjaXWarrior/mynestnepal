@@ -1,6 +1,6 @@
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
+
+
+
 import Image from "next/image";
 
 const features = [
@@ -70,12 +70,12 @@ const Complete = () => {
           >
             <div className="p-6">
               <p
-                className={`font-semibold text-lg md::text-xl lg:text-[30px] sm:leading-[100%] ${feature.textColor} ${poppinsfont}`}
+                className={`font-semibold text-lg md::text-xl lg:text-[30px] sm:leading-[100%] ${feature.textColor} `}
               >
                 {feature.title}
               </p>
               <p
-                className={`font-normal text-sm sm:text-base sm:leading-6 pt-2 ${feature.textDescColor} ${dmsansfont}`}
+                className={`font-normal text-sm sm:text-base sm:leading-6 pt-2 ${feature.textDescColor} `}
               >
                 {feature.description}
               </p>
@@ -139,12 +139,12 @@ const Complete = () => {
           >
             <div className="p-6">
               <p
-                className={`font-semibold text-lg md::text-xl lg:text-[30px] sm:leading-[100%] ${feature.textColor} ${poppinsfont}`}
+                className={`font-semibold text-lg md::text-xl lg:text-[30px] sm:leading-[100%] ${feature.textColor} `}
               >
                 {feature.title}
               </p>
               <p
-                className={`font-normal text-sm sm:text-base sm:leading-6 pt-2 ${feature.textDescColor} ${dmsansfont}`}
+                className={`font-normal text-sm sm:text-base sm:leading-6 pt-2 ${feature.textDescColor} `}
               >
                 {feature.description}
               </p>

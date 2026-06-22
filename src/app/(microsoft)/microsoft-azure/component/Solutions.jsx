@@ -1,5 +1,5 @@
-import { dmsansfont } from "@/components/font/dmsans";
-import { poppinsfont } from "@/components/font/poppins";
+
+
 import Button from "@/components/reusables/Button";
 import { Phone } from "lucide-react";
 import { Mail } from "lucide-react";

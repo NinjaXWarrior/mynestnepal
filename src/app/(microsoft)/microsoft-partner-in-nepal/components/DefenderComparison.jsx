@@ -2,10 +2,10 @@
 import React, { useState, useEffect, useMemo } from "react";
 import Image from "next/image";
 import { Check, X, ArrowLeft, ArrowRight } from "lucide-react";
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
+
+
 import Button from "@/components/reusables/Button";
-import { poppinsfont } from "@/components/font/poppins";
+
 
 const DefenderComparison = () => {
   const [visibleIndex, setVisibleIndex] = useState(0);
@@ -48,8 +48,7 @@ const DefenderComparison = () => {
           <div className="p-4 sm:py-8">
             <h2
               className={
-                "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:!leading-[130%] text-[#0370C8] " +
-                montserratfont
+                "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:!leading-[130%] text-[#0370C8] " 
               }
             >
               Microsoft Defender vs. Other Antivirus Solutions: Which One Is

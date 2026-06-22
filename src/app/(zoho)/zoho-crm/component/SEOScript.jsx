@@ -55,8 +55,7 @@ const SEOScript = () => {
             "value": 1,
             "unitCode": "MON"
           },
-          "url": "https://nestnepal.com/zoho-crm/"
-        },
+          "url": "https://nestnepal.com/zoho-crm/"},
         {
           "@type": "Offer",
           "name": "CRM Professional Monthly Plan",
@@ -68,8 +67,7 @@ const SEOScript = () => {
             "value": 1,
             "unitCode": "MON"
           },
-          "url": "https://nestnepal.com/zoho-crm/"
-        },
+          "url": "https://nestnepal.com/zoho-crm/"},
         {
           "@type": "Offer",
           "name": "CRM Enterprise Monthly Plan",
@@ -81,8 +79,7 @@ const SEOScript = () => {
             "value": 1,
             "unitCode": "MON"
           },
-          "url": "https://nestnepal.com/zoho-crm/"
-        },
+          "url": "https://nestnepal.com/zoho-crm/"},
         {
           "@type": "Offer",
           "name": "CRM Ultimate Monthly Plan",
@@ -94,8 +91,7 @@ const SEOScript = () => {
             "value": 1,
             "unitCode": "MON"
           },
-          "url": "https://nestnepal.com/zoho-crm/"
-        }
+          "url": "https://nestnepal.com/zoho-crm/"}
       ]
     },
     {
@@ -123,8 +119,7 @@ const SEOScript = () => {
             "value": 12,
             "unitCode": "ANN"
           },
-          "url": "https://nestnepal.com/zoho-crm/"
-        },
+          "url": "https://nestnepal.com/zoho-crm/"},
         {
           "@type": "Offer",
           "name": "CRM Professional Annual Plan",
@@ -141,8 +136,7 @@ const SEOScript = () => {
             "value": 12,
             "unitCode": "ANN"
           },
-          "url": "https://nestnepal.com/zoho-crm/"
-        },
+          "url": "https://nestnepal.com/zoho-crm/"},
         {
           "@type": "Offer",
           "name": "CRM Enterprise Annual Plan",
@@ -159,8 +153,7 @@ const SEOScript = () => {
             "value": 12,
             "unitCode": "ANN"
           },
-          "url": "https://nestnepal.com/zoho-crm/"
-        },
+          "url": "https://nestnepal.com/zoho-crm/"},
         {
           "@type": "Offer",
           "name": "CRM Ultimate Annual Plan",
@@ -177,8 +170,7 @@ const SEOScript = () => {
             "value": 12,
             "unitCode": "ANN"
           },
-          "url": "https://nestnepal.com/zoho-crm/"
-        }
+          "url": "https://nestnepal.com/zoho-crm/"}
       ]
     }
   ]

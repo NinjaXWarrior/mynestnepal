@@ -5,8 +5,7 @@ const WorkspacePlan = () => {
     <div className="container mb-12">
       <div
         className={
-          "text-center font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-5xl sm:leading-[44px] md:leading-[50.4px] text-[#242424] py-12 max-w-3xl mx-auto "
-        }
+          "text-center font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-5xl sm:leading-[44px] md:leading-[50.4px] text-[#242424] py-12 max-w-3xl mx-auto "}
       >
         <h2>What’s So Great about Google Cloud Console?</h2>
       </div>

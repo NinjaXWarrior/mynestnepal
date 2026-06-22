@@ -1,6 +1,6 @@
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
+
+
+
 import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -160,7 +160,7 @@ export default function Hero() {
               <div className="lg:max-w-48 pt-3">
                 <h2
                   className={
-                    "font-semibold text-lg leading-6 " + montserratfont
+                    "font-semibold text-lg leading-6 " 
                   }
                 >
                   Book an{" "}

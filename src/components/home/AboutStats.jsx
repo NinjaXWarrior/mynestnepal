@@ -89,7 +89,7 @@ export default function StatsSection() {
   ];
 
   return (
-    <section className="bg-white py-16 container xl:px-0 w-full flex items-center justify-center">
+    <section className="bg-white py-16 container  w-full flex items-center justify-center">
       <div className=" w-full mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 lg:gap-8 pt-6">
           {/* Fix 5: Use `stats` (not `statsData`), pass `stat` + `description` as props */}

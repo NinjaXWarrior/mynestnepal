@@ -1,6 +1,6 @@
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
+
+
+
 import Image from "next/image";
 import React from "react";
 
@@ -12,8 +12,7 @@ const WhyAzure = () => {
           <div className="space-y-2">
             <p
               className={
-                "font-bold text-[22px] md:text-2xl lg:text-[36px] !leading-[130%] text-[#303030] " +
-                montserratfont
+                "font-bold text-[22px] md:text-2xl lg:text-[36px] !leading-[130%] text-[#303030] " 
               }
             >
               Why Azure is Nepal’s choice for the cloud

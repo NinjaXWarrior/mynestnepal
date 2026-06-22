@@ -23,8 +23,7 @@ const SEOScript = () => {
             "priceCurrency": "NPR",
             "lowprice": "1399",
             "highprice": "11999",
-"offercount": "4"
-        }
+"offercount": "4"}
     }
       `,
     };

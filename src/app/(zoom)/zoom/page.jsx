@@ -23,7 +23,7 @@ export const metadata = {
 
 export default function Page() {
     return (
-        <div className='w-screen '>
+        <div className='max-w-screen overflow-hidden '>
             <GradientWrapper
                 gradientUrl={null}
                 customGradientStyle={{

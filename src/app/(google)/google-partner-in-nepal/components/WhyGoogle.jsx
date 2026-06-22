@@ -1,6 +1,6 @@
 "use client";
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
+
+
 
 const WhyGoogle = () => {
   return (
@@ -14,8 +14,7 @@ const WhyGoogle = () => {
       </h2>
       <p
         className={
-          "max-w-3xl mx-auto text-[#000000] py-4 sm:py-6 leading-6 sm:leading-7 text-sm sm:text-base " +
-          dmsansfont
+          "max-w-3xl mx-auto text-[#000000] py-4 sm:py-6 leading-6 sm:leading-7 text-sm sm:text-base " 
         }
       >
         At Nest Nepal, we help companies harness the full potential of Google
@@ -29,8 +28,7 @@ const WhyGoogle = () => {
           window?.$chatwoot.toggle();
         }}
         className={
-          "bg-[#2C77F4] px-8 py-3 font-medium text-[14.5px] text-white rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out " +
-          dmsansfont
+          "bg-[#2C77F4] px-8 py-3 font-medium text-[14.5px] text-white rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out " 
         }
       >
         Get in contact

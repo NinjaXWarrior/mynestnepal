@@ -8,7 +8,7 @@ const DataCenter = () => {
   return (
     <div className="relative mt-16 container overflow-hidden rounded-2xl bg-[#F8F9FA]">
 
-      <div className="container grid md:grid-cols-2 gap-8 md:gap-0 py-8 relative">
+      <div className="container grid lg:grid-cols-2 gap-8 md:gap-0 py-8 relative">
         <div className="flex items-center justify-center">
           <Image
             loading="lazy"

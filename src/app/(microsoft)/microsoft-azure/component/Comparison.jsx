@@ -1,8 +1,8 @@
 "use client";
 import React, { useState, useEffect, useMemo } from "react";
 import { Check, X, Zap, Bot, ArrowLeft, ArrowRight } from "lucide-react";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
+
+
 
 const Comparison = () => {
   const [visibleIndex, setVisibleIndex] = useState(0);
@@ -272,7 +272,7 @@ const Comparison = () => {
     <div className="container my-12">
       <div
         className={
-          "grid grid-cols-2 md:grid-cols-4 gap-4 pb-6 " + montserratfont
+          "grid grid-cols-2 md:grid-cols-4 gap-4 pb-6 " 
         }
       >
         <div>

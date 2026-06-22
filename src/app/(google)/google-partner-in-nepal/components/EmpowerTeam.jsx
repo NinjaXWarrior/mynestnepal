@@ -1,8 +1,8 @@
 import React from "react";
 import Image from "next/image";
-import { montserratfont } from "@/components/font/montserrat";
-import { dmsansfont } from "@/components/font/dmsans";
-import { poppinsfont } from "@/components/font/poppins";
+
+
+
 
 const EmpowerTeam = () => {
   return (

@@ -1,8 +1,8 @@
 "use client";
 
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
+
+
+
 import Image from "next/image";
 import "@/components/css/main.css";
 import { useState } from "react";
@@ -34,8 +34,7 @@ function Hero() {
             </div>
             <h1
               className={
-                "font-bold sm:font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-5xl sm:leading-[44px] lg:leading-[56px] " +
-                montserratfont
+                "font-bold sm:font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-5xl sm:leading-[44px] lg:leading-[56px] " 
               }
             >
               Reliable and Scalable{" "}

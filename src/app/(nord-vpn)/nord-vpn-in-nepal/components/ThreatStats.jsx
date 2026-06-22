@@ -39,8 +39,7 @@ const ThreatStats = () => {
           `,
           backgroundSize: "cover",
           backgroundPosition: "center",
-          backgroundRepeat: "no-repeat"
-        }}
+          backgroundRepeat: "no-repeat"}}
       >
 
         {/* Section title */}

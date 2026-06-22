@@ -2,11 +2,10 @@ import Image from "next/image";
 
 const WorkspacePlan = () => {
   return (
-    <div className="container my-12">
+    <div className="container my-8 ">
       <div
         className={
-          "text-center font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-5xl sm:leading-[44px] md:leading-[50.4px] text-[#242424] py-12 max-w-3xl mx-auto "
-        }
+          "text-center font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-5xl sm:leading-11 md:leading-[50.4px] text-[#242424] pb-12 max-w-3xl mx-auto "}
       >
         <h2>Why Choose Our Google Workspace Plans? </h2>
       </div>

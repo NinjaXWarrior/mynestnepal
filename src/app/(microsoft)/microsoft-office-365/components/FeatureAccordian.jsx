@@ -9,18 +9,15 @@ export default function FeatureAccordian() {
         {
           "title": "Research with Ease",
           "content": "Find information faster, summarize content instantly, and gain AI-powered insights across documents, emails, and business data.",
-          "image": "/revamp/microsoft/research.avif"
-        },
+          "image": "/revamp/microsoft/research.avif"},
         {
           "title": "Plan with Precision",
           "content": "Organize projects, manage schedules, and make informed decisions with smart calendar and management tools.",
-          "image": "/revamp/microsoft/protect.avif"
-        },
+          "image": "/revamp/microsoft/protect.avif"},
         {
           "title": "Create with Confidence",
           "content": "Build professional documents, presentations, spreadsheets, and reports using powerful Microsoft 365 applications.",
-          "image": "/revamp/microsoft/plans.avif"
-        },
+          "image": "/revamp/microsoft/plans.avif"},
         {
           "title": "Protect with Assurance",
           "content": "Keep business data secure with advanced security, compliance controls, and enterprise-grade protection.",

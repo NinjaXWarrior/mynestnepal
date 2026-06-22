@@ -1,4 +1,4 @@
-import { poppinsfont } from "@/components/font/poppins";
+
 import MenuItem from "@/components/reusables/header/MenuItem";
 import { cn } from "@/lib/utils";
 import Image from "next/image";
@@ -29,15 +29,13 @@ function MobileNav({ ref, children, isActive, handleClick }) {
       {/* Overlay backdrop */}
       <div
         className={`fixed inset-0 bg-black/50 backdrop-blur-sm z-40 transition-opacity duration-300 lg:hidden ${
-          isActive ? "opacity-100" : "opacity-0 pointer-events-none"
-        }`}
+          isActive ? "opacity-100" : "opacity-0 pointer-events-none"}`}
         onClick={handleClick}
       />
 
       <nav
         className={`fixed top-0 left-0 h-full px-6 py-6 bg-linear-to-b from-white to-gray-50 text-xl font-medium w-full md:w-[420px] z-50 transition-all duration-300 ease-out shadow-2xl border-r border-gray-200 ${
-          isActive ? "translate-x-0" : "-translate-x-full"
-        }`}
+          isActive ? "translate-x-0" : "-translate-x-full"}`}
         id="nav"
         ref={ref}
       >
@@ -152,8 +150,7 @@ function MobileNav({ ref, children, isActive, handleClick }) {
               <div className="space-y-6">
                 <p
                   className={cn(
-                    "text-xs text-blue-600 font-semibold mb-3 px-4 py-2 rounded-lg bg-blue-50 border border-blue-200 w-fit uppercase tracking-wide",
-                    poppinsfont
+                    "text-xs text-blue-600 font-semibold mb-3 px-4 py-2 rounded-lg bg-blue-50 border border-blue-200 w-fit uppercase tracking-wide"
                   )}
                 >
                   Registration & Lookup
@@ -193,8 +190,7 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                 </ul>
                 <p
                   className={cn(
-                    "text-xs text-blue-600 font-semibold mb-3 px-4 py-2 rounded-lg bg-blue-50 border border-blue-200 w-fit mt-6 uppercase tracking-wide",
-                    poppinsfont
+                    "text-xs text-blue-600 font-semibold mb-3 px-4 py-2 rounded-lg bg-blue-50 border border-blue-200 w-fit mt-6 uppercase tracking-wide"
                   )}
                 >
                   Transfer & Migration
@@ -310,8 +306,7 @@ function MobileNav({ ref, children, isActive, handleClick }) {
               <div className="space-y-6">
                 <p
                   className={cn(
-                    "text-xs text-green-600 font-semibold mb-3 px-4 py-2 rounded-lg bg-green-50 border border-green-200 w-fit uppercase tracking-wide",
-                    poppinsfont
+                    "text-xs text-green-600 font-semibold mb-3 px-4 py-2 rounded-lg bg-green-50 border border-green-200 w-fit uppercase tracking-wide"
                   )}
                 >
                   Hosting Options
@@ -385,8 +380,7 @@ function MobileNav({ ref, children, isActive, handleClick }) {
               <div className="space-y-6">
                 <p
                   className={cn(
-                    "text-xs text-green-600 font-semibold mb-3 px-4 py-2 rounded-lg bg-green-50 border border-green-200 w-fit uppercase tracking-wide",
-                    poppinsfont
+                    "text-xs text-green-600 font-semibold mb-3 px-4 py-2 rounded-lg bg-green-50 border border-green-200 w-fit uppercase tracking-wide"
                   )}
                 >
                   Code Based
@@ -458,8 +452,7 @@ function MobileNav({ ref, children, isActive, handleClick }) {
               <div className="space-y-6">
                 <p
                   className={cn(
-                    "text-xs text-green-600 font-semibold mb-3 px-4 py-2 rounded-lg bg-green-50 border border-green-200 w-fit uppercase tracking-wide",
-                    poppinsfont
+                    "text-xs text-green-600 font-semibold mb-3 px-4 py-2 rounded-lg bg-green-50 border border-green-200 w-fit uppercase tracking-wide"
                   )}
                 >
                   International VPS
@@ -486,8 +479,7 @@ function MobileNav({ ref, children, isActive, handleClick }) {
               <div className="space-y-6">
                 <p
                   className={cn(
-                    "text-xs text-green-600 font-semibold mb-3 px-4 py-2 rounded-lg bg-green-50 border border-green-200 w-fit uppercase tracking-wide",
-                    poppinsfont
+                    "text-xs text-green-600 font-semibold mb-3 px-4 py-2 rounded-lg bg-green-50 border border-green-200 w-fit uppercase tracking-wide"
                   )}
                 >
                   Nepal Based VPS
@@ -528,8 +520,7 @@ function MobileNav({ ref, children, isActive, handleClick }) {
               <div className="space-y-6">
                 <p
                   className={cn(
-                    "text-xs text-green-600 font-semibold mb-3 px-4 py-2 rounded-lg bg-green-50 border border-green-200 w-fit uppercase tracking-wide",
-                    poppinsfont
+                    "text-xs text-green-600 font-semibold mb-3 px-4 py-2 rounded-lg bg-green-50 border border-green-200 w-fit uppercase tracking-wide"
                   )}
                 >
                   Business
@@ -646,8 +637,7 @@ function MobileNav({ ref, children, isActive, handleClick }) {
               <div className="space-y-6">
                 <p
                   className={cn(
-                    "text-xs text-purple-600 font-semibold mb-3 px-4 py-2 rounded-lg bg-purple-50 border border-purple-200 w-fit uppercase tracking-wide",
-                    poppinsfont
+                    "text-xs text-purple-600 font-semibold mb-3 px-4 py-2 rounded-lg bg-purple-50 border border-purple-200 w-fit uppercase tracking-wide"
                   )}
                 >
                   Google
@@ -689,8 +679,7 @@ function MobileNav({ ref, children, isActive, handleClick }) {
               <div>
                 <p
                   className={cn(
-                    "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
-                    poppinsfont
+                    "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit"
                   )}
                 >
                   VPN
@@ -716,8 +705,7 @@ function MobileNav({ ref, children, isActive, handleClick }) {
               <div>
                 <p
                   className={cn(
-                    "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
-                    poppinsfont
+                    "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit"
                   )}
                 >
                   Microsoft
@@ -803,8 +791,7 @@ function MobileNav({ ref, children, isActive, handleClick }) {
               <div>
                 <p
                   className={cn(
-                    "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
-                    poppinsfont
+                    "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit"
                   )}
                 >
                   Zoho
@@ -877,8 +864,7 @@ function MobileNav({ ref, children, isActive, handleClick }) {
               <div>
                 <p
                   className={cn(
-                    "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
-                    poppinsfont
+                    "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit"
                   )}
                 >
                   Others

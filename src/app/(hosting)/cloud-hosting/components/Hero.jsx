@@ -5,9 +5,9 @@ import Image from "next/image";
 import Modal from "@/components/reusables/Modal";
 import { useState } from "react";
 import Button from "@/components/reusables/Button";
-import { poppinsfont } from "@/components/font/poppins";
-import { montserratfont } from "@/components/font/montserrat";
-import { dmsansfont } from "@/components/font/dmsans";
+
+
+
 
 function Hero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -32,8 +32,7 @@ function Hero() {
             </p>
             <h1
               className={
-                "font-bold sm:font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] " +
-                montserratfont
+                "font-bold sm:font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] " 
               }
             >
               Unleash the power of
@@ -153,7 +152,7 @@ function Hero() {
               <div className="lg:max-w-45 py-3 flex flex-col items-start justify-center">
                 <h2
                   className={
-                    "font-semibold text-lg leading-6 " + montserratfont
+                    "font-semibold text-lg leading-6 " 
                   }
                 >
                   Book an{" "}

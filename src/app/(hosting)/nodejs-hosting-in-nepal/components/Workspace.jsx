@@ -36,8 +36,7 @@ const workSpace = () => {
         image="/images/optimized/nodejs/workSpaceRight.webp"
         title={"High-Speed Node.js Performance"}
         content={
-          "Experience blazing-fast execution for JavaScript applications and APIs."
-        }
+          "Experience blazing-fast execution for JavaScript applications and APIs."}
         checkBg="bg-[#04892E]"
         btnShow={true}
         // btn_link={"https://api.whatsapp.com/send?phone=9779815111199"}

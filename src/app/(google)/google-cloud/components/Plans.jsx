@@ -1,7 +1,7 @@
 "use client";
 
-import { dmsansfont } from "@/components/font/dmsans";
-import { poppinsfont } from "@/components/font/poppins";
+
+
 import EachPlans2 from "@/components/reusables/universal/EachPlans2";
 import { cn } from "@/lib/utils";
 import { Check, MoveLeft, MoveRight } from "lucide-react";

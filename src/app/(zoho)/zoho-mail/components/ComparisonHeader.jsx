@@ -1,7 +1,7 @@
 import React from "react";
 
-import { poppinsfont } from "@/components/font/poppins";
-import { montserratfont } from "@/components/font/montserrat";
+
+
 
 const ComparisonHeader = () => {
   return (

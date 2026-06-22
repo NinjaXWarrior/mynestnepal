@@ -1,4 +1,4 @@
-import { dmsansfont } from "@/components/font/dmsans";
+
 import { cn } from "@/lib/utils";
 import { Check } from "lucide-react";
 import EachPlans from "./EachPlans";

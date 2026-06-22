@@ -3,8 +3,8 @@
 import { useMemo, useEffect, useState } from "react";
 import { ArrowRight, ArrowLeft } from "lucide-react";
 import whmcsData from "../../../../../data/whmcs.json";
-import { poppinsfont } from "@/components/font/poppins";
-import { montserratfont } from "@/components/font/montserrat";
+
+
 import {
   dateAfter1Month,
   dateAfter1Year,
@@ -191,7 +191,7 @@ function Comparision() {
       <div className="mt-16 flex flex-col">
         <div className="grid grid-cols-2 lg:grid-cols-4 lg:gap-10">
           <div className="flex flex-col">
-            <span className={`text-[#707070] text-[18px] ${poppinsfont}`}>
+            <span className={`text-[#707070] text-[18px] `}>
               Plan
             </span>
             <div className="flex items-center justify-start gap-4 mt-3">
@@ -244,7 +244,7 @@ function Comparision() {
               >
                 <div className="flex flex-col items-start justify-center">
                   <span
-                    className={`text-[#707070] text-[18px] font-normal ${poppinsfont}`}
+                    className={`text-[#707070] text-[18px] font-normal `}
                   >
                     {plan.planName}
                   </span>
@@ -268,7 +268,7 @@ function Comparision() {
                   </div>
                   <div className="mt-4 bg-[#BBFFAA] px-2 py-1">
                     <span
-                      className={`text-[#00A871] font-medium text-[14px] ${poppinsfont}`}
+                      className={`text-[#00A871] font-medium text-[14px] `}
                     >
                       save{" "}
                       {billingCycle === "monthly"
@@ -286,7 +286,7 @@ function Comparision() {
                     </span>
                   </div>
                   <p
-                    className={`text-[14px] font-normal text-[#707070] mt-4 ${montserratfont}`}
+                    className={`text-[14px] font-normal text-[#707070] mt-4 `}
                   >
                     {`You pay Rs. ${plan.price[billingCycle]
                       } today. Renews at same price on ${billingCycle === "monthly"
@@ -327,12 +327,12 @@ function Comparision() {
             ))}
         </div>
         <div className="w-full bg-[#FAFAFA] py-3 px-4 mt-6">
-          <span className={`text-[#707070] text-[18px] ${poppinsfont}`}>
+          <span className={`text-[#707070] text-[18px] `}>
             Features
           </span>
         </div>
         <div
-          className={`w-full gap-5 divide-y divide-[#e5e7ab] text-[#242424] text-[16px] max-h-[480px] overflow-y-scroll ${poppinsfont}`}
+          className={`w-full gap-5 divide-y divide-[#e5e7ab] text-[#242424] text-[16px] max-h-[480px] overflow-y-scroll `}
         >
           {features.map((feature, feature_index) => (
             <div

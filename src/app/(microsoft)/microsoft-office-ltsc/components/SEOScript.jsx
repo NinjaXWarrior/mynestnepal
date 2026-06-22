@@ -56,8 +56,7 @@ const SEOScript = () => {
             "unitCode": "EACH"
           },
           "device": "Mac",
-          "url": "https://nestnepal.com/microsoft-office-ltsc/"
-        },
+          "url": "https://nestnepal.com/microsoft-office-ltsc/"},
         {
           "@type": "Offer",
           "name": "Office LTSC Standard 2024",
@@ -70,8 +69,7 @@ const SEOScript = () => {
             "unitCode": "EACH"
           },
           "device": "Windows",
-          "url": "https://nestnepal.com/microsoft-office-ltsc/"
-        },
+          "url": "https://nestnepal.com/microsoft-office-ltsc/"},
         {
           "@type": "Offer",
           "name": "Office LTSC Professional Plus 2024",
@@ -84,8 +82,7 @@ const SEOScript = () => {
             "unitCode": "EACH"
           },
           "device": ["Windows", "Mac"],
-          "url": "https://nestnepal.com/microsoft-office-ltsc/"
-        }
+          "url": "https://nestnepal.com/microsoft-office-ltsc/"}
       ]
     }    
   ]

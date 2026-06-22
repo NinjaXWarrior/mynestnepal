@@ -1,12 +1,9 @@
 "use client";
 
-import { GoogleIcon } from "@/icons/Google";
-import { Microsoft365Icon } from "@/icons/microsoft";
-import { ZohoMailIcon } from "@/icons/Zoho";
-import Image from "next/image";
-import React, { useRef, useEffect } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import Image from "next/image";
+import React, { useEffect, useRef } from "react";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -120,9 +117,9 @@ useEffect(() => {
 }, []);
 
   return (
-    <section className="py-16  container text-gray-900">
+    <section className="py-4 sm:py-16  container text-gray-900">
       {/* Top Header Section */}
-      <div className=" border-gray-100 pb-10 mb-16">
+      <div className=" border-gray-100 pb-10 mb-0 sm:mb-16">
         <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight text-slate-900 max-w-xl">
           Company Journey
         </h2>
@@ -134,14 +131,14 @@ useEffect(() => {
 
       {/* Main Container with Timeline Line layout */}
       <div
-        className=" relative lg:grid lg:grid-cols-12 space-y-30 lg:gap-16 "
+        className=" relative lg:grid lg:grid-cols-12 space-y-10 sm:space-y-30 lg:gap-16 "
         ref={solutionImageContainerRef}
       >
         {solutions.map((item, index)=>(
           <React.Fragment>
              <div
               key={item.id}
-              className="relative pl-20 lg:col-span-7"
+              className="relative sm:pl-20 lg:col-span-7"
             >
               {/* Timeline Icon Node Badge */}
               <div className="hidden text-2xl lg:flex absolute left-0 -translate-x-1/2 w-12 h-12 rounded-full bg-white border border-gray-100 shadow-md items-center justify-center z-10 font-bold  text-slate-700">

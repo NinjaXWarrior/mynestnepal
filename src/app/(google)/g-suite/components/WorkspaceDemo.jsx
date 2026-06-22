@@ -2,13 +2,13 @@ import React from 'react';
 
 export default function WorkspaceDemo() {
   return (
-    <section className="w-full py-12 px-4 md:px-8 flex flex-col items-center justify-center font-sans">
+    <section className="w-full py-6 sm:py-12 px-4 md:px-8 flex flex-col items-center justify-center ">
       {/* Header Container */}
       <div className="text-center max-w-2xl mx-auto mb-12">
-        <h2 className="text-3xl md:text-4xl lg:text-5xl font-semibold text-[#0d0f26] tracking-tight mb-4">
+        <h2 className=" mb-4 text-[#00031F]!">
           See Workspace In Action
         </h2>
-        <p className="text-sm md:text-base text-[#4a4e69] leading-relaxed">
+        <p className="text-base text-[#00053D] leading-relaxed">
           ZoomMate analyzes, learns, and acts on your conversations to complete your work.
         </p>
       </div>

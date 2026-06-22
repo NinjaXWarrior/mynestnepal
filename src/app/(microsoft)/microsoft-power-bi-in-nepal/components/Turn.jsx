@@ -4,9 +4,9 @@ import { Play, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import "@/components/css/main.css";
 import Image from "next/image";
-import { poppinsfont } from "@/components/font/poppins";
-import { montserratfont } from "@/components/font/montserrat";
-import { dmsansfont } from "@/components/font/dmsans";
+
+
+
 
 const Turn = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);

@@ -2,12 +2,12 @@
 
 import BenefitsReusable from "@/components/reusables/BenefitsReusable";
 import { useBillingCycle } from "@/context/BillingCycleContext";
-import { poppinsfont } from "@/components/font/poppins";
+
 import React, { useState } from "react";
 import BillingCycleToggle from "./BillingCycleToggle";
 import SectionToggle from "./SectionToggle";
 import AdditionalPurchases from "./Additional";
-import { dmsansfont } from "@/components/font/dmsans";
+
 
 const hostingData = {
   topTitle: "Zoho CRM",
@@ -64,7 +64,7 @@ const Plan = () => {
         <div className="container mx-auto">
           <div className="mx-auto flex flex-col gap-2 sm:gap-4 items-center">
             <h2
-              className={`text-center font-bold md:font-bold text-[22px] sm:text-4xl md:text-5xl sm:items-center mb-0 ${poppinsfont}`}
+              className={`text-center font-bold md:font-bold text-[22px] sm:text-4xl md:text-5xl sm:items-center mb-0 `}
               id="plans"
             >
               Choose the Best{" "}
@@ -74,7 +74,7 @@ const Plan = () => {
               for Your Business
             </h2>
             <h3
-              className={`text-center text-[#424B57] font-normal text-sm sm:text-base md:text-lg max-w-190 md:mt-2 ${poppinsfont}`}
+              className={`text-center text-[#424B57] font-normal text-sm sm:text-base md:text-lg max-w-190 md:mt-2 `}
             >
               Find the perfect plan to simplify your sales operations and accelerate deal closures.
             </h3>
@@ -104,10 +104,10 @@ const Plan = () => {
               <div className="w-full h-full bg-white p-2 rounded-2xl rounded-tl-none">
                 {/* Placeholder for plans - You can add the actual plan cards here */}
                 <div className="p-8 text-center">
-                  <h3 className={`text-2xl font-bold ${poppinsfont}`}>
+                  <h3 className={`text-2xl font-bold `}>
                     Email & Collaboration Suite Plans
                   </h3>
-                  <p className={`mt-4 text-gray-600 ${dmsansfont}`}>
+                  <p className={`mt-4 text-gray-600 `}>
                     Your Zoho CRM plan selection would appear here
                   </p>
                   <div className="mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">

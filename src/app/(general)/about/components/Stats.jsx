@@ -1,5 +1,5 @@
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
+
+
 import Image from "next/image";
 import React from "react";
 
@@ -26,10 +26,10 @@ const Fuel = () => {
         
         {/* Right Column: Text content layout container */}
         <div className="flex flex-col justify-center">
-          <h2 className={`font-semibold text-[26px] sm:text-3xl md:text-4xl lg:text-5xl leading-tight sm:leading-[44px] lg:leading-[59px] max-w-[611px] text-[#2F2F2F] ${montserratfont}`}>
+          <h2 className={`font-semibold text-[26px] sm:text-3xl md:text-4xl lg:text-5xl leading-tight sm:leading-[44px] lg:leading-[59px] max-w-[611px] text-[#2F2F2F] `}>
             Fueling Your Vision in the Digital Age
           </h2>
-          <p className={`font-[500] text-sm sm:text-base leading-6 md:leading-7 text-[#282828] pt-4 max-w-[580px] ${dmsansfont}`}>
+          <p className={`font-[500] text-sm sm:text-base leading-6 md:leading-7 text-[#282828] pt-4 max-w-[580px] `}>
             Since 2020, Nest Nepal has been revolutionizing the digital sphere
             in Nepal with unmatched performance, reliability, and 24/7 support.
             <span className="block mt-3">

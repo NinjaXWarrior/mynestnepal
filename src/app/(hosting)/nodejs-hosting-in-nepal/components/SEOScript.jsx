@@ -51,8 +51,7 @@ const SEOScript = () => {
         "eligibleDuration": {
           "@type": "QuantitativeValue",
           "value": 12,
-          "unitCode": "MON"
-        }
+          "unitCode": "MON"}
       },
       {
         "@type": "Offer",
@@ -65,8 +64,7 @@ const SEOScript = () => {
         "eligibleDuration": {
           "@type": "QuantitativeValue",
           "value": 12,
-          "unitCode": "MON"
-        }
+          "unitCode": "MON"}
       },
       {
         "@type": "Offer",
@@ -79,8 +77,7 @@ const SEOScript = () => {
         "eligibleDuration": {
           "@type": "QuantitativeValue",
           "value": 12,
-          "unitCode": "MON"
-        }
+          "unitCode": "MON"}
       },
       {
         "@type": "Offer",
@@ -93,8 +90,7 @@ const SEOScript = () => {
         "eligibleDuration": {
           "@type": "QuantitativeValue",
           "value": 12,
-          "unitCode": "MON"
-        }
+          "unitCode": "MON"}
       },
       {
         "@type": "Offer",
@@ -107,8 +103,7 @@ const SEOScript = () => {
         "eligibleDuration": {
           "@type": "QuantitativeValue",
           "value": 36,
-          "unitCode": "MON"
-        }
+          "unitCode": "MON"}
       },
       {
         "@type": "Offer",
@@ -121,8 +116,7 @@ const SEOScript = () => {
         "eligibleDuration": {
           "@type": "QuantitativeValue",
           "value": 36,
-          "unitCode": "MON"
-        }
+          "unitCode": "MON"}
       },
       {
         "@type": "Offer",
@@ -135,8 +129,7 @@ const SEOScript = () => {
         "eligibleDuration": {
           "@type": "QuantitativeValue",
           "value": 36,
-          "unitCode": "MON"
-        }
+          "unitCode": "MON"}
       },
       {
         "@type": "Offer",
@@ -149,8 +142,7 @@ const SEOScript = () => {
         "eligibleDuration": {
           "@type": "QuantitativeValue",
           "value": 36,
-          "unitCode": "MON"
-        }
+          "unitCode": "MON"}
       }
     ]
   }

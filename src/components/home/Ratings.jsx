@@ -2,7 +2,7 @@ import Image from "next/image"
 
 export default function Ratings() {
     return (
-        <section className="flex justify-center items-center gap-10 flex-wrap  container py-16">
+        <section className="flex justify-center items-center gap-10 flex-wrap  container py-4 sm:py-10 lg:py-16">
            
             <div className="flex gap-4 flex-wrap lg:flex-nowrap justify-center items-center ">
                 {RatingsData.map((data, idx) => (

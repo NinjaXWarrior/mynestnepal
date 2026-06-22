@@ -1,7 +1,7 @@
 "use client";
 
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
+
+
 import Button from "@/components/reusables/Button";
 import Image from "next/image";
 
@@ -107,14 +107,14 @@ function NewDomainNames() {
                   <p className="text-sm line-through text-[#9B9B9B]">
                     Rs. {domain.original}
                   </p>
-                  <p className={`text-[14px] bg-[#E6F2FF] text-[#1A50B2] px-1.5 py-0.5 rounded font-medium ${montserratfont}`}>
+                  <p className={`text-[14px] bg-[#E6F2FF] text-[#1A50B2] px-1.5 py-0.5 rounded font-medium `}>
                     Save {calculateSavings(domain.original, domain.discounted)}%
                   </p>
                 </div>
 
                 <div className="flex items-baseline mt-2 mb-6">
                   <span className="font-bold text-lg text-black mr-0.5">&#x930;&#x941;.</span>
-                  <span className={`text-[24px] font-bold text-black tracking-tight leading-none ${dmsansfont}`}>
+                  <span className={`text-[24px] font-bold text-black tracking-tight leading-none `}>
                     {domain.discounted}
                   </span>
                   <span className="text-xs text-[#505050] ml-1">/1st yr</span>

@@ -50,8 +50,7 @@ const SEOScript = () => {
             "priceCurrency": "NPR",
             "lowprice": "499",
             "highprice": "3099",
-"offercount": "5"
-        }
+"offercount": "5"}
        }
         ]
        }

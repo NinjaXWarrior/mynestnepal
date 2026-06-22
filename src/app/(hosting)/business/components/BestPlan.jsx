@@ -4,8 +4,8 @@ import React from "react";
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
+
+
 import Modal from "@/components/reusables/Modal";
 import Button from "@/components/reusables/Button";
 
@@ -35,8 +35,7 @@ const BestPlan = () => {
             {" "}
             <h2
               className={
-                "font-[800] text-[22px] sm:text-3xl md:text-[40px] text-[#242424] md:leading-[44px] " +
-                montserratfont
+                "font-[800] text-[22px] sm:text-3xl md:text-[40px] text-[#242424] md:leading-[44px] " 
               }
             >
               Find the Best <span className="text-[#2347EF]">Plans</span> that
@@ -214,8 +213,7 @@ const BestPlan = () => {
                   <div className="w-full flex flex-col items-start justify-center md:pl-12 md:mt-0 mt-12 order-3 md:order-1">
                     <h3
                       className={
-                        "text-[40px] font-[800] text-[#1818B3] " +
-                        montserratfont
+                        "text-[40px] font-[800] text-[#1818B3] " 
                       }
                     >
                       Google’s Business Starter.
@@ -341,8 +339,7 @@ const BestPlan = () => {
                       <div>
                         <span
                           className={
-                            "font-bold text-[40px] md:text-[48px] text-white absolute left-28 md:left-32 bottom-14 md:bottom-16 " +
-                            montserratfont
+                            "font-bold text-[40px] md:text-[48px] text-white absolute left-28 md:left-32 bottom-14 md:bottom-16 " 
                           }
                         >
                           <span className="text-[30px] font-normal">रू. </span>
@@ -351,8 +348,7 @@ const BestPlan = () => {
                         </span>
                         <span
                           className={
-                            "font-medium text-[12px] md:text-[14px] text-[#30C296] absolute left-28 md:left-32 bottom-10 md:bottom-12 " +
-                            poppinsfont
+                            "font-medium text-[12px] md:text-[14px] text-[#30C296] absolute left-28 md:left-32 bottom-10 md:bottom-12 " 
                           }
                         >
                           with a 1 year term(25% Saving)
@@ -381,8 +377,7 @@ const BestPlan = () => {
                   <div className="w-full flex flex-col items-start justify-center md:pl-12 md:mt-0 mt-12 order-3 md:order-1">
                     <h3
                       className={
-                        "text-[40px] font-[800] text-[#1818B3] " +
-                        montserratfont
+                        "text-[40px] font-[800] text-[#1818B3] " 
                       }
                     >
                       ZOHO’S Mail Lite.
@@ -508,8 +503,7 @@ const BestPlan = () => {
                       <div>
                         <span
                           className={
-                            "font-bold text-[40px] md:text-[48px] text-white absolute left-28 md:left-32 bottom-14 md:bottom-16 " +
-                            montserratfont
+                            "font-bold text-[40px] md:text-[48px] text-white absolute left-28 md:left-32 bottom-14 md:bottom-16 " 
                           }
                         >
                           <span className="text-[30px] font-normal">रू. </span>
@@ -518,8 +512,7 @@ const BestPlan = () => {
                         </span>
                         <span
                           className={
-                            "font-medium text-[12px] md:text-[14px] text-[#30C296] absolute left-28 md:left-32 bottom-10 md:bottom-12 " +
-                            poppinsfont
+                            "font-medium text-[12px] md:text-[14px] text-[#30C296] absolute left-28 md:left-32 bottom-10 md:bottom-12 " 
                           }
                         >
                           with a 1 year term(25% Saving)
@@ -548,8 +541,7 @@ const BestPlan = () => {
                   <div className="w-full flex flex-col items-start justify-center md:pl-12 md:mt-0 mt-12 order-3 md:order-1">
                     <h3
                       className={
-                        "text-[40px] font-[800] text-[#1818B3] " +
-                        montserratfont
+                        "text-[40px] font-[800] text-[#1818B3] " 
                       }
                     >
                       Microsoft 365 Business Premium.
@@ -676,8 +668,7 @@ const BestPlan = () => {
                       <div>
                         <span
                           className={
-                            "font-bold text-[40px] md:text-[48px] text-white absolute left-28 md:left-32 bottom-14 md:bottom-16 " +
-                            montserratfont
+                            "font-bold text-[40px] md:text-[48px] text-white absolute left-28 md:left-32 bottom-14 md:bottom-16 " 
                           }
                         >
                           <span className="text-[30px] font-normal">रू. </span>
@@ -686,8 +677,7 @@ const BestPlan = () => {
                         </span>
                         <span
                           className={
-                            "font-medium text-[12px] md:text-[14px] text-[#30C296] absolute left-28 md:left-32 bottom-10 md:bottom-12 " +
-                            poppinsfont
+                            "font-medium text-[12px] md:text-[14px] text-[#30C296] absolute left-28 md:left-32 bottom-10 md:bottom-12 " 
                           }
                         >
                           Receive Quotation in Your Mail
@@ -716,8 +706,7 @@ const BestPlan = () => {
                   <div className="w-full flex flex-col items-start justify-center md:pl-12 md:mt-0 mt-12 order-3 md:order-1">
                     <h3
                       className={
-                        "text-[40px] font-[800] text-[#1818B3] " +
-                        montserratfont
+                        "text-[40px] font-[800] text-[#1818B3] " 
                       }
                     >
                       Web Pro for Hosting.
@@ -844,8 +833,7 @@ const BestPlan = () => {
                       <div>
                         <span
                           className={
-                            "font-bold text-[40px] md:text-[48px] text-white absolute left-28 md:left-32 bottom-14 md:bottom-16 " +
-                            montserratfont
+                            "font-bold text-[40px] md:text-[48px] text-white absolute left-28 md:left-32 bottom-14 md:bottom-16 " 
                           }
                         >
                           <span className="text-[30px] font-normal">रू. </span>
@@ -854,8 +842,7 @@ const BestPlan = () => {
                         </span>
                         <span
                           className={
-                            "font-medium text-[12px] md:text-[14px] text-[#30C296] absolute left-28 md:left-32 bottom-10 md:bottom-12 " +
-                            poppinsfont
+                            "font-medium text-[12px] md:text-[14px] text-[#30C296] absolute left-28 md:left-32 bottom-10 md:bottom-12 " 
                           }
                         >
                           with a 3 year term(70% Saving)
@@ -884,8 +871,7 @@ const BestPlan = () => {
                   <div className="w-full flex flex-col items-start justify-center md:pl-12 md:mt-0 mt-12 order-3 md:order-1">
                     <h3
                       className={
-                        "text-[40px] font-[800] text-[#1818B3] " +
-                        montserratfont
+                        "text-[40px] font-[800] text-[#1818B3] " 
                       }
                     >
                       Ecommerce Extreme Hosting.
@@ -1012,8 +998,7 @@ const BestPlan = () => {
                       <div>
                         <span
                           className={
-                            "font-bold text-[40px] md:text-[48px] text-white absolute left-28 md:left-32 bottom-14 md:bottom-16 " +
-                            montserratfont
+                            "font-bold text-[40px] md:text-[48px] text-white absolute left-28 md:left-32 bottom-14 md:bottom-16 " 
                           }
                         >
                           <span className="text-[30px] font-normal">रू. </span>
@@ -1022,8 +1007,7 @@ const BestPlan = () => {
                         </span>
                         <span
                           className={
-                            "font-medium text-[12px] md:text-[14px] text-[#30C296] absolute left-28 md:left-32 bottom-10 md:bottom-12 " +
-                            poppinsfont
+                            "font-medium text-[12px] md:text-[14px] text-[#30C296] absolute left-28 md:left-32 bottom-10 md:bottom-12 " 
                           }
                         >
                           best value for the price available
@@ -1052,8 +1036,7 @@ const BestPlan = () => {
                   <div className="w-full flex flex-col items-start justify-center md:pl-12 md:mt-0 mt-12 order-3 md:order-1">
                     <h3
                       className={
-                        "text-[40px] font-[800] text-[#1818B3] " +
-                        montserratfont
+                        "text-[40px] font-[800] text-[#1818B3] " 
                       }
                     >
                       Cloud Babbal Hosting.
@@ -1179,8 +1162,7 @@ const BestPlan = () => {
                       <div>
                         <span
                           className={
-                            "font-bold text-[40px] md:text-[48px] text-white absolute left-28 md:left-32 bottom-14 md:bottom-16 " +
-                            montserratfont
+                            "font-bold text-[40px] md:text-[48px] text-white absolute left-28 md:left-32 bottom-14 md:bottom-16 " 
                           }
                         >
                           <span className="text-[30px] font-normal">रू. </span>
@@ -1189,8 +1171,7 @@ const BestPlan = () => {
                         </span>
                         <span
                           className={
-                            "font-medium text-[12px] md:text-[14px] text-[#30C296] absolute left-28 md:left-32 bottom-10 md:bottom-12 " +
-                            poppinsfont
+                            "font-medium text-[12px] md:text-[14px] text-[#30C296] absolute left-28 md:left-32 bottom-10 md:bottom-12 " 
                           }
                         >
                           with a 3 year term(70% Saving)
@@ -1219,8 +1200,7 @@ const BestPlan = () => {
                   <div className="w-full flex flex-col items-start justify-center md:pl-12 md:mt-0 mt-12 order-3 md:order-1">
                     <h3
                       className={
-                        "text-[40px] font-[800] text-[#1818B3] " +
-                        montserratfont
+                        "text-[40px] font-[800] text-[#1818B3] " 
                       }
                     >
                       NP Ultimate Hosting.
@@ -1346,8 +1326,7 @@ const BestPlan = () => {
                       <div>
                         <span
                           className={
-                            "font-bold text-[40px] md:text-[48px] text-white absolute left-28 md:left-32 bottom-14 md:bottom-16 " +
-                            montserratfont
+                            "font-bold text-[40px] md:text-[48px] text-white absolute left-28 md:left-32 bottom-14 md:bottom-16 " 
                           }
                         >
                           <span className="text-[30px] font-normal">रू. </span>
@@ -1356,8 +1335,7 @@ const BestPlan = () => {
                         </span>
                         <span
                           className={
-                            "font-medium text-[12px] md:text-[14px] text-[#30C296] absolute left-28 md:left-32 bottom-10 md:bottom-12 " +
-                            poppinsfont
+                            "font-medium text-[12px] md:text-[14px] text-[#30C296] absolute left-28 md:left-32 bottom-10 md:bottom-12 " 
                           }
                         >
                           best value for the price available

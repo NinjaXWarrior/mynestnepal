@@ -10,8 +10,7 @@ function SectionToggle({ activeSection, setActiveSection }) {
         className={`px-4 py-3.5 pb-6 flex gap-2 items-center rounded-t-2xl ${
           activeSection === "email" 
             ? "bg-[#0067FF] text-white" 
-            : ""
-        }`}
+            : ""}`}
       >
         Email & Collaboration Suite
       </button>
@@ -20,8 +19,7 @@ function SectionToggle({ activeSection, setActiveSection }) {
         className={`px-4 py-3.5 pb-6 flex gap-2 items-center rounded-t-2xl ${
           activeSection === "additional" 
             ? "bg-[#0067FF] text-white" 
-            : ""
-        }`}
+            : ""}`}
       >
         Additional Purchase
         <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">

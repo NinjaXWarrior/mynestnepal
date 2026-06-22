@@ -1,5 +1,5 @@
-import { dmsansfont } from "@/components/font/dmsans";
-import { poppinsfont } from "@/components/font/poppins";
+
+
 import { cn } from "@/lib/utils";
 import Link from "next/link";
 
@@ -30,8 +30,7 @@ function EachPlans({
           {featured && (
             <div
               className={cn(
-                "absolute top-4 right-4 bg-red-600 px-3 py-1.5 text-xs text-white rounded-full",
-                dmsansfont
+                "absolute top-4 right-4 bg-red-600 px-3 py-1.5 text-xs text-white rounded-full"
               )}
             >
               Most Popular

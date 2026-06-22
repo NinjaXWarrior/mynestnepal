@@ -1,4 +1,4 @@
-import { dmsansfont } from "@/components/font/dmsans";
+
 import Image from "next/image";
 
 function Blogs() {
@@ -26,8 +26,7 @@ function Blogs() {
     <div className="container my-8 flex justify-center">
       <div
         className={
-          "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 justify-items-center " +
-          dmsansfont
+          "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 justify-items-center " 
         }
       >
         {data.map((item, index) => (
