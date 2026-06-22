@@ -47,7 +47,10 @@ export default function Page() {
             <FeatureFAQ />
             <ZoomServicesSection />
             <GradientWrapper gradientUrl='https://res.cloudinary.com/dltfmxs9j/image/upload/v1782041560/Image_u2whz1.png' gradientClassName={"opacity-100"} whiteOverlay={false}>
+            <Suspense>
+
                 <ZoomComparison />
+            </Suspense>
                 <ZoomMate />
                 <WorkspaceFeatures />
             </GradientWrapper>
