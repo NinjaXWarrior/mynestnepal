@@ -4,11 +4,9 @@
 
 .hero-box {
     background: #045DC3;
-    filter: blur(200px);
+    filter: blur(130px);
     
     opacity: 0.5;
-    width: 400px;
-    height: 400px;
 }
 
 

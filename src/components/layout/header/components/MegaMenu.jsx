@@ -32,7 +32,7 @@ const MegaMenu = React.memo(({
           transition={{ duration: 0.5, origin: 1 }}
           // style={{ top: `${65}px` }}
           className={cn(
-            "absolute border-b-0 top-19 2xl:top-16.25 border-[0.75px] border-x-0 border-b-gray-300  left-0 mt-8 w-full h-auto py-5 z-20",
+            "absolute border-b-0 top-19 2xl:top-18 min-[1800px]:top-19!  border-[0.75px] border-x-0 border-b-gray-300  left-0 mt-8 w-full h-auto py-5 z-20",
             currentDropdownBg,
             currentDropdownBorder
           )}

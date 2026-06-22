@@ -24,8 +24,9 @@ function NewHero() {
         />
       </Suspense>
 
-      <div className="relative  2xl:py-3 overflow-hidden lg:overflow-visible  mb-12 lg:mb-0">
-        <div className="absolute hero-box -left-[10%] top-1/2 -translate-y-1/2"></div>
+      <div className="relative max-w-screen  2xl:py-3 overflow-hidden lg:overflow-hidden  mb-12 lg:mb-0">
+        <div className="absolute hero-box h-50 w-70 min-[1800px]:h-80! min-[1800px]:blur-[150px]! min-[1800px]:w-70! left-[-10%] top-1/2 -translate-y-[40%]"></div>
+        <div className="absolute hero-box h-50 w-70 min-[1800px]:h-80! min-[1800px]:blur-[150px]! min-[1800px]:w-70! right-[-10%] top-1/2 -translate-y-[60%]"></div>
 
         <div className="container grid lg:grid-cols-2 xl:grid-cols-10 gap-10 2xl:gap-10 items-center ">
           <div className="xl:col-span-4 h-fit flex flex-col pt-4 sm:pt-8  ">

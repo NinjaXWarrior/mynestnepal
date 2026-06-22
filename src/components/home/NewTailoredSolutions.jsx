@@ -69,7 +69,7 @@ const FeatureCard = memo(function FeatureCard({
     >
       {/* Image container */}
       <div
-        className={`h-60 flex items-center justify-center overflow-hidden relative transition-transform duration-300 group-hover:-translate-y-1 ${
+        className={`h-60 flex items-center justify-center overflow-hidden relative transition-transform duration-300  ${
           imageWrapperClassName ?? ""}`}
       >
         <div className="relative w-full h-full">
@@ -120,22 +120,6 @@ export default function TailoredSolutions({
   const parentRef = useRef(null);
   const gsapContextRef = useRef(null);
 
-  // Toggle handler (memoised)
-  const handleViewToggle = useCallback(() => {
-    setIsGridView((prev) => {
-      const nextGrid = !prev;
-
-      if (nextGrid === false) {
-        // Switching to carousel: stop all GSAP animations
-        if (gsapContextRef.current) {
-          gsapContextRef.current.revert();
-          gsapContextRef.current = null;
-        }
-      }
-      // Switching to grid: animations will be reinitialised by the effect
-      return nextGrid;
-    });
-  }, []);
 
   // GSAP scale animation – only when NOT in grid view & on desktop
   useEffect(() => {
@@ -199,27 +183,6 @@ export default function TailoredSolutions({
             {subheading}
           </p>
 
-          {showViewToggle && (
-            <HoverButton
-              onClick={handleViewToggle}
-              className={`flex! items-center! gap-2 bg-[#D4E1FF]! text-black! font-medium text-xs sm:text-sm px-6 py-2.5 rounded-full! transition-colors duration-200 group shadow-md ${buttonClassName}`}
-            >
-              {isGridView ? buttonTextGridView : buttonTextCarouselView}
-              <svg
-                className="w-3.5 h-3.5 inline-flex ml-2 -translate-y-0.5 transform transition-transform duration-200"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2.5"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"
-                />
-              </svg>
-            </HoverButton>
-          )}
         </div>
 
         {/* Cards Container */}
