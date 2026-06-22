@@ -4,22 +4,17 @@ import React, { useState, useEffect, useRef } from 'react';
 // Embedded Services JSON Data (Exactly 9 items)
 const SERVICES_DATA = [
   {
-    "icon": "/revamp/microsoft-defender/service1.svg",
-    "title": "Next‑Generation Antivirus & Anti‑Malware",
-    "description": "Cloud‑delivered, machine‑learning‑driven protection against ransomware, fileless attacks, and zero‑day threats."
-  },
-  {
     "icon": "/revamp/microsoft-defender/service2.svg",
     "title": "Endpoint Detection & Response (EDR)",
     "description": "Real‑time behaviour monitoring, automated alert prioritisation, and deep investigation tools to uncover hidden attacks."
   },
   {
-    "icon": "/revamp/microsoft-defender/service3.svg",
+    "icon": "/revamp/microsoft-defender/service11.svg",
     "title": "Automated Investigation & Remediation",
     "description": "Self‑healing endpoints that contain and remove threats without manual intervention - saving your IT team hours."
   },
   {
-    "icon": "/revamp/microsoft-defender/service4.svg",
+    "icon": "/revamp/microsoft-defender/service12.svg",
     "title": "Cross‑Platform Coverage",
     "description": "Protect Windows, macOS, Linux, Android, and iOS from a single console."
   },
@@ -29,25 +24,30 @@ const SERVICES_DATA = [
     "description": "Integrate with Microsoft Entra ID to enforce conditional access and multi‑factor authentication."
   },
   {
-    "icon": "/revamp/microsoft-defender/service6.svg",
+    "icon": "/revamp/microsoft-defender/service16.svg",
     "title": "Vulnerability Management",
     "description": "Discover, assess, and prioritize security gaps. Patch what matters first based on real-world exploit risk."
   },
   {
-    "icon": "/revamp/microsoft-defender/service7.svg",
+    "icon": "/revamp/microsoft-defender/service1.svg",
     "title": "Threat Intelligence Integration",
     "description": "Leverages global Microsoft threat data to detect emerging attacks faster and improve detection accuracy."
   },
   {
-    "icon": "/revamp/microsoft-defender/service8.svg",
+    "icon": "/revamp/microsoft-defender/service13.svg",
     "title": "Cloud Security Posture Management",
     "description": "Continuously monitors cloud workloads and configurations to identify misconfigurations and reduce attack surface."
   },
   {
-    "icon": "/revamp/microsoft-defender/service9.svg",
+    "icon": "/revamp/microsoft-defender/service14.svg",
     "title": "Centralized Security Dashboard",
     "description": "Unified security view across endpoints, identities, emails, and cloud apps for simplified monitoring and control."
-  }
+  },
+  {
+    "icon": "/revamp/microsoft-defender/service15.svg",
+    "title": "Advanced Email & Phishing Protection",
+    "description": " Blocks malicious emails, phishing attempts, and unsafe attachments before they reach users."
+  },
 ];
 
 // Isolated Service Card Component to track individual scroll entry points
@@ -82,13 +82,11 @@ function ServiceCard({ item, index, showAll }) {
   return (
     <div
       ref={cardRef}
-      className={`flex flex-col items-start space-y-4 transition-all duration-700 ease-out transform ${
-        isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-12'
-      } ${
-        !showAll && isThirdRow 
-          ? 'opacity-40 pointer-events-none' 
+      className={`flex flex-col items-start space-y-4 transition-all duration-700 ease-out transform ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-12'
+        } ${!showAll && isThirdRow
+          ? 'opacity-40 pointer-events-none'
           : 'opacity-100'
-      }`}
+        }`}
       style={{ transitionDelay: `${(index % 3) * 100}ms` }}
     >
       {/* Icon Container */}
@@ -125,17 +123,16 @@ export default function DefenderFeatures() {
         {/* Header Title Section */}
         <div className="mb-16 text-center">
           <h2 className="text-3xl md:text-4xl lg:text-[40px] font-bold text-[#131619] tracking-tight">
-            What’s included in our Defender Services?
+            Why Choose Microsoft Defender?
           </h2>
         </div>
 
         {/* Dynamic Grid Layout Wrapper */}
         <div
-          className={`grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-14 gap-y-16 relative transition-all ${
-            showAll 
-              ? 'max-h-[2200px] md:max-h-[1300px] lg:max-h-[950px]' 
+          className={`grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-14 gap-y-16 relative transition-all ${showAll
+              ? 'max-h-[2200px] md:max-h-[1300px] lg:max-h-[950px]'
               : 'max-h-[1600px] md:max-h-[850px] lg:max-h-[600px] overflow-hidden'
-          }`}
+            }`}
         >
           {SERVICES_DATA.map((item, index) => (
             <ServiceCard key={index} item={item} index={index} showAll={showAll} />

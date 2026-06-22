@@ -35,8 +35,6 @@ const SERVICES_DATA = [
 const ServicesSection = () => {
     return (
         <section className="pb-10 lg:pb-16 relative z-20">
-
-
            <div className="size-137.5 blur-[120px] absolute top-1/2 -translate-y-[40%] left-[-20%]"
            style={{
             background:"linear-gradient(148deg, rgba(171, 222, 250, 0.43) 64.76%, rgba(255, 255, 255, 0.43) 90.6%, rgba(255, 234, 220, 0.43) 114.94%)"

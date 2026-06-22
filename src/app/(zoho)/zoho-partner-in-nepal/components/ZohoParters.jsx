@@ -1,6 +1,7 @@
 "use client";
 import React from "react";
 import ZOHO_PRODUCTS from "./zoho_products.json"
+import HoverButton from "@/components/ui/HoverButton";
 
 export default function ZohoProductsSection() {
   const [showAll, setShowAll] = React.useState(false);
@@ -13,14 +14,14 @@ export default function ZohoProductsSection() {
   return (
     <section
       id="all-products"
-      className=" py-16 sm:pb-0   sm:px-6 lg:px-8 bg-linear-to-b from-transparent via-[#FFDA99] to-[#FFF2E0]"
+      className="py-16 sm:pb-0 sm:px-6 lg:px-8 bg-linear-to-b from-transparent via-[#FFDA99] to-[#FFF2E0]"
     >
       <div className="container  mx-auto text-center">
         {/* Header Section */}
-        <h2 className="text-4xl font-bold text-gray-900 tracking-tight sm:text-5xl">
+        <h2 className="text-4xl font-bold text-[#12141D] tracking-tight">
           Featured Zoho Products
         </h2>
-        <p className="mt-4 text-base sm:text-lg text-gray-700 max-w-3xl mx-auto leading-relaxed">
+        <p className="mt-2 text-sm sm:text-lg text-[#202020] font-medium max-w-3xl mx-auto leading-relaxed">
           Access a wide range of Zoho applications that help businesses handle
           sales, support, finance, and collaboration in one connected ecosystem.
         </p>
@@ -36,42 +37,38 @@ export default function ZohoProductsSection() {
             const hiddenOnDesktop = !showAll && index >= 20; // Hide after row 3 on desktop
 
             return (
-                <div
-                  key={index}
-                  className={`relative overflow-hidden rounded-b-2xl p-2 aspect-square! sm:aspect-auto sm:p-5 w-full  sm:size-40 flex flex-col items-center justify-center group transition-shadow duration-200 cursor-pointer ${
-                    !showAll && isMobileRow3_4 ? "opacity-40 sm:opacity-100" : ""
-                  } ${
-                    !showAll && isDesktopRow3 ? "sm:opacity-40" : ""
-                  } ${
-                    hiddenOnMobile ? "hidden sm:flex" : ""
-                  } ${
-                    hiddenOnDesktop ? "sm:hidden" : ""
+              <div
+                key={index}
+                className={`relative overflow-hidden rounded-b-2xl p-2 aspect-square! sm:aspect-auto sm:p-5 w-full  sm:size-40 flex flex-col items-center justify-center group transition-shadow duration-200 cursor-pointer ${!showAll && isMobileRow3_4 ? "opacity-40 sm:opacity-100" : ""
+                  } ${!showAll && isDesktopRow3 ? "sm:opacity-40" : ""
+                  } ${hiddenOnMobile ? "hidden sm:flex" : ""
+                  } ${hiddenOnDesktop ? "sm:hidden" : ""
                   }`}
-                >
-                  <div className="absolute inset-0 ">
-                    <div className="bg-white border border-gray-100 group-hover:translate-y-[35%] transition-all duration-300 rounded-2xl overflow-hidden w-full aspect-square! sm:aspect-auto sm:size-40"></div>
-                  </div>
-                  <div className="relative z-10 flex flex-col items-center ">
-                    <div className="mb-4">
-                      <img src={product.image_url} alt={product.name} width={50} height={50} className="size-12"/>
-                    </div>
-                    <span className="text-lg sm:text-lg font-semibold text-gray-700 tracking-wide  transition-all duration-300 group-hover:translate-y-3 ">
-                      {product.name}
-                    </span>
-                  </div>
+              >
+                <div className="absolute inset-0 ">
+                  <div className="bg-white border border-gray-100 group-hover:translate-y-[35%] transition-all duration-300 rounded-2xl overflow-hidden w-full aspect-square! sm:aspect-auto sm:size-40"></div>
                 </div>
-              );
-            })}
+                <div className="relative z-10 flex flex-col items-center ">
+                  <div className="mb-4">
+                    <img src={product.image_url} alt={product.name} width={50} height={50} className="size-12" />
+                  </div>
+                  <span className="text-sm sm:text-lg font-medium text-[#00031F] tracking-wide  transition-all duration-300 group-hover:translate-y-3 ">
+                    {product.name}
+                  </span>
+                </div>
+              </div>
+            );
+          })}
         </div>
 
         {/* Action Button */}
-        <div className="mt-12">
-          <button
+        <div className="mt-10 mb-2">
+          <HoverButton
             onClick={() => setShowAll(!showAll)}
-            className="inline-flex items-center justify-center px-6 py-2.5 border border-blue-500 text-blue-600 font-medium  rounded-lg hover:bg-blue-50 transition-colors duration-200 focus:outline-none "
+            className="inline-flex items-center justify-center border border-[#0067FF] text-[#0067FF] font-medium rounded-lg transition-all duration-200 bg-transparent hover:bg-transparent"
           >
             {showAll ? "Show Less" : "Show All Products"}
-          </button>
+          </HoverButton>
         </div>
       </div>
     </section>

@@ -124,10 +124,28 @@ export default function ZoomServicesSection() {
       description:
         "Brainstorm with your team using an digital board, sticky notes, and ready-made project templates.",
       icon: (
-   <svg xmlns="http://www.w3.org/2000/svg" width="35" height="35" viewBox="0 0 24 24">
-	<path d="M0 0h24v24H0z" fill="none" />
-	<path fill="#0B5CFF" d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2m-2 12h-5v-2h5z" />
-</svg>
+        <svg width="30" height="30" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <g opacity="0.9" clip-path="url(#clip0_1_124)">
+            <g clip-path="url(#clip1_1_124)">
+              <mask id="mask0_1_124" style={{ masktype: "luminance" }}
+                maskUnits="userSpaceOnUse" x="0" y="0" width="22" height="22">
+                <path d="M0 0H22V22H0V0Z" fill="white" />
+              </mask>
+              <g mask="url(#mask0_1_124)">
+                <path d="M11.895 16.138L10.195 16.994C9.43499 17.377 9.43499 18.469 10.195 18.852L11.895 19.708C12.276 19.9 12.698 20 13.125 20H20.625C21.385 20 22 19.38 22 18.615V17.231C22.0007 17.0498 21.9656 16.8702 21.8969 16.7025C21.8281 16.5348 21.727 16.3823 21.5993 16.2537C21.4717 16.1251 21.3199 16.0229 21.1527 15.953C20.9855 15.883 20.8062 15.8467 20.625 15.846H13.125C12.697 15.846 12.276 15.946 11.895 16.138ZM22 4.77V14.461H13.124C12.4836 14.462 11.8522 14.6123 11.28 14.9L9.57999 15.756C9.1785 15.9575 8.84125 16.2672 8.60627 16.65C8.37128 17.0329 8.24789 17.4738 8.24999 17.923V18.617H2.74999C2.38746 18.6157 2.02873 18.543 1.69431 18.403C1.35989 18.263 1.05632 18.0585 0.800946 17.8012C0.545571 17.5439 0.343394 17.2388 0.205964 16.9033C0.0685346 16.5678 -0.00145578 16.2085 -8.52335e-06 15.846V4.77C-0.00132412 4.40755 0.0687634 4.04839 0.206252 3.71303C0.343741 3.37767 0.545939 3.07267 0.8013 2.81545C1.05666 2.55823 1.36019 2.35383 1.69454 2.21391C2.0289 2.074 2.38754 2.00131 2.74999 2H19.25C19.6124 2.00131 19.9711 2.074 20.3054 2.21391C20.6398 2.35383 20.9433 2.55823 21.1987 2.81545C21.454 3.07267 21.6562 3.37767 21.7937 3.71303C21.9312 4.04839 22.0013 4.40755 22 4.77Z" fill="#0B5CFF" />
+              </g>
+            </g>
+          </g>
+          <defs>
+            <clipPath id="clip0_1_124">
+              <rect width="22" height="22" fill="white" />
+            </clipPath>
+            <clipPath id="clip1_1_124">
+              <rect width="22" height="22" fill="white" />
+            </clipPath>
+          </defs>
+        </svg>
+
 
       ),
     },
@@ -235,7 +253,7 @@ export default function ZoomServicesSection() {
       <div className="container mx-auto">
         {/* Top Header & Badge Section */}
         <div className="mb-14 flex flex-col items-center justify-center space-y-4">
-          <span className="bg-linear-to-l from-[#605ad29d] via-[#605AD2] to-[#00031D] text-white text-xs font-semibold px-4 py-1.5 rounded-full tracking-wide">
+          <span className="bg-[#0067FF24] text-[#141414] text-sm font-medium px-4 py-1.5 rounded-full tracking-wide">
             Use Cases
           </span>
           <h2 className="text-3xl md:text-4xl lg:text-[44px] font-bold text-gray-900 tracking-tight">
@@ -246,7 +264,7 @@ export default function ZoomServicesSection() {
         {/* 3-Column Services Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-14">
           {services.map((item, index) => (
-            <div key={index} className="flex flex-col items-center  sm:items-start space-y-4">
+            <div key={index} className="flex flex-col items-center  sm:items-start space-y-4 bg-white px-4 py-6 rounded-xl">
               {/* Soft Blue Icon Container */}
               <div className=" size-14 bg-blue-50/70 rounded-xl flex items-center justify-center border border-blue-100/30">
                 {item.icon}

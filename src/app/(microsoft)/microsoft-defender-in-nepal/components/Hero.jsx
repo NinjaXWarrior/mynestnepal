@@ -64,7 +64,7 @@ export default function HeroSection() {
           <div className="flex flex-wrap gap-3 md:gap-4 items-center justify-start md:justify-center mb-5 mt-8">
             <HoverButton
               href="#plans"
-              className="inline-flex items-center justify-center font-semibold text-sm md:text-base px-4 py-2 md:px-5 md:py-2.5 rounded-md bg-[#2b4267]"
+              className="inline-flex items-center justify-center text-sm md:text-base px-4 py-2 md:px-5 md:py-2.5 rounded-md bg-[#2b4267]"
             >
               View Plans
             </HoverButton>
@@ -73,7 +73,7 @@ export default function HeroSection() {
               type="button"
               variant="outline"
               onClick={() => setIsModalOpen(true)}
-              className="inline-flex items-center justify-center font-semibold text-sm md:text-base gap-1.5 md:gap-2 px-4 py-2 md:px-5 md:py-2.5 rounded-md border border-[#202020]"
+              className="inline-flex items-center justify-center text-sm md:text-base gap-1.5 md:gap-2 px-4 py-2 md:px-5 md:py-2.5 rounded-md border border-[#202020]"
             >
               <span className="flex items-center gap-2">
                 Get Quotation

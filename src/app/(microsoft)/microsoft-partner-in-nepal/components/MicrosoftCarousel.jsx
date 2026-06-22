@@ -106,7 +106,7 @@ export default function MicrosoftCarousel() {
       <div className="absolute inset-0 bg-linear-to-b from-white"></div>
       {/* Top Section Copy */}
       <div className="flex flex-col items-center justify-center text-center space-y-4 z-10">
-        <span className="bg-slate-200 text-slate-700 text-sm font-semibold px-4 py-1.5 rounded-full tracking-wide">
+        <span className="bg-[#0067FF24] text-[#141414] text-sm font-medium px-4 py-1.5 rounded-full tracking-wide">
           Our Services
         </span>
         <h2 className="">What Microsoft Services Do We Provide?</h2>

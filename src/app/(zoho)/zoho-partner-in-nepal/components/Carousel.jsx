@@ -20,6 +20,7 @@ export default function StaggeredCarousel() {
       accentColor: "bg-blue-600",
       description:
         "Manage leads, customer interactions, sales paths, and business opportunities from a centralized platform designed to improve customer relationships and drive revenue growth. ",
+      link: "/zoho-crm"
     },
     {
       id: "zoho-mail",
@@ -30,6 +31,8 @@ export default function StaggeredCarousel() {
       accentColor: "bg-blue-600",
       description:
         "Get secure and ad-free business email hosting with custom domains, advanced security features, and integrated collaboration tools for professional communication. ",
+      link: "/zoho-mail"
+
     },
     {
       id: "zepto-mail",
@@ -40,7 +43,12 @@ export default function StaggeredCarousel() {
       accentColor: "bg-indigo-400",
       description:
         "Ensure reliable delivery of transactional emails, including OTPs, notifications, invoices, and system alerts, with high deliverability and secure email infrastructure.",
+      link: "/zepto-mail",
+      strokeColor: "#ffffff"
+
+
     },
+
     {
       id: "zoho-bigin",
       title: "Zoho Bigin",
@@ -50,6 +58,9 @@ export default function StaggeredCarousel() {
       accentColor: "bg-emerald-400",
       description:
         "Simplify customer management with an easy-to-use CRM built specifically for startups, small businesses, and teams looking to optimize sales processes.",
+      link: "/zoho-bigin",
+      strokeColor: "#ffffff"
+
     },
 
     {
@@ -61,6 +72,10 @@ export default function StaggeredCarousel() {
       accentColor: "bg-sky-400",
       description:
         "Equip your team with a complete suite of productivity and collaboration applications, including email, documents, file storage, meetings, and communication tools.",
+      link: "/zoho-workplace",
+      strokeColor: "#ffffff"
+
+
     },
 
     {
@@ -72,6 +87,10 @@ export default function StaggeredCarousel() {
       accentColor: "bg-amber-400",
       description:
         "Create professional invoices, track payments, automate billing processes, and manage customer accounts efficiently while maintaining complete financial visibility.",
+      link: "/zoho-invoice",
+      strokeColor: "#ffffff"
+
+
     },
     {
       id: "zoho-campaign",
@@ -82,6 +101,8 @@ export default function StaggeredCarousel() {
       accentColor: "bg-orange-600",
       description:
         "Design, automate, and monitor email marketing campaigns to engage customers, nurture leads, improve conversions, and strengthen brand communication.",
+      link: "/zoho-campaign"
+
     },
   ];
 
@@ -109,32 +130,32 @@ export default function StaggeredCarousel() {
     <section className="w-full py-4 lg:py-10 lg:pb-10 sm:px-4 overflow-hidden flex flex-col items-center justify-between relative">
       {/* Top Section Copy */}
       <div className="flex flex-col items-center justify-center text-center space-y-4 z-10">
-        <span className="bg-slate-200 text-slate-700 text-sm font-semibold px-4 py-1.5 rounded-full tracking-wide">
+        <span className="bg-[#0067FF24] text-[#141414] text-sm font-medium px-4 py-1.5 rounded-full tracking-wide">
           Our Services
         </span>
         <h2 className="">What Zoho Services Do We Provide ?</h2>
         <Link href="#all-products">
-          <HoverButton className="bg-[#0066FF]  hover:bg-[#0066FF] text-white font-medium text-sm! px-5 py-2.5 rounded-md flex! items-center gap-2 transition active:scale-95">
+          <HoverButton className="bg-[#0066FF]  hover:bg-[#0066FF] text-white font-medium rounded-md flex! items-center gap-2 transition active:scale-95">
             <div className="flex gap-2 items-center">
               Explore all products
-            <span className="i-2">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                className="shrink-0size-5"
-                viewBox="0 0 24 24"
-                fill="none"
-              >
-                <path
-                  d="M4.96326 11.9109L18.8594 11.9109M11.9113 18.859L18.8594 11.9109L11.9113 4.96289"
-                  stroke="currentColor"
-                  strokeWidth="1.48887"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-              </svg>
-            </span>
+              <span className="i-2">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  className="shrink-0size-5"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                >
+                  <path
+                    d="M4.96326 11.9109L18.8594 11.9109M11.9113 18.859L18.8594 11.9109L11.9113 4.96289"
+                    stroke="currentColor"
+                    strokeWidth="1.48887"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+              </span>
             </div>
           </HoverButton>
         </Link>
@@ -183,9 +204,18 @@ export default function StaggeredCarousel() {
               >
                 {/* Card Header Info */}
                 <div className="space-y-3">
-                  <h3 className="text-xl md:text-2xl font-bold tracking-tight">
-                    {product.title}
-                  </h3>
+                  <div className="flex justify-between items-center flex-wrap gap-4">
+
+                    <h3 className="text-xl md:text-2xl font-bold tracking-tight">
+                      {product.title}
+                    </h3>
+                    <Link href={product.link}>
+                      <button className="flex gap-2 items-center text-lg hover:scale-105 duration-200 transition-all">Get Started <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <path d="M0.74451 7.6922L14.6406 7.6922M7.69257 14.6403L14.6406 7.6922L7.69257 0.74414" stroke={product.strokeColor || "#1E1E1E"} stroke-width="1.48887" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                      </button>
+                    </Link>
+                  </div>
                   <p className="leading-relaxed line-clamp-4">
                     {product.description}
                   </p>

@@ -7,8 +7,8 @@ import Why from "@/components/reusables/Why";
 import ProductCarousel from "./components/Carousel";
 import ZohoHeroSection from "./components/Hero";
 import TextMarquee from "./components/TextMarquee";
-import WhyChoose from "./components/WhyChoose";
 import ZohoProductsSection from "./components/ZohoParters";
+import WhyChoose from "./components/WhyChoose";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -36,16 +36,14 @@ export default function Page() {
       </GradientWrapper>
       <TextMarquee />
       <WhyChoose />
-      
       <ProductCarousel />
       <ZohoProductsSection />
-      {/* <ZohoBenefits /> */}
       <Why
         sectionTitle="Why go with Nest Nepal"
         sectionDescription="Nest Nepal is your one-stop solution for every business need, delivering trusted technology services, expert guidance, and 24/7 local support. "
       />
       <OtherPartners cardClassName="bg-[#FFDFA7]" />
 
-      
-   </div>  );
+
+    </div>);
 }

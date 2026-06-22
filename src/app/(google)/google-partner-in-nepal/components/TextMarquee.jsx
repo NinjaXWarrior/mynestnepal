@@ -5,9 +5,11 @@ const marqueeItems = [
   "Authorized Google Partner",
   "Modern Workspace Solutions",
   "Google Technology Partner",
+  "Nepal Business Solutions",
   "Authorized Google Partner",
   "Modern Workspace Solutions",
   "Google Technology Partner",
+  "Nepal Business Solutions"
 ];
 
 export default function GoogleMarquee() {

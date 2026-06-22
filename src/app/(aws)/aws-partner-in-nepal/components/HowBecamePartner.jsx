@@ -4,7 +4,7 @@ import React from 'react';
 
 export default function AWSPartnerSection() {
   return (
-    <section className=" py-6 px-4 sm:px-6 lg:px-8 flex justify-center items-center ">
+    <section className="py-6 md:py-10 px-4 sm:px-6 lg:px-8 flex justify-center items-center ">
       <div className="container w-full grid  grid-cols-1 lg:grid-cols-2 lg: gap-8 items-center">
         
         {/* Left Side: Orange Badge Card */}
@@ -18,7 +18,7 @@ export default function AWSPartnerSection() {
         </div>
 
         {/* Right Side: Text Content */}
-        <div className="space-y-4 text-left ">
+        <div className="space-y-4 text-left order-1 lg:order-2">
           <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-gray-950">
             How did Nest Nepal become a partner for NordVPN?
           </h2>

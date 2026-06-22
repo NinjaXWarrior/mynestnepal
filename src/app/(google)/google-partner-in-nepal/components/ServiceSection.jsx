@@ -8,16 +8,16 @@ export default function ServicesSection() {
     <section className=" py-12 px-4 sm:px-6 lg:px-8 text-center  flex flex-col justify-center items-center ">
 
       {/* Badge */}
-      <span className="inline-block bg-[#0067FF24]  text-sm font-semibold px-4 py-1.5 rounded-full mb-4  ">
+      <span className="inline-block bg-[#0067FF24]  text-sm font-medium px-4 py-1.5 rounded-full mb-4  ">
         Our Services
       </span>
 
       {/* Headings */}
-      <h2 className="text-4xl sm:text-[40px]! font-medium! tracking-tight text-slate-900 mb-4">
+      <h2 className="text-4xl sm:text-[40px]! font-bold tracking-tight text-[#12141D] mb-2">
         What Services Do We Provide?
 
       </h2>
-      <p className="text-[#1C1C1C] font-medium max-w-4xl mx-auto sm:text-lg mb-16 leading-relaxed">
+      <p className="text-[#1C1C1C] font-normal max-w-4xl mx-auto sm:text-lg mb-16 leading-relaxed">
         Collaborate effortlessly and safely run applications on scalable, advanced cloud infrastructure.       </p>
 
       {/* Cards Grid Container */}
@@ -47,14 +47,14 @@ export default function ServicesSection() {
                 <span className="font-medium text-green-500">l</span>
                 <span className="font-medium text-red-500">e</span> Workspace
               </h3>
-              <p className="text-[#242424] font-medium text-sm sm:text-base leading-relaxed mb-6">
+              <p className="text-[#242424] font-normal text-sm sm:text-lg leading-relaxed mb-6">
                 Get custom business Gmail, secure Drive storage, Meet, and real-time tools like Docs and Sheets, enhanced with Gemini AI to help your team collaborate effortlessly from anywhere .
 
               </p>
             </div>
 
             <Link href={"/g-suite"}>
-              <HoverButton className="inline-flex items-center justify-between w-fit px-6 py-3 bg-blue-600 text-white rounded-xl font-semibold text-sm  transition-colors group">
+              <HoverButton className="inline-flex items-center justify-between w-fit bg-[#0067FF] text-white rounded-xl transition-colors group">
                 Learn More
                 <svg className="w-4 h-4 ml-2 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
@@ -88,15 +88,13 @@ export default function ServicesSection() {
                 <span className="font-medium text-green-500">l</span>
                 <span className="font-medium text-red-500">e</span> Cloud Console
               </h3>
-              <p className="text-[#242424] font-medium text-sm sm:text-base leading-relaxed mb-6">
+              <p className="text-[#242424] font-normal text-sm sm:text-lg leading-relaxed mb-6">
                 Run and scale your applications safely using Google's advanced cloud infrastructure, featuring an easy-to-use cloud console for setting up virtual servers and databases.
-
-
               </p>
             </div>
 
             <Link href={"/google-cloud"}>
-              <HoverButton className="inline-flex items-center justify-between w-fit px-6 py-3 bg-blue-600 text-white rounded-xl font-semibold text-sm  transition-colors group">
+              <HoverButton className="inline-flex items-center justify-between w-fit bg-[#0067FF] text-white rounded-xl  transition-colors group">
                 Learn More
                 <svg className="w-4 h-4 ml-2 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />

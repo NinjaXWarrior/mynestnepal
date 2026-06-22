@@ -19,9 +19,9 @@ export const metadata = {
 export default function Page() {
   return (
     <div
-    style={{
-      background:"linear-gradient(148deg, rgba(109, 112, 210, 0.13) 64.76%, rgba(255, 255, 255, 0.13) 90.6%, rgba(255, 234, 220, 0.13) 114.94%)"
-    }}
+      style={{
+        background: "linear-gradient(148deg, rgba(109, 112, 210, 0.13) 64.76%, rgba(255, 255, 255, 0.13) 90.6%, rgba(255, 234, 220, 0.13) 114.94%)"
+      }}
     >
       <GradientWrapper
         gradientUrl={null}
@@ -46,9 +46,8 @@ export default function Page() {
       <TextMarquee />
       <WhyChoose />
       <ZoomServicesSection />
-   
       <Why />
-      <OtherPartners cardClassName="bg-[#F7F7F7]"/>
-      
-   </div>  );
+      <OtherPartners cardClassName="bg-[#F7F7F7]" />
+
+    </div>);
 }

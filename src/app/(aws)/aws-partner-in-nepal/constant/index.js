@@ -3,6 +3,7 @@ export const marqueeItems = [
   "Certified AWS Partner",
   "Global AWS Network",
   "Secure Cloud Infrastructure",
+  "AWS Solutions Nepal"
 ];
 
 // Functionality

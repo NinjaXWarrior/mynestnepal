@@ -27,7 +27,7 @@ import { useRef, useState } from "react";
 const AWSFeatures = () => {
   return (
     <ReusableGridFAQ
-      title={<>Why Choose Nest Nepal as <br className="hidden lg:block"/> Your AWS Partner</>}
+      title={<>Why Choose Nest Nepal for <br className="hidden lg:block"/> AWS Service?</>}
       data={AWS_FEATURES}
       titleClassName="font-medium text-[#F18C46] text-[36px] leading-[46px] bg-white z-[99] "
       faqTitleClassName="text-[#F18C46]"
@@ -72,14 +72,15 @@ export default AWSFeatures;
               activeIndex={activeIndex}
               setActiveIndex={setActiveIndex}
               titleClassName={cn(" text-[#1C1C1C]! ", faqTitleClassName)}
+              lineColor="bg-[#F47E32]"
             />
           </div>
 
           <div className="space-y-6 lg:sticky lg:top-0 ">
             <Image
             src={ImageData.aws.whyChoose}
-            height={1200}
-            width={600}
+            height={1000}
+            width={550}
             alt="why choose"
             />
           </div>

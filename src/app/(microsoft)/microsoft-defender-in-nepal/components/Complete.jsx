@@ -36,7 +36,7 @@ export default function ReusableFAQSection() {
       <AccordionSection
         badge="Business Security"
         title=" Complete Business Security with Nest Nepal"
-        description="Everything you need to know about protecting your business with Microsoft Defender in Nepal"
+        description=""
         tabsData={tabsData}
         activeBarColor="#00A4EF"
         textColor="text-black"

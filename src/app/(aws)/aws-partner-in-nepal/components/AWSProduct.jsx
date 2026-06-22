@@ -1,5 +1,6 @@
 'use client';
 
+import HoverButton from '@/components/ui/HoverButton';
 import React, { useState } from 'react';
 
 const baseProducts = [
@@ -295,41 +296,41 @@ const baseProducts = [
         </clipPath>
       </defs>
     </svg>
-  },{
+  }, {
 
-    name:"TimeStream",
-    icon:<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <g clip-path="url(#clip0_58966_175211)">
-    <path d="M68 0H12C5.37258 0 0 5.37258 0 12V68C0 74.6274 5.37258 80 12 80H68C74.6274 80 80 74.6274 80 68V12C80 5.37258 74.6274 0 68 0Z" fill="url(#paint0_linear_58966_175211)"/>
-    <path fill-rule="evenodd" clip-rule="evenodd" d="M60.9194 52.293L62.2022 51H56.2496L54.6762 49.414L51.6999 52.414L43.0616 43.707L44.4645 42.293L51.6999 49.586L54.6762 46.586L57.0711 49H62.2022L60.9194 47.707L62.3223 46.293L66 50L62.3223 53.707L60.9194 52.293ZM51.6999 36.586L53.2733 35H56.4113L59.3827 38.332L57.9064 39.668L55.5274 37H54.0948L51.6999 39.414L49.3049 37H43.763V35H50.1264L51.6999 36.586ZM62.2022 36H60.6288V34H65.5893V39H63.6051V37.414L61.0395 40L63.6051 42.586V41H65.5893V46H60.6288V44H62.2022L59.6367 41.414L57.0711 44H51.1185L49.425 45.707L48.0221 44.293L50.297 42H56.2496L62.2022 36ZM43.0616 49.293L45.0458 47.293L46.4487 48.707L44.4645 50.707L43.0616 49.293ZM32.8499 14C42.7898 14 49.7156 17.162 49.7156 20C49.7156 22.838 42.7898 26 32.8499 26C22.9101 26 15.9842 22.838 15.9842 20C15.9842 17.162 22.9101 14 32.8499 14ZM42.7709 33H40.7867V55C40.7867 55.552 41.2302 56 41.7788 56H49.7156V60C49.7156 62.838 42.7898 66 32.8499 66C23.2265 66 15.9842 62.521 15.9842 60.265V52.674C19.0171 55.284 25.2673 57 32.8499 57C35.3143 57 37.7082 56.811 39.9623 56.437L39.6409 54.463C37.492 54.819 35.2072 55 32.8499 55C22.9101 55 15.9842 51.838 15.9842 49V38.674C19.0171 41.284 25.2673 43 32.8499 43C35.3143 43 37.7082 42.811 39.9623 42.437L39.6409 40.463C37.492 40.819 35.2072 41 32.8499 41C22.9101 41 15.9842 37.838 15.9842 35V23.674C19.0171 26.284 25.2673 28 32.8499 28C40.4326 28 46.6828 26.284 49.7156 23.674V34H51.6999V20C51.6999 15.439 43.5964 12 32.8499 12C22.1035 12 14 15.439 14 20V60.265C14 64.385 22.8089 68 32.8499 68C43.5964 68 51.6999 64.561 51.6999 60V56H65.5893V54H42.7709V33Z" fill="white"/>
-  </g>
-  <defs>
-    <linearGradient id="paint0_linear_58966_175211" x1="0" y1="80" x2="80" y2="0" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#2E27AD"/>
-      <stop offset="1" stop-color="#527FFF"/>
-    </linearGradient>
-    <clipPath id="clip0_58966_175211">
-      <rect width="80" height="80" fill="white"/>
-    </clipPath>
-  </defs>
-</svg>
-  },{
-    name:"CodeBuild",
-    icon:<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <g clip-path="url(#clip0_58966_175218)">
-    <path d="M68 0H12C5.37258 0 0 5.37258 0 12V68C0 74.6274 5.37258 80 12 80H68C74.6274 80 80 74.6274 80 68V12C80 5.37258 74.6274 0 68 0Z" fill="url(#paint0_linear_58966_175218)"/>
-    <path fill-rule="evenodd" clip-rule="evenodd" d="M65.4396 22L59.4855 16.549L53.5254 22H65.4396ZM57.2017 15.938L45.1238 15.956L51.5751 21.083L57.2017 15.938ZM51.7548 33.5L42.2484 37H60.5346L51.7548 33.5ZM37.798 57H64.596V39H37.798V57ZM49.5226 22L42.9373 16.766L36.3956 22H49.5226ZM34.3093 21.115L40.7488 15.963L27.9115 15.982L34.3093 21.115ZM32.225 22L25.6525 16.726L19.0801 22H28.8653H32.225ZM27.8728 24H19.8423L27.8728 31.965V24ZM27.8728 35.083L18.4479 43.665L27.8728 52.889V35.083ZM27.8728 56.137L17.9476 65.839V66H27.8728V56.137ZM17.9476 45.963V63.053L26.6838 54.513L17.9476 45.963ZM17.9476 41.424L26.6203 33.528L17.9476 24.928V41.424ZM16.9551 21.148L23.3846 15.989L16.9551 15.999V21.148ZM14.9701 14H12.985V24H14.9701V23V15V14ZM68.9333 23.36C68.7854 23.746 68.4172 24 68.0073 24H52.6858V32L65.9637 37.074L65.9627 37.076C66.326 37.225 66.581 37.582 66.581 38V58C66.581 58.552 66.1374 59 65.5885 59H36.8055C36.2576 59 35.813 58.552 35.813 58V38C35.813 37.572 36.0829 37.213 36.4591 37.071L36.4561 37.064L50.7007 32V24H29.8578V67C29.8578 67.552 29.4142 68 28.8653 68H16.9551C16.4072 68 15.9626 67.552 15.9626 67V26H11.9925C11.4446 26 11 25.552 11 25V13C11 12.448 11.4446 12 11.9925 12H15.9626C16.5115 12 16.9551 12.448 16.9551 13V13.999L59.6334 14L68.6752 22.26C68.978 22.538 69.0812 22.975 68.9333 23.36ZM48.3395 55.308L54.116 42.083L52.2997 41.277L46.5232 54.502L48.3395 55.308ZM53.7656 50.888L55.049 52.415L59.3366 48.757C59.5471 48.577 59.6731 48.316 59.686 48.039C59.6989 47.761 59.5947 47.49 59.4011 47.292L55.8221 43.633L54.4088 45.038L57.2355 47.928L53.7656 50.888ZM40.8708 47.984C40.6525 47.783 40.5344 47.493 40.5503 47.195C40.5651 46.896 40.713 46.621 40.9512 46.443L45.8215 42.812L47.0026 44.419L43.1 47.33L46.3753 50.354L45.0335 51.829L40.8708 47.984Z" fill="white"/>
-  </g>
-  <defs>
-    <linearGradient id="paint0_linear_58966_175218" x1="0" y1="80" x2="80" y2="0" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#2E27AD"/>
-      <stop offset="1" stop-color="#527FFF"/>
-    </linearGradient>
-    <clipPath id="clip0_58966_175218">
-      <rect width="80" height="80" fill="white"/>
-    </clipPath>
-  </defs>
-</svg>
+    name: "TimeStream",
+    icon: <svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <g clip-path="url(#clip0_58966_175211)">
+        <path d="M68 0H12C5.37258 0 0 5.37258 0 12V68C0 74.6274 5.37258 80 12 80H68C74.6274 80 80 74.6274 80 68V12C80 5.37258 74.6274 0 68 0Z" fill="url(#paint0_linear_58966_175211)" />
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M60.9194 52.293L62.2022 51H56.2496L54.6762 49.414L51.6999 52.414L43.0616 43.707L44.4645 42.293L51.6999 49.586L54.6762 46.586L57.0711 49H62.2022L60.9194 47.707L62.3223 46.293L66 50L62.3223 53.707L60.9194 52.293ZM51.6999 36.586L53.2733 35H56.4113L59.3827 38.332L57.9064 39.668L55.5274 37H54.0948L51.6999 39.414L49.3049 37H43.763V35H50.1264L51.6999 36.586ZM62.2022 36H60.6288V34H65.5893V39H63.6051V37.414L61.0395 40L63.6051 42.586V41H65.5893V46H60.6288V44H62.2022L59.6367 41.414L57.0711 44H51.1185L49.425 45.707L48.0221 44.293L50.297 42H56.2496L62.2022 36ZM43.0616 49.293L45.0458 47.293L46.4487 48.707L44.4645 50.707L43.0616 49.293ZM32.8499 14C42.7898 14 49.7156 17.162 49.7156 20C49.7156 22.838 42.7898 26 32.8499 26C22.9101 26 15.9842 22.838 15.9842 20C15.9842 17.162 22.9101 14 32.8499 14ZM42.7709 33H40.7867V55C40.7867 55.552 41.2302 56 41.7788 56H49.7156V60C49.7156 62.838 42.7898 66 32.8499 66C23.2265 66 15.9842 62.521 15.9842 60.265V52.674C19.0171 55.284 25.2673 57 32.8499 57C35.3143 57 37.7082 56.811 39.9623 56.437L39.6409 54.463C37.492 54.819 35.2072 55 32.8499 55C22.9101 55 15.9842 51.838 15.9842 49V38.674C19.0171 41.284 25.2673 43 32.8499 43C35.3143 43 37.7082 42.811 39.9623 42.437L39.6409 40.463C37.492 40.819 35.2072 41 32.8499 41C22.9101 41 15.9842 37.838 15.9842 35V23.674C19.0171 26.284 25.2673 28 32.8499 28C40.4326 28 46.6828 26.284 49.7156 23.674V34H51.6999V20C51.6999 15.439 43.5964 12 32.8499 12C22.1035 12 14 15.439 14 20V60.265C14 64.385 22.8089 68 32.8499 68C43.5964 68 51.6999 64.561 51.6999 60V56H65.5893V54H42.7709V33Z" fill="white" />
+      </g>
+      <defs>
+        <linearGradient id="paint0_linear_58966_175211" x1="0" y1="80" x2="80" y2="0" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#2E27AD" />
+          <stop offset="1" stop-color="#527FFF" />
+        </linearGradient>
+        <clipPath id="clip0_58966_175211">
+          <rect width="80" height="80" fill="white" />
+        </clipPath>
+      </defs>
+    </svg>
+  }, {
+    name: "CodeBuild",
+    icon: <svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <g clip-path="url(#clip0_58966_175218)">
+        <path d="M68 0H12C5.37258 0 0 5.37258 0 12V68C0 74.6274 5.37258 80 12 80H68C74.6274 80 80 74.6274 80 68V12C80 5.37258 74.6274 0 68 0Z" fill="url(#paint0_linear_58966_175218)" />
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M65.4396 22L59.4855 16.549L53.5254 22H65.4396ZM57.2017 15.938L45.1238 15.956L51.5751 21.083L57.2017 15.938ZM51.7548 33.5L42.2484 37H60.5346L51.7548 33.5ZM37.798 57H64.596V39H37.798V57ZM49.5226 22L42.9373 16.766L36.3956 22H49.5226ZM34.3093 21.115L40.7488 15.963L27.9115 15.982L34.3093 21.115ZM32.225 22L25.6525 16.726L19.0801 22H28.8653H32.225ZM27.8728 24H19.8423L27.8728 31.965V24ZM27.8728 35.083L18.4479 43.665L27.8728 52.889V35.083ZM27.8728 56.137L17.9476 65.839V66H27.8728V56.137ZM17.9476 45.963V63.053L26.6838 54.513L17.9476 45.963ZM17.9476 41.424L26.6203 33.528L17.9476 24.928V41.424ZM16.9551 21.148L23.3846 15.989L16.9551 15.999V21.148ZM14.9701 14H12.985V24H14.9701V23V15V14ZM68.9333 23.36C68.7854 23.746 68.4172 24 68.0073 24H52.6858V32L65.9637 37.074L65.9627 37.076C66.326 37.225 66.581 37.582 66.581 38V58C66.581 58.552 66.1374 59 65.5885 59H36.8055C36.2576 59 35.813 58.552 35.813 58V38C35.813 37.572 36.0829 37.213 36.4591 37.071L36.4561 37.064L50.7007 32V24H29.8578V67C29.8578 67.552 29.4142 68 28.8653 68H16.9551C16.4072 68 15.9626 67.552 15.9626 67V26H11.9925C11.4446 26 11 25.552 11 25V13C11 12.448 11.4446 12 11.9925 12H15.9626C16.5115 12 16.9551 12.448 16.9551 13V13.999L59.6334 14L68.6752 22.26C68.978 22.538 69.0812 22.975 68.9333 23.36ZM48.3395 55.308L54.116 42.083L52.2997 41.277L46.5232 54.502L48.3395 55.308ZM53.7656 50.888L55.049 52.415L59.3366 48.757C59.5471 48.577 59.6731 48.316 59.686 48.039C59.6989 47.761 59.5947 47.49 59.4011 47.292L55.8221 43.633L54.4088 45.038L57.2355 47.928L53.7656 50.888ZM40.8708 47.984C40.6525 47.783 40.5344 47.493 40.5503 47.195C40.5651 46.896 40.713 46.621 40.9512 46.443L45.8215 42.812L47.0026 44.419L43.1 47.33L46.3753 50.354L45.0335 51.829L40.8708 47.984Z" fill="white" />
+      </g>
+      <defs>
+        <linearGradient id="paint0_linear_58966_175218" x1="0" y1="80" x2="80" y2="0" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#2E27AD" />
+          <stop offset="1" stop-color="#527FFF" />
+        </linearGradient>
+        <clipPath id="clip0_58966_175218">
+          <rect width="80" height="80" fill="white" />
+        </clipPath>
+      </defs>
+    </svg>
   },
   {
     name: "Bottler Rocker",
@@ -386,11 +387,10 @@ export default function AWSProducts() {
     <section className=" py-12 container flex flex-col items-center">
       <div className="text-center max-w-7xl mb-12">
         <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
-          Explore AWS Products
+          Explore all AWS Products
         </h2>
         <p className="mt-3 sm:text-lg text-[#202020]  mx-auto">
-          Give life to your data-driven insights with the ultimate tool you need to create and connect. Supercharge your infrastructure today.
-        </p>
+          Securely run, host, and scale your databases and web applications using AWS's stable cloud tools.        </p>
       </div>
 
       <div className="relative w-full  pb-8">
@@ -401,11 +401,11 @@ export default function AWSProducts() {
               className="bg-white rounded-xl p-4 flex flex-col items-center justify-center border border-slate-100  hover:shadow-md hover:border-slate-200 transition-all duration-200"
             >
               <div
-                className={`w-12 h-12 rounded-lg flex items-center justify-center ${product.colorClass} font-bold text-xs shadow-inner`}
+                className={`w-12 h-12 sm:w-16 sm:h-16 rounded-lg flex items-center justify-center ${product.colorClass} font-bold text-xs shadow-inner`}
               >
                 {product.icon}
               </div>
-              <span className="mt-4 text-xs font-semibold text-[#00031F] text-center tracking-wide truncate w-full">
+              <span className="mt-4 text-sm sm:text-lg font-medium text-[#00031F] text-center tracking-wide truncate w-full">
                 {product.name}
               </span>
             </div>
@@ -414,30 +414,30 @@ export default function AWSProducts() {
 
         {hasMore && (
           <div
-          style={{
-            background: "linear-gradient(180deg, rgba(255, 240, 228, 0.00) -4.81%, #FFEDE0 71.28%)"
-          }}
-          className="absolute z-10 bottom-0 left-0 right-0 top-[50%]  pointer-events-none" />
+            style={{
+              background: "linear-gradient(180deg, rgba(255, 240, 228, 0.00) -4.81%, #FFEDE0 71.28%)"
+            }}
+            className="absolute z-10 bottom-0 left-0 right-0 top-[50%]  pointer-events-none" />
         )}
       </div>
 
       {hasMore ? (
         <div className="mt-4 relative z-10">
-          <button
+          <HoverButton
             onClick={handleViewMore}
-            className="px-6 py-2.5 border border-blue-600 text-blue-600 font-medium text-xs rounded-lg hover:bg-blue-50   transition-all duration-200"
+            className="px-6 py-2.5 border border-[#0067FF] text-[#0067FF] font-medium text-sm sm:text-base rounded-lg  transition-all duration-200 bg-transparent"
           >
             View More
-          </button>
+          </HoverButton>
         </div>
       ) : (
         <div className="mt-4 relative z-10">
-          <button
+          <HoverButton
             onClick={handleViewLess}
-            className="px-6 py-2.5 border border-blue-600 text-blue-600 font-medium text-xs rounded-lg hover:bg-blue-50   transition-all duration-200"
+            className="px-6 py-2.5 border border-[#0067FF] text-[#0067FF] font-medium text-sm sm:text-base rounded-lg   transition-all duration-200 bg-transparent"
           >
             View Less
-          </button>
+          </HoverButton>
         </div>
       )}
     </section>

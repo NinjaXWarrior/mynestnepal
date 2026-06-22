@@ -11,7 +11,6 @@ import GradientWrapper from "./components/GradientWrapper";
 import OtherPartners from "@/components/reusables/OtherPartners";
 import NordVPNPartnerSection from "./components/WhyVPN";
 
-
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
