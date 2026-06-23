@@ -16,6 +16,8 @@ export default function TextMarquee() {
           <Sparkle />
           <span>Encrypted Safe Access</span>
           <Sparkle />
+          <span>Unrestricted Global Content</span>
+          <Sparkle />
 
         </Component>
       </div>

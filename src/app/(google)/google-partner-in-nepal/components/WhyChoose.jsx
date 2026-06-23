@@ -61,6 +61,7 @@ function ReusableGridFAQ({
               activeIndex={activeIndex}
               setActiveIndex={setActiveIndex}
               titleClassName={cn(" text-[#1C1C1C]! ", faqTitleClassName)}
+              lineColor="bg-[#0078D4]"
             />
           </div>
         </div>

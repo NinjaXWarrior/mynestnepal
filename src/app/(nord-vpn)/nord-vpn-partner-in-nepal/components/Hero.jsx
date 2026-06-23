@@ -27,14 +27,14 @@ function Hero() {
             <div className="flex flex-col justify-center">
               <p className={"pb-5 font-medium text-xs leading-4 "}>
                 <span className="text-white! aws-badge-gradient px-3 py-2 rounded-md text-[14px] font-medium">
-                  NordVPN  Partner
+                  Nord VPN Partner
                 </span>
               </p>
               <h1
                 className={
                   "font-bold sm:font-bold text-[22px] sm:text-3xl md:text-[40px]! sm:leading-[44px] lg:leading-[120%]! max-w-2xl text-white!"}
               >
-                Nest Nepal - Authorized NordVPN Partner for Secure and Private Internet Access
+                Authorized NordVPN Partner in Nepal - Secure and Private Internet Access
               </h1>
 
               <p
@@ -42,7 +42,9 @@ function Hero() {
                   "text-white leading-6 sm:leading-7 text-sm md:text-lg pt-[10px] sm:pt-[18px] lg:max-w-xl "
                 }
               >
-                Nest Nepal offers secure, encrypted internet access that protects your business data from online tracking, malware, and cyber threats, backed by  24/7 local support 
+                Private Internet Access
+                Intro: Get secure, private internet access with NordVPN, now available in Nepal through Nest Nepal. Protect your data, bypass restrictions, and browse freely with local NPR payments, and 24/7 support.
+
               </p>
 
               <div className="flex flex-col sm:flex-row mt-7 gap-3 sm:gap-6">
