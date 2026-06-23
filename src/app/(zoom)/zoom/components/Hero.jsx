@@ -1,59 +1,3 @@
-// import Link from 'next/link';
-// import React from 'react';
-
-
-// export default function HeroSection() {
-//   return (
-//     <section className="min-h-[80vh] flex items-center">
-//       <div
-//         className="relative w-full h-full flex items-center overflow-hidden  pt-8 pb-4  text-white">
-//         <div className="container mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
-//           <div className="lg:col-span-6 flex flex-col items-start space-y-6">
-//             <span className="bg-white/10 backdrop-blur-md px-4 py-1.5 rounded-full text-sm font-medium border border-white/10 tracking-wide">
-//               Partners
-//             </span>
-
-//             <h1 className=" tracking-tight ">
-//               Zoom Partner in Nepal for Modern Communication & Collaboration
-//             </h1>
-
-//             <p className="text-slate-200  text-base md:text-lg leading-relaxed max-w-xl">
-//               Make business communication easier with Zoom in Nepal. From virtual meetings, webinars, and team collaboration to cloud communication, Nest Nepal provides complete Zoom deployment and support according to your business needs.
-//             </p>
-
-//             <div className="flex flex-wrap gap-4 pt-2 w-full sm:w-auto">
-//               <a href="https://wa.me/+9779815111199" target="_blank" rel="noopener noreferrer">
-//                 <button className="bg-white text-[#132864] font-semibold px-6 py-3 rounded-xl transition duration-300 hover:bg-opacity-90 shadow-lg text-center w-full sm:w-auto">
-//                   Check Plans
-//                 </button>
-//               </a>
-//               <Link href={"/zoom/#plans"}>
-//                 <button className="bg-transparent border-2 border-white/60 text-white font-semibold px-6 py-3 rounded-xl transition duration-300 hover:bg-white/10 hover:border-white text-center w-full sm:w-auto">
-//                   Get a quotation
-//                 </button>
-//               </Link>
-//             </div>
-//           </div>
-
-//           <div className="lg:col-span-6 relative w-full  select-none flex flex-col gap-12">
-
-//             <div className='mb-5'>
-//               <img src="/revamp/zoom/ai-companion.png" alt="" className="w-60" />
-
-//             </div>
-//             <div>
-//               <img src="/revamp/zoom/hero.webp" alt="" className="scale-120" />
-
-//             </div>
-//           </div>
-//         </div>
-
-//       </div>
-//     </section>
-//   );
-// }
-
-
 
 import HeroContentLeft from "@/components/reusables/HeroContentLeft";
 import Image from "next/image";
@@ -83,31 +27,29 @@ const HeroSection = () => {
     },
     h1: [
       {
-        text: "Zoom Partner in Nepal for Collaboration ",
+        text: "Enhance Business Communication with Zoom in Nepal  ",
         className: "text-white",
       },
-      {
-        text: "Business Communication & Collaboration",
-        className: "text-white",
-
-      }
+ 
     ],
     h1Color: "text-gray-900",
     h1Size: "",
     description:
-      "Host private video meetings and improve team communication using unified collaboration tools.",
+      "Host private video meetings securely and improve your daily team communication using unified collaboration tools with 24/7 local support from Nest Nepal.",
     descColor: "text-white",
     descSize: "text-sm md:text-base xl:text-lg",
     features: [
-      "Custom Admin Controls",
-      "Seamless Team Collaboration",
       "High-Definition Virtual Meetings",
+            "Customized Admin Control",
+      "Seamless Team Collaboration",
+
+      
     ],
     featureTextColor: "text-white",
     featureIconColor: "#ffffff",
     primaryBtn: {
       show: true,
-      text: "Check Plans",
+      text: "View Plans",
       href: "#plans",
       ariaLabel: "View available web hosting plans",
       className:

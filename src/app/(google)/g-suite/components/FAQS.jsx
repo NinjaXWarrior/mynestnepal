@@ -1,38 +1,35 @@
 const menuItem = [
   {
     question:
-      "Why should I pay for Google Workspace when Google offers a similar suite      for free?",
-    answer: `The paid Google Workspace Account allows you to access your favorite      Google Apps such as Gmail, Drive, Docs etc. for your business linked to      your own domain name and includes premium services that are not part of      the free account such as: custom email addresses, twice the storage of      free Gmail, enhanced security features and full administration rights with      access to all the user accounts. \
-  
-  
-  You also get unlimited group email      addresses, 99.9% guaranteed uptime, zero ads, 24/7 phone and email      support, Google Workspace Sync for Microsoft Outlook, and more.`,
+      "What is the starting price for Google Workspace through Nest Nepal?",
+    answer: ` Our Google Workspace plans start at just Rs. 599 per month for the Business Starter package, offering an affordable path to premium business communication tools. `,
   },
   {
-    question: "Is Google Workspace compatible with my current email client?",
+    question: "What collaboration tools are included across all Workspace packages? ",
     answer:
-      "Yes it is compatible. Depending on the client, you can use either the IMAP      or POP mail protocol. You can use Google Workspace Sync if you are      switching from Microsoft Exchange or some other Outlook service.",
+      "Every plan includes the complete productivity suite: Google Docs, Sheets, Slides, Chat, and Calendar, enabling your team to edit and share files instantly from any device. ",
   },
   {
     question:
-      "How do I transfer my current free @gmail.com id to @mycompanyname.com?",
+      "Is the platform compatible with local email clients? ",
     answer:
-      "Once you purchase your Google Workspace account (google business email),      you will get access to email transfer solutions. Tools are available for      migration from Microsoft Exchange, Lotus Notes, IMAP servers and other      Google accounts.",
+      "Yes. Our Google Workspace setups sync smoothly with popular email clients like Microsoft Outlook and Apple Mail for seamless local business communication.  ",
   },
   {
     question:
-      "Can I transfer my current Google Workspace account to Nest Nepal?",
+      "Can clients transfer an existing Workspace account to Nest Nepal? ",
     answer:
-      "Yes, you will be able to transfer your existing Google Workspace account      to Nest Nepal. Unlike Domains, However, any existing tenure with the other      provider, if any, will not be moved to us.",
+      "Yes. Our technical team seamlessly transitions your account to our reseller platform, ensuring uninterrupted email services with zero loss of your cloud data ",
   },
   {
-    question: "Are there any hidden charges for Nest Nepal Customers?",
+    question: "Do our Google Workspace plans automatically include free domain registration? ",
     answer:
-      "Since We are a VAT registered company, We only charge 13% VAT as an extra      amount. Beside these, There are no Hidden or Extra Costs. That’s why we’re      called as Best Web Hosting Company in Nepal.",
+      "No, domains are not included. You can easily purchase a custom domain through us or simply point your existing domain to our Workspace servers. ",
   },
   {
-    question: "What all does Gsuite productivity suite include?",
+    question: "What is the maximum participant limit for video meetings on our platform? ",
     answer:
-      "Your Google Workspace account comes with Gmail for Work, Google Calendar,      Google Chats and Meet, Google Drive, Google Sheets, Google Docs, Google      Sites and more. On top of that it directly integrates with your mobile      device. You do not need to worry about security or leaks as the experts at      Google manage and update everything for you on the Gsuite Productivity      Suite.",
+      "Meeting limits vary by plan: Business Starter supports up to 100 participants, Business Standard allows 150 participants and includes recording, Business Plus allows up to 500 users, and Enterprise supports 500 - 1,000 participants. ",
   },
 ];
 

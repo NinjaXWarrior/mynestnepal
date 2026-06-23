@@ -5,39 +5,39 @@ const GoogleManagedServices = () => {
   const services = [
     {
       id: '01',
-      title: 'Lore Ispsum',
+      title: 'Manage Resources',
       description:
-        'Streamline and organize your cloud infrastructure effortlessly with automated provisioning and resource management.',
+        'Easily organize and control all your digital assets from one simple dashboard, making it effortless to scale storage, networking, and your virtual machines.',
       icon: '/images/optimized/aws/setting.svg',
     },
     {
       id: '02',
-      title: 'Lore Ispsum',
+      title: ' Analyze Data',
       description:
-        'Unlock insights from your operational data to optimize performance, reduce costs, and predict future resource needs.',
+  "Turn complex data into clear, actionable insights using Google's advanced analytics tools, enabling smarter and faster decisions that drive business growth.",
       icon: '/images/optimized/aws/setting.svg',
     },
     {
       id: '03',
-      title: 'Lore Ispsum',
+      title: 'Monitor Services ',
       description:
-        'Accelerate deployment cycles with automated pipelines, ensuring secure and compliant application delivery.',
+        'Keep all your systems running at peak performance with real-time tracking. Quickly spot and fix potential technical problems fast before they impact users.',
       icon: '/images/optimized/aws/setting.svg',
     },
     {
       id: '04',
-      title: 'Lore Ispsum',
+      title: 'Setup Applications ',
       description:
-        'Users have the ability to create, edit, and delete various cloud resources like virtual machines, storage containers, databases, and similar items.',
+        'Launch your software projects quickly and reliably with very simple deployment tools. Cut down setup times and get your new products to market with zero delays.',
       icon: '/images/optimized/aws/setting.svg',
     },
   ];
 
   return (
     <ExpandingCardsSection
-      heading="What are AWS Managed Services?"
-      headingHighlight="AWS Managed Services?"
-      subheading="AWS Managed Services is a collection of tools and services related to Amazon Web Services, or AWS."
+      heading="Why Choose Google Cloud Console in Nepal?"
+      headingHighlight="Google Cloud Console"
+      subheading="Effortlessly manage, analyze, and scale your website infrastructure using single dashboard "
       items={services}
       highlightColor="#1A73E8"
       accentColor="#1A73E8"
@@ -49,7 +49,7 @@ const GoogleManagedServices = () => {
       supportLink="#support"
       supportLinkText="Support Center"
       supportIcon="/images/optimized/aws/chat.svg"
-      ctaLabel="Learn More"
+      ctaLabel=" Call Now"
       autoPlayMs={5000}
       cardClassName='bg-gradient-to-t
   from-blue-500/40

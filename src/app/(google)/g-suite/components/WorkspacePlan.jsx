@@ -7,7 +7,7 @@ const WorkspacePlan = () => {
         className={
           "text-center font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-5xl sm:leading-11 md:leading-[50.4px] text-[#242424] pb-12 max-w-3xl mx-auto "}
       >
-        <h2>Why Choose Our Google Workspace Plans? </h2>
+        <h2>  What’s So Great About Google Workspace? </h2>
       </div>
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <div className="grid grid-rows-2 sm:grid-rows-10 gap-6">

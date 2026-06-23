@@ -25,7 +25,7 @@ function NewHero() {
             <p className={"pb-5 font-medium leading-4 text-xs "}>
               <span className="bg-[#4385F324] px-3 py-2 rounded-full">
                 <span className="text-[#393939]">
-                  Managed GCC Services in Nepal
+                Google Cloud Console Service in Nepal
                 </span>
               </span>
             </p>
@@ -34,17 +34,15 @@ function NewHero() {
                 "font-bold sm:font-bold text-[22px] sm:text-3xl md:text-5xl sm:leading-[44px] md:leading-[50px] max-w-xl "
               }
             >
-              Effortless Cloud Management With{" "}
-              <br className="hidden xl:block" /> Google Cloud Console
+            Scale Your Business Infrastructure with  {" "}
+              <br className="hidden xl:block" /> Google Cloud Console in Nepal
             </h1>
             <p
               className={
                 "text-[#242424] leading-6 sm:leading-7 text-sm sm:text-lg pt-[10px] sm:pt-[18px] lg:max-w-xl "
               }
             >
-              Take control with Zoho CRM and Nest Nepal: track performance,
-              automate tasks, engage customers, and make data-driven decisions
-              effortlessly.
+              Optimize your cloud infrastructure in Nepal with the Google Cloud Console for seamless management and scaling, with 24/7 local support from Nest Nepal. 
             </p>
             <ul
               className={
@@ -66,7 +64,7 @@ function NewHero() {
                     fill="#4285F4"
                   />
                 </svg>
-                Easy Website Control
+               Unified Cloud Management 
               </li>
               <li className="flex gap-x-1.5 items-center">
                 <svg
@@ -83,7 +81,7 @@ function NewHero() {
                     fill="#4285F4"
                   />
                 </svg>
-                Clear Cost Tracking
+                Real-time Resource Monitoring 
               </li>
 
               <li className="flex gap-x-1.5 items-center">
@@ -101,7 +99,7 @@ function NewHero() {
                     fill="#4285F4"
                   />
                 </svg>
-                Secure Access
+                Multi-Project Administration 
               </li>
             </ul>
             <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
@@ -110,7 +108,7 @@ function NewHero() {
                 href="tel:+977-9815-1111-99"
                 className="bg-[#2C77F4] text-white"
               >
-                Contact Now
+ Check Details 
               </Button>
 
               <Button

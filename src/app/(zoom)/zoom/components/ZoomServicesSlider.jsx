@@ -13,40 +13,36 @@ export default function CybersecurityEverydaySection() {
 
   const features = [
     {
-      title: "Stream while away",
-      description: "Safely watch your favorite shows and sports events from the comfort of your home or while you're away.",
+      title: "Zoom Rooms",
+      description: "Turn any physical office space into an AI-first collaboration room, complete with wireless screen sharing, smart audio, and dual-speaker cameras.",
       visual: "/revamp/zoom/slide1.png"
     },
     {
-      title: "Mobile app",
-      description: "With one click, secure your phone with our easy-to-use mobile apps for Android and iOS devices.",
+      title: "Zoom Rooms for Touch",
+      description: "Enjoy interactive whiteboard sessions on all-in-one touch screens designed specifically to help teams co-create, draw, and brainstorm on-camera.",
       visual: "/revamp/zoom/slide2.png"
     },
     {
-      title: "Easy to use",
-      description: "Designed with you in mind, NordVPN is easy to use on every device. One click – and you can browse with confidence.",
+      title: "Conference Room connector",
+      description: "Connect your existing H.323 or SIP hardware systems directly to Zoom Meetings with clear high-definition audio and video without extra licensing.",
       visual: "/revamp/zoom/slide3.png"
     },
     {
-      title: "Browser support",
-      description: "Browse securely with lightweight proxy extensions for Chrome, Edge, and Firefox.",
+      title: " Zoom Events & Webinars",
+      description: "Host engaging virtual conferences, webinars, and online events featuring branded layouts, audience engagement tools, and custom registration forms.",
       visual: "/revamp/zoom/slide4.png"
     },
     {
-      title: "Threat Protection",
-      description: "Block malware, trackers, and intrusive ads before they even reach your device.",
+      title: "Direct Guest Join",
+      description: "Launch third-party sessions instantly on major video platforms including Microsoft Teams and Google Meet directly from your room controls with one tap.",
       visual: "/revamp/zoom/slide5.png"
     },
     {
-      title: "Dark Web Monitor",
-      description: "Get alerted if your personal information is exposed in a data breach on the dark web.",
+      title: "Zoom Contact Center",
+      description: "Enables customers to request and receive direct technical assistance from Zoom’s official support team right inside their active app session without navigating away.",
       visual: "/revamp/zoom/slide6.png"
     },
-    {
-      title: "Split Tunneling",
-      description: "Choose which apps use the VPN and which connect directly — full control over your traffic.",
-      visual: "/revamp/zoom/slide7.png"
-    }
+
   ];
 
   const maxIndex = features.length - VISIBLE;
@@ -110,7 +106,7 @@ export default function CybersecurityEverydaySection() {
         {/* Heading */}
         <div className="mb-12 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-[#131619] tracking-tight">
-            Cybersecurity for your everyday
+             Advanced Collaboration & Event Solutions
           </h2>
         </div>
 
@@ -211,7 +207,7 @@ export default function CybersecurityEverydaySection() {
             </div>
           </div>
           <button className="px-6 py-3 bg-[#0B5CFF] text-white font-semibold rounded-xl text-base hover:bg-[#004BD6] transition-all duration-200 shadow-sm whitespace-nowrap self-start md:self-auto">
-            Learn More
+        Contact Us
           </button>
         </div>
 

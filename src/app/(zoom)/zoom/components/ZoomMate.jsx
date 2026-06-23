@@ -21,13 +21,13 @@ export default function ZoomMate() {
           width={40}
           height={40}
           className='inline pr-2'
-          /> Meet ZoomMate, your AI teammate
+          /> ZoomMate - Your AI Assistant
         </h2>
         </div>
 
         {/* Supporting Subtitle Description */}
         <p className="mt-4 text-[#525A65] text-[16px] font-normal leading-relaxed max-w-2xl">
-          ZoomMate analyzes, learns, and acts on your conversations to complete your work.
+          Meet ZoomMate, the smart AI workplace assistant built into Zoom to summarize discussions and automate your work.
         </p>
 
       

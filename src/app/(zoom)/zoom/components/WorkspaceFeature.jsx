@@ -8,10 +8,10 @@ export default function WorkspaceFeatures() {
       <div className="container mx-auto text-center">
         {/* Header Section */}
         <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 tracking-tight mb-4">
-          From small startups to large enterprises.
+           Intelligent Hybrid Workplace
         </h2>
         <p className="text-lg sm:text-xl text-slate-600 font-medium mb-12">
-          No matter your business size, Google Workspace meets all your needs.
+       Make daily teamwork easier with interactive video screens, shared staff feeds, and smart AI notes 
         </p>
 
         {/* Features Grid */}
@@ -24,8 +24,7 @@ export default function WorkspaceFeatures() {
             title="Digital Signage"
             description={
               <>
-                Complex teams need simple systems. Google Workspace helps large organizations manage{' '}
-                <span className="text-blue-600 font-semibold">communication, collaboration, and security</span> at scale without slowing teams down.
+                Turn empty office screens into dynamic communication displays to share real-time company updates, live webinars, and custom branding messages easily.
               </>
             }
           />
@@ -37,8 +36,8 @@ export default function WorkspaceFeatures() {
             title="WorkVivo"
             description={
               <>
-                Small teams need powerful tools, not complicated software. Google Workspace keeps{' '}
-                <span className="text-blue-600 font-semibold">emails, files,</span> and teamwork organized so small businesses can focus on growth, not admin work.
+              Build a vibrant workplace culture using custom employee feeds, direct company announcements, social spaces, and interactive peer recognition boards.
+
               </>
             }
           />
@@ -50,8 +49,7 @@ export default function WorkspaceFeatures() {
             title="AI Queries"
             description={
               <>
-                Starting the new Businesses means setting the right foundation. With professional email,{' '}
-                <span className="text-blue-600 font-semibold">shared files, and collaboration tools,</span> Google Workspace helps new businesses look credible from day one.
+               Ask your AI companion natural-language questions during live video calls to catch up on missed discussions and review active decisions instantly now.
               </>
             }
           />

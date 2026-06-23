@@ -7,7 +7,7 @@ const WorkspacePlan = () => {
         className={
           "text-center font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-5xl sm:leading-[44px] md:leading-[50.4px] text-[#242424] py-12 max-w-3xl mx-auto "}
       >
-        <h2>What’s So Great about Google Cloud Console?</h2>
+        <h2>Advanced Cloud Capabilities </h2>
       </div>
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <div className="grid grid-rows-2 sm:grid-rows-10 gap-6">
@@ -33,14 +33,14 @@ const WorkspacePlan = () => {
               <p
                 className={"font-semibold text-lg sm:text-xl py-4 "}
               >
-                Smart Calendar & Scheduling Tools
+                Built-in Developers Tools
               </p>
               <p
                 className={
                   "font-medium text-sm sm:text-base text-[#393939] max-w-xl "
                 }
               >
-                Simplify meetings with smart scheduling, shared calendars, and seamless team coordination.
+          Build, test, and deploy code faster with integrated, high-performance tools designed to simplify your global software development lifecycle.
 
               </p>
             </div>
@@ -56,14 +56,14 @@ const WorkspacePlan = () => {
               <p
                 className={"font-semibold text-lg sm:text-xl py-4 "}
               >
-                Enterprise-Grade Security & Compliance
+                Secure Infrastructure 
               </p>
               <p
                 className={
                   "font-medium text-sm sm:text-base text-[#393939] max-w-xl "
                 }
               >
-                Advanced protection with GDPR, ISO 27001, HIPAA, and enterprise security compliance support.
+                Protect your valuable business data using enterprise-grade security, automatic rule checking, and strong identity management systems.
 
 
               </p>
@@ -83,7 +83,7 @@ const WorkspacePlan = () => {
               <p
                 className={"font-semibold text-lg sm:text-xl py-4 "}
               >
-                Flexible Plans for Every Business
+                Global Scalability 
 
               </p>
               <p
@@ -91,8 +91,7 @@ const WorkspacePlan = () => {
                   "font-medium text-sm sm:text-base text-[#393939] max-w-xl "
                 }
               >
-                Scalable Google Workspace plans in Nepal for startups, teams, and growing businesses.
-
+Grow your business without technical limits by easily expanding your cloud architecture as your user traffic and operational needs increase
 
               </p>
             </div>
@@ -110,7 +109,7 @@ const WorkspacePlan = () => {
               <p
                 className={"font-semibold text-lg sm:text-xl py-4 "}
               >
-                Advanced Admin Controls & User Management
+              Automated Workflows 
 
               </p>
               <p
@@ -118,8 +117,8 @@ const WorkspacePlan = () => {
                   "font-medium text-sm sm:text-base text-[#393939] max-w-xl "
                 }
               >
-                Manage users, permissions, devices, and security settings from one powerful admin dashboard.
-
+   
+Save time and reduce errors by automating repetitive operational tasks, allowing your core engineering team to focus entirely on innovation.
               </p>
             </div>
           </div>

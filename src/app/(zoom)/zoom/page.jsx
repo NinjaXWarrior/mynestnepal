@@ -6,7 +6,7 @@ import Header from '@/components/layout/header/Header'
 import Why from '@/components/reusables/Why'
 import TopHeader from '@/components/TopHeader'
 import { Suspense } from 'react'
-import FAQS from './components/FAQ'
+import FAQS from './components/FAQS'
 import FeatureFAQ from './components/FeatureFAQ'
 import HeroSection from './components/Hero'
 import HostingPlans from './components/Plans'
@@ -17,9 +17,26 @@ import ZoomServicesSlider from './components/ZoomServicesSlider'
 import WorkspaceFeatures from './components/WorkspaceFeature'
 
 export const metadata = {
-    metadataBase: new URL("https://nestnepal.com/"),
-    title: "Zoom Partner in Nepal | Zoom Services for Businesses - Nest Nepal",
-}
+  metadataBase: new URL("https://nestnepal.com/"),
+
+  title: "Buy Zoom Pro License in Nepal | Secure Video Meetings ",
+  keywords:
+    "",
+  description:
+    "Get a Zoom License in Nepal. Buy Pro, Business, or Large Meeting plans with professional enterprise tools and 24/7 local support.",
+  alternates: {
+    canonical: "zoom/",
+  },
+
+  openGraph: {
+    title: "Buy Zoom Pro License in Nepal | Secure Video Meetings ",
+    description:
+      "Get a Zoom License in Nepal. Buy Pro, Business, or Large Meeting plans with professional enterprise tools and 24/7 local support.",
+    images:
+      "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
+    url: "zoom/",
+  },
+};
 
 export default function Page() {
     return (

@@ -72,11 +72,10 @@ const GoogleWorkspaceUI = () => {
       <div className=" w-full text-center">
         <header className="mb-12 text-[#2A2A2D]">
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-semibold text-[#2A2A2D]! tracking-tight mb-4 leading-tight">
-            All-in-one digital security solution <br className="hidden md:inline" />
-            with premium VPN features
+           Everything you need to do your best work.
           </h1>
           <p className="text-base md:text-lg  mx-auto">
-            The most advanced VPN and a next-generation antivirus — all in one digital security app.
+           Google Workspace includes:
           </p>
         </header>
         <section className="flex flex-wrap justify-center gap-4 xl:gap-6 container mx-auto mb-12">
