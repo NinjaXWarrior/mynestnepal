@@ -1,24 +1,19 @@
-import HostingPlans from "./components/HostingPlans";
-import Comparison from "./components/Comparison";
-import FAQS from "./components/FAQS";
-import SEOScript from "./components/SEOScript";
-import SEOSchema from "./components/SEOSchema";
 import Header from "@/components/layout/header/Header";
+import FAQS from "./components/FAQS";
+import HostingPlans from "./components/HostingPlans";
+import SEOSchema from "./components/SEOSchema";
+import SEOScript from "./components/SEOScript";
 
 import NewHero from "./components/NewHero";
-import CustomizedSolution from "@/components/reusables/CustomizedSolution";
-import Guarantee from "@/components/reusables/Guarantee";
 
-import Star from "@/components/reusables/Star";
-import Why from "@/components/reusables/Why";
-import Workspace from "./components/Workspace";
-import Testimonials from "@/components/home/Testimonials";
-import NewBenefit from "./components/NewBenefit";
-import Functionality from "./components/Functionality";
-import TrustedBy from "@/components/home/TrustedBy";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
+import TrustedBy from "@/components/home/TrustedBy";
+import Why from "@/components/reusables/Why";
+import DataCenter from "../web-hosting/components/DataCenter";
+import WebHosting from "../web-hosting/components/FeaturedApps";
 import AboutStats from "./components/AboutStats";
 import NodeAccordion from "./components/NodeAccordion";
+import Workspace from "./components/Workspace";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -56,12 +51,9 @@ export default async function page() {
       <PeoplesChoice />
       <NodeAccordion />
       <Workspace />
-      <Functionality />
-      {/* <Testimonials /> */}
-      {/* <CustomizedSolution /> */}
-      {/* <Comparison /> */}
-      {/* <Guarantee /> */}
-      {/* <NewBenefit title={"Benefits of NodeJS Hosting"} /> */}
+     <DataCenter />
+      <WebHosting/>
+      <PeoplesChoice trustedText="white" padding="py-18 mb-12 bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] " textClassName={"text-white!"} bgImage="radial-gradient(186.47% 128.92% at 50% 50%, #0953A8 0%, #042142 100%)" />
       <Why />
       <FAQS />
       

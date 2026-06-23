@@ -1,757 +1,136 @@
 "use client";
 
-import React, { useEffect, useRef, useState } from "react";
-
-import { useMemo } from "react";
-import whmcsData from "../../../../../data/whmcs.json";
-
-import EachPlans2 from "@/components/reusables/universal/EachPlans2";
-import { cn } from "@/lib/utils";
-import { Check } from "lucide-react";
-
-function HostingPlans() {
-  const [billingCycle, setBillingCycle] = React.useState("triennially");
-
-  const [updatedPrices, setUpdatedPrices] = React.useState({
-    "wordpress-basic": {
-      monthly: 0,
-      annually: 0,
-      triennially: 0,
-    },
-    "wordpress-regular": {
-      monthly: 0,
-      annually: 0,
-      triennially: 0,
-    },
-    "wordpress-ideal": {
-      monthly: 0,
-      annually: 0,
-      triennially: 0,
-    },
-    "wordpress-ultimate": {
-      monthly: 0,
-      annually: 0,
-      triennially: 0,
-    },
-  });
-
-  const [pageCount, setPageCount] = useState(0);
-  const [activeIndex, setActiveIndex] = useState(0);
-
-  useEffect(() => {
-    const container = ref.current;
-    if (!container) return;
-
-    const updatePageCount = () => {
-      const pages = Math.ceil(container.scrollWidth / container.clientWidth);
-      setPageCount(pages);
-    };
-
-    const handleScroll = () => {
-      if (!container) return;
-      const index = Math.round(container.scrollLeft / container.clientWidth);
-      setActiveIndex(index);
-    };
-
-    updatePageCount();
-    container.addEventListener("scroll", handleScroll);
-    window.addEventListener("resize", updatePageCount);
-
-    return () => {
-      container.removeEventListener("scroll", handleScroll);
-      window.removeEventListener("resize", updatePageCount);
-    };
-  }, []);
-
-  const scrollToSlide = (index) => {
-    if (ref.current) {
-      const width = ref.current.clientWidth;
-      ref.current.scrollTo({
-        left: width * index,
-        behavior: "smooth",
-      });
-    }
-  };
+import ReusablePricing from "@/components/pricing/ReusablePricing";
 
 
-
-  const ref = useRef(null);
-
-  useMemo(() => {
-    const getPrices = async () => {
-      const data = whmcsData.products.product;
-
-      data.map((item) => {
-        if (item.slug === "wordpress-basic") {
-          setUpdatedPrices((prev) => ({
-            ...prev,
-            "wordpress-basic": {
-              monthly: item.pricing.NPR.monthly,
-              annually: item.pricing.NPR.annually,
-              triennially: item.pricing.NPR.triennially,
-            },
-          }));
-        } else if (item.slug === "wordpress-regular") {
-          setUpdatedPrices((prev) => ({
-            ...prev,
-            "wordpress-regular": {
-              monthly: item.pricing.NPR.monthly,
-              annually: item.pricing.NPR.annually,
-              triennially: item.pricing.NPR.triennially,
-            },
-          }));
-        } else if (item.slug === "wordpress-ideal") {
-          setUpdatedPrices((prev) => ({
-            ...prev,
-            "wordpress-ideal": {
-              monthly: item.pricing.NPR.monthly,
-              annually: item.pricing.NPR.annually,
-              triennially: item.pricing.NPR.triennially,
-            },
-          }));
-        } else if (item.slug === "wordpress-ultimate") {
-          setUpdatedPrices((prev) => ({
-            ...prev,
-            "wordpress-ultimate": {
-              monthly: item.pricing.NPR.monthly,
-              annually: item.pricing.NPR.annually,
-              triennially: item.pricing.NPR.triennially,
-            },
-          }));
-        }
-      });
-    };
-    getPrices();
-  }, []);
-
-  return (
-    <>
-      <section
-        className="px-4 mt-16 flex justify-between items-start -wfull"
-        id="plans"
-      >
-        <div className="container mx-auto w-full">
-          <div className="mx-auto flex flex-col gap-4 items-center">
-            <h2
-              className={
-                "text-center font-bold sm:font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-5xl sm:items-center mb-0 "
-              }
-              id="plans"
-            >
-              Choose the Perfect{" "}
-              <span className="wordpress-hosting-text-gradient">
-                Wordpress Hosting
-              </span>{" "}
-              Plan
-            </h2>
-            <h3
-              className={
-                "text-center text-[#424B57] font-normal text-sm sm:text-base md:text-lg max-w-175 sm:mt-2 "
-              }
-            >
-              Get fast, secure, and optimized WordPress hosting, perfect for
-              blogs, business websites, and growing eCommerce sites.
-            </h3>
-          </div>
-
-          <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
-            <div
-              className={
-                "flex bg-transparent border border-gray-300 rounded-[46px] px-1 py-1 font-normal text-[13px] md:text-[14px] relative items-center justify-center "
-              }
-            >
-              <div
-                className={
-                  billingCycle === "annually"
-                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-medium md:font-bold"
-                    : "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-medium md:font-bold"
-                }
-                onClick={() => setBillingCycle("annually")}
-              >
-                Annually
-                <span className="text-[14.5px] font-[300] hidden md:flex text-center">
-                  A balanced choice for steady progress.
-                </span>
-              </div>
-              <div
-                className={
-                  billingCycle === "triennially"
-                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-medium md:font-bold"
-                    : "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-medium md:font-bold"
-                }
-                onClick={() => setBillingCycle("triennially")}
-              >
-                Tri-Annually
-                <span className="text-[14.5px] font-[300] hidden md:flex text-center">
-                  Great for long-term value and growth
-                </span>
-              </div>
-              {/* <div>
-                <div className="w-[100px] bg-[#1D4ED8] absolute md:-top-[26px] md:right-[24px] -top-[27px] right-[32px] h-[26px] md:hidden rounded-t-md" />
-                <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[58px] font-medium z-[1] md:hidden">
-                  70% off
-                </div>
-
-                <Image
-                  src="/images/optimized/other/arrow.png"
-                  width={70}
-                  height={40}
-                  className="hidden lg:block absolute top-[10px] -right-[60px] lg:-right-[65px] h-[30px] lg:h-[40px] object-contain"
-                  alt="70% off"
-                />
-                <div
-                  className={
-                    `hidden lg:block absolute top-0 -right-[140px] lg:-right-[175px] h-[40px] object-contain text-[#707070] lg:text-[18px] `
-                  }
-                >
-                  Flat 70% off on <br /> Tri-annually Plan
-                </div>
-              </div> */}
-            </div>
-          </div>
-          <div className="flex justify-center my-8 gap-4">
-            {pageCount > 1 && (
-              <div
-                className="flex justify-center my-8 gap-4"
-                role="tablist"
-                aria-label="Hosting plan pages"
-              >
-                {Array.from({ length: pageCount }, (_, i) => (
-                  <button
-                    key={i}
-                    onClick={() => scrollToSlide(i)}
-                    aria-label={`Go to page ${i + 1}`}
-                    aria-current={activeIndex === i ? "page" : undefined}
-                    role="tab"
-                    className={`h-2 rounded-full transition-all ${activeIndex === i ? "bg-black w-14" : "bg-black/25 w-8"
-                      }`}
-                  >
-                    <span className="sr-only">
-                      {activeIndex === i
-                        ? `Current page, ${i + 1}`
-                        : `Page ${i + 1}`}
-                    </span>
-                  </button>
-                ))}
-              </div>
-            )}
-          </div>
-          <div
-            onMouseOver={() => {
-              const html = document.querySelector("html");
-              html.style.overscrollBehaviorX = "none";
-
-              const body = document.querySelector("body");
-              body.style.overscrollBehaviorX = "none";
-
-              if (window?.safari) {
-                history.pushState(null, null, location.href);
-                window.onpopstate = function () {
-                  history.go(1);
-                };
-              }
-            }}
-            onMouseOut={() => {
-              const html = document.querySelector("html");
-              html.style.overscrollBehaviorX = "auto";
-
-              const body = document.querySelector("body");
-              body.style.overscrollBehaviorX = "auto";
-            }}
-          >
-            <div
-              className="w-full h-full flex mx-auto overflow-x-scroll gap-4"
-              ref={ref}
-              style={{ scrollbarWidth: "none" }}
-            >
-              {" "}
-              <EachPlans2
-                height={"min-h-[1000px]"}
-                border="border-[2px] border-[#e5e7eb]"
-                productTitle="WordPress Basic"
-                productMoto="For a Seamless Start and Reliable Performance of Small Business Websites."
-                price={
-                  billingCycle === "monthly"
-                    ? updatedPrices["wordpress-basic"].monthly
-                    : billingCycle === "annually"
-                      ? updatedPrices["wordpress-basic"].annually
-                      : updatedPrices["wordpress-basic"].triennially
-                }
-                billingCycle={billingCycle}
-                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/wordpress-cloud-hosting/wordpress-basic&billingcycle=${billingCycle === "monthly"
-                  ? "monthly"
-                  : billingCycle === "annually"
-                    ? "annually"
-                    : "triennially"
-                  }`}
-                duration="mo"
-                buttonName={"Buy Now"}
-                savings={
-                  billingCycle === "monthly"
-                    ? "with a 1-mo term (No Savings)"
-                    : billingCycle === "annually"
-                      ? "with a 1-yr term (50% Savings)"
-                      : "with a 3-yr term (70% Savings)"
-                }
-              >
-                {wordpressBasic?.map((item, index) => (
-                  <ul key={index} className="space-y-1 mt-4">
-                    {item.divider ? (
-                      <div className="min-h-[1px] w-full bg-gray-200"></div>
-                    ) : (
-                      <li className="flex items-center justify-start gap-1">
-                        <Check size={18} color="#00A871" strokeWidth={2} />
-
-                        <div
-                          className={cn(item.bg, "text-sm")}
-                          dangerouslySetInnerHTML={{
-                            __html: item.feature,
-                          }}
-                        ></div>
-                      </li>
-                    )}
-                  </ul>
-                ))}
-              </EachPlans2>
-              <EachPlans2
-                border="border-y-[2px] border-[#e5e7eb]"
-                height={"min-h-[1000px]"}
-                productTitle="WordPress Regular"
-                productMoto="For Growing Websites That Need Stability, Security, and container Speed."
-                price={
-                  billingCycle === "monthly"
-                    ? updatedPrices["wordpress-regular"].monthly
-                    : billingCycle === "annually"
-                      ? updatedPrices["wordpress-regular"].annually
-                      : updatedPrices["wordpress-regular"].triennially
-                }
-                billingCycle={billingCycle}
-                buyLink={`https://myaccount.nestwebhost.com/store/wordpress-cloud-hosting/wordpress-regular?billingcycle=${billingCycle === "monthly"
-                  ? "monthly"
-                  : billingCycle === "annually"
-                    ? "annually"
-                    : "triennially"
-                  }`}
-                duration="mo"
-                buttonName={"Buy Now"}
-                savings={
-                  billingCycle === "monthly"
-                    ? "with a 1-mo term (No Savings)"
-                    : billingCycle === "annually"
-                      ? "with a 1-yr term (50% Savings)"
-                      : "with a 3-yr term (70% Savings)"
-                }
-              >
-                {wordpressRegular?.map((item, index) => (
-                  <ul key={index} className="space-y-1 mt-4">
-                    {item.divider ? (
-                      <div className="min-h-[1px] w-full bg-gray-200"></div>
-                    ) : (
-                      <li className="flex items-center justify-start gap-1">
-                        <Check size={18} color="#00A871" strokeWidth={2} />
-
-                        <div
-                          className={cn(item.bg, "text-sm")}
-                          dangerouslySetInnerHTML={{
-                            __html: item.feature,
-                          }}
-                        ></div>
-                      </li>
-                    )}
-                  </ul>
-                ))}
-              </EachPlans2>
-              <EachPlans2
-                border="border-[2px] border-[#e5e7eb]"
-                height={"min-h-[1000px]"}
-                productTitle="WordPress Ideal"
-                productMoto="For High-Performance Websites Requiring Speed, Security, and Scalability."
-                featured={true}
-                price={
-                  billingCycle === "monthly"
-                    ? updatedPrices["wordpress-ideal"].monthly
-                    : billingCycle === "annually"
-                      ? updatedPrices["wordpress-ideal"].annually
-                      : updatedPrices["wordpress-ideal"].triennially
-                }
-                billingCycle={billingCycle}
-                buyLink={`https://myaccount.nestwebhost.com/store/wordpress-cloud-hosting/wordpress-ideal?billingcycle=${billingCycle === "monthly"
-                  ? "monthly"
-                  : billingCycle === "annually"
-                    ? "annually"
-                    : "triennially"
-                  }`}
-                duration="mo"
-                buttonName={"Buy Now"}
-                savings={
-                  billingCycle === "monthly"
-                    ? "with a 1-mo term (No Savings)"
-                    : billingCycle === "annually"
-                      ? "with a 1-yr term (50% Savings)"
-                      : "with a 3-yr term (70% Savings)"
-                }
-              >
-                {wordpressIdeal?.map((item, index) => (
-                  <ul key={index} className="space-y-1 mt-4">
-                    {item.divider ? (
-                      <div className="min-h-[1px] w-full bg-gray-200"></div>
-                    ) : (
-                      <li className="flex items-center justify-start gap-1">
-                        <Check size={18} color="#00A871" strokeWidth={2} />
-
-                        <div
-                          className={cn(item.bg, "text-sm")}
-                          dangerouslySetInnerHTML={{
-                            __html: item.feature,
-                          }}
-                        ></div>
-                      </li>
-                    )}
-                  </ul>
-                ))}
-              </EachPlans2>
-              <EachPlans2
-                height={"min-h-[1000px]"}
-                border="border-y-[2px] border-r-[2px] border-[#e5e7eb]"
-                productTitle="WordPress Ultimate"
-                productMoto="For the Optimal Performance of eCommerce Sites with High Loads."
-                price={
-                  billingCycle === "monthly"
-                    ? updatedPrices["wordpress-ultimate"].monthly
-                    : billingCycle === "annually"
-                      ? updatedPrices["wordpress-ultimate"].annually
-                      : updatedPrices["wordpress-ultimate"].triennially
-                }
-                billingCycle={billingCycle}
-                buyLink={`https://myaccount.nestwebhost.com/store/wordpress-cloud-hosting/wordpress-ideal?billingcycle=${billingCycle === "monthly"
-                  ? "monthly"
-                  : billingCycle === "annually"
-                    ? "annually"
-                    : "triennially"
-                  }`}
-                duration="mo"
-                buttonName={"Buy Now"}
-                savings={
-                  billingCycle === "monthly"
-                    ? "with a 1-mo term (No Savings)"
-                    : billingCycle === "annually"
-                      ? "with a 1-yr term (50% Savings)"
-                      : "with a 3-yr term (70% Savings)"
-                }
-              >
-                {wordpressUltimate?.map((item, index) => (
-                  <ul key={index} className="space-y-1 mt-4">
-                    {item.divider ? (
-                      <div className="min-h-[1px] w-full bg-gray-200"></div>
-                    ) : (
-                      <li className="flex items-center justify-start gap-1">
-                        <Check size={18} color="#00A871" strokeWidth={2} />
-
-                        <div
-                          className={cn(item.bg, "text-sm")}
-                          dangerouslySetInnerHTML={{
-                            __html: item.feature,
-                          }}
-                        ></div>
-                      </li>
-                    )}
-                  </ul>
-                ))}
-              </EachPlans2>
-            </div>
-          </div>
-        </div>
-      </section>
-    </>
-  );
-}
-
-export default HostingPlans;
-
+// Feature arrays – only the "feature" string is kept.
+// Dividers and background highlights are not passed to the reusable component,
+// so we extract all feature strings into a flat list.
 const wordpressBasic = [
-  {
-    feature: "<b>Basic</b> Performance",
-    bg: "",
-  },
-  {
-    feature: "<b>Single</b> Website",
-    bg: "",
-  },
-  {
-    feature: "<b>Unlimited</b> Bandwidth & Storage",
-    bg: "",
-  },
-  {
-    feature: "<b>Weekly Backups</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>3</b> E-mail Accounts",
-    bg: "",
-  },
-  {
-    feature: "<b>DA</b> Control Panel",
-    bg: "",
-  },
-  {
-    feature: "<b>Managed WordPress</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>Multiple PHP Versions</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>Free</b> Website Migration",
-    bg: "",
-  },
-  {
-    feature: "<b>24/7</b> Support & <b>99.99%</b> Uptime",
-    bg: "",
-  },
-  {
-    feature: "<b>Single</b> Data Center",
-    bg: "",
-  },
-  {
-    feature: "<b>Wordpress</b> Cache Optimization",
-    bg: "",
-  },
-  {
-    feature: "<b>Litespeed</b> Enabled Servers",
-    bg: "",
-  },
-  {
-    divider: true,
-  },
-  {
-    feature: "<b>2GB LVE RAM</b>",
-    bg: "bg-[#BBFFAA]",
-  },
-  {
-    feature: "<b>File Limit: 1,00,000</b>",
-    bg: "bg-[#BBFFAA]",
-  },
-  {
-    feature: "<b>Free</b> SSL Certificate",
-    bg: "bg-[#BBFFAA]",
-  },
+  { feature: "<b>Basic</b> Performance" },
+  { feature: "<b>Single</b> Website" },
+  { feature: "<b>Unlimited</b> Bandwidth & Storage" },
+  { feature: "<b>Weekly Backups</b>" },
+  { feature: "<b>3</b> E-mail Accounts" },
+  { feature: "<b>DA</b> Control Panel" },
+  { feature: "<b>Managed WordPress</b>" },
+  { feature: "<b>Multiple PHP Versions</b>" },
+  { feature: "<b>Free</b> Website Migration" },
+  { feature: "<b>24/7</b> Support & <b>99.99%</b> Uptime" },
+  { feature: "<b>Single</b> Data Center" },
+  { feature: "<b>Wordpress</b> Cache Optimization" },
+  { feature: "<b>Litespeed</b> Enabled Servers" },
+  { feature: "<b>2GB LVE RAM</b>" },
+  { feature: "<b>File Limit: 1,00,000</b>" },
+  { feature: "<b>Free</b> SSL Certificate" },
 ];
 
 const wordpressRegular = [
-  {
-    feature: "<b>Standard</b> Performance",
-    bg: "",
-  },
-  {
-    feature: "<b>3</b> Websites",
-    bg: "",
-  },
-  {
-    feature: "<b>Unlimited</b> Bandwidth & Storage",
-    bg: "",
-  },
-  {
-    feature: "<b>Daily Backups</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>5</b> E-mail Accounts",
-    bg: "",
-  },
-  {
-    feature: "<b>DA</b> Control Panel",
-    bg: "",
-  },
-  {
-    feature: "<b>Managed WordPress</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>Multiple PHP Versions</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>Free</b> Website Migration",
-    bg: "",
-  },
-  {
-    feature: "<b>24/7</b> Support & <b>99.99%</b> Uptime",
-    bg: "",
-  },
-  {
-    feature: "<b>Single</b> Data Center",
-    bg: "",
-  },
-  {
-    feature: "<b>Wordpress</b> Cache Optimization",
-    bg: "",
-  },
-  {
-    feature: "<b>Litespeed</b> Enabled Servers + LSCache",
-    bg: "",
-  },
-  {
-    divider: true,
-  },
-  {
-    feature: "<b>4GB LVE RAM</b>",
-    bg: "bg-[#BBFFAA]",
-  },
-  {
-    feature: "<b>File Limit: 2,50,000</b>",
-    bg: "bg-[#BBFFAA]",
-  },
-  {
-    feature: "<b>Free</b> SSL Certificate",
-    bg: "bg-[#BBFFAA]",
-  },
+  { feature: "<b>Standard</b> Performance" },
+  { feature: "<b>3</b> Websites" },
+  { feature: "<b>Unlimited</b> Bandwidth & Storage" },
+  { feature: "<b>Daily Backups</b>" },
+  { feature: "<b>5</b> E-mail Accounts" },
+  { feature: "<b>DA</b> Control Panel" },
+  { feature: "<b>Managed WordPress</b>" },
+  { feature: "<b>Multiple PHP Versions</b>" },
+  { feature: "<b>Free</b> Website Migration" },
+  { feature: "<b>24/7</b> Support & <b>99.99%</b> Uptime" },
+  { feature: "<b>Single</b> Data Center" },
+  { feature: "<b>Wordpress</b> Cache Optimization" },
+  { feature: "<b>Litespeed</b> Enabled Servers + LSCache" },
+  { feature: "<b>4GB LVE RAM</b>" },
+  { feature: "<b>File Limit: 2,50,000</b>" },
+  { feature: "<b>Free</b> SSL Certificate" },
 ];
 
 const wordpressIdeal = [
-  {
-    feature: "<b>Standard</b> Performance",
-    bg: "",
-  },
-  {
-    feature: "<b>Unlimited</b> Website",
-    bg: "",
-  },
-  {
-    feature: "<b>Unlimited</b> Bandwidth & Storage",
-    bg: "",
-  },
-  {
-    feature: "<b>Daily Backups</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>10</b> E-mail Accounts",
-    bg: "",
-  },
-  {
-    feature: "<b>DA</b> Control Panel",
-    bg: "",
-  },
-  {
-    feature: "<b>Managed WordPress</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>Multiple PHP Versions</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>Free</b> Website Migration",
-    bg: "",
-  },
-  {
-    feature: "<b>24/7</b> Support & <b>99.99%</b> Uptime",
-    bg: "",
-  },
-  {
-    feature: "<b>Multiple</b> Data Centers",
-    bg: "",
-  },
-  {
-    feature: "<b>Wordpress</b> Cache Optimization",
-    bg: "",
-  },
-  {
-    feature: "<b>Litespeed</b> Enabled Servers + LSCache",
-    bg: "",
-  },
-  {
-    divider: true,
-  },
-  {
-    feature: "<b>6GB LVE RAM</b>",
-    bg: "bg-[#BBFFAA]",
-  },
-  {
-    feature: "<b>File Limit: 5,00,000</b>",
-    bg: "bg-[#BBFFAA]",
-  },
-  {
-    feature: "<b>Free</b> SSL Certificate",
-    bg: "bg-[#BBFFAA]",
-  },
-  {
-    feature: "<b>Free .COM/.NET/.ORG Domain</b>",
-    bg: "bg-[#BBFFAA]",
-  },
+  { feature: "<b>Standard</b> Performance" },
+  { feature: "<b>Unlimited</b> Website" },
+  { feature: "<b>Unlimited</b> Bandwidth & Storage" },
+  { feature: "<b>Daily Backups</b>" },
+  { feature: "<b>10</b> E-mail Accounts" },
+  { feature: "<b>DA</b> Control Panel" },
+  { feature: "<b>Managed WordPress</b>" },
+  { feature: "<b>Multiple PHP Versions</b>" },
+  { feature: "<b>Free</b> Website Migration" },
+  { feature: "<b>24/7</b> Support & <b>99.99%</b> Uptime" },
+  { feature: "<b>Multiple</b> Data Centers" },
+  { feature: "<b>Wordpress</b> Cache Optimization" },
+  { feature: "<b>Litespeed</b> Enabled Servers + LSCache" },
+  { feature: "<b>6GB LVE RAM</b>" },
+  { feature: "<b>File Limit: 5,00,000</b>" },
+  { feature: "<b>Free</b> SSL Certificate" },
+  { feature: "<b>Free .COM/.NET/.ORG Domain</b>" },
 ];
 
 const wordpressUltimate = [
+  { feature: "<b>Boosted</b> Performance" },
+  { feature: "<b>Unlimited</b> Websites" },
+  { feature: "<b>Unlimited</b> Bandwidth & Storage" },
+  { feature: "<b>Daily Backups</b>" },
+  { feature: "<b>Unlimited</b> E-mail Accounts" },
+  { feature: "<b>DA</b> Control Panel" },
+  { feature: "<b>Managed WordPress</b>" },
+  { feature: "<b>Multiple PHP Versions</b>" },
+  { feature: "<b>Free</b> Website Migration" },
+  { feature: "<b>24/7</b> Support & <b>99.99%</b> Uptime" },
+  { feature: "<b>Multiple</b> Data Centers" },
+  { feature: "<b>Wordpress</b> Cache Optimization" },
+  { feature: "<b>Litespeed</b> Enabled Servers + LSCache" },
+  { feature: "<b>8GB LVE RAM</b>" },
+  { feature: "<b>File Limit: Unlimited</b>" },
+  { feature: "<b>Free</b> SSL Certificate" },
+  { feature: "<b>Free .COM/.NET/.ORG Domain</b>" },
+];
+
+// Build the plans array from the feature arrays
+const plans = [
   {
-    feature: "<b>Boosted</b> Performance",
-    bg: "",
+    slug: "wordpress-basic",
+    name: "WordPress Basic",
+    motto: "For a Seamless Start and Reliable Performance of Small Business Websites.",
+    features: wordpressBasic.map((item) => item.feature),
   },
   {
-    feature: "<b>Unlimited</b> Websites",
-    bg: "",
+    slug: "wordpress-regular",
+    name: "WordPress Regular",
+    motto: "For Growing Websites That Need Stability, Security, and container Speed.",
+    features: wordpressRegular.map((item) => item.feature),
   },
   {
-    feature: "<b>Unlimited</b> Bandwidth & Storage",
-    bg: "",
+    slug: "wordpress-ideal",
+    name: "WordPress Ideal",
+    motto: "For High-Performance Websites Requiring Speed, Security, and Scalability.",
+    features: wordpressIdeal.map((item) => item.feature),
   },
   {
-    feature: "<b>Daily Backups</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>Unlimited</b> E-mail Accounts",
-    bg: "",
-  },
-  {
-    feature: "<b>DA</b> Control Panel",
-    bg: "",
-  },
-  {
-    feature: "<b>Managed WordPress</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>Multiple PHP Versions</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>Free</b> Website Migration",
-    bg: "",
-  },
-  {
-    feature: "<b>24/7</b> Support & <b>99.99%</b> Uptime",
-    bg: "",
-  },
-  {
-    feature: "<b>Multiple</b> Data Centers",
-    bg: "",
-  },
-  {
-    feature: "<b>Wordpress</b> Cache Optimization",
-    bg: "",
-  },
-  {
-    feature: "<b>Litespeed</b> Enabled Servers + LSCache",
-    bg: "",
-  },
-  {
-    divider: true,
-  },
-  {
-    feature: "<b>8GB LVE RAM</b>",
-    bg: "bg-[#BBFFAA]",
-  },
-  {
-    feature: "<b>File Limit: Unlimited</b>",
-    bg: "bg-[#BBFFAA]",
-  },
-  {
-    feature: "<b>Free</b> SSL Certificate",
-    bg: "bg-[#BBFFAA]",
-  },
-  {
-    feature: "<b>Free .COM/.NET/.ORG Domain</b>",
-    bg: "bg-[#BBFFAA]",
+    slug: "wordpress-ultimate",
+    name: "WordPress Ultimate",
+    motto: "For the Optimal Performance of eCommerce Sites with High Loads.",
+    features: wordpressUltimate.map((item) => item.feature),
   },
 ];
+
+// Custom buy‑link generator for WordPress plans (no promo / refFrom used)
+const getBuyLink = (slug, billingCycle) => {
+  return `https://myaccount.nestwebhost.com/index.php?rp=/store/wordpress-cloud-hosting/${slug}&billingcycle=${billingCycle}`;
+};
+
+export default function HostingPlans() {
+  return (
+    <ReusablePricing
+      title="Choose the Perfect <Wordpress Hosting> Plan"
+      subtitle="Get fast, secure, and optimized WordPress hosting, perfect for blogs, business websites, and growing eCommerce sites."
+      plans={plans}
+      featuresTitle="All plans billed monthly"
+      currencyLabel="All Price in NPR"
+      disclaimer=""
+      activeOffer="none"
+      refFrom="none"
+      defaultBillingCycle="triennially"
+      featuredPlanSlug="wordpress-ideal"
+      getBuyLink={getBuyLink}
+    />
+  );
+}

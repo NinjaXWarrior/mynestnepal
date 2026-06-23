@@ -254,7 +254,7 @@ function Footer() {
       <section>
         {/* Logo + Social */}
         <section className="container mt-4 pb-6 md:pb-10 lg:pb-14 grid gap-6 lg:grid-cols-2">
-          <Link href="/home">
+          <Link href="/">
             <img
               src="/images/optimized/footer/footerl_logo.png"
               alt="Nest Nepal logo"

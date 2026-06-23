@@ -1,23 +1,18 @@
+import Header from "@/components/layout/header/Header";
+import Comparision from "./components/Comparison";
 import FAQS from "./components/FAQS";
 import HostingPlans from "./components/HostingPlans";
-import SEOScript from "./components/SEOScript";
 import SEOSchema from "./components/SEOSchema";
-import Comparision from "./components/Comparison";
-import Header from "@/components/layout/header/Header";
+import SEOScript from "./components/SEOScript";
 
-import CustomizedSolution from "@/components/reusables/CustomizedSolution";
-import Guarantee from "@/components/reusables/Guarantee";
-import TheNestStandard from "@/components/reusables/TheNestStandard";
-import Plan from "./components/Plan";
-import Testimonials from "@/components/home/Testimonials";
-import Star from "@/components/reusables/Star";
-import Why from "@/components/reusables/Why";
-import Workspace from "./components/Workspace";
-import NextHero from "./components/NextHero";
-import WebBenefit from "@/components/reusables/WebBenefit";
-import TrustedBy from "@/components/home/TrustedBy";
-import AboutStats from "@/components/home/AboutStats";
+import TailoredSolutions from "@/components/home/NewTailoredSolutions";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
+import Ratings from "@/components/home/Ratings";
+import TrustedBy from "@/components/home/TrustedBy";
+import Why from "@/components/reusables/Why";
+import DataCenter from "../web-hosting/components/DataCenter";
+import WebHosting from "../web-hosting/components/FeaturedApps";
+import NextHero from "./components/NextHero";
 // import WebHostingBenefit from "@/components/reusables/WebHostingBenefit";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -49,22 +44,16 @@ export default async function page() {
       <SEOSchema />
       <NextHero />
       <TrustedBy />
-      <Star />
+      <Ratings />
       <HostingPlans />
-      <AboutStats />
-      <PeoplesChoice />
-      <Testimonials />
-      <CustomizedSolution />
+      <TailoredSolutions/>
       <Comparision />
-      <Plan />
-      <TheNestStandard />
-      <Workspace />
-      <Guarantee />
-      {/* <WebHostingBenefit title={"Benefits of Reseller Hosting"} /> */}
-      <WebBenefit title={"Benefits of Reseller Hosting"} />
+      <DataCenter />
+      <WebHosting />
+      <PeoplesChoice trustedText="white" padding="py-18 mb-12 bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] " textClassName={"text-white!"} bgImage="radial-gradient(186.47% 128.92% at 50% 50%, #0953A8 0%, #042142 100%)" />
       <Why />
       <FAQS />
-      
+
     </>
   );
 }

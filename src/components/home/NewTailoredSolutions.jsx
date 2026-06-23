@@ -2,8 +2,7 @@
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Image from "next/image";
-import { useEffect, useRef, useState, useCallback, memo } from "react";
-import HoverButton from "../ui/HoverButton";
+import { memo, useEffect, useRef, useState } from "react";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -117,32 +116,32 @@ export default function TailoredSolutions({
   buttonClassName = "",
 }) {
   const [isGridView, setIsGridView] = useState(true); // default to grid
-  const parentRef = useRef(null);
+  const tailorParentRef = useRef(null);
   const gsapContextRef = useRef(null);
 
 
   // GSAP scale animation – only when NOT in grid view & on desktop
   useEffect(() => {
-    const shouldAnimate = window.innerWidth > 1000 && !isGridView;
-    if (!shouldAnimate || !parentRef.current) return;
+    const shouldAnimate = window.innerWidth > 1000 ;
+    if (!shouldAnimate || !tailorParentRef.current) return;
 
     const ctx = gsap.context(() => {
       gsap.fromTo(
-        parentRef.current,
+        tailorParentRef.current,
         { scale: 0.93, borderRadius: "16px" },
         {
           scale: 1,
           borderRadius: "0px",
           ease: "linear",
           scrollTrigger: {
-            trigger: parentRef.current,
+            trigger: tailorParentRef.current,
             start: "top 60%",
-            end: "top 20%",
+            end: "top 5%",
             scrub: 1,
           },
         }
       );
-    }, parentRef);
+    }, tailorParentRef);
 
     gsapContextRef.current = ctx;
 
@@ -170,7 +169,7 @@ export default function TailoredSolutions({
       className={`max-w-screen overflow-hidden min-h-screen ${sectionClassName}`}
     >
       <div
-        ref={parentRef}
+        ref={tailorParentRef}
         className="relative  overflow-hidden mx-auto bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] text-white py-20 px-4 sm:px-6 lg:px-8 flex flex-col items-center justify-center"
         style={{ zIndex: 10, isolation: "isolate" }}
       >

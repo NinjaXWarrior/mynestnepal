@@ -14,6 +14,7 @@ import WebHosting from "./components/FeaturedApps";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import { Suspense } from "react";
+import TrustedBy from "@/components/home/TrustedBy";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -45,7 +46,7 @@ const page = () => {
       <SEOSchema />
       <SEOScript />
       <Hero />
-      {/* <TrustedBy /> */}
+      <TrustedBy />
       <Ratings  />
       <HostingPlans />
       <TailoredSolutions showViewToggle={false}/>

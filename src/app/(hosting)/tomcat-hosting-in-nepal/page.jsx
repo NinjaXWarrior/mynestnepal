@@ -1,18 +1,16 @@
-import HostingPlans from "./components/HostingPlans";
-import FAQS from "./components/FAQS";
-import SEOScript from "./components/SEOScript";
-import SEOSchema from "./components/SEOSchema";
 import Header from "@/components/layout/header/Header";
+import FAQS from "./components/FAQS";
+import HostingPlans from "./components/HostingPlans";
+import SEOSchema from "./components/SEOSchema";
+import SEOScript from "./components/SEOScript";
 
-import NewHero from "./components/NewHero";
-import CustomizedSolution from "@/components/reusables/CustomizedSolution";
-import Guarantee from "@/components/reusables/Guarantee";
-import Testimonials from "@/components/home/Testimonials";
+import TailoredSolutions from "@/components/home/NewTailoredSolutions";
+import PeoplesChoice from "@/components/home/PeoplesChoice";
 import Star from "@/components/reusables/Star";
 import Why from "@/components/reusables/Why";
-import Workspace from "./components/Workspace";
-import NewBenefit from "../nodejs-hosting-in-nepal/components/NewBenefit";
-import Functionality from "./components/Functionality";
+import DataCenter from "../web-hosting/components/DataCenter";
+import WebHosting from "../web-hosting/components/FeaturedApps";
+import NewHero from "./components/NewHero";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -45,12 +43,10 @@ export default async function page() {
       <NewHero />
       <Star />
       <HostingPlans />
-      <Functionality />
-      <Testimonials />
-      <CustomizedSolution />
-      <Workspace />
-      <Guarantee />
-      <NewBenefit title={"Benefits of Tomcat Hosting"} />
+      <TailoredSolutions/>
+     <DataCenter />
+      <WebHosting/>
+      <PeoplesChoice trustedText="white" padding="py-18 mb-12 bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] " textClassName={"text-white!"} bgImage="radial-gradient(186.47% 128.92% at 50% 50%, #0953A8 0%, #042142 100%)" />
       <Why />
       <FAQS />
       

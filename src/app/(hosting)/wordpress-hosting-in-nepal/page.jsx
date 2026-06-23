@@ -1,25 +1,19 @@
-import React from "react";
-import Hero from "./components/Hero";
 import Star from "@/components/reusables/Star";
-import HostingPlans from "./components/HostingPlans";
-import Functionality from "./components/Functionality";
-import Testimonials from "@/components/home/Testimonials";
-import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import Comparision from "./components/Comparison";
-import TheNestStandard from "@/components/reusables/TheNestStandard";
-import Workspace from "./components/Workspace";
+import Hero from "./components/Hero";
+import HostingPlans from "./components/HostingPlans";
 // import WebHostingBenefit from "@/components/reusables/WebHostingBenefit";
 import Why from "@/components/reusables/Why";
 import FAQS from "./components/FAQ";
 
+import TailoredSolutions from "@/components/home/NewTailoredSolutions";
+import PeoplesChoice from "@/components/home/PeoplesChoice";
+import TrustedBy from "@/components/home/TrustedBy";
 import Header from "@/components/layout/header/Header";
+import DataCenter from "../web-hosting/components/DataCenter";
+import WebHosting from "../web-hosting/components/FeaturedApps";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
-import WebBenefit from "@/components/reusables/WebBenefit";
-import Guarantee from "@/components/reusables/Guarantee";
-import TrustedBy from "@/components/home/TrustedBy";
-import PeoplesChoice from "@/components/home/PeoplesChoice";
-import AboutStats from "@/components/home/AboutStats";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -54,20 +48,14 @@ const page = () => {
       <TrustedBy />
       <Star />
       <HostingPlans />
-      <AboutStats />
-      <PeoplesChoice />
-      <Functionality />
-      <Testimonials />
-      <CustomizedSolution />
-    <Comparision />
-      <TheNestStandard />
-      <Workspace />
-      <Guarantee />
-      {/* <WebHostingBenefit title={"Benefits of WordPress Hosting"} /> */}
-      <WebBenefit title={"Benefits of WordPress Hosting"} />
+      <TailoredSolutions />
+      <Comparision />
+      <DataCenter />
+      <WebHosting />
+      <PeoplesChoice trustedText="white" padding="py-18 mb-12 bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] " textClassName={"text-white!"} bgImage="radial-gradient(186.47% 128.92% at 50% 50%, #0953A8 0%, #042142 100%)" />
       <Why />
       <FAQS />
-      
+
     </div>
   );
 };
