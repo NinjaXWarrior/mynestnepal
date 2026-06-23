@@ -42,8 +42,7 @@ function Hero() {
                   "text-white leading-6 sm:leading-7 text-sm md:text-lg pt-[10px] sm:pt-[18px] lg:max-w-xl "
                 }
               >
-                Private Internet Access
-                Intro: Get secure, private internet access with NordVPN, now available in Nepal through Nest Nepal. Protect your data, bypass restrictions, and browse freely with local NPR payments, and 24/7 support.
+                Get secure, private internet access with NordVPN, now available in Nepal through Nest Nepal. Protect your data, bypass restrictions, and browse freely with local NPR payments, and 24/7 support.
 
               </p>
 
