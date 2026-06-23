@@ -173,15 +173,12 @@ function Plans() {
             <span className="bg-[#2267ee] text-transparent bg-clip-text">
               Zoho Mail
             </span>{" "}
-            for Your Business
+           Plan for Your Business
           </h2>
           <p className="text-center text-[#424B57] text-sm sm:text-base md:text-lg max-w-3xl">
-            Select the perfect plan to optimize email management and enhance
-            teamwork.
+            Select the perfect plan to optimize email management and enhance teamwork. 
           </p>
         </div>
-
-
         <PlanTabs tabs={tabs} className="mt-4" />
       </div>
       </BillingCycleProvider>

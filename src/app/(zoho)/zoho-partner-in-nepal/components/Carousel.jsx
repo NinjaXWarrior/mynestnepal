@@ -260,12 +260,21 @@ export default function StaggeredCarousel() {
             >
               {/* Card Header Info */}
               <div className="space-y-3">
-                <h3 className="text-xl font-bold tracking-tight">
+               <div className="flex items-center justify-between">
+                 <h3 className="text-xl font-bold tracking-tight">
                   {product.title}
                 </h3>
+                   <Link href={product.link}>
+                      <button className="flex gap-2 items-center text-lg hover:scale-105 duration-200 transition-all">Get Started <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <path d="M0.74451 7.6922L14.6406 7.6922M7.69257 14.6403L14.6406 7.6922L7.69257 0.74414" stroke={product.strokeColor || "#1E1E1E"} stroke-width="1.48887" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                      </button>
+                    </Link>
+               </div>
                 <p className="leading-relaxed line-clamp-3 text-sm">
                   {product.description}
                 </p>
+                
               </div>
 
               {/* Dynamic Inner Simulated Workspace Dashboards */}

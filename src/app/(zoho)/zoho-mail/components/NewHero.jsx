@@ -40,7 +40,7 @@ const NewHero = () => {
       show: true,
       text: "Get a Quotation",
       href: "#contact",
-      className: "border-2 border-gray-600 text-gray-600 active:scale-95 rounded-lg text-xs sm:text-sm md:text-base px-3 py-2 md:px-4 md:py-3 transition-all duration-200",
+      className: "border border-[#202020] text-[#202020] active:scale-95 rounded-lg text-sm sm:text-base px-3 py-2 md:px-4 md:py-3 transition-all duration-200",
     },
   };
 
@@ -72,7 +72,7 @@ const NewHero = () => {
               {/* Floating Icons */}
               <FloatingIcon
                 src="/revamp/zoho-mail/mail.svg"
-                className="animate-float-slow"
+                className="animate-float-slow hidden lg:flex"
                 config={{
                   position: "top-[15%] left-[5%] md:top-[14%] md:left-6 shadow-2xl bg-white",
                   size: "w-12 h-12 md:w-20 md:h-20"
@@ -81,7 +81,7 @@ const NewHero = () => {
 
               <FloatingIcon
                 src="/revamp/zoho-mail/star.svg"
-                className="animate-twinkle"
+                className="animate-twinkle hidden lg:flex"
                 config={{
                   position: "top-[45%] -left-4 md:left-9",
                   size: "w-10 h-10 md:w-16 md:h-16"
@@ -90,7 +90,7 @@ const NewHero = () => {
 
               <FloatingIcon
                 src="/revamp/zoho-mail/zoho.svg"
-                className="animate-zoom"
+                className="animate-zoom hidden lg:flex"
                 config={{
                   position: "top-[10%] right-[-2%] md:-right-10 md:top-10 bg-white shadow-[0_20px_50px_rgba(0,0,0,0.25)]",
                   size: "w-12 h-12 md:w-20 md:h-20"
@@ -106,7 +106,19 @@ const NewHero = () => {
                   alt="Zoho Mail Dashboard"
                   priority
                   quality={100}
-                  className="w-full h-auto object-cover scale-0 lg:scale-125"
+                  className="w-full h-auto object-cover hidden lg:block lg:scale-125"
+                  style={{ imageRendering: 'auto' }}
+                />
+
+
+                 <Image
+                  src="/revamp/zoho-mail/hero.webp"
+                  width={1200}
+                  height={745}
+                  alt="Zoho Mail Dashboard"
+                  priority
+                  quality={100}
+                  className="w-full h-auto object-cover block lg:hidden"
                   style={{ imageRendering: 'auto' }}
                 />
               </div>

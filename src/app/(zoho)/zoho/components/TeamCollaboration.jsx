@@ -115,7 +115,7 @@ export default function TeamCollaboration() {
       </div>
 
       {/* Standard Full-Bleed Absolute Background Vector Graphic */}
-      <div className="absolute bottom-0 left-0 w-80vw sm:w-full h-30vh sm:h-[50vh] -z-0 pointer-events-none">
+      <div className="absolute bottom-0 left-0 w-full h-30vh sm:h-[50vh] -z-0 pointer-events-none">
         <Image
           src="/revamp/zoho/bgzoho.svg"
           alt="Zoho section background graphic"
