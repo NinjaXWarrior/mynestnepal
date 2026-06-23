@@ -9,7 +9,7 @@ export default function WorkspaceDemo() {
           See Workspace In Action
         </h2>
         <p className="text-base text-[#00053D] leading-relaxed">
-          ZoomMate analyzes, learns, and acts on your conversations to complete your work.
+                Watch how Google tools work together to help your team achieve more. 
         </p>
       </div>
 

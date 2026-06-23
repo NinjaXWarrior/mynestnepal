@@ -5,7 +5,7 @@ import { GeminiIcon } from "@/icons/google/Google";
 const cardData = [
   {
     id: 1,
-    title: "Get everyday AI help",
+    title: "Your AI assistant for everything",
     badge: "Gemini",
     badgeColor: "text-blue-600",
     mediaType: "image",
@@ -16,7 +16,7 @@ const cardData = [
   },
   {
     id: 2,
-    title: "Conquer your inbox",
+    title: "Master your email workflow ",
     badge: "Gmail",
     badgeColor: "text-red-500",
     mediaType: "image",
@@ -51,7 +51,7 @@ const cardData = [
   },
   {
     id: 3,
-    title: "Surface insights faster",
+    title: "Organize information instantly",
     badge: "Looker Studio",
     badgeColor: "text-purple-600",
     mediaType: "image",
@@ -71,7 +71,7 @@ const cardData = [
   },
   {
     id: 4,
-    title: "Turn meetings into action",
+    title: "Capture the full conversation ",
     badge: "Meet",
     badgeColor: "text-emerald-600",
     mediaType: "image",
@@ -118,7 +118,7 @@ const cardData = [
   },
   {
     id: 5,
-    title: "Automate everyday work",
+    title: " Automate everyday work",
     badge: "Studio",
     badgeColor: "text-indigo-600",
     mediaType: "image",
@@ -146,7 +146,7 @@ const cardData = [
   },
   {
     id: 6,
-    title: "Go from blank page to brilliance",
+    title: "Accelerate your writing",
     badge: "Docs",
     badgeColor: "text-blue-500",
     mediaType: "image",
@@ -192,7 +192,7 @@ export default function WorkAIComponent() {
           </div>
 
           <h2 className="text-2xl md:text-3xl lg:text-4xl font-normal text-[#202124]! tracking-tight">
-            AI built for how you actually work
+           AI designed for the way you work 
           </h2>
         </div>
 

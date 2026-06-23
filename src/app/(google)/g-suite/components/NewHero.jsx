@@ -27,13 +27,13 @@ export const GoogleWorkspaceWord = ({ className = " ", workspaceClassName = "wor
 
 const featureList = [
   {
-    title: "Easy Setup & Customization",
+    title: "Real-time Collaboration",
   },
   {
-    title: "Seamless Integration",
+    title: "Professional Business Email ",
   },
   {
-    title: "Multi Channel Communication",
+    title: "Enhanced Data Protection ",
   },
 ];
 function NewHero() {
@@ -74,7 +74,7 @@ function NewHero() {
               Google Workspace
             </span>
             <h1 className={" lg:max-w-lg leading-[110%]! "}>
-              Boost Productivity with  <GoogleWorkspaceWord /> <br className="hidden lg:block" /> in Nepal
+               Enhance Workplace Efficiency with   <GoogleWorkspaceWord /> <br className="hidden lg:block" /> in Nepal
             </h1>
 
             <p
@@ -82,7 +82,7 @@ function NewHero() {
                 "text-[16px] sm:text-[18px] leading-[150%] tracking-normal font-normal max-w-lg 2xl:max-w-xl"
               }
             >
-              Experience seamless communication, secure cloud storage, and real-time collaboration with Google Workspace for businesses in Nepal.
+Experience seamless communication, secure cloud storage, and real-time collaboration with Google Workspace for businesses in Nepal. 
             </p>
 
             <ul className=" space-y-4">

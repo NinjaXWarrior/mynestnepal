@@ -13,16 +13,16 @@ export default function GoogleWorkspaceFeatures() {
     const features = [
         {
             id: 0,
-            title: "Custom business email",
-            description: "Build a polished look with professional email addresses at your domain, like priya@yourcompany or sales@yourcompany.",
+            title: "Branded Email Templates",
+            description: "Standardize your corporate identity with unified logos, fonts, and colors across all outgoing company newsletters.",
             image: "/images/optimized/g-suite/gsuite.webp",
             email: "lidia@cymbalstore.com",
             name: "Lidia",
             domainSuggestion: "Cymbalstore.com"},
         {
             id: 1,
-            title: "Personalize your marketing emails with mail merge",
-            description: "Reach your audience at scale with customized fields. Easily send mass emails that still feel personal and tailored to every recipient.",
+            title: "Advanced Gemini Features",
+            description: "Speeds up your daily work by writing professional emails, creating project plans, and organizing your files.",
             image: "/images/optimized/g-suite/gsuite.webp",
 
             email: "marketing@cymbalstore.com",
@@ -30,8 +30,8 @@ export default function GoogleWorkspaceFeatures() {
             domainSuggestion: "Cymbalgrowth.com"},
         {
             id: 2,
-            title: "Create custom email templates",
-            description: "Save time and maintain brand consistency. Design beautiful, reusable layouts for newsletters, announcements, and updates.",
+            title: "Pooled Storage Resources",
+            description: "Maximize efficiency across applications with flexible storage pools that dynamically allocate space based on workloads.",
             image: "/images/optimized/g-suite/gsuite.webp",
 
             email: "design@cymbalstore.com",
@@ -75,7 +75,7 @@ export default function GoogleWorkspaceFeatures() {
 
             {/* Header */}
             <h2 className="mb-12 max-w-2xl text-center mx-auto">
-                What's So Great About Our Google Workspace Plans?
+              Premium Workspace Tools and Features
             </h2>
 
             {/* Main Container */}

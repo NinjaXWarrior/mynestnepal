@@ -13,10 +13,10 @@ export default function BusinessBenefits() {
                     </clipPath>
                 </defs>
             </svg>,
-            title: "Take Gmail to work",
+            title: " Professional Business Email ",
             description: (
                 <>
-                    Stand out to customers with a <span className="text-[#1a73e8] hover:underline cursor-pointer">business email</span> address and have Gemini help manage your inbox, get answers, and more.
+Get secure, custom domain email with advanced spam protection and seamless access on any device.
                 </>
             ),
         },
@@ -32,10 +32,10 @@ export default function BusinessBenefits() {
                     </clipPath>
                 </defs>
             </svg>,
-            title: "Personalized AI built into Workspace apps",
+            title: "Smart Video Meetings",
             description: (
                 <>
-                    Get things done with <span className="text-[#1a73e8] hover:underline cursor-pointer">AI</span> that brings the context of your work from Gmail, Docs, Sheets, and Meet.
+Host clear, secure video calls and online team meetings easily from any device using Google Meet. 
                 </>
             ),
         },
@@ -51,10 +51,10 @@ export default function BusinessBenefits() {
                     </clipPath>
                 </defs>
             </svg>,
-            title: "Work from anywhere",
+            title: "Intelligent File Search",
             description: (
                 <>
-                    Collaborate on <span className="text-[#1a73e8] hover:underline cursor-pointer">documents</span>, <span className="text-[#1a73e8] hover:underline cursor-pointer">spreadsheets</span>, and <span className="text-[#1a73e8] hover:underline cursor-pointer">presentations</span> across devices. <span className="text-[#1a73e8] hover:underline cursor-pointer">Real-time co-editing</span> helps you get to the final version faster.
+Locate important business files instantly with smart search tools that boost team productivity.
                 </>
             ),
         },
@@ -70,10 +70,10 @@ export default function BusinessBenefits() {
                     </clipPath>
                 </defs>
             </svg>,
-            title: "Business-grade security",
+            title: "Version Change Tracking ",
             description: (
                 <>
-                    Keep your business data <span className="text-[#1a73e8] hover:underline cursor-pointer">safe</span> from everyday risks—like phishing, lost devices, and employee turnover—with built-in protection.
+Track document changes, compare history, and easily restore previous content when needed.
                 </>
             ),
         },
@@ -93,10 +93,10 @@ export default function BusinessBenefits() {
                     </clipPath>
                 </defs>
             </svg>,
-            title: "Easy IT administration",
+            title: "Real-Time Collaboration",
             description: (
                 <>
-                    Set up new team members in minutes. Workspace stays up to date automatically, so you won't have to worry about software updates or security patches.
+Collaborate on documents with live co-editing, comments, and real-time team feedback.
                 </>
             ),
         },
@@ -112,10 +112,10 @@ export default function BusinessBenefits() {
                     </clipPath>
                 </defs>
             </svg>,
-            title: "Store and share popular file types",
+            title: "Secure File Sharing ",
             description: (
                 <>
-                    Keep all your work in one secure place with <span className="text-[#1a73e8] hover:underline cursor-pointer">cloud storage</span>. Easily open and edit common file formats like Microsoft® Word, Excel, and more.
+Share files securely with customizable permissions, access limits, and password controls
                 </>
             ),
         },
@@ -132,10 +132,10 @@ export default function BusinessBenefits() {
             {/* Header */}
             <div className="text-center max-w-2xl mx-auto mb-4 sm:mb-10 lg:mb-16">
                 <h2 className="text-3xl md:text-4xl! font-normal tracking-tight mb-5">
-                    Business benefits
+                   How Does Google Workspace Simplify Businesses?
                 </h2>
                 <p className="text-base md:text-lg text-[#3F3F3F] leading-relaxed font-medium">
-                    Consolidate your apps into one secure suite. Get helpful, personalized AI-first apps for work.
+                   Google Workspace simplifies workflows, improves teamwork, and helps businesses work more efficiently.
                 </p>
             </div>
 
