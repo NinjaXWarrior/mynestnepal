@@ -1,17 +1,16 @@
-import Star from "@/components/reusables/Star";
-import Comparision from "./components/Comparison";
-import Hero from "./components/Hero";
-import HostingPlans from "./components/HostingPlans";
-// import WebHostingBenefit from "@/components/reusables/WebHostingBenefit";
-import Why from "@/components/reusables/Why";
-import FAQS from "./components/FAQ";
-
+import TopHeader from "@/components/TopHeader";
 import TailoredSolutions from "@/components/home/NewTailoredSolutions";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
+import Ratings from "@/components/home/Ratings";
 import TrustedBy from "@/components/home/TrustedBy";
 import Header from "@/components/layout/header/Header";
+import Why from "@/components/reusables/Why";
 import DataCenter from "../web-hosting/components/DataCenter";
 import WebHosting from "../web-hosting/components/FeaturedApps";
+import Comparision from "./components/Comparison";
+import FAQS from "./components/FAQ";
+import Hero from "./components/Hero";
+import HostingPlans from "./components/HostingPlans";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 
@@ -41,18 +40,19 @@ export const metadata = {
 const page = () => {
   return (
     <div>
+      <TopHeader />
       <Header />
       <SEOSchema />
       <SEOScript />
       <Hero />
       <TrustedBy />
-      <Star />
+      <Ratings />
       <HostingPlans />
       <TailoredSolutions />
       <Comparision />
       <DataCenter />
       <WebHosting />
-      <PeoplesChoice trustedText="white" padding="py-18 mb-12 bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] " textClassName={"text-white!"} bgImage="radial-gradient(186.47% 128.92% at 50% 50%, #0953A8 0%, #042142 100%)" />
+      <PeoplesChoice showStats={true} trustedText="white" padding="py-18 mb-12 bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] " textClassName={"text-white!"} bgImage="radial-gradient(186.47% 128.92% at 50% 50%, #0953A8 0%, #042142 100%)" />
       <Why />
       <FAQS />
 

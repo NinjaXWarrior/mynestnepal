@@ -1,6 +1,8 @@
+import TopHeader from "@/components/TopHeader";
 import SEOSchema from "../whois/components/SEOSchema";
 import Result from "./components/Result";
 import Header from "@/components/layout/header/Header";
+import DomainFeaturesSection from "./components/WhoIs";
 
 
 export const metadata = {
@@ -27,11 +29,12 @@ export const metadata = {
 
 export default async function page() {
   return (
-    <>
+    <div className="relative">
+      <TopHeader/>
       <Header />
       <SEOSchema />
       <Result />
-      
-    </>
+      <DomainFeaturesSection />
+    </div>
   );
 }

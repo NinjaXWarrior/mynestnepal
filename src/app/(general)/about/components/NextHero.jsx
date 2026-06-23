@@ -124,8 +124,8 @@ export default function HeroSection() {
           <div className="absolute hidden lg:block top-34 left-45 lg:top-40 lg:left-55 2xl:left-55 2xl:top-25 not-only:text-[#3B82F6] animate-float-diagonal">
             <svg xmlns="http://www.w3.org/2000/svg" width="87" height="88" viewBox="0 0 87 88" fill="none">
   <g filter="url(#filter0_d_58238_15174)">
-    <path fill-rule="evenodd" clip-rule="evenodd" d="M41.4042 52.1572C41.5939 53.5276 43.4728 53.7682 44.0016 52.4897L50.4628 36.867C50.8904 35.8331 49.9529 34.7552 48.8696 35.0353L32.268 39.3278C30.9319 39.6733 30.905 41.5607 32.2305 41.9442L39.4689 44.0386C39.9834 44.1875 40.3622 44.6252 40.4356 45.1558L41.4042 52.1572Z" fill="#286EF1"/>
-    <path d="M39.7248 52.3896C40.1514 55.4732 44.379 56.0145 45.5687 53.1378L52.0299 37.5152C52.992 35.1887 50.8827 32.7634 48.4454 33.3936L31.8437 37.6861C28.8377 38.4633 28.7769 42.7101 31.7594 43.573L38.7863 45.6063L39.7248 52.3896Z" fill="url(#paint0_linear_58238_15174)" stroke="#286EF1" stroke-opacity="0.2" stroke-width="3.39133" stroke-miterlimit="16"/>
+    <path fillRule="evenodd" clipRule="evenodd" d="M41.4042 52.1572C41.5939 53.5276 43.4728 53.7682 44.0016 52.4897L50.4628 36.867C50.8904 35.8331 49.9529 34.7552 48.8696 35.0353L32.268 39.3278C30.9319 39.6733 30.905 41.5607 32.2305 41.9442L39.4689 44.0386C39.9834 44.1875 40.3622 44.6252 40.4356 45.1558L41.4042 52.1572Z" fill="#286EF1"/>
+    <path d="M39.7248 52.3896C40.1514 55.4732 44.379 56.0145 45.5687 53.1378L52.0299 37.5152C52.992 35.1887 50.8827 32.7634 48.4454 33.3936L31.8437 37.6861C28.8377 38.4633 28.7769 42.7101 31.7594 43.573L38.7863 45.6063L39.7248 52.3896Z" fill="url(#paint0_linear_58238_15174)" stroke="#286EF1" stroke-opacity="0.2" strokeWidth="3.39133" stroke-miterlimit="16"/>
   </g>
   <defs>
     <filter id="filter0_d_58238_15174" x="3.44177" y="9.88988" width="74.9446" height="73.962" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
@@ -148,8 +148,8 @@ export default function HeroSection() {
           <div className="absolute hidden lg:block top-24 right-35 lg:right-48 lg:top-30 text-[#3B82F6] z-10 animate-float-diagonal-reverse">
             <svg xmlns="http://www.w3.org/2000/svg" className="-rotate-100" width="87" height="88" viewBox="0 0 87 88" fill="none">
   <g filter="url(#filter0_d_58238_15174)">
-    <path fill-rule="evenodd" clip-rule="evenodd" d="M41.4042 52.1572C41.5939 53.5276 43.4728 53.7682 44.0016 52.4897L50.4628 36.867C50.8904 35.8331 49.9529 34.7552 48.8696 35.0353L32.268 39.3278C30.9319 39.6733 30.905 41.5607 32.2305 41.9442L39.4689 44.0386C39.9834 44.1875 40.3622 44.6252 40.4356 45.1558L41.4042 52.1572Z" fill="#286EF1"/>
-    <path d="M39.7248 52.3896C40.1514 55.4732 44.379 56.0145 45.5687 53.1378L52.0299 37.5152C52.992 35.1887 50.8827 32.7634 48.4454 33.3936L31.8437 37.6861C28.8377 38.4633 28.7769 42.7101 31.7594 43.573L38.7863 45.6063L39.7248 52.3896Z" fill="url(#paint0_linear_58238_15174)" stroke="#286EF1" stroke-opacity="0.2" stroke-width="3.39133" stroke-miterlimit="16"/>
+    <path fillRule="evenodd" clipRule="evenodd" d="M41.4042 52.1572C41.5939 53.5276 43.4728 53.7682 44.0016 52.4897L50.4628 36.867C50.8904 35.8331 49.9529 34.7552 48.8696 35.0353L32.268 39.3278C30.9319 39.6733 30.905 41.5607 32.2305 41.9442L39.4689 44.0386C39.9834 44.1875 40.3622 44.6252 40.4356 45.1558L41.4042 52.1572Z" fill="#286EF1"/>
+    <path d="M39.7248 52.3896C40.1514 55.4732 44.379 56.0145 45.5687 53.1378L52.0299 37.5152C52.992 35.1887 50.8827 32.7634 48.4454 33.3936L31.8437 37.6861C28.8377 38.4633 28.7769 42.7101 31.7594 43.573L38.7863 45.6063L39.7248 52.3896Z" fill="url(#paint0_linear_58238_15174)" stroke="#286EF1" stroke-opacity="0.2" strokeWidth="3.39133" stroke-miterlimit="16"/>
   </g>
   <defs>
     <filter id="filter0_d_58238_15174" x="3.44177" y="9.88988" width="74.9446" height="73.962" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">

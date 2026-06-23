@@ -10,6 +10,7 @@ import Star from "@/components/reusables/Star";
 import Why from "@/components/reusables/Why";
 import DataCenter from "../web-hosting/components/DataCenter";
 import WebHosting from "../web-hosting/components/FeaturedApps";
+import Comparison from "./components/Comparison";
 import NewHero from "./components/NewHero";
 
 export const metadata = {
@@ -44,9 +45,10 @@ export default async function page() {
       <Star />
       <HostingPlans />
       <TailoredSolutions/>
+      <Comparison />
      <DataCenter />
       <WebHosting/>
-      <PeoplesChoice trustedText="white" padding="py-18 mb-12 bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] " textClassName={"text-white!"} bgImage="radial-gradient(186.47% 128.92% at 50% 50%, #0953A8 0%, #042142 100%)" />
+      <PeoplesChoice showStats={true} trustedText="white" padding="py-18 mb-12 bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] " textClassName={"text-white!"} bgImage="radial-gradient(186.47% 128.92% at 50% 50%, #0953A8 0%, #042142 100%)" />
       <Why />
       <FAQS />
       

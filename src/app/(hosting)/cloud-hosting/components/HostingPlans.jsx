@@ -144,6 +144,7 @@ export default function HostingPlans() {
       defaultBillingCycle="triennially"
       featuredPlanSlug="cloud-babaal"
       getBuyLink={getBuyLink}
+      containerClassName={"bg-[#F8F9FA] xl:py-16"}
     />
   );
 }

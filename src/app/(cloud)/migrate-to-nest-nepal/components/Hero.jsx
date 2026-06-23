@@ -1,87 +1,118 @@
 "use client";
-
-
-import { cn } from "@/lib/utils";
+import "@/components/home/Home.css";
+import HoverButton from "@/components/ui/HoverButton";
+import HeroData from "@/data/home.json";
+import dynamic from "next/dynamic";
 import Image from "next/image";
-import Modal from "@/components/reusables/Modal";
-import { useState } from "react";
-import Button from "@/components/reusables/Button";
+import { Suspense, useState } from "react";
+const Modal = dynamic(() => import("@/components/reusables/Modal"), { ssr: false });
 
 function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
-  const [activeTab, setActiveTab] = useState("migration");
+  const [activeTab, setActiveTab] = useState("web-hosting");
 
   return (
     <>
-      <Modal
-        isModalOpen={isModalOpen}
-        setIsModalOpen={setIsModalOpen}
-        activeTab={activeTab}
-        setActiveTab={setActiveTab}
-      />
-      <div className="container my-12">
-        <div className="relative">
-          <div className="static md:absolute top-2 md:top-10 md:right-[50%] md:translate-x-[50%] md:bottom-[50%] md:translate-y-[50%] flex flex-col items-center justify-center gap-3 sm:gap-5 w-full xl:w-auto max-w-3xl p-5 xl:p-0 bg-white">
-            <h1
-              className={cn(
-                "text-[22px] sm:text-[22px] md:text-4xl text-[#141415] font-[800] md:max-w-lg text-center sm:leading-10 md:leading-[52px]"
-              )}
-            >
-              Migrate to Nest: Your New Digital Home Awaits!
-            </h1>
-            <div
-              className={cn(
-                "text-[14px] sm:text-[16px] text-center md:max-w-lg font-normal leading-6 md:leading-7"
-              )}
-            >
-              Nest Nepal is here to make your website migration process smooth,
-              hassle-free, and, best of all, completely free of charge.
-            </div>
-            <div>
-              <div className="flex mt-3 gap-3 sm:gap-6">
+      <Suspense fallback={null}>
+        <Modal
+          isModalOpen={isModalOpen}
+          setIsModalOpen={setIsModalOpen}
+          activeTab={activeTab}
+          setActiveTab={setActiveTab}
+        />
+      </Suspense>
 
-                <Button
-                  className="bg-[#1D4ED8] text-white px-5 py-3"
-                  href="tel:+977-9815-1111-99"
-                  aria-label="Call us to get started"
-                >
-                  Get Started
-                </Button>
+      <div className="relative   overflow-hidden lg:overflow-visible  mb-12 lg:mb-6 xl:pt-4">
+        <div className="absolute hero-box left-[-10%] top-1/2 -translate-y-1/2"></div>
 
-                <Button
-                  onClick={() => setIsModalOpen(true)}
-                  aria-label="Open quotation request modal"
-                  className="border border-black"
-                  variant="outline"
-                >
-                  Get a quotation
-                </Button>
+        <div className="container grid lg:grid-cols-2 xl:grid-cols-10 gap-10 2xl:gap-10 items-center ">
+          <div className="xl:col-span-4 h-fit flex flex-col pt-4 sm:pt-8  ">
+            <div className="lg:max-w-xl">
+              <span className="home-badge  font-medium px-3 py-1 rounded-full flex w-fit mb-4">
+                {HeroData.hero.badge}
+              </span>
+              <h1>{HeroData.hero.title}</h1>
+              <p className="leading-tight lg:max-w-131.25 sm:leading-relaxed text-sm sm:text-lg pt-2.5 sm:pt-4.5 text-[#393939] text-left">
+                {HeroData.hero.description}
+              </p>
+              <div className="py-4">
+                <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 sm:gap-6">
+                  <div className="space-y-2 w-fit">
+                    <div className="relative ">
+                      <p
+                        className={
+                          "text-sm sm:text-base lg:text-lg leading-5 sm:leading-6 tracking-wide  "
+                        }
+                      >
+                        Starting At
+                      </p>
+                    </div>
+
+                    <div className="relative flex items-baseline gap-1 sm:gap-2">
+                      <div className="shine-bg absolute -top-2 sm:-top-3 right-8 sm:right-9 text-white font-bold text-[10px] sm:text-xs px-1.5 sm:px-2.5 py-0.5 sm:py-1.5 rounded-full shadow-md z-[1]">
+                        70% OFF
+                      </div>
+                      <p className="text-3xl sm:text-4xl lg:text-5xl font-bold">
+                        Rs 90
+                      </p>
+                      <div className={"flex items-end "}>
+                        <span className="text-sm sm:text-lg">
+                          /mo{" "}
+                          <span className="text-[10px] sm:text-xs">
+                            {" "}
+                            (Triennially)
+                          </span>
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
               </div>
+              <div
+                className={
+                  "flex flex-row gap-4 text-center  font-semibold text-base mt-3 items-center justify-start"
+                }
+              >
+                <HoverButton
+                  href="#plans"
+                  aria-label="View available web hosting plans"
+                  className="rounded-lg bg-linear-to-br! from-[#1A326D] to-[#045DC3] text-white"
+                  variant="default"
+                >
+                  View Plans
+                </HoverButton>
+                <HoverButton
+                  aria-label="Get a service quotation"
+                  variant="outline"
+                  className=" bg-[#D4E1FF] rounded-md! text-[#1D1D1D]! border-0! sm:w-auto"
+                  onClick={() => setIsModalOpen(true)}
+                >
+                  Get a Quote
+                  <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M2 14L12 4M12 14V4H2" stroke="#1E1E1E" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
+                </HoverButton>
+              </div>
+              
             </div>
           </div>
-          <div className="absolute bottom-[50%] translate-y-[50%] left-0 hidden xl:block">
-            <Image
-              src="/images/optimized/migration/itemslhero.png"
-              width={300}
-              height={300}
-              alt="Items Hero Image"
-            />
+
+          <div className="overflow-hidden xl:col-span-6 xl:min-h-110  relative flex justify-center items-center">
+            <div className="flex relative justify-center items-center 2xl:items-start  h-fit w-full">
+
+
+              <Image
+                width={700}
+                height={800}
+                src="/revamp/migrate/newhero.webp"
+                alt="Illustration of a woman showcasing web hosting services"
+                className="object-contain drop-shadow h-[85%] xl:h-full xl:object-contain  relative z-15"
+                priority
+                loading="eager"
+                fetchPriority="high"
+              />
+            </div>
           </div>
-          <div className="absolute bottom-[50%] translate-y-[50%] right-0 hidden xl:block">
-            <Image
-              src="/images/optimized/migration/itemsrhero.png"
-              width={300}
-              height={300}
-              alt="Items Hero Image Right"
-            />
-          </div>
-          <Image
-            src="/images/optimized/migration/gridbg.svg"
-            width={2000}
-            height={2000}
-            className="hidden md:block"
-            alt="Grid Background"
-          />
         </div>
       </div>
     </>

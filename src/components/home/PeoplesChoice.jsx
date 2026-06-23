@@ -55,7 +55,8 @@ function PeoplesChoice({
   title = Data.title,
   tag = Data.tag,
   padding = "py-[2rem]",
-  textClassName
+  textClassName,
+  showStats = false,
 }) {
   const autoplayPlugin = useRef(
     Autoplay({ delay: 4000, stopOnInteraction: false, stopOnMouseEnter: false }),
@@ -68,7 +69,7 @@ function PeoplesChoice({
       slidesToScroll: 1,
       breakpoints: {
         "(min-width: 1280px)": { slidesToScroll: 1 },
-            },
+      },
     },
     [autoplayPlugin.current],
   );
@@ -112,44 +113,61 @@ function PeoplesChoice({
         background: bgColor,
       }}
     >
-      {/* Header */}
-      <div className="mb-12 md:mb-14 max-w-5xl mx-auto">
-        <p
-          className="font-bold text-[14px] mb-5 rounded-full leading-6 px-5 py-1 w-fit mx-auto"
-          style={{ background: trustedBg, color: trustedText }}
-        >
-          {tag}
-        </p>
-
-        <h3 className={`font-semibold px-4 text-[28px] sm:text-[32px] md:text-[40px] max-w-3xl text-center leading-tight md:-tracking-[1.5px] mx-auto ${textClassName}`}>
-          {title}
-        </h3>
-        <div className={`mx-auto hidden md:flex gap-2 font-medium items-center justify-center mt-5 ${textClassName}`}>
-          <p>{Data.rating_label}</p>
-          <Image
-            alt="stars"
-            height={200}
-            width={200}
-            src="/images/optimized/home/reviews.png"
-            className="object-contain mb-px h-5 w-auto"
-          />
-          <p>{Data.review_count}</p>
-          <a
-            href={Data.review_link}
-            className="underline"
-            target="_blank"
-            rel="noreferrer"
+      <div className={`  mb-12 md:mb-14 container ${showStats ? "flex justify-between items-center" : "flex justify-center mb-12 md:mb-14 items-center"}`}>
+        {/* Header */}
+        <div className={`max-w-5xl ${showStats ? "text-left" : "text-center flex flex-col justify-center items-center"} `}>
+          <p
+            className="font-bold text-[14px] mb-5 rounded-full leading-6 px-5 py-1 w-fit "
+            style={{ background: trustedBg, color: trustedText }}
           >
-            reviews on
-          </a>
-          <Image
-            alt="google"
-            height={20}
-            width={80}
-            src="/revamp/user/google.png"
-            className="object-contain size-4.25 md:size-6"
-          />
+            {tag}
+          </p>
+
+          <h3 className={`font-semibold  text-[28px] sm:text-[32px] md:text-[40px] max-w-3xl  leading-tight md:-tracking-[1.5px]  ${textClassName}`}>
+            {title}
+          </h3>
+          <div className={`mx-auto hidden md:flex gap-2 font-medium ${!showStats && "items-center justify-center"} mt-5 ${textClassName}`}>
+            <p>{Data.rating_label}</p>
+            <Image
+              alt="stars"
+              height={200}
+              width={200}
+              src="/images/optimized/home/reviews.png"
+              className="object-contain mb-px h-5 w-auto"
+            />
+            <p>{Data.review_count}</p>
+            <a
+              href={Data.review_link}
+              className="underline"
+              target="_blank"
+              rel="noreferrer"
+            >
+              reviews on
+            </a>
+            <Image
+              alt="google"
+              height={20}
+              width={80}
+              src="/revamp/user/google.png"
+              className="object-contain size-4.25 md:size-6"
+            />
+          </div>
         </div>
+
+        {
+          showStats && (
+            <div className="grid sm:grid-cols-2 gap-6 text-white  ">
+              <div className="flex flex-col items-center justify-center ">
+                <h3 className="text-white text-[40px]  font-medium">25k+</h3>
+                <p>Clients Served</p>
+              </div>
+              <div className="flex flex-col items-center justify-center ">
+                <h3 className="text-white text-[40px]  font-medium">25k+</h3>
+                <p>Service Delivered</p>
+              </div>
+            </div>
+          )
+        }
       </div>
 
       {/* Embla Carousel */}

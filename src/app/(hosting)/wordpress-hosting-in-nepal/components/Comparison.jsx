@@ -1,421 +1,74 @@
 "use client";
 
-import { ArrowLeft, ArrowRight } from "lucide-react";
-import { useEffect, useMemo, useState } from "react";
+import ComparisonTable1 from "@/components/reusables/ComparisonTable1";
 
-import whmcsData from "../../../../../data/whmcs.json";
+const SLUGS = ["wordpress-basic", "wordpress-regular", "wordpress-ideal", "wordpress-ultimate"];
 
+const PLAN_INFO = {
+  title: ["WordPress Basic", "WordPress Regular", "WordPress Ideal", "WordPress Ultimate"],
+  description: [
+    "Perfect for a single WordPress site with essential performance and weekly backups.",
+    "Ideal for small businesses running up to 3 websites with daily backups.",
+    "Great for growing sites needing unlimited websites, LSCache, and more RAM.",
+    "Ultimate plan with boosted performance, maximum resources, and all premium features.",
+  ],
+};
 
+const BILLING_OPTIONS = [
+  { label: "Annually",    value: "annually",    divisor: 12 },
+  { label: "Triennially", value: "triennially", divisor: 36 },
+];
 
-import {
-  dateAfter1Month,
-  dateAfter1Year,
-  dateAfter2Years,
-  dateAfter3Years,
-  dateAfter6Months,
-  months,
-} from "@/utils/date.util";
-
-import Button from "@/components/reusables/Button";
-import ComparisonHeader from "./ComparisonHeader";
+const SECTIONS = [
+  {
+    id: "core",
+    title: "Core Hosting Resources",
+    rows: [
+      { label: "Performance",         values: ["Basic", "Standard", "Standard", "Boosted"]                              },
+      { label: "Websites",            values: ["Single", "3", "∞", "∞"],  mixedInfinite: [false, false, true, true]     },
+      { label: "Bandwidth & Storage", values: ["∞", "∞", "∞", "∞"],       infinite: true                               },
+      { label: "Backups",             values: ["Weekly", "Daily", "Daily", "Daily"]                                     },
+      { label: "E-Mail Accounts",     values: ["3", "5", "10", "∞"],      mixedInfinite: [false, false, false, true]    },
+    ],
+  },
+  {
+    id: "performance",
+    title: "Performance and Technology",
+    rows: [
+      { label: "DA Control Panel",          values: [true, true, true, true]                                             },
+      { label: "Managed WordPress",         values: [true, true, true, true]                                             },
+      { label: "Multiple PHP Versions",     values: [true, true, true, true]                                             },
+      { label: "WP Cache Optimization",     values: [true, true, true, true]                                             },
+      { label: "LiteSpeed Enabled Servers", values: [true, true, true, true]                                             },
+      { label: "LSCache",                   values: [false, true, true, true]                                            },
+      { label: "LVE RAM",                   values: ["2 GB", "4 GB", "6 GB", "8 GB"]                                    },
+      { label: "File Limit",                values: ["1,00,000", "2,50,000", "5,00,000", "∞"], mixedInfinite: [false, false, false, true] },
+    ],
+  },
+  {
+    id: "security",
+    title: "Security and Support",
+    rows: [
+      { label: "Free SSL Certificate",          values: [true, true, true, true]                     },
+      { label: "Free Website Migration",        values: [true, true, true, true]                     },
+      { label: "24/7 Uptime & 99.99% Uptime",   values: [true, true, true, true]                     },
+      { label: "Data Center",                   values: ["Single", "Single", "Multiple", "Multiple"] },
+      { label: "Free .COM/.NET/.ORG Domain",    values: [false, false, true, true]                   },
+    ],
+  },
+];
 
 function Comparision() {
-  const [planData, setPlanData] = useState([
-    {
-      planName: "WordPress Basic",
-      price: {
-        monthly: 0,
-        annually: 0,
-        triennially: 0,
-      },
-      planLink:
-        "https://myaccount.nestwebhost.com/index.php?rp=/store/wordpress-cloud-hosting/wordpress-basic",
-      feaures: [
-        "Basic",
-        "Single",
-        "Unlimited",
-        "Weekly",
-        "3",
-        "✓",
-        "✓",
-        "✓",
-        "✓",
-        "✓",
-        "Single",
-        "✓",
-        "✓",
-        "-",
-        "2 GB",
-        "1,00,000",
-        "✓",
-        "-",
-      ],
-    },
-    {
-      planName: "WordPress Regular",
-      price: {
-        monthly: 0,
-        annually: 0,
-        triennially: 0,
-      },
-      planLink:
-        "https://myaccount.nestwebhost.com/index.php?rp=/store/wordpress-cloud-hosting/wordpress-regular",
-      feaures: [
-        "Standard",
-        "3",
-        "Unlimited",
-        "Daily",
-        "5",
-        "✓",
-        "✓",
-        "✓",
-        "✓",
-        "✓",
-        "Single",
-        "✓",
-        "✓",
-        "✓",
-        "4 GB",
-        "2,50,000",
-        "✓",
-        "-",
-      ],
-    },
-    {
-      planName: "WordPress Ideal",
-      price: {
-        monthly: 0,
-        annually: 0,
-        triennially: 0,
-      },
-      planLink:
-        "https://myaccount.nestwebhost.com/index.php?rp=/store/wordpress-cloud-hosting/wordpress-ideal",
-      feaures: [
-        "Standard",
-        "Unlimited",
-        "Unlimited",
-        "Daily",
-        "10",
-        "✓",
-        "✓",
-        "✓",
-        "✓",
-        "✓",
-        "Multiple",
-        "✓",
-        "✓",
-        "✓",
-        "6 GB",
-        "5,00,000",
-        "✓",
-        "✓",
-      ],
-    },
-    {
-      planName: "WordPress Ultimate",
-      price: {
-        monthly: 0,
-        annually: 0,
-        triennially: 0,
-      },
-      planLink:
-        "https://myaccount.nestwebhost.com/index.php?rp=/store/wordpress-cloud-hosting/wordpress-ideal",
-      feaures: [
-        "Boosted",
-        "Unlimited",
-        "Unlimited",
-        "Daily",
-        "Unlimited",
-        "✓",
-        "✓",
-        "✓",
-        "✓",
-        "✓",
-        "Multiple",
-        "✓",
-        "✓",
-        "✓",
-        "8 GB",
-        "Unlimited",
-        "✓",
-        "✓",
-      ],
-    },
-  ]);
-  const [billingCycle, setBillingCycle] = useState("triennially");
-
-  const [indexState, setIndexState] = useState({
-    initialIndex: 0,
-    finalIndex: 3,
-  });
-
-  const features = [
-    "Performance",
-    "Websites",
-    "Bandwidth & Storage",
-    "Backups",
-    "E-Mail Accounts",
-    "DA Control Panel",
-    "Managed WordPress",
-    "Multiple PHP Versions",
-    "Free Website Migration",
-    "24/7 Uptime & 99.99% Uptime",
-    "Data Center",
-    "WP Cache Optimization",
-    "LiteSpeed Enabled Servers",
-    "LSCache",
-    "LVE RAM",
-    "File Limit",
-    "Free SSL Certificate",
-    "Free .COM/.NET/.ORG Domain",
-  ];
-
-  useEffect(() => {
-    if (window?.innerWidth <= 768) {
-      setIndexState({
-        initialIndex: 0,
-        finalIndex: 1,
-      });
-    }
-  }, []);
-
-  useMemo(() => {
-    const getPrices = async () => {
-      const data = whmcsData.products.product;
-
-      data.map((item) => {
-        if (item.slug === "wordpress-basic") {
-          setPlanData((prev) => [
-            {
-              ...prev[0],
-              price: {
-                monthly: item.pricing.NPR.monthly,
-                annually: item.pricing.NPR.annually,
-                triennially: item.pricing.NPR.triennially,
-              },
-            },
-            prev[1],
-            prev[2],
-            prev[3],
-          ]);
-        } else if (item.slug === "wordpress-regular") {
-          setPlanData((prev) => [
-            prev[0],
-            {
-              ...prev[1],
-              price: {
-                monthly: item.pricing.NPR.monthly,
-                annually: item.pricing.NPR.annually,
-                triennially: item.pricing.NPR.triennially,
-              },
-            },
-            prev[2],
-            prev[3],
-          ]);
-        } else if (item.slug === "wordpress-ideal") {
-          setPlanData((prev) => [
-            prev[0],
-            prev[1],
-            {
-              ...prev[2],
-              price: {
-                monthly: item.pricing.NPR.monthly,
-                annually: item.pricing.NPR.annually,
-                triennially: item.pricing.NPR.triennially,
-              },
-            },
-            prev[3],
-          ]);
-        } else if (item.slug === "wordpress-ultimate") {
-          setPlanData((prev) => [
-            prev[0],
-            prev[1],
-            prev[2],
-            {
-              ...prev[3],
-              price: {
-                monthly: item.pricing.NPR.monthly,
-                annually: item.pricing.NPR.annually,
-                triennially: item.pricing.NPR.triennially,
-              },
-            },
-          ]);
-        }
-      });
-    };
-    getPrices();
-  }, []);
-
   return (
-    <div className="container pb-10">
-      <ComparisonHeader />
-      <div className="mt-16 flex flex-col">
-        <div className="grid grid-cols-2 lg:grid-cols-4 lg:gap-10">
-          <div className="flex flex-col">
-            <span className={`text-[#707070] text-[18px] `}>
-              Plan
-            </span>
-            <div className="flex items-center justify-start gap-4 mt-3">
-              <button
-                onClick={() => {
-                  setIndexState({
-                    initialIndex: indexState.initialIndex - 1,
-                    finalIndex: indexState.finalIndex - 1,
-                  });
-                }}
-                disabled={indexState.initialIndex === 0}
-                className="px-2 py-2 border-[#242424] disabled:border-[#888888] border-[2.5px] disabled:border-2 rounded-md w-fit"
-              >
-                <ArrowLeft
-                  size={24}
-                  strokeWidth={indexState.initialIndex === 0 ? 2 : 2.5}
-                  color={indexState.initialIndex === 0 ? "#888888" : "#242424"}
-                />
-              </button>
-              <button
-                onClick={() => {
-                  setIndexState({
-                    initialIndex: indexState.initialIndex + 1,
-                    finalIndex: indexState.finalIndex + 1,
-                  });
-                }}
-                disabled={indexState.finalIndex === planData.length}
-                className="px-2 py-2 border-[#242424] disabled:border-[#888888] border-[2.5px] disabled:border-2 rounded-md w-fit"
-              >
-                <ArrowRight
-                  size={24}
-                  strokeWidth={
-                    indexState.finalIndex === planData.length ? 2 : 2.5
-                  }
-                  color={
-                    indexState.finalIndex === planData.length
-                      ? "#888888"
-                      : "#242424"
-                  }
-                />
-              </button>
-            </div>
-          </div>
-          {planData
-            .slice(indexState.initialIndex, indexState.finalIndex)
-            .map((plan, index) => (
-              <div
-                key={index}
-                className="flex flex-col items-center justify-start"
-              >
-                <div className="flex flex-col items-start justify-center">
-                  <span
-                    className={`text-[#707070] text-[18px] font-normal `}
-                  >
-                    {plan.planName}
-                  </span>
-                  <div className="mt-2">
-                    <p className="text-5xl font-bold gap-3 text-[#242424]">
-                      <span className="text-lg">रू.</span>
-                      {plan.price[billingCycle] /
-                        (billingCycle === "monthly"
-                          ? 1
-                          : billingCycle === "annually"
-                            ? 12
-                            : 36)}
-                      <span className={"text-lg font-[300] "}>
-                        /mo
-                      </span>
-                    </p>
-                  </div>
-                  <div className="mt-4 bg-[#BBFFAA] px-2 py-1">
-                    <span
-                      className={`text-[#00A871] font-medium text-[14px] `}
-                    >
-                      save{" "}
-                      {billingCycle === "monthly"
-                        ? "nothing"
-                        : billingCycle === "annually"
-                          ? "50%"
-                          : "70%"}{" "}
-                      with{" "}
-                      {billingCycle === "monthly"
-                        ? "monthly"
-                        : billingCycle === "annually"
-                          ? "1 Year"
-                          : "3 Year"}{" "}
-                      Term
-                    </span>
-                  </div>
-                  <p
-                    className={`text-[14px] font-normal text-[#707070] mt-4 `}
-                  >
-                    {`You pay Rs. ${plan.price[billingCycle]
-                      } today. Renews at same price on ${billingCycle === "monthly"
-                        ? dateAfter1Month.getDate()
-                        : billingCycle === "semiannually"
-                          ? dateAfter6Months.getDate()
-                          : billingCycle === "annually"
-                            ? dateAfter1Year.getDate()
-                            : billingCycle === "biennially"
-                              ? dateAfter2Years.getDate()
-                              : dateAfter3Years.getDate()
-                      } ${billingCycle === "monthly"
-                        ? months[dateAfter1Month.getMonth()]
-                        : billingCycle === "semiannually"
-                          ? months[dateAfter6Months.getMonth()]
-                          : billingCycle === "annually"
-                            ? months[dateAfter1Year.getMonth()]
-                            : billingCycle === "biennially"
-                              ? months[dateAfter2Years.getMonth()]
-                              : months[dateAfter3Years.getMonth()]
-                      }, ${billingCycle === "monthly"
-                        ? dateAfter1Month.getFullYear()
-                        : billingCycle === "semiannually"
-                          ? dateAfter6Months.getFullYear()
-                          : billingCycle === "annually"
-                            ? dateAfter1Year.getFullYear()
-                            : billingCycle === "biennially"
-                              ? dateAfter2Years.getFullYear()
-                              : dateAfter3Years.getFullYear()
-                      }.`}
-                  </p>
-
-                  <Button
-                    href={plan.planLink}
-                    variant="comparisionpricing"
-                    className=""
-                  >
-                    Select Plan
-                  </Button>
-                </div>
-              </div>
-            ))}
-        </div>
-        <div className="w-full bg-[#FAFAFA] py-3 px-4 mt-6">
-          <span className={`text-[#707070] text-[18px] `}>
-            Features
-          </span>
-        </div>
-        <div
-          className={`w-full gap-5 divide-y divide-[#e5e7eb] text-[#242424] text-[16px] max-h-[480px] overflow-y-scroll `}
-        >
-          {features.map((feature, feature_index) => (
-            <div
-              key={feature_index}
-              className="grid grid-cols-2 lg:grid-cols-4 px-4 py-3.5 "
-            >
-              <div>{features[feature_index]}</div>
-              {planData
-                .slice(indexState.initialIndex, indexState.finalIndex)
-                .map((plan, plan_index) => (
-                  <div
-                    key={plan_index}
-                    className="w-full text-center font-medium"
-                  >
-                    {plan.feaures[feature_index]}
-                  </div>
-                ))}
-            </div>
-          ))}
-        </div>
-      </div>
-    </div>
+    <ComparisonTable1
+      slugs={SLUGS}
+      planInfo={PLAN_INFO}
+      billingOptions={BILLING_OPTIONS}
+      sections={SECTIONS}
+      featuredIndex={2}
+            headerBg={"bg-white"}
+      primaryButtonClass="linear-gradient(116deg, #1A326D 28.88%, #045DC3 98.12%)"
+    />
   );
 }
 

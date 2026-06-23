@@ -145,8 +145,8 @@ export default function Vacancy() {
                   }
                 >
                     {job.buttonName} <svg xmlns="http://www.w3.org/2000/svg" width="36" height="28" viewBox="0 0 36 28" fill="none">
-    <path d="M12.168 8.16699H23.8346V19.8337" stroke="black" stroke-width="2.33333" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M12.168 19.8337L23.8346 8.16699" stroke="black" stroke-width="2.33333" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.168 8.16699H23.8346V19.8337" stroke="black" strokeWidth="2.33333" strokeLinecap="round" strokeLinejoin="round"/>
+    <path d="M12.168 19.8337L23.8346 8.16699" stroke="black" strokeWidth="2.33333" strokeLinecap="round" strokeLinejoin="round"/>
   </svg>
                 </Link>
               </div>
@@ -179,8 +179,8 @@ export default function Vacancy() {
                 >
                   {specialJob.buttonName}{" "}
                   <svg xmlns="http://www.w3.org/2000/svg" width="36" height="28" viewBox="0 0 36 28" fill="none">
-    <path d="M12.168 8.16699H23.8346V19.8337" stroke="black" stroke-width="2.33333" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M12.168 19.8337L23.8346 8.16699" stroke="black" stroke-width="2.33333" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.168 8.16699H23.8346V19.8337" stroke="black" strokeWidth="2.33333" strokeLinecap="round" strokeLinejoin="round"/>
+    <path d="M12.168 19.8337L23.8346 8.16699" stroke="black" strokeWidth="2.33333" strokeLinecap="round" strokeLinejoin="round"/>
   </svg>
                 </Link>
               </div>
@@ -239,8 +239,8 @@ export default function Vacancy() {
 
           <button className="flex gap-2 items-center font-medium">Follow us on Linkedin
             <svg xmlns="http://www.w3.org/2000/svg" width="36" height="28" viewBox="0 0 36 28" fill="none">
-              <path d="M12.168 8.16699H23.8346V19.8337" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-              <path d="M12.168 19.8337L23.8346 8.16699" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M12.168 8.16699H23.8346V19.8337" stroke="white" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+              <path d="M12.168 19.8337L23.8346 8.16699" stroke="white" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
           </button>
         </div>
