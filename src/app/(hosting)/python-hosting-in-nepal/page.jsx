@@ -1,11 +1,12 @@
-import Star from "@/components/reusables/Star";
 import Why from "@/components/reusables/Why";
 import FAQS from "./components/FAQS";
 import Hero from "./components/Hero";
 import HostingPlans from "./components/HostingPlans";
 
+import TopHeader from "@/components/TopHeader";
 import TailoredSolutions from "@/components/home/NewTailoredSolutions";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
+import Ratings from "@/components/home/Ratings";
 import TrustedBy from "@/components/home/TrustedBy";
 import Header from "@/components/layout/header/Header";
 import DataCenter from "../web-hosting/components/DataCenter";
@@ -13,7 +14,6 @@ import WebHosting from "../web-hosting/components/FeaturedApps";
 import Comparision from "./components/Comparison";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
-import TopHeader from "@/components/TopHeader";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -46,7 +46,7 @@ export default async function page() {
       <SEOScript />
       <Hero />
       <TrustedBy />
-      <Star />
+      <Ratings />
       <HostingPlans />
       <TailoredSolutions/>
       <Comparision />

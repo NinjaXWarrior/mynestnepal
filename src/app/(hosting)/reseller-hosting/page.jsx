@@ -13,6 +13,7 @@ import Why from "@/components/reusables/Why";
 import DataCenter from "../web-hosting/components/DataCenter";
 import WebHosting from "../web-hosting/components/FeaturedApps";
 import NextHero from "./components/NextHero";
+import TopHeader from "@/components/TopHeader";
 // import WebHostingBenefit from "@/components/reusables/WebHostingBenefit";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -39,6 +40,7 @@ export const metadata = {
 export default async function page() {
   return (
     <>
+    <TopHeader/>
       <Header />
       <SEOScript />
       <SEOSchema />

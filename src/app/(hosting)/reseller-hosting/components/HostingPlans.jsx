@@ -171,7 +171,7 @@ export default function HostingPlans() {
       plans={plans}
       featuresTitle="All plans billed semi‑annually or annually"
       currencyLabel="All Price in NPR"
-      disclaimer=""
+      disclaimer="jhbejhdbdhebdhebd"
       activeOffer={activeOffer}
       refFrom={refFrom}
       defaultBillingCycle="annually"
@@ -182,6 +182,8 @@ export default function HostingPlans() {
       }}
       featuredPlanSlug="rh-50"
       getBuyLink={getBuyLink}
+      containerClassName={"bg-[#F7F8F9] xl:py-12"}
+      
     />
   );
 }

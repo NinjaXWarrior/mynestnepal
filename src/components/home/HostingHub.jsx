@@ -31,9 +31,9 @@ export default function HostingHub() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
           
           {/* Active Highlight Card (WordPress) */}
-          <div className="lg:col-span-3 bg-gradient-to-b from-[#162B4E] to-[#121E36] text-white rounded-xl p-6 shadow-xl relative overflow-hidden border border-slate-700/50 min-h-[300px] flex flex-col justify-between">
+          <div className="lg:col-span-3 bg-linear-to-b from-[#162B4E] to-[#121E36] text-white rounded-xl p-6 shadow-xl relative overflow-hidden border border-slate-700/50 min-h-[300px] flex flex-col justify-between">
             {/* Subtle gloss effect overlay */}
-            <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-white/10 to-transparent rounded-full -mr-10 -mt-10 pointer-events-none" />
+            <div className="absolute top-0 right-0 w-32 h-32 bg-linear-to-br from-white/10 to-transparent rounded-full -mr-10 -mt-10 pointer-events-none" />
             
             <div className="space-y-4">
               {/* Header inside Card */}

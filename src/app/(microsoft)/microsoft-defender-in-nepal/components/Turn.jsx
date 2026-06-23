@@ -97,7 +97,7 @@ const Turn = () => {
             >
               Other
             </div>
-            <div className="h-[1.5px] w-1/3 bg-gradient-to-l from-[#EBEBEB] to-[#B5B5B5] relative">
+            <div className="h-[1.5px] w-1/3 bg-linear-to-l from-[#EBEBEB] to-[#B5B5B5] relative">
               <div className="absolute left-0 top-1/2 -translate-y-1/2 h-2 w-2 bg-[#B5B5B5] rounded-full" />
             </div>
           </div>
@@ -125,7 +125,7 @@ const Turn = () => {
             >
               MS Defender
             </div>
-            <div className="h-[1.5px] w-1/3 bg-gradient-to-l from-[#E6E6FF] to-[#2971F1] relative">
+            <div className="h-[1.5px] w-1/3 bg-linear-to-l from-[#E6E6FF] to-[#2971F1] relative">
               <div className="absolute left-0 top-1/2 -translate-y-1/2 h-2 w-2 bg-[#2971F1] rounded-full" />
             </div>
           </div>

@@ -29,7 +29,7 @@ export default function MicrosoftCarousel() {
       image: "/revamp/microsoft-partner/copilot.webp",
       bgImage: "/revamp/microsoft/copilot.png",
       textColor: "text-slate-900",
-      accentColor: "bg-gradient-to-r from-[#2884FF] to-[#A342FF]", // Copilot Gradient theme
+      accentColor: "bg-linear-to-r from-[#2884FF] to-[#A342FF]", // Copilot Gradient theme
       description:
         "Enhance productivity with AI-powered assistance across Microsoft applications. Copilot helps automate tasks, generate content, analyze data, and streamline everyday work.",
       bg: "/revamp/microsoft/copilot.png",

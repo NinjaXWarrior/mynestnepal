@@ -88,17 +88,17 @@ export default function ServicesGrid() {
               <div className="flex-1 bg-[#101324] rounded-lg border border-slate-900/60 p-2 flex flex-col justify-between">
                 <span className="text-slate-600 text-[8px]">Mail analysis</span>
                 <div className="h-12 w-full flex items-end justify-between gap-1 pt-1 opacity-80">
-                  <div className="w-full bg-gradient-to-t from-indigo-500/20 to-indigo-500 h-[60%] rounded-t-sm"></div>
-                  <div className="w-full bg-gradient-to-t from-emerald-500/20 to-emerald-500 h-[85%] rounded-t-sm"></div>
-                  <div className="w-full bg-gradient-to-t from-indigo-500/20 to-indigo-500 h-[45%] rounded-t-sm"></div>
-                  <div className="w-full bg-gradient-to-t from-purple-500/20 to-purple-500 h-[70%] rounded-t-sm"></div>
+                  <div className="w-full bg-linear-to-t from-indigo-500/20 to-indigo-500 h-[60%] rounded-t-sm"></div>
+                  <div className="w-full bg-linear-to-t from-emerald-500/20 to-emerald-500 h-[85%] rounded-t-sm"></div>
+                  <div className="w-full bg-linear-to-t from-indigo-500/20 to-indigo-500 h-[45%] rounded-t-sm"></div>
+                  <div className="w-full bg-linear-to-t from-purple-500/20 to-purple-500 h-[70%] rounded-t-sm"></div>
                 </div>
               </div>
             </div>
           </div>
 
           {/* Card 3: Zoho CRM (Clean Soft Ice Gradient Theme) */}
-          <div className="bg-gradient-to-b from-[#E3EDF7] to-[#E2E6F2] text-[#0F172A] rounded-[32px] pt-8 px-6 md:px-8 flex flex-col justify-between overflow-hidden border border-slate-200 min-h-[560px] md:col-span-2 lg:col-span-1">
+          <div className="bg-linear-to-b from-[#E3EDF7] to-[#E2E6F2] text-[#0F172A] rounded-[32px] pt-8 px-6 md:px-8 flex flex-col justify-between overflow-hidden border border-slate-200 min-h-[560px] md:col-span-2 lg:col-span-1">
             <div className="space-y-4 mb-8">
               <h3 className="text-2xl font-bold tracking-tight text-slate-900">Zoho CRM</h3>
               <p className="text-sm text-slate-600 leading-relaxed font-normal">

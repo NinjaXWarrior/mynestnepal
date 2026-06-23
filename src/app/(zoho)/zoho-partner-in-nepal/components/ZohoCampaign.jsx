@@ -2,7 +2,7 @@ import React from 'react';
 
 export default function ZohoCampaignSection() {
   return (
-    <section className="w-full max-w-7xl mx-auto my-8 p-6 md:p-12 lg:p-16 rounded-[40px] bg-gradient-to-br from-[#FFF8E7] via-[#FFEED1] to-[#FFF1DC] text-[#1E1E1E]  relative overflow-hidden shadow-sm">
+    <section className="w-full max-w-7xl mx-auto my-8 p-6 md:p-12 lg:p-16 rounded-[40px] bg-linear-to-br from-[#FFF8E7] via-[#FFEED1] to-[#FFF1DC] text-[#1E1E1E]  relative overflow-hidden shadow-sm">
       
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
         

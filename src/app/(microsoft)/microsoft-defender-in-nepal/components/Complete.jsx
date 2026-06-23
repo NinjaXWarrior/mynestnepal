@@ -40,7 +40,7 @@ export default function ReusableFAQSection() {
         tabsData={tabsData}
         activeBarColor="#00A4EF"
         textColor="text-black"
-        badgeClassName='bg-gradient-to-r from-[#0078D41F] to-[#BD75FD1F]'
+        badgeClassName='bg-linear-to-r from-[#0078D41F] to-[#BD75FD1F]'
         imageBg={"bg-transparent!"}
         tabelBorder={" divide-[#BDC5D2]! "}
       />

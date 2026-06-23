@@ -24,9 +24,17 @@ function NewHero() {
         />
       </Suspense>
 
-      <div className="relative max-w-screen  2xl:py-3 overflow-hidden lg:overflow-hidden  mb-12 lg:mb-0">
-        <div className="absolute hero-box h-50 w-70 min-[1800px]:h-80! min-[1800px]:blur-[150px]! min-[1800px]:w-70! left-[-10%] top-1/2 -translate-y-[40%]"></div>
-        <div className="absolute hero-box h-50 w-70 min-[1800px]:h-80! min-[1800px]:blur-[150px]! min-[1800px]:w-70! right-[-10%] top-1/2 -translate-y-[60%]"></div>
+      <div className="relative max-w-screen   2xl:py-3   mb-12 lg:mb-0">
+
+
+        <div className="absolute left-0 right-0 bottom-0 top-0 max-w-screen ">
+          <div className="h-full w-full relative">
+            <div className="absolute hero-box h-50 w-70 min-[1800px]:h-80! min-[1800px]:blur-[150px]! min-[1800px]:w-70! left-[-10%] top-1/2 translate-y-[-40%]"></div>
+            <div className="absolute hero-box h-50 w-70 min-[1800px]:h-80! min-[1800px]:blur-[150px]! min-[1800px]:w-70! right-0 translate-y-[-60%] top-1/2 translate-x-[-50%]"></div>
+          </div>
+        </div>
+
+
 
         <div className="container grid lg:grid-cols-2 xl:grid-cols-10 gap-10 2xl:gap-10 items-center ">
           <div className="xl:col-span-4 h-fit flex flex-col pt-4 sm:pt-8  ">
@@ -35,7 +43,7 @@ function NewHero() {
                 {HeroData.hero.badge}
               </span>
               <h1>{HeroData.hero.title}</h1>
-              <p className="leading-tight lg:max-w-[525px] sm:leading-relaxed text-sm sm:text-lg pt-[10px] sm:pt-[18px] text-[#393939] text-left">
+              <p className="leading-tight lg:max-w-131.25 sm:leading-relaxed text-sm sm:text-lg pt-2.5 sm:pt-4.5 text-[#393939] text-left">
                 {HeroData.hero.description}
               </p>
               <div className="py-4">
@@ -79,7 +87,7 @@ function NewHero() {
                 <HoverButton
                   href="#plans"
                   aria-label="View available web hosting plans"
-                  className="rounded-lg bg-gradient-to-br! from-[#1A326D] to-[#045DC3] text-white"
+                  className="rounded-lg bg-linear-to-br! from-[#1A326D] to-[#045DC3] text-white"
                   variant="default"
                 >
                   View Plans
@@ -106,7 +114,7 @@ function NewHero() {
                   className="px-12 py-4 border-[#DEDEE2] bg-white rounded-xl border w-full"
                 />
                 <div className="absolute top-1/2 right-2 -translate-y-1/2">
-                <button className="bg-gradient-to-br! from-[#1A326D] to-[#045DC3] text-white py-2.5 px-4 rounded-lg">Search</button></div>
+                  <button className="bg-linear-to-br! from-[#1A326D] to-[#045DC3] text-white py-2.5 px-4 rounded-lg">Search</button></div>
               </div>
             </div>
           </div>

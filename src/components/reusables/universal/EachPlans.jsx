@@ -18,7 +18,7 @@ function EachPlans({
   height,
   primaryColor = "",
   chevronColor = "border-[#2267ee]",
-  activeBtn = " bg-gradient-to-r from-[#1A326D] to-[#045DC3] ",
+  activeBtn = " bg-linear-to-r from-[#1A326D] to-[#045DC3] ",
   inActiveBtn = "border-[#DADCE0] text-[#045DC3]",
   showRenew = true
 }) {

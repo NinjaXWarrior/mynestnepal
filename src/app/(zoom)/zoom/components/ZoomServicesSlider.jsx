@@ -230,7 +230,7 @@ const FeatureCard = ({ item }) => (
         className="object-cover pointer-events-none"
         draggable={false}
       />
-      <div className="absolute bottom-0 left-0 right-0 h-5 bg-gradient-to-t from-[#FAFAFB] to-transparent pointer-events-none" />
+      <div className="absolute bottom-0 left-0 right-0 h-5 bg-linear-to-t from-[#FAFAFB] to-transparent pointer-events-none" />
     </div>
 
     <div className="p-5 flex flex-col flex-grow mt-5">

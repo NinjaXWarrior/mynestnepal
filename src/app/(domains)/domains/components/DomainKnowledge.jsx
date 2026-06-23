@@ -46,7 +46,7 @@ function DomainKnowledgeSection() {
           {infoCardsData.map((card, index) => (
             <div key={index} className="flex flex-col group">
               {/* Graphic container with matching background/aspect ratio */}
-              <div className="relative w-full aspect-[4/3] rounded-2xl overflow-hidden mb-6 bg-gradient-to-b from-[#0B2558] to-[#0D4AA6]">
+              <div className="relative w-full aspect-[4/3] rounded-2xl overflow-hidden mb-6 bg-linear-to-b from-[#0B2558] to-[#0D4AA6]">
                 <Image
                   src={card.imageSrc}
                   alt={card.altText}

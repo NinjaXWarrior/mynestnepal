@@ -50,7 +50,7 @@ const Functionality = () => {
             </p>
           </div>
         </div>
-        <div className="lg:col-span-2 bg-gradient-to-br from-[#5B915E] to-[#3A733D] rounded-2xl flex flex-col justify-between p-6">
+        <div className="lg:col-span-2 bg-linear-to-br from-[#5B915E] to-[#3A733D] rounded-2xl flex flex-col justify-between p-6">
           <div className="flex flex-col text-white">
             <p
               className={
@@ -105,7 +105,7 @@ const Functionality = () => {
             />
           </div>
         </div>
-        <div className="lg:col-span-4 bg-gradient-to-br from-[#3B753E] via-[#4F834F] to-[#5C915F] rounded-2xl flex flex-col lg:flex-row justify-between">
+        <div className="lg:col-span-4 bg-linear-to-br from-[#3B753E] via-[#4F834F] to-[#5C915F] rounded-2xl flex flex-col lg:flex-row justify-between">
           {" "}
           <div className="py-6 pl-6 pr-6 lg:pr-0">
             <div className="flex flex-col justify-center h-full lg:pb-6 text-white">
@@ -165,7 +165,7 @@ const Functionality = () => {
             />
           </div>
         </div>
-        <div className="lg:col-span-2 bg-gradient-to-br from-[#5D9260] to-[#38723B] rounded-2xl flex flex-col justify-between p-6">
+        <div className="lg:col-span-2 bg-linear-to-br from-[#5D9260] to-[#38723B] rounded-2xl flex flex-col justify-between p-6">
           {" "}
           <div className="flex justify-center">
             <Image

@@ -38,7 +38,7 @@ export default function FeatureAccordian() {
       className="rounded-[30px] "
       textColor="text-black!"
       imageBg={"bg-gray-100"}
-      badgeClassName="bg-gradient-to-r from-[#0078D4]/30 to-[#BD75FD]/30"
+      badgeClassName="bg-linear-to-r from-[#0078D4]/30 to-[#BD75FD]/30"
     />
   );
 }

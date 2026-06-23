@@ -18,7 +18,7 @@ const features = [
     description:
       "Get fast, secure, and private internet access with NordVPN, trusted by millions worldwide and now available in Nepal.",
     image: "/images/optimized/nord-vpn/grid2.png",
-    bgColor: "bg-gradient-to-b from-[#0C0A0D] to-[#0C0A0D]",
+    bgColor: "bg-linear-to-b from-[#0C0A0D] to-[#0C0A0D]",
     textColor: "text-white",
     textDescColor: "text-white",
   },

@@ -12,7 +12,7 @@ const HostingCompany = () => {
 
   return (
     <div className="container my-12">
-      <div className="bg-gradient-to-br from-[#237AEE] to-[#3B58CE] rounded-2xl pt-6 sm:pt-10 md:pt-12">
+      <div className="bg-linear-to-br from-[#237AEE] to-[#3B58CE] rounded-2xl pt-6 sm:pt-10 md:pt-12">
         <div className="text-center space-y-2 p-6">
           <p
             className={`font-medium text-sm sm:text-base lg:leading-[22.4px] text-white/50 `}

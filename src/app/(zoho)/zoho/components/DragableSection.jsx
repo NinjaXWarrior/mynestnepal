@@ -328,7 +328,7 @@ export default function DashboardCustomizer() {
 
         {/* Floating Settings Button */}
         <div className="relative mt-8 flex justify-end">
-          <button className="w-12 h-12 bg-gradient-to-tr from-[#1e70d6] to-[#4fa3f7] rounded-full flex items-center justify-center text-white shadow-lg shadow-blue-200 hover:scale-105 transition-transform">
+          <button className="w-12 h-12 bg-linear-to-tr from-[#1e70d6] to-[#4fa3f7] rounded-full flex items-center justify-center text-white shadow-lg shadow-blue-200 hover:scale-105 transition-transform">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               fill="none"

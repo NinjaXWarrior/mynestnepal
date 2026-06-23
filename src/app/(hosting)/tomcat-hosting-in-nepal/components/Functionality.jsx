@@ -55,7 +55,7 @@ const Functionality = () => {
             </div>
           </div>
         </div>
-        <div className="lg:col-span-4 bg-gradient-to-br from-[#FF9D5F] to-[#FF4D4D] rounded-2xl p-6 flex flex-col lg:flex-row relative gap-8 overflow-hidden">
+        <div className="lg:col-span-4 bg-linear-to-br from-[#FF9D5F] to-[#FF4D4D] rounded-2xl p-6 flex flex-col lg:flex-row relative gap-8 overflow-hidden">
           <div className="flex justify-end items-center w-fit">
             <div>
               <Image
@@ -115,7 +115,7 @@ const Functionality = () => {
             </p>
           </div>
         </div>
-        <div className="lg:col-span-2 bg-gradient-to-b from-[#8486FF] to-[#7EC7FF] rounded-2xl flex flex-col">
+        <div className="lg:col-span-2 bg-linear-to-b from-[#8486FF] to-[#7EC7FF] rounded-2xl flex flex-col">
           {" "}
           <div className="p-6 flex flex-col text-white">
             <p

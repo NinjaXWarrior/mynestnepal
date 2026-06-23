@@ -49,7 +49,7 @@ const Hero = () => {
             <div className="flex flex-wrap items-center mt-6 gap-4">
               <Button
                 href="#program"
-                className="bg-gradient-to-r from-[#3160F0] to-[#4A84F1] text-white px-6 py-3 rounded-md font-medium"
+                className="bg-linear-to-r from-[#3160F0] to-[#4A84F1] text-white px-6 py-3 rounded-md font-medium"
               >
                 Check Plans
               </Button>

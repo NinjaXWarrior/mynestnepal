@@ -110,7 +110,7 @@ function NewHero() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 w-full mt-4">
 
           {/* Card 1 */}
-          <div className="bg-gradient-to-b from-[#0B41A8] to-[#062F87] rounded-[24px] p-8 text-center text-white flex flex-col items-center shadow-lg">
+          <div className="bg-linear-to-b from-[#0B41A8] to-[#062F87] rounded-[24px] p-8 text-center text-white flex flex-col items-center shadow-lg">
             <div className="w-20 h-20 mb-6 flex items-center justify-center relative">
               <Image
                 src={"/revamp/whois/search.webp"}

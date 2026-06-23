@@ -7,10 +7,10 @@ export const buttonBgColorMap = {
   "/zoom-partner-in-nepal/": "bg-linear-to-r from-[#1A326D]  to-[#045DC3]",
   "/microsoft-defender-in-nepal/": "bg-[#2A446F]",
   "/zoho-bigin/": "bg-white text-[#11474A]!",
-  "/microsoft-power-bi-in-nepal/": "bg-gradient-to-r from-[#FFAF0F] to-[#FF7605]",
+  "/microsoft-power-bi-in-nepal/": "bg-linear-to-r from-[#FFAF0F] to-[#FF7605]",
   "/zoho-partner-in-nepal/": " bg-[#0067FF]",
   "/microsoft-azure/": "bg-[#0078D4]",
-  default: "bg-gradient-to-br from-[#1A326D] to-[#045DC3]"
+  default: "bg-linear-to-br from-[#1A326D] to-[#045DC3]"
 };
 
 export const secondaryButtonBgColorMap = {
@@ -23,12 +23,12 @@ export const secondaryButtonBgColorMap = {
 
 export const dropdownBgColorMap = {
   "/aws/": "bg-[#FFF4ED]",
-  "/microsoft-office-ltsc/": "bg-gradient-to-br from-[#F0EDFF] via-[#EDF5FF] to-[#E6F2FF]",
-  "/zoom-partner-in-nepal/": "bg-gradient-to-br from-[#0C1B4C] to-[#11235C]",
+  "/microsoft-office-ltsc/": "bg-linear-to-br from-[#F0EDFF] via-[#EDF5FF] to-[#E6F2FF]",
+  "/zoom-partner-in-nepal/": "bg-linear-to-br from-[#0C1B4C] to-[#11235C]",
   "/microsoft-defender-in-nepal/": "bg-[#F0F4F8]",
-  "/zoho-bigin/": " bg-gradient-to-b from-[#14684E] to-[#103C46] sm:text-white",
-  "/microsoft-power-bi-in-nepal/": "bg-gradient-to-br from-[#FFF9E6] to-[#FFE6CC]",
-  "/zoho-partner-in-nepal/": "bg-gradient-to-b from-[#DDF7F2] to-[#EAF9F5] ",
+  "/zoho-bigin/": " bg-linear-to-b from-[#14684E] to-[#103C46] sm:text-white",
+  "/microsoft-power-bi-in-nepal/": "bg-linear-to-br from-[#FFF9E6] to-[#FFE6CC]",
+  "/zoho-partner-in-nepal/": "bg-linear-to-b from-[#DDF7F2] to-[#EAF9F5] ",
   "/google-cloud/": "bg-[#EBF1FF]",
   "/zoho-mail/": " bg-linear-to-l from-[#D5DBFD] via-white to-white",
   "/zoom/":"bg-[#0D1C4D]",

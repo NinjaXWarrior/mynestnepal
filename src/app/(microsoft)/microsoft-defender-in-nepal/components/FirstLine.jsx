@@ -35,7 +35,7 @@ const FirstLine = () => {
             objectFit="cover"
           />
         </div>
-        <div className="bg-gradient-to-br from-[#F07042] to-[#F3D582] rounded-2xl flex flex-col justify-between shadow-[0px_4px_40px_0px_#0000001A;]">
+        <div className="bg-linear-to-br from-[#F07042] to-[#F3D582] rounded-2xl flex flex-col justify-between shadow-[0px_4px_40px_0px_#0000001A;]">
           <div className="p-6">
             <p
               className={
@@ -63,7 +63,7 @@ const FirstLine = () => {
             />
           </div>
         </div>
-        <div className="bg-gradient-to-br from-[#3C8A94] to-[#47BDAD] rounded-2xl shadow-[0px_4px_40px_0px_#0000001A;] flex flex-col justify-between">
+        <div className="bg-linear-to-br from-[#3C8A94] to-[#47BDAD] rounded-2xl shadow-[0px_4px_40px_0px_#0000001A;] flex flex-col justify-between">
           <div className="p-6">
             <p
               className={
@@ -91,7 +91,7 @@ const FirstLine = () => {
             />
           </div>
         </div>
-        <div className="bg-gradient-to-br from-[#213945] to-[#3D5E6E] rounded-2xl shadow-[0px_4px_40px_0px_#0000001A;] flex flex-col justify-between">
+        <div className="bg-linear-to-br from-[#213945] to-[#3D5E6E] rounded-2xl shadow-[0px_4px_40px_0px_#0000001A;] flex flex-col justify-between">
           <div className="p-6">
             <p
               className={
@@ -118,7 +118,7 @@ const FirstLine = () => {
             />
           </div>
         </div>
-        <div className="bg-gradient-to-br from-[#0B4EA6] to-[#0275BE] rounded-2xl flex flex-col justify-between shadow-[0px_4px_40px_0px_#0000001A;]">
+        <div className="bg-linear-to-br from-[#0B4EA6] to-[#0275BE] rounded-2xl flex flex-col justify-between shadow-[0px_4px_40px_0px_#0000001A;]">
           <div className="p-6">
             <p
               className={

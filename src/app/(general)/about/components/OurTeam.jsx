@@ -207,7 +207,7 @@ const OurTeam = () => {
               objectFit="cover"
               className="absolute inset-0 "
             />
-            <div className="bg-gradient-to-t from-[rgba(0,0,0,0.9)] to-transparent h-[250px] lg:h-[350px] w-full relative z-[1] flex items-end justify-center group-hover:opacity-0 transition-all ease-in-out duration-300">
+            <div className="bg-linear-to-t from-[rgba(0,0,0,0.9)] to-transparent h-[250px] lg:h-[350px] w-full relative z-[1] flex items-end justify-center group-hover:opacity-0 transition-all ease-in-out duration-300">
               <div className="flex items-center text-white py-4 font-semibold text-[16px]">
                 {person.role}
               </div>

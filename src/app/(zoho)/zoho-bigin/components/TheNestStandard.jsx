@@ -2,7 +2,7 @@ import React from 'react';
 
 export default function AiFeatureSection() {
   return (
-    <section className="relative w-full container mx-auto my-8 overflow-hidden rounded-[40px] bg-gradient-to-b from-[#117C4E] to-[#0A4B30] text-white px-6 py-16 md:py-24 text-center">
+    <section className="relative w-full container mx-auto my-8 overflow-hidden rounded-[40px] bg-linear-to-b from-[#117C4E] to-[#0A4B30] text-white px-6 py-16 md:py-24 text-center">
       
       {/* Subtle top light ray/radial glow effect matching image_b201a5.jpg */}
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(255,255,255,0.15)_0%,transparent_60%)] pointer-events-none" />
@@ -37,7 +37,7 @@ export default function AiFeatureSection() {
       </div>
 
       {/* Main Interactive Dashboard Module Mockup */}
-      <div className="relative z-10 mt-16 max-w-4xl mx-auto bg-gradient-to-br from-[#0B251A] to-[#0A2030] rounded-3xl p-6 md:p-10 border border-white/10 text-left shadow-2xl overflow-hidden min-h-[520px] md:min-h-[580px]">
+      <div className="relative z-10 mt-16 max-w-4xl mx-auto bg-linear-to-br from-[#0B251A] to-[#0A2030] rounded-3xl p-6 md:p-10 border border-white/10 text-left shadow-2xl overflow-hidden min-h-[520px] md:min-h-[580px]">
         
         {/* Sub-navigation link / header inside mock */}
         <div className="border-b border-emerald-900/40 pb-4 mb-6">
@@ -104,7 +104,7 @@ export default function AiFeatureSection() {
             {/* Popover Header */}
             <div className="flex items-center justify-between border-b border-gray-100 pb-2.5">
               <div className="flex items-center gap-2">
-                <span className="bg-gradient-to-r from-cyan-400 to-blue-500 text-white font-black px-1.5 py-0.5 rounded text-[10px]">Zia</span>
+                <span className="bg-linear-to-r from-cyan-400 to-blue-500 text-white font-black px-1.5 py-0.5 rounded text-[10px]">Zia</span>
                 <h4 className="font-bold text-sm text-gray-900">Writing Assistant</h4>
               </div>
               <div className="flex items-center gap-2 text-gray-400 text-xs">
@@ -116,7 +116,7 @@ export default function AiFeatureSection() {
 
             {/* User prompt message bubble */}
             <div className="flex items-start gap-2.5">
-              <div className="w-6 h-6 rounded-full bg-gradient-to-tr from-pink-400 to-indigo-500 overflow-hidden flex-shrink-0">
+              <div className="w-6 h-6 rounded-full bg-linear-to-tr from-pink-400 to-indigo-500 overflow-hidden flex-shrink-0">
                 <img 
                   src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=80&h=80&q=80" 
                   alt="User avatar" 

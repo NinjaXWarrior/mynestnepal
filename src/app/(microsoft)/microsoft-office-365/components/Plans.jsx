@@ -124,7 +124,7 @@ function Plans() {
                 <div
                   className={
                     billingCycle === "annually"
-                      ? "whitespace-nowrap py-2 px-4 rounded-[36px] bg-gradient-to-r from-[#1A326D] to-[#045DC3] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[16px] font-[500] md:font-bold"
+                      ? "whitespace-nowrap py-2 px-4 rounded-[36px] bg-linear-to-r from-[#1A326D] to-[#045DC3] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[16px] font-[500] md:font-bold"
                       : "whitespace-nowrap py-2 px-4 rounded-[36px] transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[16px] font-[500] md:font-bold"
                   }
                   onClick={() => setBillingCycle("annually")}

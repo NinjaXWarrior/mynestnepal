@@ -46,7 +46,7 @@ export default function GradientWrapper({
                 </div>
             )}
             
-            {whiteOverlay && <div className="absolute inset-0 bg-gradient-to-t from-white -z-10"></div>}
+            {whiteOverlay && <div className="absolute inset-0 bg-linear-to-t from-white -z-10"></div>}
             
             <div className="relative z-10">
                 {children}

@@ -23,7 +23,12 @@ function NewHero() {
       </Suspense>
 
       <div className="relative   overflow-hidden lg:overflow-visible  mb-12 lg:mb-0">
-        <div className="absolute hero-box left-[-10%] top-1/2 -translate-y-1/2"></div>
+            <div className="absolute left-0 right-0 bottom-0 top-0 max-w-screen ">
+          <div className="h-full w-full relative">
+            <div className="absolute hero-box h-50 w-70 min-[1800px]:h-80! min-[1800px]:blur-[150px]! min-[1800px]:w-70! left-[-10%] top-1/2 translate-y-[-40%]"></div>
+            <div className="absolute hero-box h-50 w-70 min-[1800px]:h-80! min-[1800px]:blur-[150px]! min-[1800px]:w-70! right-0 translate-y-[-60%] top-1/2 translate-x-[-50%]"></div>
+          </div>
+        </div>
 
         <div className="container grid lg:grid-cols-2 xl:grid-cols-10 gap-10 2xl:gap-10 items-center ">
           <div className="xl:col-span-4 h-fit flex flex-col pt-4 sm:pt-8  ">

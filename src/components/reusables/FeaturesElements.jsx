@@ -22,7 +22,7 @@ const FeaturesElements = ({ badge, items,bgImage = [] }) => {
             {items.map((item, index) => (
               <div
                 key={item.id}
-                className="relative rounded-2xl overflow-hidden bg-gradient-to-b from-[#c8d8f8] to-[#a8c4f8] flex items-center justify-center p-3"
+                className="relative rounded-2xl overflow-hidden bg-linear-to-b from-[#c8d8f8] to-[#a8c4f8] flex items-center justify-center p-3"
               >
                 {index < items.length - 1 && (
                   <div className="hidden lg:block absolute right-0 top-1/2 -translate-y-1/2 translate-x-1/2 z-10 w-6">
@@ -58,7 +58,7 @@ const FeaturesElements = ({ badge, items,bgImage = [] }) => {
           {/* Mobile: image then content per item */}
           {items.map((item) => (
             <div key={item.id} className="flex flex-col gap-4 lg:hidden">
-              <div className="relative rounded-2xl overflow-hidden bg-gradient-to-b from-[#c8d8f8] to-[#a8c4f8] flex items-center justify-center p-3">
+              <div className="relative rounded-2xl overflow-hidden bg-linear-to-b from-[#c8d8f8] to-[#a8c4f8] flex items-center justify-center p-3">
                 <Image
                   src={item.image}
                   alt={item.title}

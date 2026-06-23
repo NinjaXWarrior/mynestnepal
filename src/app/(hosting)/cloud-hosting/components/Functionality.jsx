@@ -82,7 +82,7 @@ const Functionality = () => {
           {features.map((feature, index) => (
             <div
               key={index}
-              className="bg-gradient-to-b from-[#FFFFFFE5] to-[#FFFFFF00] border-[1px] border-[#E9E9E9] p-6 rounded-2xl flex flex-col justify-between"
+              className="bg-linear-to-b from-[#FFFFFFE5] to-[#FFFFFF00] border-[1px] border-[#E9E9E9] p-6 rounded-2xl flex flex-col justify-between"
             >
               <div className="">
                 <p

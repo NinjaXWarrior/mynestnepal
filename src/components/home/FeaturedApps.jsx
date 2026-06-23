@@ -187,7 +187,7 @@ export default function DjangoHosting() {
           {/* Top Filter Bar */}
           <ToggleGroup
             type="single"
-            className="bg-[linear-gradient(116deg,#1A326D_28.88%,#045DC3_98.12%)] w-fit  p-1.5 rounded-lg flex flex-wrap items-center gap-1 md:gap-2 "
+            className="bg-[linear-gradient(116deg,#1A326D_28.88%,#045DC3_98.12%)] w-fit ml-auto p-1.5 rounded-lg flex flex-wrap items-center gap-1 md:gap-2 "
             value={activeTab}
             onValueChange={(value) => value && setActiveTab(value)}
           >

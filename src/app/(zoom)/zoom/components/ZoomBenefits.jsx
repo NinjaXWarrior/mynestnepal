@@ -533,7 +533,7 @@ export default function ZoomPlansBenefits() {
               className="flex flex-col items-start space-y-4 max-w-sm"
             >
               {/* Rounded light grey/blue squircle icon frame */}
-              <div className="w-14 h-14 bg-gradient-to-br from-gray-50 to-slate-100 rounded-[18px] flex items-center justify-center border border-gray-200/60 shadow-[inset_0_1px_2px_rgba(255,255,255,0.8),0_4px_12px_rgba(0,0,0,0.03)]">
+              <div className="w-14 h-14 bg-linear-to-br from-gray-50 to-slate-100 rounded-[18px] flex items-center justify-center border border-gray-200/60 shadow-[inset_0_1px_2px_rgba(255,255,255,0.8),0_4px_12px_rgba(0,0,0,0.03)]">
                 {benefit.icon}
               </div>
 

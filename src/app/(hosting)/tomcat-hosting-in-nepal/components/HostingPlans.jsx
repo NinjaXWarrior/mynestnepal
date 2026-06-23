@@ -125,9 +125,9 @@ export default function HostingPlans() {
   };
 
   return (
-    <>
+    <div className="bg-[#F8F9FA] xl:py-10">
       {/* Region Toggle - placed above the reusable pricing table */}
-      <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
+      <div className="flex items-center justify-center w-full mt-12 pb-10  relative">
         <div className="flex bg-transparent border border-gray-300 rounded-[46px] px-1 py-1 font-normal text-[13px] md:text-[14px] relative items-center justify-center">
           {["eu-intel", "eu-us-amd", "ap-amd"].map((region) => (
             <div
@@ -161,7 +161,8 @@ export default function HostingPlans() {
         hideBillingToggle={true}
         featuredPlanSlug="" // no featured plan
         getBuyLink={getBuyLink}
+        containerClassName={""}
       />
-    </>
+    </div>
   );
 }

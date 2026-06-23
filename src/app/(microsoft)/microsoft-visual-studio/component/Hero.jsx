@@ -102,7 +102,7 @@ export default function Hero() {
       </div>
 
       <div className="xl:col-span-6 hidden xl:grid grid-cols-1 md:grid-cols-2 gap-5">
-        <div className="bg-gradient-to-b from-[#9C88FF] to-[#D3BEF0] rounded-xl flex flex-col relative">
+        <div className="bg-linear-to-b from-[#9C88FF] to-[#D3BEF0] rounded-xl flex flex-col relative">
           <div className="absolute flex left-8 top-5">
             <Image
               width={290}

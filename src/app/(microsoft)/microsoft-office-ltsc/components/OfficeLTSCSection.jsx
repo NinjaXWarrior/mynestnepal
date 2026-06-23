@@ -25,8 +25,8 @@ export default function OfficeLTSCSection() {
         <div className="relative w-full aspect-[16/10] max-w-4xl bg-white/40 backdrop-blur-md rounded-3xl  group overflow-hidden">
 
           {/* Glowing Animated Gradient Background (Simulating the video/demo) */}
-          <div className="relative w-full h-full rounded-[20px] overflow-hidden bg-gradient-to-tr from-[#dae4ff] via-[#cbd5ff] to-[#ffdce2]">
-            <div className={`absolute inset-0 bg-gradient-to-bl from-[#ffccd5] via-[#b9c9ff] to-[#e8f0ff] opacity-70 mix-blend-multiply blur-2xl transition-transform duration-[8000ms] ease-in-out ${isPlaying ? 'animate-pulse scale-110 rotate-6' : 'scale-100'}`} />
+          <div className="relative w-full h-full rounded-[20px] overflow-hidden bg-linear-to-tr from-[#dae4ff] via-[#cbd5ff] to-[#ffdce2]">
+            <div className={`absolute inset-0 bg-linear-to-bl from-[#ffccd5] via-[#b9c9ff] to-[#e8f0ff] opacity-70 mix-blend-multiply blur-2xl transition-transform duration-[8000ms] ease-in-out ${isPlaying ? 'animate-pulse scale-110 rotate-6' : 'scale-100'}`} />
 
             {/* Soft inner glow accents */}
             <div className="absolute top-1/4 left-1/3 w-3/5 h-1/2 bg-blue-400/40 rounded-full blur-[80px]" />

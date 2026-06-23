@@ -151,6 +151,22 @@ const ReusablePricing = ({
           </p>
         </div>
 
+
+             {scrollSnaps.length > 1 && (
+            <div className="flex justify-center my-6 mt-10 gap-2" role="tablist">
+              {scrollSnaps.map((_, index) => (
+                <button
+                  key={index}
+                  onClick={() => scrollTo(index)}
+                  className={`h-2 rounded-full transition-all ${
+                    index === selectedIndex ? "bg-[#2F487F] w-14" : "bg-[#2F487F]/20 w-8"
+                  }`}
+                  aria-label={`Go to slide ${index + 1}`}
+                />
+              ))}
+            </div>
+          )}
+
         {/* Billing Toggle + Money‑back / Support */}
         <div className="flex justify-between mb-4 mt-8 items-center gap-10 flex-wrap">
           <div className="flex gap-4 items-center flex-wrap">
@@ -177,7 +193,7 @@ const ReusablePricing = ({
                   className={cn(
                     "whitespace-nowrap py-2 px-4 rounded-[36px] transition-all duration-300 cursor-pointer text-[16px] font-medium md:font-bold",
                     billingCycle === "annually"
-                      ? "bg-gradient-to-r from-[#1A326D] to-[#045DC3] text-white"
+                      ? "bg-linear-to-r from-[#1A326D] to-[#045DC3] text-white"
                       : "hover:bg-gray-100/75"
                   )}
                 >
@@ -188,7 +204,7 @@ const ReusablePricing = ({
                   className={cn(
                     "whitespace-nowrap py-2 px-4 rounded-[36px] transition-all duration-300 cursor-pointer text-[16px] font-medium md:font-bold",
                     billingCycle === "triennially"
-                      ? "bg-gradient-to-r from-[#1A326D] to-[#045DC3] text-white"
+                      ? "bg-linear-to-r from-[#1A326D] to-[#045DC3] text-white"
                       : "hover:bg-gray-100/75"
                   )}
                 >
@@ -207,15 +223,18 @@ const ReusablePricing = ({
         {/*  or only on small/medium if ≤4                */}
         {/* ============================================= */}
         <div className={cn(totalPlans > 4 ? "block" : "lg:hidden", "mt-6")}>
+
+     
+
           <div className="overflow-hidden" ref={emblaRef}>
-            <div className="flex">
+            <div className="flex ">
               {plans.map((plan) => {
                 const isFeatured = plan.slug === featuredPlanSlug;
                 const offerActive = refFrom === activeOffer;
                 return (
                   <div
                     key={plan.slug}
-                    className="flex-[0_0_100%] min-w-0 md:flex-[0_0_50%] lg:flex-[0_0_25%]"
+                    className="flex-[0_0_100%] rounded-2xl bg-white min-w-0 md:flex-[0_0_50%] lg:flex-[0_0_25%]"
                   >
                     <EachPlans
                       height=""
@@ -256,20 +275,7 @@ const ReusablePricing = ({
             </div>
           </div>
 
-          {scrollSnaps.length > 1 && (
-            <div className="flex justify-center mt-4 gap-2" role="tablist">
-              {scrollSnaps.map((_, index) => (
-                <button
-                  key={index}
-                  onClick={() => scrollTo(index)}
-                  className={`h-2 rounded-full transition-all ${
-                    index === selectedIndex ? "bg-black w-14" : "bg-black/25 w-8"
-                  }`}
-                  aria-label={`Go to slide ${index + 1}`}
-                />
-              ))}
-            </div>
-          )}
+          
         </div>
 
         {/* ============================================= */}

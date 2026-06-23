@@ -64,7 +64,7 @@ const ThreatStats = () => {
               />
 
               {/* Subtle dark gradient so text stays legible */}
-              <div className="absolute inset-0 bg-gradient-to-t from-[#040f20]/80 via-[#040f20]/20 to-transparent" />
+              <div className="absolute inset-0 bg-linear-to-t from-[#040f20]/80 via-[#040f20]/20 to-transparent" />
 
               {/* ── CARD 1: LINE-ARC ── */}
               {card.cardType === "line-arc" && (

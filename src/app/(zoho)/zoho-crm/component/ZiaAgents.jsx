@@ -48,7 +48,7 @@ export default function ZiaAgentsSection() {
       <div className="relative w-full max-w-5xl mx-auto px-2 sm:px-6">
 
         {/* Decorative Ambient Background Glow matching the image */}
-        <div className="absolute inset-0 bg-gradient-to-tr from-blue-300 via-purple-200 to-pink-200 opacity-60 rounded-2xl md:rounded-3xl blur-xl pointer-events-none transform scale-[0.98]" />
+        <div className="absolute inset-0 bg-linear-to-tr from-blue-300 via-purple-200 to-pink-200 opacity-60 rounded-2xl md:rounded-3xl blur-xl pointer-events-none transform scale-[0.98]" />
 
         {/* The Single Image Dashboard Container */}
         <div className="">

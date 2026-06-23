@@ -104,7 +104,7 @@ function NewHero() {
               <Image
                 width={1290}
                 height={987}
-                src="/revamp/web-hosting/webhosting.webp"
+                src="/revamp/python/python.webp"
                 alt="Illustration of a woman showcasing web hosting services"
                 className="object-contain h-[85%] xl:h-full xl:object-cover relative z-15"
                 priority
