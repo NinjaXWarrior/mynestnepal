@@ -50,7 +50,7 @@ const NewHero = () => {
       href: "#plans",
       ariaLabel: "View available web hosting plans",
       className:
-        "bg-[#DC2022] text-white hover:opacity-70 active:scale-95 rounded-lg text-xs sm:text-sm md:text-base px-4 py-2 md:px-6 md:py-3 shadow-sm transition-all duration-200",
+        "bg-[#DC2022] text-white active:scale-95 rounded-lg",
     },
 
     // Secondary Call-to-Action Button
@@ -60,7 +60,7 @@ const NewHero = () => {
       href: "#contact",
       ariaLabel: "Get a service quotation",
       className:
-        "border-2 border-black text-black  active:scale-95 rounded-lg text-xs sm:text-sm md:text-base px-3 py-2 md:px-4 md:py-3 transition-all duration-200",
+        "text-black bg-white active:scale-95 rounded-lg border-none",
     },
   };
 
@@ -73,7 +73,7 @@ const NewHero = () => {
         </div>
 
         {/* Right Image Column */}
-        <div className="relative h-fit w-full items-start lg:col-span-3 mb-4 sm:mb-6 lg:mb-0 z-20">
+        <div className="relative h-fit w-full items-start lg:col-span-3 mb-4 sm:mb-6 lg:mb-0 z-5">
           <div className="w-full max-w-md mx-auto sm:max-w-xl md:max-w-2xl lg:max-w-none">
             <Image
               src="/revamp/zoho/zohohero.webp"

@@ -118,10 +118,10 @@ export default function DulyNoted() {
 
                 {/* ── SLIDE 3 ── */}
                 <section
-                    className="relative bg-linear-to-br from-amber-50/40 via-white to-purple-50/40 flex items-center justify-center py-16 px-4 sm:px-6 lg:px-8 overflow-hidden shrink-0 w-full snap-start"
+                    className="relative flex items-center justify-center py-16 px-4 sm:px-6 lg:px-8 overflow-hidden shrink-0 w-full snap-start"
                 >
-                    <div className="absolute top-1/4 -left-20 w-96 h-96 bg-amber-200/30 rounded-full blur-3xl pointer-events-none" />
-                    <div className="absolute bottom-10 -right-20 w-96 h-96 bg-indigo-100/40 rounded-full blur-3xl pointer-events-none" />
+                    {/* <div className="absolute top-1/4 -left-20 w-96 h-96 bg-amber-200/30 rounded-full blur-3xl pointer-events-none" />
+                    <div className="absolute bottom-10 -right-20 w-96 h-96 bg-indigo-100/40 rounded-full blur-3xl pointer-events-none" /> */}
 
                     <div className="container grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-24 items-center relative z-10">
                         <div className="lg:col-span-5 aspect-square relative max-w-140">

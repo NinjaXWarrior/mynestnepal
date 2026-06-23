@@ -191,20 +191,7 @@ z"/>
   ];
 
   return (
-    <section className="relative w-full mi  flex items-center overflow-hidden px-6 py-2 lg:py-4 md:px-16 lg:px-24 ">
-
-      {/* <div className="absolute inset-0">
-        <div className="h-full w-full relative">
-          <Image
-            src="/revamp/zoho/gradient.webp"
-            alt="Zoho Partners Background"
-            layout="fill"
-            objectFit="cover"
-            className="object-cover  select-none pointer-events-none"
-          />
-        </div>
-      </div> */}
-
+    <section className="relative w-full flex items-center overflow-hidden py-2 lg:py-4">
       <div className="container mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
 
         {/* Left Side: Content Column */}
@@ -218,15 +205,15 @@ z"/>
           </h1>
 
           <p className="text-[#282828] text-sm sm:text-lg leading-relaxed max-w-xl font-normal">
-           As an authorized Zoho partner, Nest Nepal improves digital business operations by providing implementation, licensing, customization, and 24/7 local support.
+            As an authorized Zoho partner, Nest Nepal improves digital business operations by providing implementation, licensing, customization, and 24/7 local support.
           </p>
 
           <div className="flex flex-wrap gap-3 md:gap-4 items-start justify-start mb-5 mt-2">
             <HoverButton
-              href="#all-products" 
+              href="#all-products"
               className="inline-flex items-center justify-center font-medium text-sm sm:text-base px-4 py-2 sm:px-5 sm:py-2.5 rounded-md bg-[#0067FF] text-white"
             >
-                View all our products
+              View all our products
             </HoverButton>
 
             <HoverButton

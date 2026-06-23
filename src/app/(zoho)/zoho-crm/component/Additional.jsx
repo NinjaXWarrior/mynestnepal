@@ -1,3 +1,4 @@
+import HoverButton from '@/components/ui/HoverButton';
 import React, { useState } from 'react';
 
 export default function AdditionalPurchases() {
@@ -218,17 +219,15 @@ export default function AdditionalPurchases() {
     ];
 
     return (
-        <div className="rounded-2xl rounded-tl-none bg-white p-4  antialiased text-gray-800">
+        <div className="rounded-2xl rounded-tl-none bg-white p-1 lg:p-4 antialiased text-gray-800">
             <div className=" mx-auto space-y-4">
-
-
                 {/* Storage Add-ons Section */}
                 <div className="grid grid-cols-1 lg:grid-cols-5 gap-6">
 
                     {/* Zoho Mail Storage Add-on Card */}
                     <div className="lg:col-span-3 bg-white border border-gray-100 rounded-xl p-6 shadow- flex flex-col justify-between relative">
                         <div className="flex items-center justify-center gap-4 mb-6">
-                            <p className="font-semibold text-gray-800 text-[20px]! text-center! w-fit">Zoho WorkDrive Storage Add-on</p>
+                            <p className="font-medium text-[#000000] text-[20px]! text-center! w-fit">Zoho WorkDrive Storage Add-on</p>
                             <span className="text-gray-400 text-xs cursor-pointer bg-gray-100 rounded-full w-4 h-4 flex items-center justify-center font-serif">i</span>
                         </div>
 
@@ -249,29 +248,29 @@ export default function AdditionalPurchases() {
                         </div>
 
                         <div className="text-center mt-auto">
-                            <div className="text-[#0066ff] font-extrabold text-3xl flex items-baseline justify-center">
+                            <div className="text-[#0780F8] font-bold text-2xl flex items-baseline justify-center">
                                 <span>NRP</span>
                                 <span className="text-4xl ml-0.5">1</span>
                             </div>
-                            <p className="text-xs text-gray-500 font-medium mt-1">/year for {mailStorage}GB</p>
+                            <p className="text-sm text-[#000000] font-medium mt-1">/year for {mailStorage}GB</p>
                         </div>
                     </div>
 
                     {/* Zoho WorkDrive Storage Add-on Card */}
-                    <div className="lg:col-span-2 bg-white border border-gray-100 rounded-xl p-6 shadow-">
+                    <div className="lg:col-span-2 bg-white border border-gray-100 rounded-xl p-6">
                         <div className="flex items-center justify-center gap-4 mb-6">
-                            <p className="font-semibold text-gray-800 text-[20px]! text-center! w-fit">Zoho WorkDrive Storage Add-on</p>
-                            <span className="text-gray-400 text-xs cursor-pointer bg-gray-100 rounded-full w-4 h-4 flex items-center justify-center font-serif">i</span>
+                            <p className="font-medium text-[#000000] text-[20px]! text-center! w-fit">Zoho WorkDrive Storage Add-on</p>
+                            <span className="text-[#000000] text-xs cursor-pointer bg-white rounded-full w-4 h-4 flex items-center justify-center font-serif">i</span>
                         </div>
 
-                        <table className="w-full text-sm text-left text-gray-600">
+                        <table className="w-full text-sm text-left text-[#000000">
                             <thead>
-                                <tr className="text-gray-400 font-normal text-xs border-none">
+                                <tr className="font-normal text-lg border-none">
                                     <th className="pb-4 font-medium">Storage</th>
                                     <th className="pb-4 font-medium text-right">Price/year</th>
                                 </tr>
                             </thead>
-                            <tbody className="divide-y divide-gray-50 font-medium text-gray-700">
+                            <tbody className="divide-y divide-gray-50 font-medium text-base">
                                 <tr>
                                     <td className="py-2">100GB</td>
                                     <td className="py-2 text-right">NRP144</td>
@@ -288,31 +287,32 @@ export default function AdditionalPurchases() {
                 {/* Main Grid of App Add-ons */}
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
                     {addOns.map((addon, index) => (
-                        <div key={index} className="bg-white border border-gray-100 rounded-xl p-6 shadow- flex flex-col justify-between items-start space-y-5 hover:shadow-md transition-shadow duration-200">
+                        <div key={index} className="bg-white border border-gray-100 rounded-xl p-6 shadow- flex flex-col justify-between items-start space-y-5">
                             <div className="flex items-start space-x-4 w-full">
-                                <div className="bg-gray-50 p-3 rounded-xl flex-shrink-0">
+                                <div className="bg-[#F3F3F4] p-3 rounded-xl flex-shrink-0">
                                     {addon.icon}
                                 </div>
-                                <div className="space-y-1">
-                                    <h3 className="font-semibold text-gray-800 text-[15px] tracking-tight">{addon.title}</h3>
-                                    <p className="text-xs text-gray-500 leading-relaxed font-normal">{addon.desc}</p>
+                                <div className="space-y-1 text-[#000000]">
+                                    <h3 className="font-medium text-base sm:text-lg tracking-tight">{addon.title}</h3>
+                                    <p className="text-sm leading-relaxed font-normal">{addon.desc}</p>
+
+                                    <HoverButton className="w-fit mt-3 bg-[#0A81FC] hover:[#0A81FC] text-white text-xs font-semibold px-4! py-1.5! rounded-full!">
+                                        Contact Sales
+                                    </HoverButton>
                                 </div>
                             </div>
-                            <button className="w-fit bg-[#0066ff] hover:bg-blue-600 text-white text-xs font-semibold px-4 py-2 rounded-md transition-colors duration-150 shadow-">
-                                Contact Sales
-                            </button>
                         </div>
                     ))}
                 </div>
 
                 {/* Back Button Footer */}
                 <div className="flex justify-center pt-4">
-                    <button className="flex items-center space-x-2 text-[#0066ff] border border-blue-200 hover:bg-blue-50/50 bg-white px-5 py-2 rounded-full text-xs font-semibold shadow- transition-all duration-150">
+                    <HoverButton className="flex items-center space-x-2 text-[#0780F8] border border-[#0780F8] bg-tranparent px-5! py-2! rounded-full text-base font-bold">
                         <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
                             <path strokeLinecap="round" strokeLinejoin="round" d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18" />
                         </svg>
                         <span>Back to pricing plans</span>
-                    </button>
+                    </HoverButton>
                 </div>
 
             </div>

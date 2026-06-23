@@ -52,7 +52,6 @@ export default async function page() {
       <TrustedBy />
       <BillingCycleProvider>
         <Suspense>
-
           <Plans />
         </Suspense>
       </BillingCycleProvider>
