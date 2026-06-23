@@ -63,8 +63,8 @@ export default function ZoomServicesSection() {
 
   const services = [
     {
-      title: "Video Meetings ",
-      description: "Host secure HD video meetings with screen sharing, breakout rooms, and collaboration tools designed for seamless communication across teams and locations. ",
+      title: "Live Chat",
+      description: "Resolve user questions fast and coordinate team communication using direct, real-time messaging on any device.",
       icon: (
         <svg width="30" height="30" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
           <g clipPath="url(#clip0_57024_5261)">
@@ -84,8 +84,8 @@ export default function ZoomServicesSection() {
       )
     },
     {
-      title: "Team Chat ",
-      description: "Stay connected through real-time messaging, file sharing, and group conversations that keep teams aligned and improve daily collaboration.",
+      title: " Automated Captioning",
+      description: "Enable automatic, real-time captioning during active video sessions to improve meeting accessibility easily.",
       icon: (
         <svg width="30" height="30" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
           <g clipPath="url(#clip0_57024_5272)">
@@ -105,8 +105,8 @@ export default function ZoomServicesSection() {
       )
     },
     {
-      title: "Voice Calls & Phone ",
-      description: "Make and receive business calls with Zoom Phone, featuring clear audio quality, call routing, voicemail, and unified communication across devices.",
+      title: "Video Management",
+      description: "Centralize, brand, and track all your corporate video files securely to manage your organizational assets now.",
       icon: (
         <svg width="30" height="30" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
           <g clipPath="url(#clip0_57024_5283)">
@@ -126,8 +126,8 @@ export default function ZoomServicesSection() {
       )
     },
     {
-      title: "Mail & Calendar ",
-      description: "Manage business communication and scheduling efficiently with integrated email and calendar tools that keep meetings, invites, and workflows organized.",
+      title: "Notes",
+      description: "Create, format, and share clean text documents during your meetings without switching out of your active app.",
       icon: (
         <svg width="30" height="30" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
           <g clipPath="url(#clip0_57024_5294)">
@@ -147,8 +147,8 @@ export default function ZoomServicesSection() {
       )
     },
     {
-      title: "Smart Scheduling ",
-      description: "Simplify meeting scheduling with automated booking tools, availability syncing, and calendar integration to save time and reduce manual coordination.",
+      title: "Mail & Calendar ",
+      description: "Sync your company email and calendar into one single view to easily manage your schedules and daily tasks now.",
       icon: (
         <svg width="30" height="30" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
           <g clipPath="url(#clip0_57024_5305)">
@@ -168,8 +168,8 @@ export default function ZoomServicesSection() {
       )
     },
     {
-      title: "Zoom Clips ",
-      description: "Create and share short video clips for updates, training, and communication, making collaboration faster and more engaging across teams.",
+      title: "Visitor Management",
+      description: "Simplify office guest check-ins, print secure digital badges, and notify employees about mail arrivals.",
       icon: (
         <svg width="30" height="30" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
           <g clipPath="url(#clip0_57024_5316)">
@@ -195,8 +195,8 @@ export default function ZoomServicesSection() {
       )
     },
     {
-      title: "Video Meetings Layer 2",
-      description: "Host secure HD video meetings with screen sharing, breakout rooms, and collaboration tools designed for seamless communication across teams and locations. ",
+      title: " Clips",
+      description: "Record and share short video messages with colleagues to explain tasks without hosting long visual meetings.",
       icon: (
         <svg width="30" height="30" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
           <g clipPath="url(#clip0_57024_5261)">
@@ -216,8 +216,8 @@ export default function ZoomServicesSection() {
       )
     },
     {
-      title: "Team Chat Layer 2",
-      description: "Stay connected through real-time messaging, file sharing, and group conversations that keep teams aligned and improve daily collaboration.",
+      title: "Workspace Reservation",
+      description: "Book empty desks, reserve private conference rooms, and view interactive office floor maps directly online.",
       icon: (
         <svg width="30" height="30" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
           <g clipPath="url(#clip0_57024_5272)">
@@ -237,8 +237,74 @@ export default function ZoomServicesSection() {
       )
     },
     {
-      title: "Voice Calls & Phone Layer 2",
-      description: "Make and receive business calls with Zoom Phone, featuring clear audio quality, call routing, voicemail, and unified communication across devices.",
+      title: "Breakout Rooms",
+      description: "Split large conference sessions into small, focused discussion rooms to encourage team brainstorming fast.",
+      icon: (
+        <svg width="30" height="30" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <g clipPath="url(#clip0_57024_5283)">
+            <mask id="mask0_57024_5283" style={{ maskType: "luminance" }} maskUnits="userSpaceOnUse" x="0" y="0" width="22" height="22">
+              <path d="M0 0H22V22H0V0Z" fill="white" />
+            </mask>
+            <g mask="url(#mask0_57024_5283)">
+              <path d="M22 15.813V17.875C21.999 18.9641 21.5674 20.0086 20.7993 20.7808C20.0313 21.553 18.9891 21.9901 17.9 21.997V22L17.88 21.999L17.87 22V21.998C8.00701 21.981 0.0150065 14.003 6.48476e-06 4.155C-0.00399352 1.871 1.84301 7.27338e-07 4.13001 7.27338e-07H6.19601C6.5574 -0.000262012 6.91532 0.0706604 7.2493 0.208719C7.58329 0.346777 7.88682 0.549267 8.14255 0.804628C8.39828 1.05999 8.60121 1.36322 8.73976 1.69701C8.8783 2.0308 8.94974 2.3886 8.95001 2.75V4.36C8.95001 5.09 8.66001 5.79 8.14301 6.306L6.70001 7.748C6.40901 8.038 6.30501 8.48 6.46301 8.859C7.72018 11.8775 10.1184 14.2776 13.136 15.537C13.516 15.695 13.96 15.592 14.251 15.301L15.686 13.868C16.2026 13.352 16.9029 13.0622 17.633 13.062H19.247C19.6084 13.0619 19.9663 13.1329 20.3002 13.2711C20.6342 13.4093 20.9376 13.6119 21.1933 13.8673C21.4489 14.1228 21.6517 14.4261 21.7901 14.7599C21.9286 15.0938 21.9999 15.4516 22 15.813Z" fill="#0B5CFF" />
+            </g>
+          </g>
+          <defs>
+            <clipPath id="clip0_57024_5283">
+              <rect width="22" height="22" fill="white" />
+            </clipPath>
+          </defs>
+        </svg>
+      )
+    },
+
+    {
+      title: "Canvas",
+      description: "Collaborate on custom content layouts, charts, and diagrams built dynamically for modern group workflows.",
+      icon: (
+        <svg width="30" height="30" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <g clipPath="url(#clip0_57024_5283)">
+            <mask id="mask0_57024_5283" style={{ maskType: "luminance" }} maskUnits="userSpaceOnUse" x="0" y="0" width="22" height="22">
+              <path d="M0 0H22V22H0V0Z" fill="white" />
+            </mask>
+            <g mask="url(#mask0_57024_5283)">
+              <path d="M22 15.813V17.875C21.999 18.9641 21.5674 20.0086 20.7993 20.7808C20.0313 21.553 18.9891 21.9901 17.9 21.997V22L17.88 21.999L17.87 22V21.998C8.00701 21.981 0.0150065 14.003 6.48476e-06 4.155C-0.00399352 1.871 1.84301 7.27338e-07 4.13001 7.27338e-07H6.19601C6.5574 -0.000262012 6.91532 0.0706604 7.2493 0.208719C7.58329 0.346777 7.88682 0.549267 8.14255 0.804628C8.39828 1.05999 8.60121 1.36322 8.73976 1.69701C8.8783 2.0308 8.94974 2.3886 8.95001 2.75V4.36C8.95001 5.09 8.66001 5.79 8.14301 6.306L6.70001 7.748C6.40901 8.038 6.30501 8.48 6.46301 8.859C7.72018 11.8775 10.1184 14.2776 13.136 15.537C13.516 15.695 13.96 15.592 14.251 15.301L15.686 13.868C16.2026 13.352 16.9029 13.0622 17.633 13.062H19.247C19.6084 13.0619 19.9663 13.1329 20.3002 13.2711C20.6342 13.4093 20.9376 13.6119 21.1933 13.8673C21.4489 14.1228 21.6517 14.4261 21.7901 14.7599C21.9286 15.0938 21.9999 15.4516 22 15.813Z" fill="#0B5CFF" />
+            </g>
+          </g>
+          <defs>
+            <clipPath id="clip0_57024_5283">
+              <rect width="22" height="22" fill="white" />
+            </clipPath>
+          </defs>
+        </svg>
+      )
+    },
+
+        {
+      title: "Hub",
+      description: "Organize and access all your recorded video sessions, playlists, and meeting transcripts from one secure hub",
+      icon: (
+        <svg width="30" height="30" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <g clipPath="url(#clip0_57024_5283)">
+            <mask id="mask0_57024_5283" style={{ maskType: "luminance" }} maskUnits="userSpaceOnUse" x="0" y="0" width="22" height="22">
+              <path d="M0 0H22V22H0V0Z" fill="white" />
+            </mask>
+            <g mask="url(#mask0_57024_5283)">
+              <path d="M22 15.813V17.875C21.999 18.9641 21.5674 20.0086 20.7993 20.7808C20.0313 21.553 18.9891 21.9901 17.9 21.997V22L17.88 21.999L17.87 22V21.998C8.00701 21.981 0.0150065 14.003 6.48476e-06 4.155C-0.00399352 1.871 1.84301 7.27338e-07 4.13001 7.27338e-07H6.19601C6.5574 -0.000262012 6.91532 0.0706604 7.2493 0.208719C7.58329 0.346777 7.88682 0.549267 8.14255 0.804628C8.39828 1.05999 8.60121 1.36322 8.73976 1.69701C8.8783 2.0308 8.94974 2.3886 8.95001 2.75V4.36C8.95001 5.09 8.66001 5.79 8.14301 6.306L6.70001 7.748C6.40901 8.038 6.30501 8.48 6.46301 8.859C7.72018 11.8775 10.1184 14.2776 13.136 15.537C13.516 15.695 13.96 15.592 14.251 15.301L15.686 13.868C16.2026 13.352 16.9029 13.0622 17.633 13.062H19.247C19.6084 13.0619 19.9663 13.1329 20.3002 13.2711C20.6342 13.4093 20.9376 13.6119 21.1933 13.8673C21.4489 14.1228 21.6517 14.4261 21.7901 14.7599C21.9286 15.0938 21.9999 15.4516 22 15.813Z" fill="#0B5CFF" />
+            </g>
+          </g>
+          <defs>
+            <clipPath id="clip0_57024_5283">
+              <rect width="22" height="22" fill="white" />
+            </clipPath>
+          </defs>
+        </svg>
+      )
+    },
+
+        {
+      title: "Essential Apps by Zoom",
+      description: "Access your favorite third-party productivity tools directly inside active meeting windows for better work.",
       icon: (
         <svg width="30" height="30" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
           <g clipPath="url(#clip0_57024_5283)">
@@ -269,7 +335,7 @@ export default function ZoomServicesSection() {
         {/* Header Title Section */}
         <div className="mb-16 text-center">
           <h2 className="text-3xl md:text-4xl lg:text-[40px] font-bold text-[#131619] tracking-tight">
-            What’s included in our Zoom Services?
+            Complete Workplace Tools for Daily Productivity 
           </h2>
         </div>
 

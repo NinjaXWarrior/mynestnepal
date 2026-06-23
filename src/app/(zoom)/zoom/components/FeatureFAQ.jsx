@@ -5,27 +5,27 @@ const tabsData = [
     label: "Zoom FAQ",
     accordion: [
       {
-        title: " Virtual Events & Webinar Management",
+        title: "Whiteboard",
         content:
-          "Host engaging webinars, virtual conferences, and online events with audience registration, interactive engagement tools, cloud recordings, and detailed analytics. ",
+          "Collaborate on a secure, infinite digital canvas. Brainstorm, draw, and share ideas easily using our custom shapes, templates, and sticky notes to design workflows and track our project timelines now.",
         image: "/revamp/zoom/faq-image.png",
       },
       {
-        title: "Digital Training & Learning",
+        title: "AI Productivity Suite",
         content:
-          "Deliver onboarding programs, employee training, and virtual workshops through interactive video sessions, breakout rooms, and cloud-based recordings.",
+          "Summarize long meeting recordings, automatically generate follow-up task items, and draft chat responses instantly with your built-in AI assistant to optimize workflows across daily office operations.",
         image: "/revamp/zoom/faq-image.png",
       },
       {
-        title: "Centralized Team Collaboration ",
+        title: "Scheduler",
         content:
-          "Bring teams together with integrated messaging, video meetings, and file sharing that improve communication and collaboration across departments.",
+          "Book online sessions, coordinate time zones, and send automatic invite links through a smart, unified calendar that syncs with your team schedules to prevent back-and-forth email scheduling very easily.",
         image: "/revamp/zoom/faq-image.png",
       },
       {
-        title: "Hybrid Work & Communication Tools",
+        title: "Language Interpretation",
         content:
-          "Support remote, in-office, and hybrid teams with secure communication tools that keep employees connected and productive from anywhere.",
+          "Provide real-time translation during active meetings to remove difficult language barriers, improve collaboration, and connect different global teams so everyone can work together without any barriers.",
         image: "/revamp/zoom/faq-image.png",
       },
 
@@ -38,9 +38,9 @@ export default function FeatureFAQ() {
     <div className="bg-linear-to-b py-4  from-[#F8F9FA] to-transparent ">
 
       <AccordionSection
-        badge="Designed for Modern Communication "
-        title=" Zoom Solutions for Modern Businesses"
-        description="Find quick answers about Zoom setup, integrations, support, and pricing for your team in Nepal."
+        badge="Core Features"
+        title="Essential Zoom Features for Smarter Teamwork"
+        description=""
         tabsData={tabsData}
         background={{
           type: "gradient",
