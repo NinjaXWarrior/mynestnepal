@@ -17,7 +17,7 @@ const Accordion = ({
 }) => {
   const [openIndex, setOpenIndex] = useState(0);
   const [isDesktop, setIsDesktop] = useState(true);
-
+  
   const imageContainerRef = useRef(null);
   const imageRefs = useRef([]);
   const contentRefs = useRef([]);
@@ -30,7 +30,7 @@ const Accordion = ({
     const checkScreen = () => {
       setIsDesktop(window.innerWidth >= 1024); // 1024px is Tailwind's lg breakpoint
     };
-
+    
     checkScreen();
     window.addEventListener("resize", checkScreen);
     return () => window.removeEventListener("resize", checkScreen);
@@ -117,7 +117,7 @@ const Accordion = ({
   // Auto-rotate function (Only active on desktop screen sizes)
   const startAutoRotate = useCallback(() => {
     if (!isDesktop) return;
-
+    
     autoRotateTimerRef.current = setInterval(() => {
       setOpenIndex((prevIndex) => {
         const nextIndex = (prevIndex + 1) % accordionData.length;
@@ -137,7 +137,7 @@ const Accordion = ({
         ? gsap.set(el, { display: "block", height: "auto", opacity: 1 })
         : gsap.set(el, { display: "none", height: 0, opacity: 0 });
     });
-
+    
     barRefs.current.forEach((el, i) => {
       if (!el) return;
       if (i === 0) {
@@ -154,20 +154,20 @@ const Accordion = ({
     });
   }, [activeBarColor, isDesktop, accordionData]);
 
-// Auto-rotate effect trigger
-useEffect(() => {
-  if (isDesktop) {
-    startAutoRotate();
-  } else if (autoRotateTimerRef.current) {
-    clearInterval(autoRotateTimerRef.current);
-  }
-
-  return () => {
-    if (autoRotateTimerRef.current) {
+  // Auto-rotate effect trigger
+  useEffect(() => {
+    if (isDesktop) {
+      startAutoRotate();
+    } else if (autoRotateTimerRef.current) {
       clearInterval(autoRotateTimerRef.current);
     }
-  };
-}, [startAutoRotate, isDesktop]);
+
+    return () => {
+      if (autoRotateTimerRef.current) {
+        clearInterval(autoRotateTimerRef.current);
+      }
+    };
+  }, [startAutoRotate, isDesktop]);
 
   return (
     /* FIXED: Switched container to grid layout tracking with `lg:items-stretch` and explicit relative minHeight context */
@@ -182,10 +182,10 @@ useEffect(() => {
               <div
                 key={index}
                 onClick={() => toggleAccordion(index)}
-                className="pt-6 pb-6 cursor-pointer transition-all duration-500 first:pt-0"
+                className="py-3 md:py-6 cursor-pointer transition-all duration-500 first:pt-0"
               >
                 <div 
-                  className="flex items-stretch gap-5 pl-4"
+                  className="flex items-stretch gap-5 md:pl-4"
                   style={{
                     borderLeft: isDesktop && isOpen ? `4px solid ${activeBarColor}` : '4px solid transparent'
                   }}
@@ -195,7 +195,7 @@ useEffect(() => {
                       className="flex justify-between items-center w-full focus:outline-none"
                       aria-expanded={isOpen}
                     >
-                      <h3 className={cn("text-[18px] lg:text-[20px] leading-[120%] text-left font-semibold tracking-tight", textColor)}>
+                      <h3 className={cn("text-[16px] lg:text-[20px] leading-[120%] text-left font-semibold tracking-tight", textColor)}>
                         {item.title}
                       </h3>
                       <span className="ml-4 shrink-0">
@@ -207,8 +207,8 @@ useEffect(() => {
                     <div
                       ref={(el) => (contentRefs.current[index] = el)}
                       className={cn(
-                        "overflow-hidden transition-all duration-300 lg:transition-none",
-                        !isDesktop && (isOpen ? "max-h-[1000px] opacity-100" : "max-h-0 opacity-0")
+                        "overflow-hidden transition-all duration-500 ease-in-out lg:transition-none",
+                        !isDesktop && (isOpen ? "max-h-[2000px] opacity-100" : "max-h-0 opacity-0")
                       )}
                       style={isDesktop ? { display: "none", height: 0, opacity: 0 } : undefined}
                     >
@@ -216,56 +216,28 @@ useEffect(() => {
                         {item.content}
                       </p>
 
-    {/* MOBILE/TABLET ONLY: Image displayed directly inside its item block */}
-    {!isDesktop && isOpen && (
-      <div className={cn("mt-6 w-full rounded-xl overflow-hidden shadow-sm transition-all duration-500 ease-in-out", imageBg)}>
-        <div className="relative w-full h-52 sm:h-72">
-          <Image
-            src={item.image}
-            alt={item.title}
-            fill
-            className="object-cover object-left"
-            sizes="100vw"
-          />
-        </div>
-      </div>
-    )}
-</div>
-                  </div >
-                </div >
-              </div >
+                      {/* MOBILE/TABLET ONLY: Image displayed directly inside its item block */}
+                      {!isDesktop && isOpen && (
+                        <div className={cn("mt-6 w-full rounded-xl overflow-hidden shadow-sm transition-all duration-500 ease-in-out", imageBg)}>
+                          <div className="relative w-full h-52 sm:h-72">
+                            <Image
+                              src={item.image}
+                              alt={item.title}
+                              fill
+                              className="object-cover object-left"
+                              sizes="100vw"
+                            />
+                          </div>
+                        </div>
+                      )}
+                    </div>
+                  </div>
+                </div>
+              </div>
             );
           })}
-        </div >
-      </div >
-
-  {/* DESKTOP ONLY — Sticky Image Stack right side */ }
-{/* FIXED: Reconfigured to absolute layout grid tracking on desktop sizes to bypass content jiggle */ }
-<div className="hidden lg:block relative w-full h-full">
-  <div className={cn(`absolute inset-0 ${imageBg} rounded-2xl overflow-hidden shadow-md`)}>
-    <div
-      ref={imageContainerRef}
-      className="relative w-full h-full rounded-2xl overflow-hidden"
-    >
-      {accordionData.map((item, index) => (
-        <div
-          key={index}
-          ref={(el) => (imageRefs.current[index] = el)}
-          className="absolute inset-0 w-full h-full"
-        >
-          <Image
-            src={item.image}
-            alt={item.title}
-            fill
-            className="h-full w-full object-cover object-left"
-            sizes="50vw"
-            priority={index === 0}
-          />
         </div>
-      ))}
-    </div>
-  </div>
-</div>
+      </div>
 
       {/* DESKTOP ONLY — Sticky Image Stack right side */}
       {/* FIXED: Reconfigured to absolute layout grid tracking on desktop sizes to bypass content jiggle */}
@@ -402,34 +374,32 @@ const AccordionSection = ({
               {badge}
             </span>
           )}
-          <h2 className={cn("mt-6 lg:leading-tight font-bold text-2xl lg:text-4xl tracking-tight", textColor)}>{title}</h2>
+          <h2 className={cn("mt-6 lg:leading-tight font-semibold! text-2xl lg:text-4xl tracking-tight", textColor)}>{title}</h2>
           {description && <p className="mt-2 text-sm opacity-80 max-w-2xl">{description}</p>}
         </div>
 
-  { hasTabs && (
-    <Tabs
-      tabs={tabsData}
-      activeTab={activeTab}
-      onTabChange={setActiveTab}
-      activeBarColor={activeBarColor}
-    />
-  )}
+        {hasTabs && (
+          <Tabs
+            tabs={tabsData}
+            activeTab={activeTab}
+            onTabChange={setActiveTab}
+            activeBarColor={activeBarColor}
+          />
+        )}
 
-{
-  tabsData.length > 0 && (
-    <Accordion
-      key={activeTab}
-      accordionData={tabsData[activeTab].accordion}
-      activeBarColor={activeBarColor}
-      textColor={textColor}
-      imageBg={imageBg}
-      tabBorder={tabelBorder}
-      minHeight={minHeight}
-    />
-  )
-}
-      </div >
-    </section >
+        {tabsData.length > 0 && (
+          <Accordion
+            key={activeTab}
+            accordionData={tabsData[activeTab].accordion}
+            activeBarColor={activeBarColor}
+            textColor={textColor}
+            imageBg={imageBg}
+            tabBorder={tabelBorder}
+            minHeight={minHeight}
+          />
+        )}
+      </div>
+    </section>
   );
 };
 
