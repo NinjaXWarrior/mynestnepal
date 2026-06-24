@@ -29,11 +29,7 @@ const Why = ({
 
 
         <section>
-<<<<<<< Updated upstream
-          <div className="relative z-10 w-full sm:w-[50%] xl:w-[40%] space-y-4 px-2 lg:pl-6">
-=======
           <div className="relative z-10 w-full sm:w-[50%] xl:w-[30%] 2xl:w-[40%] space-y-4 px-2 lg:pl-6">
->>>>>>> Stashed changes
             <h2 className="text-white! ">{sectionTitle}</h2>
             <p className="font-normal text-[18px] leading-[130%] tracking-normal text-white lg:text-justify">
               {sectionDescription}
