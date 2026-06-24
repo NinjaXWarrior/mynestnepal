@@ -1,5 +1,3 @@
-
-
 import HeroContentLeft from "@/components/reusables/HeroContentLeft";
 import Image from "next/image";
 import "./Zoho.css";
@@ -24,14 +22,14 @@ const NewHero = () => {
     // Badge Pill 
     badge: {
       show: true,
-      text: "Managed Microsoft 365",
+      text: " Zoho Bigin in Nepal",
       className:
         "bg-white/10 text-white",
     },
 
     // Main Heading (H1)
     h1: [
-      { text: "Transform Your Business With Zoho CRM Solutions " },
+      { text: "Zoho Bigin in Nepal: Simplified Pipeline CRM for Small Businesses " },
       { br: <br className="hidden lg:block" /> },
     ],
     h1Color: "text-white!",
@@ -39,43 +37,40 @@ const NewHero = () => {
     featureTextColor: "text-white",
     // Description Paragraph
     description:
-      "Enhance your business operations in Nepal with secure email, cloud storage, collaboration tools, and AI-powered applications built for flexible and efficient remote work.",
+      " Scale your sales operations safely with Zoho Bigin, designed to help growing teams manage opportunities without complexity. ",
     descColor: "text-white",
     descSize: "text-sm md:text-base xl:text-lg",
     features: [
-      "AI-Powered Workflows & Productivity",
-      "Business Email & Team Collaboration",
-      "Advanced Security & Compliance",
-      "Secure Cloud Storage & File Access",
+      "Visual Pipeline Tracking",
+      "Unified Customer Records",
+      "Multi-Channel Messaging",
     ],
     featureIconColor: "#fff",
 
     // Primary Call-to-Action Button
     primaryBtn: {
       show: true,
-      text: "Check Plans",
+      text: "View Plans",
       href: "#plans",
       ariaLabel: "View available web hosting plans",
       className:
-        "bg-white text-black  active:scale-95 rounded-lg text-xs sm:text-sm md:text-base px-4 py-2 md:px-6 md:py-3 shadow-sm transition-all duration-200",
+        "bg-white text-[#104147]  active:scale-95 rounded-lg ",
     },
 
     // Secondary Call-to-Action Button
     secondaryBtn: {
       show: true,
-      text: "Get a Quote",
+      text: "Get a Quotation",
       href: "#contact",
       ariaLabel: "Get a service quotation",
       className:
-        "border-2 border-white text-white  active:scale-95 rounded-lg text-xs sm:text-sm md:text-base px-3 py-2 md:px-4 md:py-3 transition-all duration-200",
+        "border border-white text-white  active:scale-95 rounded-lg",
     },
   };
 
 
   return (
-    <section
-      className=" relative "
-    >
+    <section className="relative">
 
       <div className="container mx-autop grid grid-cols-1 xl:gap-10 items-center lg:grid-cols-5 pt-4 lg:py-8">
         {/* Left Content Column */}
@@ -85,7 +80,7 @@ const NewHero = () => {
 
         {/* Right Image Column */}
         <div className="relative h-fit w-full items-start lg:col-span-3 mb-4 sm:mb-6 lg:mb-0">
-          <svg className="absolute -left-10 animate-pulse -top-7" width="39" height="38" viewBox="0 0 39 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <svg className="absolute lg:-left-10 animate-pulse lg:-top-7" width="39" height="38" viewBox="0 0 39 38" fill="none" xmlns="http://www.w3.org/2000/svg">
             <mask id="mask0_21_36896" style={{ maskType: "alpha" }} maskUnits="userSpaceOnUse" x="0" y="0" width="39" height="38">
               <g clip-path="url(#clip0_21_36896)">
                 <path d="M0.73999 22.5951C9.17699 20.7321 11.693 18.2151 13.557 9.77809C13.653 9.34609 14.038 9.03809 14.481 9.03809C14.924 9.03809 15.31 9.34509 15.405 9.77809C17.268 18.2151 19.785 20.7311 28.222 22.5951C28.654 22.6911 28.962 23.0761 28.962 23.5191C28.962 23.9621 28.655 24.3481 28.222 24.4431C19.785 26.3061 17.269 28.8231 15.405 37.2601C15.309 37.6921 14.924 38.0001 14.481 38.0001C14.038 38.0001 13.652 37.6931 13.557 37.2601C11.694 28.8231 9.17699 26.3071 0.73999 24.4431C0.30799 24.3471 0 23.9621 0 23.5191C0 23.0761 0.30699 22.6901 0.73999 22.5951Z" fill="#141414" />
@@ -112,7 +107,7 @@ const NewHero = () => {
               height={745}
               alt="Zoho Bigin Hero Illustration"
               priority
-              className="h-full w-full object-contain scale-110 lg:scale-100"
+              className="h-full w-full object-contain"
             />
           </div>
         </div>

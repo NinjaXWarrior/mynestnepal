@@ -16,7 +16,7 @@ const ZohoPageComparisonTable = () => {
       slugs={COMPARISON_SLUGS['zoho-page']}
       sections={ZOHO_PAGE_SECTIONS}
       billingOptions={BILLING_CONFIGS['zoho-page']}
-      headerBg="bg-[#FDFDF7]"
+      headerBg="bg-[#FFF2E0]"
       primaryButtonClass={"#E42527"}
       borderClass={"3px solid #E42527"}
     />

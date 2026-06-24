@@ -6,15 +6,15 @@ const AI_FEATURES_DATA = [
     id: 1,
     tabTitle: 'AI Agents',
     contentTitle: 'AI for Workflows',
-    description: 'Deploy intelligent AI agents that proactively handle customer queries, automate follow-ups, and manage your pipeline without lifting a finger.',
+    description: 'Automatically respond to customer inquiries, identify upsell and cross-sell opportunities, and uncover insights from lost deals to improve conversions.',
     image: '/revamp/zoho/card.png',
     imageAlt: 'AI Agents for workflow automation'
   },
   {
     id: 2,
-    tabTitle: 'MCP Connection',
+    tabTitle: 'MCP Connections',
     contentTitle: 'Model Context Protocol',
-    description: 'Connect your business data flawlessly with advanced LLMs. Securely bridge the gap between your workspace operations and intelligent reasoning.',
+    description: 'Securely link your advanced AI tools like Claude, ChatGPT, Gemini, Cursor, and Windsurf directly to your Bigin sales pipeline databases.',
     image: '/revamp/zoho/card.png',
     imageAlt: 'Model Context Protocol integration'
   },
@@ -22,7 +22,7 @@ const AI_FEATURES_DATA = [
     id: 3,
     tabTitle: 'Assistive AI',
     contentTitle: 'AI for Emails',
-    description: 'Zia can summarize email threads, proofread your drafts, or even generate the entire email for you!',
+    description: 'Draft clean emails instantly and generate smart summaries of long chat threads or customer records in few seconds.',
     image: '/revamp/zoho/card.png',
     imageAlt: 'AI-powered email assistance'
   }
@@ -32,8 +32,8 @@ export default function MeaningfulAiSection() {
   return (
     <TabbedFeatureSection
       features={AI_FEATURES_DATA}
-      sectionTitle="Meaningful AI. Right where you need it."
-      sectionSubtitle="Bigin includes a built-in intelligence layer — powered by Zia — that helps your team write better, catch up faster, and let the repetitive work run itself."
+      sectionTitle="Smarter AI Automation"
+      sectionSubtitle="Bigin includes built-in Zia intelligence that helps your sales team write better emails, summarize conversations, and automate repetitive workflows."
       autoplayDuration={5000}
       initialIndex={2}
       bgColor="#042f22"

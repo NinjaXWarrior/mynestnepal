@@ -14,21 +14,22 @@ import MeaningfulAiSection from "./components/MeaningfulAiSection";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import WhyLtsc from "./components/ZohoFeatures";
+import LightRays from "@/components/reusables/LightRays";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
-  title: "Bigin CRM | Simple & Easy-To-Use CRM by Zoho in Nepal",
+  title: " Buy Zoho Bigin in Nepal | Small Business CRM | Nest Nepal",
   keywords:
-    "simple crm, crm pricing, crm for startups, bigin login, bigin zoho, bigin crm, bigin dashboard, nest nepal zoho services, nest nepal zoho support, zoho alternatives free, zoho bigin crm nepal, zoho bigin pricing nepal, zoho bigin services kathmandu, zoho partner kathmandu, zoho distributor kathmandu, zoho partners, zoho alternatives, zoho mail, zoho workspace, affordable crm for startups in nepal, zoho authorized partner nepal, best crm for nepali businesses, simple mobile crm, simple crm system, zoho authorized partners, zoho consulting partner, best sales crm for startups​, official zoho reseller nepal.",
+    "simple crm, zoho bigin in nepal, crm pricing, crm for startups, bigin login, bigin zoho, bigin crm, bigin dashboard, nest nepal zoho services, nest nepal zoho support, zoho alternatives free, zoho bigin crm nepal, zoho bigin pricing nepal, zoho bigin services kathmandu, zoho partner kathmandu, zoho distributor kathmandu, zoho partners, zoho alternatives, zoho mail, zoho workspace, affordable crm for startups in nepal, zoho authorized partner nepal, best crm for nepali businesses, simple mobile crm, simple crm system, zoho authorized partners, zoho consulting partner, best sales crm for startups​, official zoho reseller nepal.",
   description:
-    "Nest Nepal is an authorized Zoho Bigin CRM partner in Nepal. Get local support, expertise, and scalable CRM solutions for your growing business today.",
+    "Simplify your sales pipeline with Zoho Bigin in Nepal. Set up automated workflows, track customer contacts, and close deals faster with 24/7 local support.",
   alternates: {
     canonical: "zoho-bigin/",
   },
   openGraph: {
-    title: "Bigin CRM | Simple & Easy-To-Use CRM by Zoho in Nepal",
+    title: " Buy Zoho Bigin in Nepal | Small Business CRM | Nest Nepal",
     description:
-      "Nest Nepal is an authorized Zoho Bigin CRM partner in Nepal. Get local support, expertise, and scalable CRM solutions for your growing business today.",
+      "Simplify your sales pipeline with Zoho Bigin in Nepal. Set up automated workflows, track customer contacts, and close deals faster with 24/7 local support.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
     url: "zoho-bigin/",
@@ -47,6 +48,17 @@ function page() {
         whiteOverlay={false}
       >
         <div className="relative z-20">
+          <div className="absolute inset-0 overflow-hidden pointer-events-none">
+            <LightRays
+              raysOrigin="top-left"
+              raysColor="#ffffff"
+              raysSpeed={1}
+              lightSpread={0.8}
+              rayLength={1.5}
+              followMouse={false}
+              className="w-full h-full"
+            />
+          </div>
           <TopHeader
             bgColor=""
             textColor="#fff"
@@ -73,8 +85,8 @@ function page() {
       <PeoplesChoice padding="py-16" bgImage="/revamp/zoho/trustedbg.svg" />
       <Why />
       <FAQS />
-      
-   </div>  );
+
+    </div>);
 }
 
 export default page;

@@ -14,25 +14,26 @@ import Hero from "./component/Hero";
 import HostingPlans from "./component/HostingPlans";
 import SEOSchema from "./component/SEOSchema";
 import SEOScript from "./component/SEOScript";
-import TeamsSection from "./component/WorkTogether";
+import TeamCollaboration from "./component/TeamCollaboration";
 import ZiaAgentsSection from "./component/ZiaAgents";
+import AppIntegrations from "./component/AppIntegrations";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
-  title: "Buy Zoho CRM in Nepal | Authorized Zoho Partner",
+  title: " Zoho CRM in Nepal | Manage Sales & Leads | Nest Nepal",
   keywords:
-    "zoho crm, nest nepal crm, zoho, zoho crm plus​, zoho mail, buy zoho crm, crm software, zoho crm partner, zoho crm reseller, zoho authorized partner, zoho crm pricing nepal, zoho crm subscription plans in nepal, zoho services in nepal, zoho reseller in kathmandu, zoho crm login​, zoho crm administrator​, zoho crm support, workflow automation, process management system, zoho subscriptions, customer relationship management system, customer queue management system, lead management system features​, workflow automation platform, business process management system, integrated marketing communication tools, dynamics crm integration tools, zoho mail support, zoho mail alternatives​, zoho mail pricing, nest nepal zoho support, local zoho support in nepal.",
+    "Zoho Crm in nepal, zoho crm, nest nepal crm, zoho, zoho crm plus​, zoho mail, buy zoho crm, crm software, zoho crm partner, zoho crm reseller, zoho authorized partner, zoho crm pricing nepal, zoho crm subscription plans in nepal, zoho services in nepal, zoho reseller in kathmandu, zoho crm login​, zoho crm administrator​, zoho crm support, workflow automation, process management system, zoho subscriptions, customer relationship management system, customer queue management system, lead management system features​, workflow automation platform, business process management system, integrated marketing communication tools, dynamics crm integration tools, zoho mail support, zoho mail alternatives​, zoho mail pricing, nest nepal zoho support, local zoho support in nepal.",
   description:
-    "Looking for a CRM that will seamlessly automate your business? Get Nest Nepal's Zoho CRM Solution today at an affordable price.",
+    "Enhance your sales process with Zoho CRM in Nepal. Set up automated workflows, track leads, and close deals faster with 24/7 local support at Nest Nepal.",
   alternates: {
     canonical: "zoho-crm/",
   },
 
   openGraph: {
-    title: "Buy Zoho CRM in Nepal | Authorized Zoho Partner",
-    description:
-      "Looking for a CRM that will seamlessly automate your business? Get Nest Nepal's Zoho CRM Solution today at an affordable price.",
+  title: " Zoho CRM in Nepal | Manage Sales & Leads | Nest Nepal",
+   description:
+    "Enhance your sales process with Zoho CRM in Nepal. Set up automated workflows, track leads, and close deals faster with 24/7 local support at Nest Nepal.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
     url: "zoho-crm/",
@@ -52,10 +53,11 @@ function page() {
         </GradientWrapper>
         <TrustedBy showBorder={false} bgColor="bg-[#FFF2E0] "/>
         <HostingPlans />
-        <TeamsSection/>
+        <TeamCollaboration />
         <Features />
         <Comparision />
         <ZiaAgentsSection />
+        <AppIntegrations />
         <FullDegree />|
         <FeatureFAQ/>
         <Why />
