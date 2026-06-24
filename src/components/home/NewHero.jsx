@@ -24,13 +24,13 @@ function NewHero() {
         />
       </Suspense>
 
-      <div className="relative max-w-screen   2xl:py-3   mb-12 lg:mb-0">
+      <div className="relative max-w-screen   2xl:py-2   mb-12 lg:mb-0">
 
 
         <div className="absolute left-0 right-0 bottom-0 top-0 max-w-screen ">
           <div className="h-full w-full relative">
-            <div className="absolute hero-box h-50 w-70 min-[1800px]:h-80! min-[1800px]:blur-[150px]! min-[1800px]:w-70! left-[-10%] top-1/2 translate-y-[-40%]"></div>
-            <div className="absolute hero-box h-50 w-70 min-[1800px]:h-80! min-[1800px]:blur-[150px]! min-[1800px]:w-70! right-0 translate-y-[-60%] top-1/2 translate-x-[-50%]"></div>
+            <div className="absolute hero-box h-70 w-80 min-[1800px]:h-80! blur-[500px]! min-[1800px]:blur-[150px]! min-[1800px]:w-70! left-[-10%] top-1/2 translate-y-[-40%]"></div>
+            <div className="absolute hero-box h-50 w-80 min-[1800px]:h-80! min-[1800px]:blur-[150px]! min-[1800px]:w-70! right-0 translate-y-[-60%] top-1/2 translate-x-[-50%]"></div>
           </div>
         </div>
 
@@ -119,7 +119,7 @@ function NewHero() {
             </div>
           </div>
 
-          <div className="overflow-hidden xl:col-span-6 xl:min-h-150  relative flex justify-center items-center">
+          <div className="overflow-hidden xl:col-span-6 xl:min-h-120  relative flex justify-center items-center">
             <div className="flex relative justify-center items-center 2xl:items-start  h-fit w-full">
               <div className="absolute inset-0 flex justify-center items-center z-20">
                 <div className="pr-20 sm:pr-40 h-50 sm:h-87.5 w-full max-w-md">

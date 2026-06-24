@@ -1,58 +1,49 @@
 "use client";
 
-
-
 import Button from "@/components/reusables/Button";
 import Image from "next/image";
 
-const domainPricing = {
-  xyz: {
-    original: 3000,
-    discounted: 500,
-    image: "/images/optimized/domains/xyz.png",
-  },
-  net: {
-    original: 3299,
-    discounted: 3000,
-    image: "/images/optimized/domains/net.png",
-  },
-  com: {
-    original: 3000,
-    discounted: 2500,
+// Dataset separated to match the exact visual groups in the image
+const recommendedDomains = [
+  {
+    key: "com",
+    price: "2500",
     image: "/images/optimized/domains/com.svg",
   },
-  in: {
-    original: 1600,
-    discounted: 1500,
-    image: "/images/optimized/domains/in.svg",
-  },
-  biz: {
-    original: 1500,
-    discounted: 1299,
-    image: "/images/optimized/domains/biz.svg",
-  },
-  org: {
-    original: 3200,
-    discounted: 3000,
+  {
+    key: "org",
+    price: "2500",
     image: "/images/optimized/domains/org.webp",
   },
-  info: {
-    original: 999,
-    discounted: 799,
+  {
+    key: "net",
+    price: "2500",
+    image: "/images/optimized/domains/net.png",
+  },
+];
+
+const regularDomains = [
+  {
+    key: "xyz",
+    price: "2500",
+    image: "/images/optimized/domains/xyz.png",
+  },
+  {
+    key: "info",
+    price: "2500",
     image: "/images/optimized/domains/info.avif",
   },
-  me: {
-    original: 3600,
-    discounted: 3500,
-    image: "/images/optimized/domains/me.avif",
+  {
+    key: "online",
+    price: "2500",
+    image: "/images/optimized/domains/online.png",
   },
-};
-
-const calculateSavings = (original, discounted) => {
-  const savings = original - discounted;
-  const percentage = Math.round((savings / original) * 100);
-  return percentage;
-};
+  {
+    key: "io",
+    price: "2500",
+    image: "/images/optimized/domains/io.png",
+  },
+];
 
 function NewDomainNames() {
   return (
@@ -63,74 +54,107 @@ function NewDomainNames() {
         backgroundColor: "#251951",
       }}
     >
-      <div id="domain" className="container mx-auto px-4">
-        {/* Header Section from your reference design */}
-        <div className="flex mb-12 flex-col justify-center items-center text-center text-white">
-          <h2
-            className={
-              "text-3xl md:text-[40px] text-white! font-semibold tracking-tight mb-4 " 
-            }
-          >
+      <div id="domain" className="container mx-auto px-4 max-w-7xl">
+        {/* Header Section */}
+        <div className="flex mb-16 flex-col justify-center items-center text-center text-white">
+          <h2 className="text-3xl md:text-[40px] font-semibold tracking-tight mb-3 text-white!">
             Choose from the most popular domains
           </h2>
-          <h3 className="font-light text-base md:text-lg opacity-90 max-w-2xl">
-            Start Your Website & Flourish Your Business Online with the Best Domain Registrar in Nepal
-          </h3>
+          <p className="font-light text-base md:text-lg opacity-90 max-w-2xl">
+            we drive business growth with reliable hosting, email, and security solutions.
+          </p>
         </div>
 
-        {/* Uniform 4-Column Card Grid (matches file image_bf082b.png) */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 container mx-auto">
-          {Object.entries(domainPricing).map(([key, domain]) => (
+        {/* Top Row: 3 Recommended Domain Cards */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8  mx-auto mb-8">
+          {recommendedDomains.map((domain) => (
             <div
-              key={key}
-              className="bg-white flex flex-col justify-between rounded-2xl p-7 shadow-md  transition-all ease-in-out duration-300 w-full min-h-[360px]"
+              key={domain.key}
+              className="relative bg-white flex flex-col justify-between items-center text-center rounded-2xl p-8 pt-10 shadow-md min-h-[340px] w-full"
             >
-              {/* Top Section: Domain Identity */}
-              <div>
-                <div className="h-12 flex items-center mb-3">
-                  <Image
-                    src={domain.image}
-                    alt={`${key} domain`}
-                    width={80}
-                    height={40}
-                    className="object-contain"
-                  />
-                </div>
-                <p className="text-base text-[#505050] leading-relaxed mt-4 mb-6">
-                  Build your digital footprint with a reliable, professional global website identifier.
-                </p>
+              {/* Pinned Top-Center Recommended Badge */}
+              <div className="absolute -top-3 left-1/2 -translate-x-1/2 bg-[#A2C7FF]  text-xs font-semibold px-4 py-1 rounded-md shadow-sm">
+                Recommended
               </div>
 
-              {/* Bottom Section: Original Prices, Savings, and Check Action */}
-              <div className="mt-4">
-                <div className="flex items-center gap-2 mb-1">
-                  <p className="text-sm line-through text-[#9B9B9B]">
-                    Rs. {domain.original}
-                  </p>
-                  <p className={`text-[14px] bg-[#E6F2FF] text-[#1A50B2] px-1.5 py-0.5 rounded font-medium `}>
-                    Save {calculateSavings(domain.original, domain.discounted)}%
-                  </p>
-                </div>
+              {/* Logo */}
+              <div className="h-14 flex items-center justify-center mt-2">
+                <Image
+                  src={domain.image}
+                  alt={`${domain.key} domain`}
+                  width={110}
+                  height={50}
+                  className="object-contain"
+                />
+              </div>
 
-                <div className="flex items-baseline mt-2 mb-6">
-                  <span className="font-bold text-lg text-black mr-0.5">&#x930;&#x941;.</span>
-                  <span className={`text-[24px] font-bold text-black tracking-tight leading-none `}>
-                    {domain.discounted}
-                  </span>
-                  <span className="text-xs text-[#505050] ml-1">/1st yr</span>
-                </div>
+              {/* Pricing Content */}
+              <div className="w-full flex flex-col items-center">
+                <p className="text-[28px] font-bold text-[#1E1E1E] tracking-tight mb-5">
+                  रु.{domain.price}/yr
+                </p>
 
                 <Button
                   href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
-                  aria-label={`Check availability for ${key} domain`}
+                  aria-label={`Check availability for ${domain.key} domain`}
                   variant="pricing"
-                  className="w-full bg-[#1546A0] hover:bg-[#0F3782] text-white py-3 rounded-xl font-medium text-sm transition-colors text-center block"
+                  className=" bg-[#1A4391] hover:bg-[#123475] text-white py-3 rounded-lg font-medium text-sm transition-colors text-center block mb-4"
                 >
                   Check availability
                 </Button>
 
-                <p className="text-center text-[#888888] font-normal text-[14px] mt-3">
-                  Renews at <span className="font-semibold">Rs. {domain.original}/yr</span>
+                {/* Inline Renewal & Saving Footer */}
+                <div className="flex items-center justify-center gap-2 text-[#707070] text-[13px]">
+                  <span>Renews at Rs.{domain.price}/year</span>
+                  <span className="bg-[#E3F7EA] text-[#24A15A] text-xs font-medium px-2 py-0.5 rounded">
+                    70% Saving
+                  </span>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+
+        {/* Bottom Row: 4 Regular Domain Cards */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 w-full">
+          {regularDomains.map((domain) => (
+            <div
+              key={domain.key}
+              className="relative bg-white flex flex-col justify-between items-center text-center rounded-2xl p-7 pt-12 shadow-md min-h-[320px] w-full"
+            >
+              {/* Pinned Top-Right Savings Badge */}
+              <div className="absolute top-4 right-4 bg-[#E3F7EA] text-[#24A15A] text-xs font-medium px-2 py-0.5 rounded">
+                70% Saving
+              </div>
+
+              {/* Logo */}
+              <div className="h-12 flex items-center justify-center mt-2">
+                <Image
+                  src={domain.image}
+                  alt={`${domain.key} domain`}
+                  width={90}
+                  height={45}
+                  className="object-contain"
+                />
+              </div>
+
+              {/* Pricing Content */}
+              <div className="w-full flex flex-col items-center">
+                <p className="text-[26px] font-bold text-[#1E1E1E] tracking-tight mb-5">
+                  रु.{domain.price}/yr
+                </p>
+
+                <Button
+                  href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
+                  aria-label={`Check availability for ${domain.key} domain`}
+                  variant="pricing"
+                  className="w-full bg-[#1A4391] hover:bg-[#123475] text-white py-3 rounded-lg font-medium text-sm transition-colors text-center block mb-4"
+                >
+                  Check availability
+                </Button>
+
+                <p className="text-[#707070] text-[13px]">
+                  Renews at <span className="font-medium">Rs.{domain.price}/year</span>
                 </p>
               </div>
             </div>

@@ -435,3 +435,10 @@ background: #242424;
     linear-gradient(90deg, #00195f 0%, #4889cc 50%, #3e5fff 100%) border-box;
   border-radius: 12px; /* This will now work perfectly! */
 }
+
+
+.home-badge {
+    background: linear-gradient(94deg, #89BFFF 0%, #E6F2FF 20%, #EBF4FF 80%, #89BFFF 100%);
+}
+
+

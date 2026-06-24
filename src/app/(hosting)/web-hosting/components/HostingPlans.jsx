@@ -131,7 +131,7 @@ const getBuyLink = (slug, billingCycle, { refFrom }) => {
 export default function Plans() {
   return (
     <ReusablePricing
-      title="Choose the Best <Web Hosting> Plan"
+      title="Choose the Best Web Hosting Plan"
       subtitle="Launch and grow with reliable web hosting in Nepal optimized for uptime, security, and seamless performance."
       plans={plans}
       featuresTitle="All plans billed monthly"

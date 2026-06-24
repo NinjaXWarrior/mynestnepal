@@ -1,94 +1,77 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import whmcsData from "../../../../../data/whmcs.json";
-import ComparisonTable from "@/components/reusables/ComparisonTable";
+import ComparisonTable1 from "@/components/reusables/ComparisonTable1";
+import { Suspense } from "react";
 
-const FEATURE_ROWS = [
-  // label                  1C/2G    2C/4G    3C/6G    4C/8G
-  ["vCPU", "1", "2", "3", "4"],
-  ["RAM", "2 GB", "4 GB", "6 GB", "8 GB"],
-  ["NVMe-SSD Storage", "20 GB", "40 GB", "60 GB", "80 GB"],
-  ["Bandwidth", "20 TB", "20 TB", "20 TB", "20 TB"],
-  ["Dedicated IP", true, true, true, true],
-  ["1 GBPS Network", true, true, true, true],
-  ["Full Root Access", true, true, true, true],
-  ["Linux OS", true, true, true, true],
-  ["Windows OS (Optional)", true, true, true, true],
-  ["24/7 Support", true, true, true, true],
-  ["99.9% Uptime", true, true, true, true],
-];
+const SLUGS = ["np-1c-2g", "np-2c-4g", "np-3c-6g", "np-4c-8g"];
 
-const features = FEATURE_ROWS.map((row) => row[0]);
-
-const PLAN_NAMES = ["1C / 2G", "2C / 4G", "3C / 6G", "4C / 8G"];
-
-const PLAN_LINKS = [
-  "https://myaccount.nestwebhost.com/store/nepal-based-vps-hosting/np-1c-2g?billingcycle=annually",
-  "https://myaccount.nestwebhost.com/store/nepal-based-vps-hosting/np-2c-4g?billingcycle=annually",
-  "https://myaccount.nestwebhost.com/store/nepal-based-vps-hosting/np-3c-6g?billingcycle=annually",
-  "https://myaccount.nestwebhost.com/store/nepal-based-vps-hosting/np-4c-8g?billingcycle=annually",
-];
-
-const SLUG_MAP = {
-  "np-1c-2g": 0,
-  "np-2c-4g": 1,
-  "np-3c-6g": 2,
-  "np-4c-8g": 3,
+const PLAN_INFO = {
+  title: ["1C / 2G", "2C / 4G", "3C / 6G", "4C / 8G"],
+  description: [
+    "Entry-level Windows VPS for small apps and blogs.",
+    "Mid-range Windows VPS for growing websites.",
+    "High-performance Windows VPS for demanding apps.",
+    "Enterprise-grade Windows VPS for maximum workloads.",
+  ],
 };
 
-const BILLING_DIVISOR = 12;
-const BILLING_CYCLE = "annually";
+const BILLING_OPTIONS = [
+  { value: "annually", label: "Annual", divisor: 12 },
+];
 
-function buildPlans(prices) {
-  return PLAN_NAMES.map((planName, i) => ({
-    planName,
-    price: prices[i] ? `रू. ${Math.round(prices[i] / BILLING_DIVISOR)}` : "रू. 0",
-    renewalPrice: prices[i] ? `रू. ${Math.round(prices[i] / BILLING_DIVISOR)}` : "रू. 0",
-    buttonHref: PLAN_LINKS[i],
-    buttonLabel: "Get Started",
-    features: FEATURE_ROWS.map((row) => row[i + 1]),
-  }));
-}
+const SECTIONS = [
+  {
+    id: "compute",
+    title: "Compute",
+    rows: [
+      { label: "vCPU", values: ["1", "2", "3", "4"] },
+      { label: "RAM", values: ["2 GB", "4 GB", "6 GB", "8 GB"] },
+      { label: "NVMe-SSD Storage", values: ["20 GB", "40 GB", "60 GB", "80 GB"] },
+    ],
+  },
+  {
+    id: "network",
+    title: "Network",
+    rows: [
+      { label: "Bandwidth", values: ["20 TB", "20 TB", "20 TB", "20 TB"] },
+      { label: "Dedicated IP", values: [true, true, true, true] },
+      { label: "1 GBPS Network", values: [true, true, true, true] },
+    ],
+  },
+  {
+    id: "os",
+    title: "Operating System",
+    rows: [
+      { label: "Full Root Access", values: [true, true, true, true] },
+      { label: "Linux OS", values: [true, true, true, true] },
+      { label: "Windows OS (Optional)", values: [true, true, true, true] },
+    ],
+  },
+  {
+    id: "support",
+    title: "Support",
+    rows: [
+      { label: "24/7 Support", values: [true, true, true, true] },
+      { label: "99.9% Uptime", values: [true, true, true, true] },
+    ],
+  },
+];
 
 export default function WindowVpsComparison({ title, content }) {
-  const [prices, setPrices] = useState([0, 0, 0, 0]);
-
-  useEffect(() => {
-    const data = whmcsData?.products?.product;
-    data?.forEach((item) => {
-      const idx = SLUG_MAP[item.slug];
-      if (idx !== undefined) {
-        setPrices((prev) => {
-          const next = [...prev];
-          next[idx] = item.pricing.NPR[BILLING_CYCLE];
-          return next;
-        });
-      }
-    });
-  }, []);
-
-  const plans = buildPlans(prices);
-
   return (
     <div className="container w-full">
-      <div className="w-full flex items-center justify-center flex-col mb-[2.5rem] md:mb-[4rem] gap-5">
-        <h2
-          className={
-            "text-center  text-[40px] sm:text-[52px] mt-3 text-[#242424] leading-[42px] md:leading-[72px] "
-          }
-        >
-          {title || "Compare Our Window VPS Plans in Nepal"}        </h2>
-        <p className="paragraph text-center">
-          {content || "Don’t compromise - choose Nepal’s top Window VPS plans - fast, secure, reliable for your website."}
-        </p>
-      </div>
-      <ComparisonTable
-        features={features}
-        plans={plans}
-        highlightedCol={2}
-        highlightColor="#007BFF"
-      />
+     
+
+      <Suspense>
+        <ComparisonTable1
+          slugs={SLUGS}
+          sections={SECTIONS}
+          billingOptions={BILLING_OPTIONS}
+          planInfo={PLAN_INFO}
+          featuredIndex={2}
+          headerBg="bg-white"
+        />
+      </Suspense>
     </div>
   );
 }

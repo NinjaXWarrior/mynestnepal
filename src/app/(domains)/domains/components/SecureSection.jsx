@@ -54,6 +54,20 @@ const SecureSection = () => {
           "https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"}
         btnText="Buy a Domain"
       />
+      <DomainSecureSection
+        reverse={false}
+        title={"Buy Your Domain with Confidence & Confidentiality"}
+        content={
+          "Secure your online identity with a domain registrar in Nepal you can trust. Buy your domain or global extensions confidently, with privacy protection, fast registration, and reliable local support."}
+        link="#"
+        list={features}
+        image={"/revamp/domains/Background.webp"}
+        linkShow={false}
+        btnShow={true}
+        btn_link={
+          "https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"}
+        btnText="Buy a Domain"
+      />
     </div>
   );
 };

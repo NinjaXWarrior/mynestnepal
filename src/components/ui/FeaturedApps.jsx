@@ -1,6 +1,12 @@
 "use client";
 
-import React, { useState, useMemo } from "react";
+import React, {
+  useState,
+  useMemo,
+  useCallback,
+  useTransition,
+  memo,
+} from "react";
 import { FlipReveal, FlipRevealItem } from "@/components/home/ui/flip-reveal";
 import { ToggleGroup, ToggleGroupItem } from "@/components/home/ui/toggle-group";
 import { DjangoLogo, NodeIcon, ShopIcon, TomcatIcon, WindowLogo } from "@/icons/tempIcons";
@@ -133,12 +139,17 @@ const DEFAULT_CATEGORIES = [
   { value: "business",   label: "Business" },
 ];
 
-// ─── Sub-components ───────────────────────────────────────────────────────────
+// ─── Sub-components (memoized) ────────────────────────────────────────────────
 
-function PlatformContent({ platform }) {
+// Only re-renders when `platform` prop changes — completely isolated from grid state
+const PlatformContent = memo(function PlatformContent({ platform, isPending }) {
   const { badge, title, description, features, buttonText, href } = platform.content;
+
   return (
-    <div className="space-y-6">
+    <div
+      className="space-y-6 transition-opacity duration-150"
+      style={{ opacity: isPending ? 0.6 : 1 }}
+    >
       <span className="home-badge text-sm font-semibold px-4 py-1.5 rounded-full">
         {badge}
       </span>
@@ -171,26 +182,33 @@ function PlatformContent({ platform }) {
       <div className="pt-2">
         <a
           href={href ?? "#"}
-          className="border border-[#1E62FB] text-[#1E62FB] font-medium text-sm px-6 py-3 rounded-lg transition-colors hover:bg-blue-50 inline-flex items-center gap-2 duration-200"
+          className="border border-[#1E62FB] text-[#1E62FB] font-medium text-sm px-6 py-3 rounded-lg hover:bg-blue-50 inline-flex items-center gap-2 transition-colors duration-150"
         >
           {buttonText} <ArrowRight className="w-4 h-4" />
         </a>
       </div>
     </div>
   );
-}
+});
 
-function PlatformIconGrid({ platforms, categories, selected, onSelect, activeTab, onTabChange }) {
-  const filteredPlatforms = useMemo(() => {
-    if (activeTab === "all") return platforms;
-    return platforms.filter((p) => p.category === activeTab);
+// Only re-renders when grid-specific props change — isolated from content updates
+const PlatformIconGrid = memo(function PlatformIconGrid({
+  platforms,
+  categories,
+  selectedId,
+  onSelect,
+  activeTab,
+  onTabChange,
+  flipKeys,
+}) {
+  const isSingleItem = useMemo(() => {
+    if (activeTab === "all") return platforms.length === 1;
+    return platforms.filter((p) => p.category === activeTab).length === 1;
   }, [activeTab, platforms]);
-
-  const isSingleItem = filteredPlatforms.length === 1;
 
   return (
     <div className="space-y-6">
-      {/* Filter bar */}
+      {/* Filter tabs */}
       <ToggleGroup
         type="single"
         className="bg-[linear-gradient(116deg,#1A326D_28.88%,#045DC3_98.12%)] w-fit p-1.5 rounded-lg flex flex-wrap items-center gap-1 md:gap-2"
@@ -201,75 +219,82 @@ function PlatformIconGrid({ platforms, categories, selected, onSelect, activeTab
           <ToggleGroupItem
             key={cat.value}
             value={cat.value}
-            className="bg-transparent data-[state=on]:bg-white data-[state=on]:text-slate-950 text-slate-300 hover:text-white text-sm font-medium px-4 py-2 rounded-lg transition"
+            className="bg-transparent data-[state=on]:bg-white data-[state=on]:text-slate-950 text-slate-300 hover:text-white text-sm font-medium px-4 py-2 rounded-lg transition-colors duration-150"
           >
             {cat.label}
           </ToggleGroupItem>
         ))}
       </ToggleGroup>
 
-      {/* Icon grid */}
+      {/* Icon grid — flipKeys is a stable memoized array so GSAP only fires on real tab changes */}
       <FlipReveal
         className={cn(
           "grid grid-cols-3 justify-items-center items-center min-h-80 bg-[#ececec5e] rounded-lg p-6",
           isSingleItem && "flex justify-center"
         )}
-        keys={[activeTab]}
+        keys={flipKeys}
         showClass="flex"
         hideClass="hidden"
       >
-        {platforms.map((platform) => (
-          <FlipRevealItem key={platform.id} flipKey={platform.category}>
-            <div
-              onClick={() => onSelect(platform)}
-              className={cn(
-                "flex flex-col items-center gap-2 group cursor-pointer transition-all duration-300",
-                selected.id === platform.id && "scale-105"
-              )}
-            >
+        {platforms.map((platform) => {
+          const isSelected = selectedId === platform.id;
+          return (
+            <FlipRevealItem key={platform.id} flipKey={platform.category}>
               <div
+                onClick={() => onSelect(platform)}
                 className={cn(
-                  "w-20 h-20 bg-white border rounded-2xl flex items-center justify-center shadow-md shadow-slate-200/50 group-hover:shadow-lg group-hover:-translate-y-0.5 transition duration-200",
-                  selected.id === platform.id
-                    ? "border-blue-500 border-2 shadow-blue-200"
-                    : "border-slate-100"
+                  "flex flex-col items-center gap-2 cursor-pointer",
+                  isSelected && "scale-105"
                 )}
+                style={{ transition: "transform 150ms ease" }}
               >
-                <div className="w-14 h-14 min-w-14 min-h-14 rounded-lg flex items-center justify-center shrink-0">
-                  {platform.icon}
+                {/* Icon card */}
+                <div
+                  className={cn(
+                    "w-20 h-20 bg-white rounded-2xl flex items-center justify-center",
+                    // Only animate border, shadow, translate — not all properties
+                    isSelected
+                      ? "border-2 border-blue-500 shadow-md shadow-blue-200"
+                      : "border border-slate-100 shadow-md shadow-slate-200/50",
+                    // Hover only on pointer devices (avoids sticky-hover on touch)
+                    "md:hover:shadow-lg md:hover:-translate-y-0.5"
+                  )}
+                  style={{ transition: "box-shadow 150ms ease, transform 150ms ease, border-color 150ms ease" }}
+                >
+                  <div className="w-14 h-14 min-w-14 min-h-14 rounded-lg flex items-center justify-center shrink-0">
+                    {platform.icon}
+                  </div>
                 </div>
+
+                {/* Label */}
+                <span
+                  className={cn(
+                    "text-sm font-medium",
+                    isSelected ? "text-blue-600 font-semibold" : "text-slate-500"
+                  )}
+                  style={{ transition: "color 150ms ease" }}
+                >
+                  {platform.name}
+                </span>
               </div>
-              <span
-                className={cn(
-                  "text-sm font-medium group-hover:text-slate-800 transition",
-                  selected.id === platform.id
-                    ? "text-blue-600 font-semibold"
-                    : "text-slate-500"
-                )}
-              >
-                {platform.name}
-              </span>
-            </div>
-          </FlipRevealItem>
-        ))}
+            </FlipRevealItem>
+          );
+        })}
       </FlipReveal>
     </div>
   );
-}
+});
 
 // ─── Main export ──────────────────────────────────────────────────────────────
 /**
- * Interactive platform picker: a filterable icon grid on one side and
- * the selected platform's content (badge, title, description, features, CTA) on the other.
+ * Interactive platform picker with filterable icon grid + content panel.
  *
- * @param {Object}   props
- * @param {Array}    [props.platforms]      Array of platform items (defaults to web-hosting set)
- * @param {Array}    [props.categories]     Filter tab definitions: [{ value, label }]
- * @param {number}   [props.defaultIndex]   Index of the initially selected platform (default 3)
- * @param {"content-left"|"content-right"} [props.layout]
- *   "content-left"  → content 7 cols, grid 5 cols (default)
- *   "content-right" → grid 5 cols, content 7 cols
- *   On mobile, content is always stacked above the grid regardless of layout.
+ * Props:
+ *   platforms     – array of platform items (defaults to web-hosting set)
+ *   categories    – filter tabs: [{ value, label }]
+ *   defaultIndex  – initially selected platform index (default 3)
+ *   layout        – "content-left" (default) | "content-right"
+ *                   Mobile always shows content above grid regardless of layout.
  */
 export default function FeaturedApps({
   platforms = DEFAULT_PLATFORMS,
@@ -278,62 +303,70 @@ export default function FeaturedApps({
   layout = "content-left",
 }) {
   const [activeTab, setActiveTab] = useState("all");
-  const [selected, setSelected] = useState(
-    () => platforms[defaultIndex] ?? platforms[0]
+  const [selectedId, setSelectedId] = useState(
+    () => (platforms[defaultIndex] ?? platforms[0]).id
+  );
+  // Deferred transition for the content panel — tab switch keeps grid snappy
+  const [isPending, startTransition] = useTransition();
+
+  // Stable array reference: FlipReveal effect only fires when activeTab actually changes
+  const flipKeys = useMemo(() => [activeTab], [activeTab]);
+
+  // Derive full platform object from ID — cheap lookup, no extra state
+  const selected = useMemo(
+    () => platforms.find((p) => p.id === selectedId) ?? platforms[0],
+    [platforms, selectedId]
   );
 
-  const handleTabChange = (value) => {
-    if (!value) return;
-    setActiveTab(value);
-    // If the currently selected platform is hidden after filter change, auto-select first visible one
-    const next = value === "all" ? platforms : platforms.filter((p) => p.category === value);
-    if (next.length && !next.find((p) => p.id === selected.id)) {
-      setSelected(next[0]);
-    }
-  };
-
-  const contentCol = (
-    <div className={cn(layout === "content-left" ? "lg:col-span-7" : "lg:col-span-7", "order-1 lg:order-none")}>
-      <PlatformContent platform={selected} />
-    </div>
+  // Tab change: update filter immediately; auto-select content in a deferred transition
+  const handleTabChange = useCallback(
+    (value) => {
+      if (!value) return;
+      setActiveTab(value); // urgent: tab highlights + FlipReveal fires
+      startTransition(() => {
+        // non-urgent: content panel catches up after grid settles
+        setSelectedId((prevId) => {
+          const next = value === "all" ? platforms : platforms.filter((p) => p.category === value);
+          const stillVisible = next.find((p) => p.id === prevId);
+          return stillVisible ? prevId : (next[0]?.id ?? prevId);
+        });
+      });
+    },
+    [platforms]
   );
 
-  const gridCol = (
-    <div className={cn("lg:col-span-5", "order-2 lg:order-none")}>
-      <PlatformIconGrid
-        platforms={platforms}
-        categories={categories}
-        selected={selected}
-        onSelect={setSelected}
-        activeTab={activeTab}
-        onTabChange={handleTabChange}
-      />
-    </div>
+  // Icon click: content updates immediately (user expects instant feedback)
+  const handleSelect = useCallback((platform) => {
+    setSelectedId(platform.id);
+  }, []);
+
+  const contentPanel = (
+    <PlatformContent platform={selected} isPending={isPending} />
+  );
+
+  const gridPanel = (
+    <PlatformIconGrid
+      platforms={platforms}
+      categories={categories}
+      selectedId={selectedId}
+      onSelect={handleSelect}
+      activeTab={activeTab}
+      onTabChange={handleTabChange}
+      flipKeys={flipKeys}
+    />
   );
 
   return (
-    <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center antialiased">
+    <div className="grid grid-cols-1 py-12 lg:grid-cols-12 gap-10 lg:gap-12 items-center container antialiased">
       {layout === "content-left" ? (
         <>
-          {contentCol}
-          {gridCol}
+          <div className="order-1 lg:order-0 lg:col-span-7">{contentPanel}</div>
+          <div className="order-2 lg:order-0 lg:col-span-5">{gridPanel}</div>
         </>
       ) : (
         <>
-          {/* On desktop: grid left, content right. On mobile: content first via order-* */}
-          <div className="lg:col-span-5 order-2 lg:order-1">
-            <PlatformIconGrid
-              platforms={platforms}
-              categories={categories}
-              selected={selected}
-              onSelect={setSelected}
-              activeTab={activeTab}
-              onTabChange={handleTabChange}
-            />
-          </div>
-          <div className="lg:col-span-7 order-1 lg:order-2">
-            <PlatformContent platform={selected} />
-          </div>
+          <div className="order-2 lg:order-1 lg:col-span-5">{gridPanel}</div>
+          <div className="order-1 lg:order-2 lg:col-span-7">{contentPanel}</div>
         </>
       )}
     </div>

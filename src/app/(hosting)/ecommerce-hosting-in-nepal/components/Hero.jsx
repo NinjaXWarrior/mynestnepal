@@ -11,6 +11,12 @@ function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [activeTab, setActiveTab] = useState("web-hosting");
 
+    const checkItems = [
+    "Unlimited Bandwidth",
+    "Free SSL Certificate",
+    "24/7 Customer Support",
+  ]
+
   return (
     <>
       <Suspense fallback={null}>
@@ -35,6 +41,16 @@ function NewHero() {
               <p className="leading-tight lg:max-w-131.25 sm:leading-relaxed text-sm sm:text-lg pt-2.5 sm:pt-4.5 text-[#393939] text-left">
                 {HeroData.hero.description}
               </p>
+                            <ul className="list-disc mt-4 mb-2 space-y-1">
+               {checkItems.map((item, index) => (
+                <li key={index} className="text-sm flex gap-2 items-center list-none sm:text-base lg:text-lg text-[#393939]">
+                  <svg width="16" height="17" viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M3 8.50529L6.00704 11.5L12 5.5" stroke="#045DC3" stroke-width="2.5" stroke-linecap="square" />
+                </svg>
+                  {item}
+                </li>
+               ))}
+              </ul>
               <div className="py-4">
                 <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 sm:gap-6">
                   <div className="space-y-2 w-fit">

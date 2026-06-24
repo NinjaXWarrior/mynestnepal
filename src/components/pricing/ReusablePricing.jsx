@@ -39,6 +39,7 @@ const usePlanPrices = (plans) => {
 const ReusablePricing = ({
   // Content
   title = "Choose the Best Web Hosting Plan",
+  titleHighlight = "Web Hosting",
   subtitle = "Launch and grow with reliable web hosting in Nepal optimized for uptime, security, and seamless performance.",
   plans = [],
   featuresTitle = "All plans billed monthly",
@@ -55,6 +56,9 @@ const ReusablePricing = ({
   featuredCardClassName = "border-[4px]! border-[#1A73E8] rounded-2xl",
   normalCardClassName = "",
   containerClassName,
+
+  // Optional slot rendered between the heading and billing toggle
+  headerExtra = null,
 
   // **DYNAMIC BUY LINK**
   // Prop: generateBuyLink(planSlug, billingCycle) => string
@@ -138,19 +142,22 @@ const ReusablePricing = ({
 
   // --- Render ---
   return (
-    <section ref={reference} className={`py-4 sm:mb-0 flex justify-between items-start ${containerClassName}`}>
+    <section ref={reference} className={`py-12 bg-[#F8F9FA] flex justify-between items-start ${containerClassName}`}>
       <div className="container mx-auto">
         {/* Heading */}
         <div className="mx-auto flex flex-col gap-2 sm:gap-2 items-center">
           <h2 className="text-center" id="plans">
-            {title.split("<")[0]} {/* simple approach, adjust if you use HTML */}
-            <span className="text-[#2267ee]">Web Hosting</span> Plan
+            {title.split(titleHighlight)[0]}
+            <span className="text-[#2267ee]">{titleHighlight}</span>
+            {title.split(titleHighlight)[1] ?? ""}
           </h2>
           <p className="text-center text-[#424B57] font-normal text-sm sm:text-base md:text-lg max-w-4xl">
             {subtitle}
           </p>
         </div>
 
+
+        {headerExtra}
 
              {scrollSnaps.length > 1 && (
             <div className="flex justify-center my-6 mt-10 gap-2" role="tablist">
