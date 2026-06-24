@@ -113,11 +113,11 @@ function PeoplesChoice({
         background: bgColor,
       }}
     >
-      <div className={`  mb-12 md:mb-14 container ${showStats ? "flex justify-between items-center" : "flex justify-center mb-12 md:mb-14 items-center"}`}>
+      <div className={`  mb-12 md:mb-14 container ${showStats ? "flex justify-center lg:justify-between flex-col lg:flex-row gap-8 md:gap-4 items-center" : "flex justify-center mb-12 md:mb-14 items-center"}`}>
         {/* Header */}
-        <div className={`max-w-5xl ${showStats ? "text-left" : "text-center flex flex-col justify-center items-center"} `}>
+        <div className={`max-w-5xl ${showStats ? "text-center lg:text-left" : "text-center flex flex-col justify-center items-center"} `}>
           <p
-            className="font-bold text-[14px] mb-5 rounded-full leading-6 px-5 py-1 w-fit "
+            className="font-bold text-[14px] mb-5 rounded-full mx-auto lg:mx-0 leading-6 px-5 py-1 w-fit "
             style={{ background: trustedBg, color: trustedText }}
           >
             {tag}
@@ -156,13 +156,13 @@ function PeoplesChoice({
 
         {
           showStats && (
-            <div className="grid sm:grid-cols-2 gap-6 text-white  ">
+            <div className="grid grid-cols-2 gap-6 text-white  ">
               <div className="flex flex-col items-center justify-center ">
-                <h3 className="text-white text-[40px]  font-medium">25k+</h3>
+                <h3 className="text-white text-[30px] md:text-[40px]  font-medium">25k+</h3>
                 <p>Clients Served</p>
               </div>
               <div className="flex flex-col items-center justify-center ">
-                <h3 className="text-white text-[40px]  font-medium">25k+</h3>
+                <h3 className="text-white text-[30px] md:text-[40px]  font-medium">25k+</h3>
                 <p>Service Delivered</p>
               </div>
             </div>

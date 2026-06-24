@@ -80,12 +80,12 @@ export default function CoreValues() {
         </div>
 
         {/* Bottom CTA Action Button Matrix Row */}
-        <div className="flex  text-nowrap flex-wrap items-center justify-center gap-4 pt-4 w-full sm:w-auto">
+        <div className="flex  text-nowrap  items-center justify-center gap-4 pt-4 w-full sm:w-auto">
           <button className="w-full sm:w-auto bg-[#0062CA] bg-[linear-gradient(115deg,#1A326D_28.83%,#045DC3_118.14%)] px-6 py-3  text-white rounded-lg transition-colors shadow-sm">
-            View Open Positions
+            View Openings
           </button>
           <button className="w-full sm:w-auto  bg-[#D4E1FF]  hover:bg-blue-50/50 font-medium  px-8 py-3 rounded-full transition-all">
-            About Nest Nepal
+            About Us
           </button>
         </div>
 
