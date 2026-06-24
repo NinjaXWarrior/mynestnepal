@@ -158,7 +158,7 @@ function PeoplesChoice({
           showStats && (
             <div className="grid grid-cols-2 gap-6 text-white  ">
               <div className="flex flex-col items-center justify-center ">
-                <h3 className="text-white text-[30px] md:text-[40px]  font-medium">25k+</h3>
+                <h3 className="text-white text-[30px] md:text-[40px]  font-medium">20k+</h3>
                 <p>Clients Served</p>
               </div>
               <div className="flex flex-col items-center justify-center ">
