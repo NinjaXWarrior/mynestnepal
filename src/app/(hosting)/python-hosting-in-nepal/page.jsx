@@ -4,7 +4,6 @@ import Hero from "./components/Hero";
 import HostingPlans from "./components/HostingPlans";
 
 import TopHeader from "@/components/TopHeader";
-import TailoredSolutions from "@/components/home/NewTailoredSolutions";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
 import Ratings from "@/components/home/Ratings";
 import TrustedBy from "@/components/home/TrustedBy";
@@ -14,23 +13,24 @@ import WebHosting from "../web-hosting/components/FeaturedApps";
 import Comparision from "./components/Comparison";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
+import TailoredSolutions from "./components/NewTailoredSolutions";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
-  title: "Python Hosting in Nepal | Django Hosting - Nest Nepal",
+  title: " Python Hosting in Nepal - Fast, Secure & Scalable | Nest Nepal",
   keywords:
     "Python hosting in Nepal, web hosting, server hosting, Python web applications, Django Hosting in Nepal, Django web hosting, Django host, Flask, WSGI, Python hosting plans, Python hosting providers, reliable hosting, fast hosting, affordable hosting",
   description:
-    "Buy the best Python hosting in Nepal | Django hosting in Nepal with nvme-SSD space, free ssl, unlimited websites, & instant provisioning.",
+    "Get fast and secure Python hosting in Nepal with NVMe SSD, free SSL, and 24/7 local support. Launch Django, Flask, and Python apps with ease.",
   alternates: {
     canonical: "python-hosting-in-nepal/",
   },
 
   openGraph: {
-    title: "Python Hosting in Nepal | Django Hosting - Nest Nepal",
+    title: "Python Hosting in Nepal - Fast, Secure & Scalable | Nest Nepal",
     description:
-      "Buy the best Python hosting in Nepal | Django hosting in Nepal with nvme-SSD space, free ssl, unlimited websites, & instant provisioning.",
+      "Get fast and secure Python hosting in Nepal with NVMe SSD, free SSL, and 24/7 local support. Launch Django, Flask, and Python apps with ease.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
     url: "python-hosting-in-nepal/",

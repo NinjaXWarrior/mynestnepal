@@ -166,7 +166,7 @@ export default function HostingPlans() {
 
   return (
     <ReusablePricing
-      title='Resell our product with your own <Brand>.'
+      title='Choose the Right Reseller Hosting Plan for Your Needs'
       subtitle="Whether you're just starting your business or ready to level up, there is a plan for you."
       plans={plans}
       featuresTitle="All plans billed semi‑annually or annually"

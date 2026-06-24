@@ -28,12 +28,11 @@ function NewHero() {
         <div className="container grid lg:grid-cols-2 xl:grid-cols-10 gap-10 2xl:gap-10 items-center ">
           <div className="xl:col-span-4 h-fit flex flex-col pt-4 sm:pt-8  ">
             <div className="lg:max-w-xl">
-              <span className="home-badge  font-medium px-3 py-1 rounded-full flex w-fit mb-4">
-                {HeroData.hero.badge}
-              </span>
-              <h1>{HeroData.hero.title}</h1>
+              
+              <h1>Best Reseller Hosting in Nepal with WHM & cPanel</h1>
               <p className="leading-tight lg:max-w-131.25 sm:leading-relaxed text-sm sm:text-lg pt-2.5 sm:pt-4.5 text-[#393939] text-left">
-                {HeroData.hero.description}
+                Launch your own web hosting brand with premium reseller hosting in Nepal, featuring high-speed NVMe SSD performance, complete white-label control, and 24/7 local support. 
+
               </p>
               <div className="py-4">
                 <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 sm:gap-6">
@@ -83,7 +82,7 @@ function NewHero() {
                   className=" bg-[#D4E1FF] rounded-md! text-[#1D1D1D]! border-0! sm:w-auto"
                   onClick={() => setIsModalOpen(true)}
                 >
-                  Get a Quote
+                 Get a Quotation
                   <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <path d="M2 14L12 4M12 14V4H2" stroke="#1E1E1E" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
                   </svg>

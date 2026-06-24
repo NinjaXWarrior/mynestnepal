@@ -22,7 +22,7 @@ export default function NordVPNPartnerSection() {
         {/* Right Side: Text Content */}
         <div className="space-y-4 text-left order-1 lg:order-2">
           <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-gray-950">
-           How did Nest Nepal become a partner for NordVPN?
+How Nest Nepal Became a NordVPN Partner?
           </h2>
 
           <div className="space-y-4 text-gray-600 font-medium leading-relaxed  sm:text-lg">

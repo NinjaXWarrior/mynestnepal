@@ -27,7 +27,7 @@ import { useRef, useState } from "react";
 const AWSFeatures = () => {
   return (
     <ReusableGridFAQ
-      title={<>Why Choose Nest Nepal for <br className="hidden lg:block" /> Your NordVPN Services?</>}
+      title={<>Why Choose Nest Nepal for <br className="hidden lg:block" /> NordVPN Services?</>}
       data={NORDVPN_FEATURES}
       titleClassName="font-medium text-[#F18C46] text-[36px] leading-[46px] bg-white z-[99] "
       faqTitleClassName="text-[#F18C46]"

@@ -5,12 +5,12 @@ import HostingPlans from "./components/HostingPlans";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 
-import TailoredSolutions from "@/components/home/NewTailoredSolutions";
+import TailoredSolutions from "./components/NewTailoredSolutions";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
 import Ratings from "@/components/home/Ratings";
 import TrustedBy from "@/components/home/TrustedBy";
 import Why from "@/components/reusables/Why";
-import DataCenter from "../web-hosting/components/DataCenter";
+import DataCenter from "./components/DataCenter";
 import WebHosting from "../web-hosting/components/FeaturedApps";
 import NextHero from "./components/NextHero";
 import TopHeader from "@/components/TopHeader";
@@ -18,11 +18,11 @@ import TopHeader from "@/components/TopHeader";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
-  title: "Buy Reseller Hosting in Nepal | cPanel Reseller | Nest Nepal",
+  title: "Buy Reseller Hosting in Nepal | cPanel Reseller | Nest Nepal ",
   keywords:
     "reseller hosting nepal, whm cpanel, reseller hosting in nepal, cloud reseller hosting, reseller web hosting",
   description:
-    "Get the best reseller hosting in Nepal with free and unlimited cPanel/WH with super fast nvme-SSD & a free Domain name.",
+    "Get the best reseller hosting in Nepal with multiple cPanel accounts, NVMe SSD storage, white-label WHM, a free domain, and 24/7 local support.",
   alternates: {
     canonical: "reseller-hosting/",
   },
@@ -30,7 +30,7 @@ export const metadata = {
   openGraph: {
     title: "Buy Reseller Hosting in Nepal | cPanel Reseller | Nest Nepal",
     description:
-      "Get the best reseller hosting in Nepal with free and unlimited cPanel/WH with super fast nvme-SSD & a free Domain name.",
+      "Get the best reseller hosting in Nepal with multiple cPanel accounts, NVMe SSD storage, white-label WHM, a free domain, and 24/7 local support.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
     url: "reseller-hosting/",
