@@ -89,7 +89,7 @@ function NewHero() {
                 >
                   Get a Quote
                   <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M2 14L12 4M12 14V4H2" stroke="#1E1E1E" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M2 14L12 4M12 14V4H2" stroke="#1E1E1E" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" />
                   </svg>
                 </HoverButton>
               </div>

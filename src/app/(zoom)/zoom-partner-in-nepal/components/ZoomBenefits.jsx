@@ -417,7 +417,7 @@ export default function ZoomPlansBenefits() {
               <path
                 d="M26.9375 46.0547C28.817 47.5327 31.1877 48.4143 33.7642 48.4143C36.3407 48.4143 38.7114 47.5327 40.5909 46.0547"
                 stroke="#0B5CFF"
-                stroke-width="2.60063"
+                strokeWidth="2.60063"
               />
               <path
                 d="M30.5129 26.7949C25.9951 28.1831 22.7109 32.389 22.7109 37.3619C22.7109 38.6132 22.919 39.8162 23.3022 40.9377"
@@ -426,7 +426,7 @@ export default function ZoomPlansBenefits() {
               <path
                 d="M30.5129 26.7949C25.9951 28.1831 22.7109 32.389 22.7109 37.3619C22.7109 38.6132 22.919 39.8162 23.3022 40.9377"
                 stroke="#0B5CFF"
-                stroke-width="2.60063"
+                strokeWidth="2.60063"
               />
               <path
                 d="M37.0156 26.7949C41.5333 28.1831 44.8175 32.389 44.8175 37.3619C44.8175 38.6132 44.6096 39.8162 44.2263 40.9377"
@@ -435,31 +435,31 @@ export default function ZoomPlansBenefits() {
               <path
                 d="M37.0156 26.7949C41.5333 28.1831 44.8175 32.389 44.8175 37.3619C44.8175 38.6132 44.6096 39.8162 44.2263 40.9377"
                 stroke="#0B5CFF"
-                stroke-width="2.60063"
+                strokeWidth="2.60063"
               />
               <path
                 d="M46.1188 43.8641C46.1188 44.7364 45.7752 45.5283 45.2161 46.1122C44.6243 46.7301 43.7911 47.1149 42.868 47.1149C41.0726 47.1149 39.6172 45.6595 39.6172 43.8641C39.6172 42.5572 40.3883 41.4305 41.5005 40.914C41.9162 40.721 42.3795 40.6133 42.868 40.6133C44.6633 40.6133 46.1188 42.0687 46.1188 43.8641Z"
                 fill="#B4D0F8"
                 stroke="#0B5CFF"
-                stroke-width="2.60063"
-                stroke-linecap="round"
-                stroke-linejoin="round"
+                strokeWidth="2.60063"
+                strokeLinecap="round"
+                strokeLinejoin="round"
               />
               <path
                 d="M27.9137 43.8641C27.9137 44.7364 27.5701 45.5283 27.0111 46.1122C26.4193 46.7301 25.5861 47.1149 24.6629 47.1149C22.8675 47.1149 21.4121 45.6595 21.4121 43.8641C21.4121 42.5572 22.1833 41.4305 23.2954 40.914C23.7111 40.721 24.1744 40.6133 24.6629 40.6133C26.4583 40.6133 27.9137 42.0687 27.9137 43.8641Z"
                 fill="#B4D0F8"
                 stroke="#0B5CFF"
-                stroke-width="2.60063"
-                stroke-linecap="round"
-                stroke-linejoin="round"
+                strokeWidth="2.60063"
+                strokeLinecap="round"
+                strokeLinejoin="round"
               />
               <path
                 d="M37.0153 26.3094C37.0153 27.1817 36.6718 27.9736 36.1127 28.5575C35.5209 29.1754 34.6876 29.5602 33.7645 29.5602C31.9692 29.5602 30.5137 28.1048 30.5137 26.3094C30.5137 25.0025 31.2848 23.8758 32.397 23.3593C32.8126 23.1663 33.276 23.0586 33.7645 23.0586C35.5598 23.0586 37.0153 24.514 37.0153 26.3094Z"
                 fill="#B4D0F8"
                 stroke="#0B5CFF"
-                stroke-width="2.60063"
-                stroke-linecap="round"
-                stroke-linejoin="round"
+                strokeWidth="2.60063"
+                strokeLinecap="round"
+                strokeLinejoin="round"
               />
             </g>
           </g>
@@ -533,7 +533,7 @@ export default function ZoomPlansBenefits() {
               className="flex flex-col items-center  sm:items-start space-y-4 max-w-sm"
             >
               {/* Rounded light grey/blue squircle icon frame */}
-              <div className="w-14 h-14 bg-gradient-to-br from-gray-50 to-slate-100 rounded-[18px] flex items-center justify-center border border-gray-200/60 shadow-[inset_0_1px_2px_rgba(255,255,255,0.8),0_4px_12px_rgba(0,0,0,0.03)]">
+              <div className="w-14 h-14 bg-linear-to-br from-gray-50 to-slate-100 rounded-[18px] flex items-center justify-center border border-gray-200/60 shadow-[inset_0_1px_2px_rgba(255,255,255,0.8),0_4px_12px_rgba(0,0,0,0.03)]">
                 {benefit.icon}
               </div>
 

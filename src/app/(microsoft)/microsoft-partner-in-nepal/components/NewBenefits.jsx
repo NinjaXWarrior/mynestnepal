@@ -6,7 +6,7 @@ import Link from "next/link";
 
 export default function NewBenefits() {
   return (
-    <section className="bg-gradient-to-br from-[#0F0F3C] to-[#1757B8] text-white py-12 ">
+    <section className="bg-linear-to-br from-[#0F0F3C] to-[#1757B8] text-white py-12 ">
       <div className="container">
         <div className="mb-10 flex items-end justify-between">
           <div>

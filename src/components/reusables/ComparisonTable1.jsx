@@ -497,7 +497,7 @@ export default function ComparisonTable1({
                                                         <div className="mb-1 h-7 flex items-center">
                                                             {isFeatured && (
                                                                 <span
-                                                                    className="inline-flex items-center px-3.5 py-1.5 rounded-full text-[13px] font-semibold select-none leading-none text-[#7876EE] bg-gradient-to-r from-[#0078D4]/12 to-[#BD75FD]/12"
+                                                                    className="inline-flex items-center px-3.5 py-1.5 rounded-full text-[13px] font-semibold select-none leading-none text-[#7876EE] bg-linear-to-r from-[#0078D4]/12 to-[#BD75FD]/12"
                                                                     style={{
                                                                         color: "#7876EE",
                                                                         animation: "topChoiceBlink 1.4s ease-in-out infinite",

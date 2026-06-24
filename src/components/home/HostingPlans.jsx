@@ -181,7 +181,7 @@ function Plans() {
               </span>{" "}
               Plan
             </h2>
-            {/* bg-gradient-to-r from-[#1F43ED] to-[#4969FF] */}
+            {/* bg-linear-to-r from-[#1F43ED] to-[#4969FF] */}
             <h3
               className={
                 "text-center text-[#424B57] font-normal text-sm sm:text-base md:text-lg max-w-[700px] md:mt-2 " 

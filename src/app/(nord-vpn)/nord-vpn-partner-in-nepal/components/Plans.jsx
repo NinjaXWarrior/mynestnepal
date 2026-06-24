@@ -37,7 +37,7 @@ const Plans = () => {
   ];
   return (
     <div className="container" id="plans">
-      <div className="bg-gradient-to-br from-[#4580FF] to-[#27C3FD] rounded-2xl ">
+      <div className="bg-linear-to-br from-[#4580FF] to-[#27C3FD] rounded-2xl ">
         <div className="max-w-6xl mx-auto pt-12 my-12 pb-2 ">
           <div className="bg-[#0C1F43] pb-10 sm:pb-12 md:pb-0 pt-10 pl-4 md:pl-10 pr-6 rounded-t-3xl flex justify-between mx-4">
             <div className="flex flex-col space-y-6">
@@ -125,7 +125,7 @@ const Plans = () => {
                 *Exclusive of taxes. Terms & conditions applied.*
               </p>
             </div>
-            <div className="hidden lg:block absolute top-[10%] left-[40%] h-[80%] w-[2px] bg-gradient-to-b from-[#EBEDFF] via-[#2A72F2] to-[#EBEDFF]"></div>
+            <div className="hidden lg:block absolute top-[10%] left-[40%] h-[80%] w-[2px] bg-linear-to-b from-[#EBEDFF] via-[#2A72F2] to-[#EBEDFF]"></div>
             <div className="md:col-span-4 flex flex-col justify-between py-10 px-4 md:px-8">
               {" "}
               <ul

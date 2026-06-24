@@ -64,7 +64,7 @@ const ZohoAccordian = () => {
           {/* LEFT COLUMN: CONTENT */}
           <div className="flex flex-col justify-center space-y-6">
             <div className="space-y-4">
-              <span className="inline-block bg-gradient-to-r from-[rgba(255,105,2,0.2)] to-[rgba(255,31,143,0.2)] rounded-full py-2 px-4 text-black text-sm font-medium w-fit">
+              <span className="inline-block bg-linear-to-r from-[rgba(255,105,2,0.2)] to-[rgba(255,31,143,0.2)] rounded-full py-2 px-4 text-black text-sm font-medium w-fit">
                 Zia AI Capabilities
               </span>
               <h2 className="font-semibold text-[28px] sm:text-[32px] md:text-[40px] lg:text-[48px] leading-tight text-[#1D1E20]">

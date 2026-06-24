@@ -131,8 +131,8 @@ export default function HowToMigrate() {
     });
   };
   return (
-    <div className="container my-12 bg-[#FBFBFB]">
-      <div className="py-12">
+    <div className="container ">
+      <div className="py-5 mb-8">
         <div
           className={
             "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] lg:leading-[50.4px] text-[#242424] text-center pb-6 sm:pb-12 "

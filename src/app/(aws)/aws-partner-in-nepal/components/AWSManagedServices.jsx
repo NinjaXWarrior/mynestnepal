@@ -50,8 +50,8 @@ const services = [
       supportIcon="/images/optimized/aws/chat.svg"
       ctaLabel="Contact Us"
       autoPlayMs={5000}
-      cardClassName="bg-gradient-to-br from-[#FCD152] to-[#F47E32]"
-      hoverClassName="bg-gradient-to-tl from-[#FCD152] to-[#F47E32]"
+      cardClassName="bg-linear-to-br from-[#FCD152] to-[#F47E32]"
+      hoverClassName="bg-linear-to-tl from-[#FCD152] to-[#F47E32]"
     />
   );
 };

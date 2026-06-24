@@ -24,16 +24,16 @@ export default function StackedCarousel({
     <section className={cn("w-full", className)}>
 
       {/* ── MOBILE layout (< md) ── */}
-      <div className="md:hidden rounded-2xl mx-4 py-8">
+      <div className="md:hidden rounded-xl mx-4 py-8">
         
         {/* Mobile header */}
        <div >
          <div className="flex items-center gap-2.5 mb-2">
           {iconHeader && <div className="shrink-0">{iconHeader}</div>}
-          <h2 className="text-[28px] font-bold tracking-tight text-[#000000]">{title}</h2>
+          <h2 className="text-xl font-bold tracking-tight text-slate-900">{title}</h2>
         </div>
         {subtitle && (
-          <p className="text-base text-[#000000] font-normal leading-relaxed mb-6">
+          <p className="text-sm text-slate-500 font-normal leading-relaxed mb-6">
             {subtitle}
           </p>
         )}
@@ -53,10 +53,10 @@ export default function StackedCarousel({
                       {feature.icon}
                     </div>
                   )}
-                  <h3 className="text-lg font-bold text-[#000000] mb-2">
+                  <h3 className="text-base font-semibold text-slate-900 mb-2">
                     {feature.title}
                   </h3>
-                  <p className="text-base leading-relaxed text-[#000000] font-normal max-w-xs">
+                  <p className="text-sm leading-relaxed text-slate-500 font-normal max-w-xs">
                     {feature.description}
                   </p>
                 </div>
@@ -92,12 +92,12 @@ export default function StackedCarousel({
           <div className="space-y-2 max-w-xl">
             <div className="flex items-center gap-3">
               {iconHeader && <div className="shrink-0">{iconHeader}</div>}
-              <h2 className="text-2xl lg:text-[36px] font-bold tracking-tight text-[#000000]">
+              <h2 className="text-2xl lg:text-[32px] font-bold tracking-tight text-slate-900">
                 {title}
               </h2>
             </div>
             {subtitle && (
-              <p className="text-sm md:text-base font-normal leading-relaxed text-[#000000] mt-1">
+              <p className="text-sm md:text-base font-normal leading-relaxed text-slate-500 mt-1">
                 {subtitle}
               </p>
             )}
@@ -136,10 +136,10 @@ export default function StackedCarousel({
                       {feature.icon}
                     </div>
                   )}
-                  <h3 className="mb-2.5 text-[22px] font-bold text-[#000000] tracking-tight">
+                  <h3 className="mb-2.5 text-xl font-semibold text-[#000000] tracking-tight">
                     {feature.title}
                   </h3>
-                  <p className="text-base leading-relaxed text-[#000000] font-normal">
+                  <p className="text-sm leading-relaxed text-[#000000] font-normal">
                     {feature.description}
                   </p>
                 </div>

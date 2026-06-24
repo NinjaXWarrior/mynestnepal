@@ -22,7 +22,7 @@ const MainHero = () => {
       show: true,
       text: "Microsoft azure in nepal",
       className:
-        "bg-gradient-to-r from-[#0078D4]/12 to-[#BD75FD]/12 text-[#1C1C1C]",
+        "bg-linear-to-r from-[#0078D4]/12 to-[#BD75FD]/12 text-[#1C1C1C]",
     },
 
     // Main Heading (H1)

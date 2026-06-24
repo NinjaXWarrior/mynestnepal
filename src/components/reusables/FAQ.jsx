@@ -10,7 +10,11 @@ import { cn } from "@/lib/utils";
 
 function FAQ({ menuItem, primaryColor = "#2246EE" ,containerClass ="pb-14"}) {
   return (
+<<<<<<< Updated upstream
     <section className={`px-4 lg:px-16  w-full md:w-[70%] mx-auto ${containerClass}`}>
+=======
+    <section className="px-4 lg:px-16 py-14 w-full md:w-[70%] mx-auto">
+>>>>>>> Stashed changes
       <div className="container mx-auto md:4/4">
         <h2
           className={

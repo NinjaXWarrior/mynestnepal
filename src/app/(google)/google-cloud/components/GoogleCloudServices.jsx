@@ -51,12 +51,12 @@ const GoogleManagedServices = () => {
       supportIcon="/images/optimized/aws/chat.svg"
       ctaLabel=" Call Now"
       autoPlayMs={5000}
-      cardClassName='bg-gradient-to-t
+      cardClassName='bg-linear-to-t
   from-blue-500/40
   via-violet-400/40
   to-rose-500/40
   bg-white'
-      hoverClassName='bg-gradient-to-b
+      hoverClassName='bg-linear-to-b
   from-blue-500/40
   via-violet-400/40
   to-rose-500/40

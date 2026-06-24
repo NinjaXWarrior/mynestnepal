@@ -91,7 +91,7 @@ export default function DulyNoted() {
 
                 {/* ── SLIDE 2 ── */}
                 <section
-                    className="relative bg-gradient-to-br from-amber-50/40 via-white to-purple-50/40 flex items-center justify-center py-16 px-4 sm:px-6 lg:px-8 overflow-hidden flex-shrink-0 w-full snap-start"
+                    className="relative bg-linear-to-br from-amber-50/40 via-white to-purple-50/40 flex items-center justify-center py-16 px-4 sm:px-6 lg:px-8 overflow-hidden flex-shrink-0 w-full snap-start"
                 >
                     <div className="absolute top-1/4 -left-20 w-96 h-96 bg-amber-200/30 rounded-full blur-3xl pointer-events-none" />
                     <div className="absolute bottom-10 -right-20 w-96 h-96 bg-indigo-100/40 rounded-full blur-3xl pointer-events-none" />
@@ -143,7 +143,7 @@ export default function DulyNoted() {
                                         />
                                     </div>
                                 </div>
-                                <div className="absolute -bottom-2 inset-x-0 h-12 bg-gradient-to-b from-white via-white to-transparent z-30 pointer-events-none" />
+                                <div className="absolute -bottom-2 inset-x-0 h-12 bg-linear-to-b from-white via-white to-transparent z-30 pointer-events-none" />
                             </div>
                             <h2 className="text-3xl -mt-4 font-bold text-gray-900 tracking-tight mb-4 z-40">
                                 {duly_noted_content3.title}

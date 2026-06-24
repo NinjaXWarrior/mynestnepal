@@ -1,1029 +1,124 @@
 "use client";
 
-import React from "react";
-import { useRouter, useSearchParams } from "next/navigation";
-import { useEffect } from "react";
-
-import { Globe } from "lucide-react";
-import { User } from "lucide-react";
-import { Lock } from "lucide-react";
-import { Settings } from "lucide-react";
-import Link from "next/link";
 import { WhoisContexts } from "@/context/WhoisContext";
-
+import { ArrowRight, Search } from "lucide-react";
+import { useRouter, useSearchParams } from "next/navigation";
+import { useContext, useEffect, useState } from "react";
+import ClipLoader from "react-spinners/ClipLoader";
+import { toast } from "react-toastify";
+import WhoisDetails from "./WhoisDetails";
+import WhoisSidebar from "./WhoisSidebar";
 
 const Result = () => {
   const searchParams = useSearchParams();
-  const { whois } = React.useContext(WhoisContexts);
   const router = useRouter();
+  const { whois, setWhois } = useContext(WhoisContexts);
 
+  // searchDomain drives the search input; domain is the currently displayed query param
   const domain = searchParams.get("domain");
+  const [searchDomain, setSearchDomain] = useState(domain || "");
+  const [loading, setLoading] = useState(false);
 
   useEffect(() => {
     if (!whois) {
-      router.push(`/whois`);
+      router.push("/whois");
     }
-  }, []);
+  }, [whois, router]);
+
+  const handleGetWhoisData = async () => {
+    setLoading(true);
+    try {
+      const res = await fetch("/api/whois", {
+        method: "POST",
+        credentials: "include",
+        body: JSON.stringify({ domain: searchDomain }),
+      });
+      if (res.ok) {
+        const data = await res.json();
+        if (data.error && data.error.error_code !== 10006) {
+          return toast.error(data.error.error_message);
+        }
+        setWhois(data);
+        router.push(`/whois-result?domain=${searchDomain}`);
+      }
+    } catch {
+      toast.error("Something went wrong");
+    } finally {
+      setLoading(false);
+    }
+  };
 
   return (
-    <div className="container py-10">
+    <div className="container mx-auto px-4 py-10  ">
+<div className="absolute inset-0 pointer-events-none max-w-screen w-full overflow-hidden">
+  <div className="  relative w-full h-full">
+
+      <div className="size-50! bg-[#045DC3] blur-[200px] left-[-5%] absolute top-[5%]" />
+      <div className="size-50 bg-[#045DC3] blur-[200px] right-[-5%] absolute top-[5%]" />
+</div>
+</div>
+      <h1 className="text-[40px] md:text-[54px] font-semibold text-[#1F2937] tracking-tight text-center mb-8">
+        WHOIS Lookup By Nest Nepal
+      </h1>
+
+      {/* Search Bar */}
+      <form
+        onSubmit={(e) => {
+          e.preventDefault();
+          if (searchDomain.trim()) handleGetWhoisData();
+        }}
+        className="w-full max-w-160 mx-auto flex items-center bg-white pl-4 pr-2 py-2 rounded-full border border-gray-200/80 mb-10"
+        style={{ boxShadow: "0px 10px 25px rgba(0, 0, 0, 0.03)" }}
+      >
+        <Search className="text-gray-400 w-5 h-5 shrink-0" />
+        <input
+          type="text"
+          value={searchDomain}
+          onChange={(e) => setSearchDomain(e.target.value)}
+          placeholder="Type the domain you want"
+          aria-label="Domain name input"
+          className="w-full py-2 px-3 text-[15px] text-gray-700 placeholder-gray-400 border-none outline-none bg-transparent"
+        />
+        <button
+          type="submit"
+          disabled={loading}
+          className="bg-[#0044BB] hover:bg-[#0033aa] transition-colors p-3 rounded-full text-white flex items-center justify-center w-11 h-11"
+        >
+          {loading ? <ClipLoader size={16} color="white" /> : <ArrowRight className="w-5 h-5" />}
+        </button>
+      </form>
+
       {whois && (
-        <div>
-          {whois.error ? (
-            <div className="">
-              {whois.error.error_code === 10006 ? (
-                <div className="w-full text-center min-h-[25vh] flex flex-col items-center justify-center font-medium text-2xl">
-                  <div>
-                    No WHOIS data found for{" "}
-                    <span className="text-primaryBlue font-bold">
-                      &nbsp;{domain}
-                    </span>
-                  </div>
-                  <div className="p-5 shadow-md rounded-3xl mt-12 text-[20px] flex flex-col items-center justify-center">
-                    <div>
-                      <span className="text-primaryBlue font-bold">
-                        {domain}
-                      </span>{" "}
-                      might be available for registration.
-                    </div>
-                    <Link
-                      href={`https://myaccount.nestwebhost.com/cart.php?a=add&domain=register&query=${domain}`}
-                      className="mt-4 py-1 px-3 text-[12px] text-white rounded-lg bg-primaryBlue hover:bg-secondaryBlue"
-                    >
-                      Add to cart
-                    </Link>
-                  </div>
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 overflow-visible! transform-none">
+          {/* Left Column */}
+          <div className="lg:col-span-2 flex flex-col">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between mb-8">
+              <h1 className="text-2xl! font-bold">WHOIS lookup</h1>
+              {whois.update_date && !whois.error && (
+                <div className="text-sm text-[#3B3D4A] mt-2 sm:mt-0">
+                  Updated on: {new Date(whois.update_date).toLocaleString("en-US")}
                 </div>
-              ) : (
-                <>{whois.error.error_message}</>
               )}
             </div>
-          ) : (
-            <>
-              <div className={"font-medium text-[20px] "}>
-                {domain} - Domain Details
+
+            {whois.error ? (
+              <div className="border-[#DEDEE2] border rounded-2xl p-6 mb-8  bg-white">
+                <h2 className="text-lg font-bold mb-3 text-gray-900">
+                  We couldn&apos;t get WHOIS data right now
+                </h2>
+                <p className="text-[15px] text-gray-600">
+                  We&apos;re having trouble reaching the WHOIS database. Try again in a few moments or check another domain.
+                </p>
               </div>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-10 pt-8">
-                <div className="flex flex-col bg-[#F5F5F5] justify-start rounded-[16px] pt-6 overflow-scroll no-scrollbar">
-                  <div
-                    className={
-                      "flex items-center justify-start gap-3 px-8 font-medium text-[20px] mb-6 " 
-                    }
-                  >
-                    <Globe /> Domain Information
-                  </div>
-                  <table className={"whois-data " }>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            Domain:
-                          </div>
-                        </div>
-                      </td>
-                      <td>{whois.domain ? whois.domain : domain}</td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            Registrar:
-                          </div>
-                        </div>
-                      </td>
-                      <td>{whois.registrar.name}</td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            Status:
-                          </div>
-                        </div>
-                      </td>
-                      <td>{whois.status}</td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            Transfer:
-                          </div>
-                        </div>
-                      </td>
-                      <td>
-                        {whois.status.includes("clientTransferProhibited")
-                          ? "Not Allowed"
-                          : "Allowed"}
-                      </td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            Creation Date:
-                          </div>
-                        </div>
-                      </td>
-                      <td>
-                        {new Date(whois.create_date).toLocaleString("ne-NP")}
-                      </td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            Updated Date:
-                          </div>
-                        </div>
-                      </td>
-                      <td>
-                        {new Date(whois.update_date).toLocaleString("ne-NP")}
-                      </td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            Expiration Date:
-                          </div>
-                        </div>
-                      </td>
-                      <td>
-                        {new Date(whois.expire_date).toLocaleString("ne-NP")}
-                      </td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            NameServers:
-                          </div>
-                        </div>
-                      </td>
-                      <td>
-                        <div className="flex flex-col">
-                          {whois.nameservers.map((nameserver) => (
-                            <div>{nameserver}</div>
-                          ))}
-                        </div>
-                      </td>
-                    </tr>
-                  </table>
-                </div>
-                <div className="flex flex-col bg-[#F5F5F5] justify-start rounded-[16px] pt-6 overflow-scroll no-scrollbar">
-                  <div
-                    className={
-                      "flex items-center justify-start gap-3 px-8 font-medium text-[20px] mb-6 " 
-                    }
-                  >
-                    <User /> Registrant Contact
-                  </div>
-                  <table className={"whois-data " }>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            Name:
-                          </div>
-                        </div>
-                      </td>
-                      <td>{whois.registrant.name}</td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            Organization:
-                          </div>
-                        </div>
-                      </td>
-                      <td>{whois.registrant.organization}</td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            Street:
-                          </div>
-                        </div>
-                      </td>
-                      <td>{whois.registrant.street_address}</td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            City:
-                          </div>
-                        </div>
-                      </td>
-                      <td>{whois.registrant.city}</td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            Region:
-                          </div>
-                        </div>
-                      </td>
-                      <td>{whois.registrant.region}</td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            Zip Code:
-                          </div>
-                        </div>
-                      </td>
-                      <td>{whois.registrant.zip_code}</td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            Country:
-                          </div>
-                        </div>
-                      </td>
-                      <td>{whois.registrant.country}</td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            Phone:
-                          </div>
-                        </div>
-                      </td>
-                      <td>{whois.registrant.phone}</td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            Fax:
-                          </div>
-                        </div>
-                      </td>
-                      <td>{whois.registrant.fax}</td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            Email:
-                          </div>
-                        </div>
-                      </td>
-                      <td>{whois.registrant.email}</td>
-                    </tr>
-                  </table>
-                </div>
-                <div className="flex flex-col bg-[#F5F5F5] justify-start rounded-[16px] pt-6 overflow-scroll no-scrollbar">
-                  <div
-                    className={
-                      "flex items-center justify-start gap-3 px-8 font-medium text-[20px] mb-6 " 
-                    }
-                  >
-                    <Lock /> Administrative Contact
-                  </div>
-                  <table className={"whois-data " }>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            Name:
-                          </div>
-                        </div>
-                      </td>
-                      <td>{whois.admin.name}</td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            Organization:
-                          </div>
-                        </div>
-                      </td>
-                      <td>{whois.admin.organization}</td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            Street:
-                          </div>
-                        </div>
-                      </td>
-                      <td>{whois.admin.street_address}</td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            City:
-                          </div>
-                        </div>
-                      </td>
-                      <td>{whois.admin.city}</td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            Region:
-                          </div>
-                        </div>
-                      </td>
-                      <td>{whois.admin.region}</td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            Zip Code:
-                          </div>
-                        </div>
-                      </td>
-                      <td>{whois.admin.zip_code}</td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            Country:
-                          </div>
-                        </div>
-                      </td>
-                      <td>{whois.admin.country}</td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            Phone:
-                          </div>
-                        </div>
-                      </td>
-                      <td>{whois.admin.phone}</td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            Fax:
-                          </div>
-                        </div>
-                      </td>
-                      <td>{whois.admin.fax}</td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            Email:
-                          </div>
-                        </div>
-                      </td>
-                      <td>{whois.admin.email}</td>
-                    </tr>
-                  </table>
-                </div>
-                <div className="flex flex-col bg-[#F5F5F5] justify-start rounded-[16px] pt-6 overflow-scroll no-scrollbar">
-                  <div
-                    className={
-                      "flex items-center justify-start gap-3 px-8 font-medium text-[20px] mb-6 " 
-                    }
-                  >
-                    <Settings /> Technical Contact
-                  </div>
-                  <table className={"whois-data " }>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            Name:
-                          </div>
-                        </div>
-                      </td>
-                      <td>{whois.tech.name}</td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            Organization:
-                          </div>
-                        </div>
-                      </td>
-                      <td>{whois.tech.organization}</td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            Street:
-                          </div>
-                        </div>
-                      </td>
-                      <td>{whois.tech.street_address}</td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            City:
-                          </div>
-                        </div>
-                      </td>
-                      <td>{whois.tech.city}</td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            Region:
-                          </div>
-                        </div>
-                      </td>
-                      <td>{whois.tech.region}</td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            Zip Code:
-                          </div>
-                        </div>
-                      </td>
-                      <td>{whois.tech.zip_code}</td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            Country:
-                          </div>
-                        </div>
-                      </td>
-                      <td>{whois.tech.country}</td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            Phone:
-                          </div>
-                        </div>
-                      </td>
-                      <td>{whois.tech.phone}</td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            Fax:
-                          </div>
-                        </div>
-                      </td>
-                      <td>{whois.tech.fax}</td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <div className="px-8">
-                          <div className="font-medium me-3 text-[#474747]">
-                            Email:
-                          </div>
-                        </div>
-                      </td>
-                      <td>{whois.tech.email}</td>
-                    </tr>
-                  </table>
-                </div>
-              </div>
-              <div className="flex flex-col bg-[#F5F5F5] justify-start rounded-[16px] mt-10 py-6 overflow-scroll no-scrollbar">
-                <div
-                  className={
-                    "flex items-center justify-start gap-3 px-8 font-medium text-[20px] mb-6 " 
-                  }
-                >
-                  RAW WHOIS Data
-                </div>
-                <table className={" " }>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Domain:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.domain ? whois.domain : domain}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Domain ID:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.domain_id}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Registrar:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.registrar.name}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Status:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.status}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Creation Date:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.create_date}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Updated Date:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.update_date}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Expiration Date:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.expire_date}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Domain Age:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.domain_age}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Whois Server:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.whois_server}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          NameServers:
-                        </div>
-                      </div>
-                    </td>
-                    <td>
-                      <div className="flex flex-col">
-                        {whois.nameservers.map((nameserver) => (
-                          <div>{nameserver}</div>
-                        ))}
-                      </div>
-                    </td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Registrant Name:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.registrant.name}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Registrant Organization:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.registrant.organization}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Registrant Street:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.registrant.street_address}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Registrant City:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.registrant.city}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Registrant Region:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.registrant.region}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Registrant Zip Code:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.registrant.zip_code}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Registrant Country:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.registrant.country}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Registrant Phone:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.registrant.phone}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Registrant Fax:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.registrant.fax}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Registrant Email:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.registrant.email}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Admin Name:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.admin.name}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Admin Organization:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.admin.organization}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Admin Street:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.admin.street_address}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Admin City:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.admin.city}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Admin Region:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.admin.region}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Admin Zip Code:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.admin.zip_code}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Admin Country:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.admin.country}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Admin Phone:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.admin.phone}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Admin Fax:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.admin.fax}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Admin Email:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.admin.email}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Tech Name:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.tech.name}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Tech Organization:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.tech.organization}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Tech Street:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.tech.street_address}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Tech City:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.tech.city}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Tech Region:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.tech.region}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Tech Zip Code:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.tech.zip_code}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Tech Country:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.tech.country}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Tech Phone:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.tech.phone}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Tech Fax:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.tech.fax}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Tech Email:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.tech.email}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Billing Name:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.billing.name}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Billing Organization:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.billing.organization}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Billing Street:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.billing.street_address}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Billing City:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.billing.city}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Billing Region:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.billing.region}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Billing Zip Code:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.billing.zip_code}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Billing Country:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.billing.country}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Billing Phone:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.billing.phone}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Billing Fax:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.billing.fax}</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="px-8">
-                        <div className="font-medium me-3 text-[#474747]">
-                          Billing Email:
-                        </div>
-                      </div>
-                    </td>
-                    <td>{whois.billing.email}</td>
-                  </tr>
-                </table>
-              </div>
-            </>
-          )}
+            ) : (
+              <WhoisDetails whois={whois} domain={domain} />
+            )}
+          </div>
+
+          {/* Right Column */}
+          <div className="lg:col-span-1 lg:sticky! h-fit lg:top-10">
+            <WhoisSidebar domain={domain} />
+          </div>
         </div>
       )}
     </div>

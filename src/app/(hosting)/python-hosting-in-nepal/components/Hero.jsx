@@ -1,179 +1,116 @@
 "use client";
-
-
-
-
+import "@/components/home/Home.css";
+import HoverButton from "@/components/ui/HoverButton";
+import HeroData from "@/data/home.json";
+import dynamic from "next/dynamic";
 import Image from "next/image";
-import "@/components/css/main.css";
-import { useState } from "react";
-import Modal from "@/components/reusables/Modal";
-import Button from "@/components/reusables/Button";
+import { Suspense, useState } from "react";
+const Modal = dynamic(() => import("@/components/reusables/Modal"), { ssr: false });
 
-function Hero() {
+function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
-  const [activeTab, setActiveTab] = useState("cloud-hosting");
+  const [activeTab, setActiveTab] = useState("web-hosting");
+
   return (
     <>
-      <Modal
-        isModalOpen={isModalOpen}
-        setIsModalOpen={setIsModalOpen}
-        activeTab={activeTab}
-        setActiveTab={setActiveTab}
-      />
-      <div className="grid xl:grid-cols-2 relative container w-full my-3">
-        <div className="grid w-full justify-start">
-          <div className="flex flex-col justify-center">
-            <div className="pb-5 font-medium leading-4 text-xs">
-              <span
+      <Suspense fallback={null}>
+        <Modal
+          isModalOpen={isModalOpen}
+          setIsModalOpen={setIsModalOpen}
+          activeTab={activeTab}
+          setActiveTab={setActiveTab}
+        />
+      </Suspense>
+
+      <div className="relative   overflow-hidden lg:overflow-visible  mb-12 lg:mb-0">
+        <div className="absolute hero-box left-[-10%] top-1/2 -translate-y-1/2"></div>
+
+        <div className="container grid lg:grid-cols-2 xl:grid-cols-10 gap-10 2xl:gap-10 items-center ">
+          <div className="xl:col-span-4 h-fit flex flex-col pt-4 sm:pt-8  ">
+            <div className="lg:max-w-xl">
+              <span className="home-badge  font-medium px-3 py-1 rounded-full flex w-fit mb-4">
+                {HeroData.hero.badge}
+              </span>
+              <h1>{HeroData.hero.title}</h1>
+              <p className="leading-tight lg:max-w-131.25 sm:leading-relaxed text-sm sm:text-lg pt-2.5 sm:pt-4.5 text-[#393939] text-left">
+                {HeroData.hero.description}
+              </p>
+              <div className="py-4">
+                <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 sm:gap-6">
+                  <div className="space-y-2 w-fit">
+                    <div className="relative ">
+                      <p
+                        className={
+                          "text-sm sm:text-base lg:text-lg leading-5 sm:leading-6 tracking-wide  "
+                        }
+                      >
+                        Starting At
+                      </p>
+                    </div>
+
+                    <div className="relative flex items-baseline gap-1 sm:gap-2">
+                      <div className="shine-bg absolute -top-2 sm:-top-3 right-8 sm:right-9 text-white font-bold text-[10px] sm:text-xs px-1.5 sm:px-2.5 py-0.5 sm:py-1.5 rounded-full shadow-md z-[1]">
+                        70% OFF
+                      </div>
+                      <p className="text-3xl sm:text-4xl lg:text-5xl font-bold">
+                        Rs 90
+                      </p>
+                      <div className={"flex items-end "}>
+                        <span className="text-sm sm:text-lg">
+                          /mo{" "}
+                          <span className="text-[10px] sm:text-xs">
+                            {" "}
+                            (Triennially)
+                          </span>
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div
                 className={
-                  "bg-[#D5EEFD] text-[#3774A6] px-3 py-2 rounded-md "
+                  "flex flex-row gap-4 text-center  font-semibold text-base mt-3 items-center justify-start"
                 }
               >
-                Python Hosting in Nepal
-              </span>
+                <HoverButton
+                  href="#plans"
+                  aria-label="View available web hosting plans"
+                  className="rounded-lg bg-linear-to-br! from-[#1A326D] to-[#045DC3] text-white"
+                  variant="default"
+                >
+                  View Plans
+                </HoverButton>
+                <HoverButton
+                  aria-label="Get a service quotation"
+                  variant="outline"
+                  className=" bg-[#D4E1FF] rounded-md! text-[#1D1D1D]! border-0! sm:w-auto"
+                  onClick={() => setIsModalOpen(true)}
+                >
+                  Get a Quote
+                  <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M2 14L12 4M12 14V4H2" stroke="#1E1E1E" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
+                </HoverButton>
+              </div>
+              
             </div>
-            <h1
-              className={
-                "font-bold sm:font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-5xl sm:leading-[44px] lg:leading-[56px] " 
-              }
-            >
-              Reliable and Scalable{" "}
-              <span className="bg-linear-to-r from-[#3773A5] to-[#FFD545] text-transparent bg-clip-text">
-                Python Hosting
-              </span>
-            </h1>
-            <p
-              className={
-                "leading-6 sm:leading-7 text-[#242424] text-base pt-[10px] sm:pt-[18px] lg:max-w-xl "
-              }
-            >
-              Unleash the Power of Python and Django Hosting with Our Hosting
-              Solutions for Your Business.
-            </p>
-            <ul
-              className={
-                "flex flex-col md:flex-row gap-x-8 gap-y-4 sm:gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl "
-              }
-            >
-              <div className="flex flex-col gap-4 sm:gap-6">
-                <li className="flex gap-x-1.5 items-center">
-                  <Image
-                    width={24}
-                    height={24}
-                    src="/images/optimized/python/phic1.svg"
-                    alt="1-Click App Deployment"
-                  />
-                  1-Click App Deployment
-                </li>
-                <li className="flex gap-x-1.5 items-center">
-                  <Image
-                    width={24}
-                    height={24}
-                    src="/images/optimized/python/phic2.svg"
-                    alt="Daily Automated Backups"
-                  />
-                  Daily Automated Backups
-                </li>
-              </div>
-              <div className="flex flex-col gap-4 sm:gap-6">
-                <li className="flex gap-x-1.5 items-center">
-                  <Image
-                    width={24}
-                    height={24}
-                    src="/images/optimized/python/phic3.svg"
-                    alt="Multi-version Support"
-                  />
-                  Multi-version Support
-                </li>
-                <li className="flex gap-x-1.5 items-center">
-                  <Image
-                    width={24}
-                    height={24}
-                    src="/images/optimized/python/phic4.svg"
-                    alt="Free SSL Certificate"
-                  />
-                  Free SSL Certificate
-                </li>
-              </div>
-            </ul>
-            <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6 flex-wrap">
-              <Button
-                href="#plans"
-                aria-label="View available service plans"
-                className=""
-                variant="blackbg"
-              >
-                Check Plans
-              </Button>
+          </div>
 
-              <Button
-                className=" "
-                onClick={() => setIsModalOpen(true)}
-                variant="outline"
-              >
-                Get a quotation
-              </Button>
-            </div>
-            <div
-              className={
-                "flex items-center divide-x-2 divide-black pt-8 rounded-lg"
-              }
-            >
-              <div className="text-center pe-6">
-                <p className="text-2xl md:text-4xl font-bold">15k+</p>
-                <span className="text-xs md:text-sm text-[#242424]">
-                  Clients Served
-                </span>
-              </div>
-              <div className="text-center px-6">
-                <p className="text-2xl md:text-4xl font-bold">10k+</p>
-                <span className="text-xs md:text-sm text-[#242424]">
-                  Websites Hosted
-                </span>
-              </div>
-              <div className="text-center ps-6">
-                <p className="text-2xl md:text-4xl font-bold">24/7</p>
-                <span className="text-xs md:text-sm text-[#242424]">
-                  Expert Support
-                </span>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div className="relative xl:flex hidden">
-          <div className="xl:flex hidden justify-start h-full w-full">
-            <Image
-              width={800}
-              height={600}
-              src={"/images/optimized/python/hero.png"}
-              alt="hero girl"
-              className=""
-            />
-          </div>
-          <div className="absolute right-16 bottom-10 bg-[#D8F0FF] rounded-lg p-4 hidden xl:flex items-center space-x-6 max-w-96 border border-[#BCDEFD]">
-            <div className="object-contain px-1">
+          <div className="overflow-hidden xl:col-span-6 xl:min-h-130  relative flex justify-center items-center">
+            <div className="flex relative justify-center items-center 2xl:items-start  h-fit w-full">
+
+
               <Image
-                width={60}
-                height={60}
-                src="/images/optimized/python/bluecall.svg"
-                alt="phone"
+                width={1290}
+                height={987}
+                src="/revamp/python/python.webp"
+                alt="Illustration of a woman showcasing web hosting services"
+                className="object-contain h-[85%] xl:h-full xl:object-cover relative z-15"
+                priority
+                loading="eager"
+                fetchPriority="high"
               />
-            </div>
-
-            <div className={"flex-1 " }>
-              <h2 className="text-sm font-bold">Book Appointment</h2>
-              <p className="text-[12px] font-medium mt-2 mb-3 text-[#393939]">
-                Speak with our experts about your goals.
-              </p>
-
-              <Button
-                onClick={() => setIsModalOpen(true)}
-                aria-label="Open schedule call modal"
-                className="bg-[#2682D2] text-white "
-                size="md"
-              >
-                Schedule Now
-              </Button>
             </div>
           </div>
         </div>
@@ -182,4 +119,4 @@ function Hero() {
   );
 }
 
-export default Hero;
+export default NewHero;

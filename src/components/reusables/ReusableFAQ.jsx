@@ -195,7 +195,11 @@ const Accordion = ({
                       className="flex justify-between items-center w-full focus:outline-none"
                       aria-expanded={isOpen}
                     >
+<<<<<<< Updated upstream
                       <h3 className={cn("text-[16px] lg:text-[20px] leading-[120%] text-left font-semibold tracking-tight", textColor)}>
+=======
+                      <h3 className={cn("text-[18px] lg:text-[20px] leading-[120%] text-left font-semibold tracking-tight", textColor)}>
+>>>>>>> Stashed changes
                         {item.title}
                       </h3>
                       <span className="ml-4 shrink-0">
@@ -374,7 +378,11 @@ const AccordionSection = ({
               {badge}
             </span>
           )}
+<<<<<<< Updated upstream
           <h2 className={cn("mt-6 lg:leading-tight font-semibold! text-2xl lg:text-4xl tracking-tight", textColor)}>{title}</h2>
+=======
+          <h2 className={cn("mt-6 lg:leading-tight font-bold text-2xl lg:text-4xl tracking-tight", textColor)}>{title}</h2>
+>>>>>>> Stashed changes
           {description && <p className="mt-2 text-sm opacity-80 max-w-2xl">{description}</p>}
         </div>
 

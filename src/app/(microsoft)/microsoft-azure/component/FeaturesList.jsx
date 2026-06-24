@@ -11,7 +11,7 @@ export default function AzureFeatures() {
         >
             {/* Background with the subtle blue gradient glow and dot pattern layout */}
             <div className="absolute inset-0 z-0 opacity-40 bg-[radial-gradient(#e0f2fe_1px,transparent_1px)] [background-size:24px_24px] bg-top" />
-            <div className="absolute inset-0 z-0 bg-gradient-to-b from-[#e0f2fe]/30 via-transparent to-transparent" />
+            <div className="absolute inset-0 z-0 bg-linear-to-b from-[#e0f2fe]/30 via-transparent to-transparent" />
 
             <div className="relative z-10 container">
                 {/* Component Header Title */}

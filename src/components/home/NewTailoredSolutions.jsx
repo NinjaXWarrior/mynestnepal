@@ -103,7 +103,7 @@ export default function TailoredSolutions({
   subheading = "Trusted by 25,000+ customers and powering 25,000+ websites, we drive business growth with reliable hosting, email, and security solutions.",
 
   // Layout & style overrides
-  sectionClassName = "",
+  sectionClassName = " bg-linear-to-b from-[#F8F9FA] to-white",
   gridClassName = "",
   cardClassName = "",
   imageWrapperClassName = "",

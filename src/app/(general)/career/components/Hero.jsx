@@ -1,65 +1,121 @@
 "use client"
 
-import { useEffect } from "react"
+import { useEffect, useState } from "react"
 import { motion, stagger, useAnimate } from "framer-motion"
 import HoverButton from "@/components/ui/HoverButton"
 import Floating, { FloatingElement } from "../../about/components/ParallexFloating"
 
-
-
-const exampleImages = [
-
-  {
-    url: "/revamp/about/one.webp",
-    link: "https://unsplash.com/photos/a-painting-of-a-palm-leaf-on-a-multicolored-background-AaNPwrSNOFE",
-    title: "Neon Palm",
-    author: "Tim Mossholder",
-  },
-  {
-    url: "/revamp/about/two.webp",
-    link: "https://unsplash.com/photos/a-blurry-photo-of-a-crowd-of-people-UgbxzloNGsc",
-    author: "ANDRII SOLOK",
-    title: "A blurry photo of a crowd of people",
-  },
-  {
-    url: "/revamp/about/three.webp",
-    link: "https://unsplash.com/photos/rippling-crystal-blue-water-9-OCsKoyQlk",
-    author: "Wesley Tingey",
-    title: "Rippling Crystal Blue Water",
-  },
-  {
-    url: "/revamp/about/four.webp",
-    link: "https://unsplash.com/de/fotos/mann-im-schwarzen-hemd-unter-blauem-himmel-m8RDNiuEXro",
-    author: "Serhii Tyaglovsky",
-    title: "Mann im schwarzen Hemd unter blauem Himmel",
-  },
-  {
-    url: "/revamp/about/five.webp",
-    link: "https://unsplash.com/photos/a-woman-with-a-flower-crown-on-her-head-0S3muIttbsY",
-    author: "Vladimir Yelizarov",
-    title: "A women with a flower crown on her head",
-  },
-  {
-    url: "/revamp/about/six.webp",
-    title: "A blurry photo of white flowers in a field",
-    author: "Eugene Golovesov",
-    link: "https://unsplash.com/photos/a-blurry-photo-of-white-flowers-in-a-field-6qbx0lzGPyc",
-  },
-  {
-    url: "/revamp/about/two.webp",
-    author: "Mathilde Langevin",
-    link: "https://unsplash.com/photos/a-table-topped-with-two-wine-glasses-and-plates-Ig0gRAHspV0",
-    title: "A table topped with two wine glasses and plates",
-  },
-  {
-    url: "/revamp/about/two.webp",
-    author: "Branislav Rodman",
-    link: "https://unsplash.com/photos/a-black-and-white-photo-of-a-woman-brushing-her-teeth-r1SjnJL5tf0",
-    title: "A Black and White Photo of a Woman Brushing Her Teeth",
-  },
+const images = [
+  { url: "/revamp/about/one.webp",   alt: "Nest Nepal team" },
+  { url: "/revamp/about/two.webp",   alt: "Team collaboration" },
+  { url: "/revamp/about/three.webp", alt: "Our office" },
+  { url: "/revamp/about/four.webp",  alt: "Team member" },
+  { url: "/revamp/about/five.webp",  alt: "Team event" },
+  { url: "/revamp/about/six.webp",   alt: "Workspace" },
+  { url: "/revamp/about/two.webp",   alt: "Team gathering" },
+  { url: "/revamp/about/two.webp",   alt: "Office life" },
 ]
 
-const Preview = () => {
+// ─── Static hero — mobile & tablet (no animation, no RAF loop) ───────────────
+function StaticHero() {
+  return (
+    <div className="relative overflow-hidden lg:min-h-[990vh] flex items-center">
+      {/* Decorative blobs — paint only, no JS */}
+      {/* <div className="pointer-events-none absolute -top-40 -right-40 w-[560px] h-[560px] rounded-full bg-blue-100/30 blur-3xl" />
+      <div className="pointer-events-none absolute -bottom-40 -left-40 w-[480px] h-[480px] rounded-full bg-indigo-50/40 blur-3xl" /> */}
+
+      <div className="container relative z-10 grid grid-cols-1 sm:grid-cols-2 items-center gap-10 sm:gap-8 py-4 lg:py-28">
+
+        {/* ── Text column ── */}
+        <div className="space-y-5 text-center sm:text-left">
+          <span className="inline-block text-xs font-semibold tracking-[0.15em] uppercase text-[#045DC3] bg-blue-50 border border-blue-100 px-4 py-1.5 rounded-full">
+            We&apos;re Hiring
+          </span>
+
+          <h1 className="text-[2.5rem] sm:text-5xl leading-[1.1] font-bold text-slate-900 tracking-tight">
+            Kickstart Your Career
+            <br />
+            with Nest Nepal
+          </h1>
+
+          <p className="text-slate-500 text-base sm:text-[17px] leading-relaxed max-w-md mx-auto sm:mx-0">
+            Join a passionate team building Nepal&apos;s digital future. We value
+            growth, collaboration, and the courage to innovate.
+          </p>
+
+          <div className="flex flex-wrap gap-3 justify-center sm:justify-start pt-1">
+            <HoverButton
+              href="#plans"
+              aria-label="View open positions at Nest Nepal"
+              className="rounded-lg bg-linear-to-br! flex justify-center items-center from-[#1A326D] to-[#045DC3] text-white"
+              variant="default"
+            >
+              View Open Roles
+            </HoverButton>
+            <button className="bg-[#D4E1FF] text-slate-800 font-medium rounded-full py-3 px-5 text-sm hover:bg-blue-200 transition-colors duration-200">
+              About Nest Nepal
+            </button>
+          </div>
+        </div>
+
+        {/* ── Photo column ── */}
+        <div>
+          {/* Mobile (< sm): 3-col grid with first image spanning 2 cols */}
+          <div className="grid grid-cols-3 gap-2 sm:hidden">
+            <div className="col-span-2 rounded-2xl overflow-hidden">
+              <img
+                src={images[0].url} alt={images[0].alt}
+                loading="eager" decoding="async"
+                className="w-full h-28 object-cover"
+              />
+            </div>
+            <div className="rounded-2xl overflow-hidden">
+              <img src={images[1].url} alt={images[1].alt} loading="eager" decoding="async" className="w-full h-28 object-cover" />
+            </div>
+            <div className="rounded-2xl overflow-hidden">
+              <img src={images[2].url} alt={images[2].alt} loading="lazy" decoding="async" className="w-full h-24 object-cover" />
+            </div>
+            <div className="rounded-2xl overflow-hidden">
+              <img src={images[3].url} alt={images[3].alt} loading="lazy" decoding="async" className="w-full h-24 object-cover" />
+            </div>
+            <div className="rounded-2xl overflow-hidden">
+              <img src={images[4].url} alt={images[4].alt} loading="lazy" decoding="async" className="w-full h-24 object-cover" />
+            </div>
+          </div>
+
+          {/* Tablet (sm–lg): asymmetric mosaic */}
+          <div
+            className="hidden sm:grid grid-cols-2 gap-3"
+            style={{ gridTemplateRows: "repeat(3, 118px)" }}
+          >
+            {/* Left: tall image spanning 2 rows */}
+            <div className="row-span-2 rounded-2xl overflow-hidden">
+              <img src={images[0].url} alt={images[0].alt} loading="eager" decoding="async" className="w-full h-full object-cover" />
+            </div>
+            {/* Right column: 3 stacked */}
+            <div className="rounded-2xl overflow-hidden">
+              <img src={images[1].url} alt={images[1].alt} loading="eager" decoding="async" className="w-full h-full object-cover" />
+            </div>
+            <div className="rounded-2xl overflow-hidden">
+              <img src={images[2].url} alt={images[2].alt} loading="eager" decoding="async" className="w-full h-full object-cover" />
+            </div>
+            {/* Bottom row: 2 equal */}
+            <div className="rounded-2xl overflow-hidden">
+              <img src={images[3].url} alt={images[3].alt} loading="lazy" decoding="async" className="w-full h-full object-cover" />
+            </div>
+            <div className="rounded-2xl overflow-hidden">
+              <img src={images[4].url} alt={images[4].alt} loading="lazy" decoding="async" className="w-full h-full object-cover" />
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  )
+}
+
+// ─── Desktop hero — 1024 px+ (framer-motion + parallax floating) ─────────────
+function DesktopHero() {
   const [scope, animate] = useAnimate()
 
   useEffect(() => {
@@ -68,28 +124,28 @@ const Preview = () => {
 
   return (
     <div
-      className="flex w-full h-full min-h-[90vh] justify-center items-center  overflow-hidden"
       ref={scope}
+      className="flex w-full h-full min-h-[90vh] justify-center items-center overflow-hidden"
     >
       <motion.div
-        className="z-50 text-center space-y-4 items-center flex flex-col"
+        className="z-50 text-center space-y-4 flex flex-col items-center"
         initial={{ opacity: 0, y: 10 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.88, delay: 1.5 }}
       >
-        <h1 className=" z-50 max-w-3xl xl:text-[56px]!">
-          Kickstart Your Career <br className="hidden lg:block" /> with Nest Nepal
+        <h1 className="z-50 max-w-3xl xl:text-[56px]!">
+          Kickstart Your Career <br /> with Nest Nepal
         </h1>
         <div className="flex gap-4 items-center">
           <HoverButton
             href="#plans"
-            aria-label="View available web hosting plans"
-            className="rounded-lg bg-gradient-to-br! from-[#1A326D] to-[#045DC3] text-white"
+            aria-label="View available positions"
+            className="rounded-lg bg-linear-to-br! from-[#1A326D] to-[#045DC3] text-white"
             variant="default"
           >
             View Plans
           </HoverButton>
-          <button className=" w-fit z-50 hover:scale-110 transition-transform bg-[#D4E1FF] text-black rounded-full py-3  px-4 cursor-pointer">
+          <button className="w-fit z-50 hover:scale-110 transition-transform bg-[#D4E1FF] text-black rounded-full py-3 px-4 cursor-pointer">
             About Nest Nepal
           </button>
         </div>
@@ -97,66 +153,53 @@ const Preview = () => {
 
       <Floating sensitivity={-1} className="overflow-hidden pointer-events-none">
         <FloatingElement depth={0.5} className="top-[20%] left-[11%]">
-          <motion.img
-            initial={{ opacity: 0 }}
-            src={exampleImages[0].url}
-            className="w-16 h-16 md:w-44 md:h-44 object-cover hover:scale-105 duration-200 cursor-pointer transition-transform"
-          />
+          <motion.img initial={{ opacity: 0 }} src={images[0].url} alt={images[0].alt}
+            className="w-44 h-44 object-cover hover:scale-105 duration-200 cursor-pointer transition-transform rounded-lg" />
         </FloatingElement>
         <FloatingElement depth={1} className="top-[18%] left-[32%]">
-          <motion.img
-            initial={{ opacity: 0 }}
-            src={exampleImages[1].url}
-            className="w-40 h-20 md:w-55 md:h-35 object-cover hover:scale-105 duration-200 cursor-pointer transition-transform"
-          />
+          <motion.img initial={{ opacity: 0 }} src={images[1].url} alt={images[1].alt}
+            className="w-55 h-35 object-cover hover:scale-105 duration-200 cursor-pointer transition-transform rounded-lg" />
         </FloatingElement>
         <FloatingElement depth={2} className="top-[20%] left-[53%]">
-          <motion.img
-            initial={{ opacity: 0 }}
-            src={exampleImages[2].url}
-            className="w-28 h-40 md:w-40 md:h-52 object-cover hover:scale-105 duration-200 cursor-pointer transition-transform"
-          />
+          <motion.img initial={{ opacity: 0 }} src={images[2].url} alt={images[2].alt}
+            className="w-40 h-52 object-cover hover:scale-105 duration-200 cursor-pointer transition-transform rounded-lg" />
         </FloatingElement>
         <FloatingElement depth={1} className="top-[35%] left-[83%]">
-          <motion.img
-            initial={{ opacity: 0 }}
-            src={exampleImages[3].url}
-            className="w-24 h-24 md:w-45 md:h-52 object-cover hover:scale-105 duration-200 cursor-pointer transition-transform"
-          />
+          <motion.img initial={{ opacity: 0 }} src={images[3].url} alt={images[3].alt}
+            className="w-45 h-52 object-cover hover:scale-105 duration-200 cursor-pointer transition-transform rounded-lg" />
         </FloatingElement>
-
         <FloatingElement depth={1} className="top-[50%] left-[15%]">
-          <motion.img
-            initial={{ opacity: 0 }}
-            src={exampleImages[4].url}
-            className="w-28 h-28 md:w-36 md:h-36 object-cover hover:scale-105 duration-200 cursor-pointer transition-transform"
-          />
+          <motion.img initial={{ opacity: 0 }} src={images[4].url} alt={images[4].alt}
+            className="w-36 h-36 object-cover hover:scale-105 duration-200 cursor-pointer transition-transform rounded-lg" />
         </FloatingElement>
         <FloatingElement depth={2} className="top-[70%] left-[77%]">
-          <motion.img
-            initial={{ opacity: 0 }}
-            src={exampleImages[7].url}
-            className="w-28 h-28 md:w-36 md:h-48 object-cover hover:scale-105 duration-200 cursor-pointer transition-transform"
-          />
+          <motion.img initial={{ opacity: 0 }} src={images[7].url} alt={images[7].alt}
+            className="w-36 h-48 object-cover hover:scale-105 duration-200 cursor-pointer transition-transform rounded-lg" />
         </FloatingElement>
-
         <FloatingElement depth={4} className="top-[73%] left-[30%]">
-          <motion.img
-            initial={{ opacity: 0 }}
-            src={exampleImages[5].url}
-            className="w-40  h-full object-cover hover:scale-105 duration-200 cursor-pointer transition-transform"
-          />
+          <motion.img initial={{ opacity: 0 }} src={images[5].url} alt={images[5].alt}
+            className="w-40 h-full object-cover hover:scale-105 duration-200 cursor-pointer transition-transform rounded-lg" />
         </FloatingElement>
         <FloatingElement depth={1} className="top-[80%] left-[50%]">
-          <motion.img
-            initial={{ opacity: 0 }}
-            src={exampleImages[6].url}
-            className="w-24 h-24 md:w-32 md:h-32 object-cover hover:scale-105 duration-200 cursor-pointer transition-transform"
-          />
+          <motion.img initial={{ opacity: 0 }} src={images[6].url} alt={images[6].alt}
+            className="w-32 h-32 object-cover hover:scale-105 duration-200 cursor-pointer transition-transform rounded-lg" />
         </FloatingElement>
       </Floating>
     </div>
   )
 }
 
-export default Preview
+// ─── Root export ─────────────────────────────────────────────────────────────
+export default function Preview() {
+  const [isDesktop, setIsDesktop] = useState(false)
+
+  useEffect(() => {
+    const mql = window.matchMedia("(min-width: 1024px)")
+    setIsDesktop(mql.matches)
+    const handler = (e) => setIsDesktop(e.matches)
+    mql.addEventListener("change", handler)
+    return () => mql.removeEventListener("change", handler)
+  }, [])
+
+  return isDesktop ? <DesktopHero /> : <StaticHero />
+}

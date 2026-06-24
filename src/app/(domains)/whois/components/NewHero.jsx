@@ -2,6 +2,7 @@
 import { WhoisContexts } from "@/context/WhoisContext";
 import { ArrowRight, Search } from "lucide-react";
 import Image from "next/image";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useContext, useEffect, useState } from "react";
 import ClipLoader from "react-spinners/ClipLoader";
@@ -52,7 +53,7 @@ function NewHero() {
   return (
     <div className="w-full  py-16 px-4">
       <div className="container mx-auto flex flex-col items-center">
-        
+
         {/* Main Header */}
         <h1 className="text-[40px] md:text-[54px] font-semibold text-[#1F2937] tracking-tight text-center mb-8">
           WHOIS Lookup By Nest Nepal
@@ -91,31 +92,31 @@ function NewHero() {
 
         {/* Sub Links */}
         <div className="flex items-center gap-6 text-[15px] font-medium text-[#104594] mb-16">
-          <a href="#" className="hover:underline flex items-center gap-1">
+          <Link href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register" className="hover:underline flex items-center gap-1">
             Buy a domain <span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <path d="M3.22656 6.5599C3.22656 4.71895 4.71895 3.22656 6.5599 3.22656H7.4974C7.95763 3.22656 8.33073 3.59966 8.33073 4.0599C8.33073 4.52014 7.95763 4.89323 7.4974 4.89323H6.5599C5.63942 4.89323 4.89323 5.63942 4.89323 6.5599V13.3575C4.89323 14.278 5.63942 15.0241 6.5599 15.0241H13.4359C14.3563 15.0241 15.1026 14.278 15.1026 13.3575V12.5001C15.1026 12.0399 15.4756 11.6668 15.9359 11.6668C16.3961 11.6668 16.7692 12.0399 16.7692 12.5001V13.3575C16.7692 15.1985 15.2768 16.6908 13.4359 16.6908H6.5599C4.71895 16.6908 3.22656 15.1985 3.22656 13.3575V6.5599Z" fill="#104594"/>
-  <path d="M15.1015 6.07369L9.96162 11.2136C9.63621 11.539 9.10854 11.539 8.78312 11.2136C8.45771 10.8881 8.45771 10.3605 8.78312 10.0351L13.923 4.89518H11.2474C10.7871 4.89518 10.414 4.52208 10.414 4.06185C10.414 3.60161 10.7871 3.22852 11.2474 3.22852H15.3099C16.1153 3.22852 16.7682 3.88143 16.7682 4.68685V8.74938C16.7682 9.20955 16.3951 9.58272 15.9349 9.58272C15.4746 9.58272 15.1015 9.20955 15.1015 8.74938V6.07369Z" fill="#104594"/>
-</svg></span>
-          </a>
-          <a href="#" className="hover:underline flex items-center gap-1">
+              <path d="M3.22656 6.5599C3.22656 4.71895 4.71895 3.22656 6.5599 3.22656H7.4974C7.95763 3.22656 8.33073 3.59966 8.33073 4.0599C8.33073 4.52014 7.95763 4.89323 7.4974 4.89323H6.5599C5.63942 4.89323 4.89323 5.63942 4.89323 6.5599V13.3575C4.89323 14.278 5.63942 15.0241 6.5599 15.0241H13.4359C14.3563 15.0241 15.1026 14.278 15.1026 13.3575V12.5001C15.1026 12.0399 15.4756 11.6668 15.9359 11.6668C16.3961 11.6668 16.7692 12.0399 16.7692 12.5001V13.3575C16.7692 15.1985 15.2768 16.6908 13.4359 16.6908H6.5599C4.71895 16.6908 3.22656 15.1985 3.22656 13.3575V6.5599Z" fill="#104594" />
+              <path d="M15.1015 6.07369L9.96162 11.2136C9.63621 11.539 9.10854 11.539 8.78312 11.2136C8.45771 10.8881 8.45771 10.3605 8.78312 10.0351L13.923 4.89518H11.2474C10.7871 4.89518 10.414 4.52208 10.414 4.06185C10.414 3.60161 10.7871 3.22852 11.2474 3.22852H15.3099C16.1153 3.22852 16.7682 3.88143 16.7682 4.68685V8.74938C16.7682 9.20955 16.3951 9.58272 15.9349 9.58272C15.4746 9.58272 15.1015 9.20955 15.1015 8.74938V6.07369Z" fill="#104594" />
+            </svg></span>
+          </Link>
+          <Link href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=transfer" className="hover:underline flex items-center gap-1">
             Domain transfer <span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <path d="M3.22656 6.5599C3.22656 4.71895 4.71895 3.22656 6.5599 3.22656H7.4974C7.95763 3.22656 8.33073 3.59966 8.33073 4.0599C8.33073 4.52014 7.95763 4.89323 7.4974 4.89323H6.5599C5.63942 4.89323 4.89323 5.63942 4.89323 6.5599V13.3575C4.89323 14.278 5.63942 15.0241 6.5599 15.0241H13.4359C14.3563 15.0241 15.1026 14.278 15.1026 13.3575V12.5001C15.1026 12.0399 15.4756 11.6668 15.9359 11.6668C16.3961 11.6668 16.7692 12.0399 16.7692 12.5001V13.3575C16.7692 15.1985 15.2768 16.6908 13.4359 16.6908H6.5599C4.71895 16.6908 3.22656 15.1985 3.22656 13.3575V6.5599Z" fill="#104594"/>
-  <path d="M15.1015 6.07369L9.96162 11.2136C9.63621 11.539 9.10854 11.539 8.78312 11.2136C8.45771 10.8881 8.45771 10.3605 8.78312 10.0351L13.923 4.89518H11.2474C10.7871 4.89518 10.414 4.52208 10.414 4.06185C10.414 3.60161 10.7871 3.22852 11.2474 3.22852H15.3099C16.1153 3.22852 16.7682 3.88143 16.7682 4.68685V8.74938C16.7682 9.20955 16.3951 9.58272 15.9349 9.58272C15.4746 9.58272 15.1015 9.20955 15.1015 8.74938V6.07369Z" fill="#104594"/>
-</svg></span>
-          </a>
+              <path d="M3.22656 6.5599C3.22656 4.71895 4.71895 3.22656 6.5599 3.22656H7.4974C7.95763 3.22656 8.33073 3.59966 8.33073 4.0599C8.33073 4.52014 7.95763 4.89323 7.4974 4.89323H6.5599C5.63942 4.89323 4.89323 5.63942 4.89323 6.5599V13.3575C4.89323 14.278 5.63942 15.0241 6.5599 15.0241H13.4359C14.3563 15.0241 15.1026 14.278 15.1026 13.3575V12.5001C15.1026 12.0399 15.4756 11.6668 15.9359 11.6668C16.3961 11.6668 16.7692 12.0399 16.7692 12.5001V13.3575C16.7692 15.1985 15.2768 16.6908 13.4359 16.6908H6.5599C4.71895 16.6908 3.22656 15.1985 3.22656 13.3575V6.5599Z" fill="#104594" />
+              <path d="M15.1015 6.07369L9.96162 11.2136C9.63621 11.539 9.10854 11.539 8.78312 11.2136C8.45771 10.8881 8.45771 10.3605 8.78312 10.0351L13.923 4.89518H11.2474C10.7871 4.89518 10.414 4.52208 10.414 4.06185C10.414 3.60161 10.7871 3.22852 11.2474 3.22852H15.3099C16.1153 3.22852 16.7682 3.88143 16.7682 4.68685V8.74938C16.7682 9.20955 16.3951 9.58272 15.9349 9.58272C15.4746 9.58272 15.1015 9.20955 15.1015 8.74938V6.07369Z" fill="#104594" />
+            </svg></span>
+          </Link>
         </div>
 
         {/* Three-Column Feature Grid */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 w-full mt-4">
-          
+
           {/* Card 1 */}
-          <div className="bg-gradient-to-b from-[#0B41A8] to-[#062F87] rounded-[24px] p-8 text-center text-white flex flex-col items-center shadow-lg">
+          <div className="bg-linear-to-b from-[#0B41A8] to-[#062F87] rounded-[24px] p-8 text-center text-white flex flex-col items-center shadow-lg">
             <div className="w-20 h-20 mb-6 flex items-center justify-center relative">
               <Image
-              src={"/revamp/whois/search.webp"}
-              height={86}
-              width={86}
-              alt="check domaim"
+                src={"/revamp/whois/search.webp"}
+                height={86}
+                width={86}
+                alt="check domaim"
               />
             </div>
             <h3 className="text-[20px] font-semibold mb-3 leading-snug">
@@ -129,11 +130,11 @@ function NewHero() {
           {/* Card 2 */}
           <div className="bg-linear-to-b from-[#0B41A8] to-[#062F87] rounded-[24px] p-8 text-center text-white flex flex-col items-center shadow-lg">
             <div className="w-20 h-20 mb-6 flex items-center justify-center">
-               <Image
-              src={"/revamp/whois/whois.webp"}
-              height={86}
-              width={86}
-              alt="check domaim"
+              <Image
+                src={"/revamp/whois/whois.webp"}
+                height={86}
+                width={86}
+                alt="check domaim"
               />
             </div>
             <h3 className="text-[20px] font-semibold mb-3 leading-snug">
@@ -147,11 +148,11 @@ function NewHero() {
           {/* Card 3 */}
           <div className="bg-linear-to-b from-[#0B41A8] to-[#062F87] rounded-[24px] p-8 text-center text-white flex flex-col items-center shadow-lg">
             <div className="w-20 h-20 mb-6 flex items-center justify-center">
-               <Image
-              src={"/revamp/whois/check.webp"}
-              height={86}
-              width={86}
-              alt="check domaim"
+              <Image
+                src={"/revamp/whois/check.webp"}
+                height={86}
+                width={86}
+                alt="check domaim"
               />
             </div>
             <h3 className="text-[20px] font-semibold mb-3 leading-snug">

@@ -23,7 +23,7 @@ export default function ZohoHeroSection() {
             r="29.3138"
             fill="white"
             stroke="#E5E5E5"
-            stroke-width="1.62854"
+            strokeWidth="1.62854"
           />
           <path
             d="M38.7461 21.7466H45.0794V40.08C45.0794 41.1845 44.1839 42.08 43.0794 42.08H39.7461C39.4809 42.08 39.2265 41.9746 39.039 41.7871C38.8514 41.5995 38.7461 41.3452 38.7461 41.08V21.7466Z"
@@ -93,7 +93,7 @@ export default function ZohoHeroSection() {
             r="29.3138"
             fill="white"
             stroke="#E5E5E5"
-            stroke-width="1.62854"
+            strokeWidth="1.62854"
           />
           <mask
             id="mask0_57148_16849"
@@ -181,7 +181,7 @@ export default function ZohoHeroSection() {
             r="29.3138"
             fill="white"
             stroke="#E5E5E5"
-            stroke-width="1.62854"
+            strokeWidth="1.62854"
           />
           <path
             d="M30.3915 32.5598C29.2533 31.7734 29.238 30.0968 30.3617 29.2898L39.5557 22.6869C40.879 21.7368 42.7223 22.6806 42.7223 24.3098V37.2689C42.7223 38.8814 40.9122 39.8288 39.5855 38.9121L30.3915 32.5598Z"
@@ -533,7 +533,7 @@ export default function ZohoHeroSection() {
             r="29.3138"
             fill="white"
             stroke="#E5E5E5"
-            stroke-width="1.62854"
+            strokeWidth="1.62854"
           />
           <mask
             id="mask0_57148_16874"

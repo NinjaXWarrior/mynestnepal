@@ -129,7 +129,7 @@ const Turn = () => {
             <div className={"w-1/3 py-1 border-[1.5px] border-[#EBEBEB] rounded-full text-center text-[#B5B5B5] text-[22px] font-medium "}>
               Others VPNs
             </div>
-            <div className="h-[1.5px] w-1/3 bg-gradient-to-l from-[#EBEBEB] to-[#B5B5B5] relative">
+            <div className="h-[1.5px] w-1/3 bg-linear-to-l from-[#EBEBEB] to-[#B5B5B5] relative">
               <div className="absolute left-0 top-1/2 -translate-y-1/2 h-2 w-2 bg-[#B5B5B5] rounded-full" />
             </div>
           </div>
@@ -152,7 +152,7 @@ const Turn = () => {
             <div className={"w-1/3 py-1 border-[1.5px] border-[#2971F1] rounded-full text-center text-[#2971F1] text-[22px] font-medium "}>
               Nord VPN
             </div>
-            <div className="h-[1.5px] w-1/3 bg-gradient-to-l from-[#E6E6FF] to-[#2971F1] relative">
+            <div className="h-[1.5px] w-1/3 bg-linear-to-l from-[#E6E6FF] to-[#2971F1] relative">
               <div className="absolute left-0 top-1/2 -translate-y-1/2 h-2 w-2 bg-[#2971F1] rounded-full" />
             </div>
           </div>

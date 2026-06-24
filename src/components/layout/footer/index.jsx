@@ -363,9 +363,9 @@ function Footer() {
               <p className="text-white tracking-[0.6px] text-[16px] hidden md:block">
                 Social Links
               </p>
-              {socialLinks?.map(({ href, src, label, ring }) => (
+              {socialLinks?.map(({ href, src, label, ring }, idx) => (
                 <Link
-                  key={label}
+                  key={idx}
                   href={href}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -386,9 +386,9 @@ function Footer() {
               ))}
             </div>
             <nav className="flex items-center gap-5 font-medium text-[14px] text-white">
-              {legalLinks?.map(({ label, href }) => (
+              {legalLinks?.map(({ label, href },idx) => (
                 <Link
-                  key={label}
+                  key={idx}
                   href={href}
                   className="hover:text-white transition-colors duration-200 tracking-[0.5px]"
                 >

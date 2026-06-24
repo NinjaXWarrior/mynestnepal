@@ -59,7 +59,8 @@ function NewDomainNames() {
     <div
       className="my-12 py-16"
       style={{
-        background: "linear-gradient(116deg, #1A326D 28.88%, #045DC3 98.12%), radial-gradient(189.9% 89.62% at 56.54% 50%, #045DC3 17.31%, #1A326D 100%), #251951;",
+        background: "linear-gradient(116deg, #1A326D 28.88%, #045DC3 98.12%), radial-gradient(189.9% 89.62% at 56.54% 50%, #045DC3 17.31%, #1A326D 100%)",
+        backgroundColor: "#251951",
       }}
     >
       <div id="domain" className="container mx-auto px-4">

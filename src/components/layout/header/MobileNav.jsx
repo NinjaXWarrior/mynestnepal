@@ -84,7 +84,7 @@ function MobileNav({ ref, children, isActive, handleClick }) {
               onClick={handleDomainClick}
             >
               <div className="flex items-center gap-3">
-                <div className="bg-gradient-to-br from-blue-500 to-blue-600 p-2 rounded-lg">
+                <div className="bg-linear-to-br from-blue-500 to-blue-600 p-2 rounded-lg">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
                     fill="none"
@@ -238,7 +238,7 @@ function MobileNav({ ref, children, isActive, handleClick }) {
               onClick={handleHostingClick}
             >
               <div className="flex items-center gap-3">
-                <div className="bg-gradient-to-br from-green-500 to-green-600 p-2 rounded-lg">
+                <div className="bg-linear-to-br from-green-500 to-green-600 p-2 rounded-lg">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
                     fill="none"
@@ -569,7 +569,7 @@ function MobileNav({ ref, children, isActive, handleClick }) {
               onClick={handleCloudClick}
             >
               <div className="flex items-center gap-3">
-                <div className="bg-gradient-to-br from-purple-500 to-purple-600 p-2 rounded-lg">
+                <div className="bg-linear-to-br from-purple-500 to-purple-600 p-2 rounded-lg">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
                     fill="none"

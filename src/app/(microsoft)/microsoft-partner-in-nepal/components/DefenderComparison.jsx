@@ -43,7 +43,7 @@ const DefenderComparison = () => {
 
   return (
     <div className="bg-[#C7CEE0] my-12 py-4 sm:py-12 container">
-      <div className="sm:px-4 border-[5px] sm:border-[10px] border-[#FFFFFF] bg-gradient-to-b from-[#D4E5FF] via-[#F1F7FF] to-[#FFFFFF] rounded-2xl ">
+      <div className="sm:px-4 border-[5px] sm:border-[10px] border-[#FFFFFF] bg-linear-to-b from-[#D4E5FF] via-[#F1F7FF] to-[#FFFFFF] rounded-2xl ">
         <div className="grid grid-cols-1 md:grid-cols-2">
           <div className="p-4 sm:py-8">
             <h2

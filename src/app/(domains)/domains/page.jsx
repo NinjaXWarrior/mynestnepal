@@ -8,12 +8,10 @@ import TrustedBy from "@/components/home/TrustedBy";
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
 import TopHeader from "@/components/TopHeader";
+import DomainKnowledgeSection from "./components/DomainKnowledge";
+import CompareDomainPrices from "./components/DomainPrices";
 import NewHero from './components/NewHero';
 import SecureSection from "./components/SecureSection";
-import WhyUs from "./components/WhyUs";
-import DomainKnowledgeSection from "./components/DomainKnowledge";
-import TailoredSolutions from "@/components/home/NewTailoredSolutions";
-import CompareDomainPrices from "./components/DomainPrices";
 import WhyWork from "./components/WhyWork";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),

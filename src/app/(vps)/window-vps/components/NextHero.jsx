@@ -56,7 +56,7 @@ function NextHero() {
                   href="#plans"
                   aria-label="Navigate to plans section"
                   className={
-                    "bg-gradient-to-r from-[#3F2FF0] via-[#5244F1] to-[#584AF1] text-white text-center lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " 
+                    "bg-linear-to-r from-[#3F2FF0] via-[#5244F1] to-[#584AF1] text-white text-center lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " 
                   }
                 >
                   Check Plans
@@ -64,7 +64,7 @@ function NextHero() {
                 <Button
                   href="#plans"
                   aria-label="Navigate to plans section"
-                  className="bg-gradient-to-r from-[#3F2FF0] via-[#5244F1] to-[#584AF1] text-white"
+                  className="bg-linear-to-r from-[#3F2FF0] via-[#5244F1] to-[#584AF1] text-white"
                 >
                   Check Plans
                 </Button>
@@ -151,7 +151,7 @@ function NextHero() {
                   aria-label="Schedule an appointment by opening a dialog"
                   aria-haspopup="dialog"
                   className={
-                    "bg-gradient-to-r from-[#4435F0] to-[#4850F1] font-semibold text-[13.5px] text-[#FBFCFD] px-4 py-2 mt-2 rounded-md flex items-center gap-2 hover:scale-[1.03] transition-all ease-in-out duration-300 "
+                    "bg-linear-to-r from-[#4435F0] to-[#4850F1] font-semibold text-[13.5px] text-[#FBFCFD] px-4 py-2 mt-2 rounded-md flex items-center gap-2 hover:scale-[1.03] transition-all ease-in-out duration-300 "
                   }
                 >
                   <span

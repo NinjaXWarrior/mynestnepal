@@ -15,7 +15,7 @@ export default function Banner() {
 
   return (
     <section className="w-full container mx-auto p-4 md:p-6 ">
-      <div className="relative overflow-hidden rounded-2xl bg-gradient-to-r from-[#014194] to-[#0d59b9] text-white px-6 py-6! md:p-12 lg:p-16  flex flex-col lg:flex-row items-center gap-12 lg:gap-8 min-h-[450px]">
+      <div className="relative overflow-hidden rounded-2xl bg-linear-to-r from-[#014194] to-[#0d59b9] text-white px-6 py-6! md:p-12 lg:p-16  flex flex-col lg:flex-row items-center gap-12 lg:gap-8 min-h-[450px]">
         
         {/* Left Column: Interactive Diagram Layout */}
         <div className="w-full lg:w-1/2 flex justify-center items-center">

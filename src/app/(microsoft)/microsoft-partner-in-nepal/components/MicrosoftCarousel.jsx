@@ -29,7 +29,7 @@ export default function MicrosoftCarousel() {
       image: "/revamp/microsoft-partner/copilot.webp",
       bgImage: "/revamp/microsoft/copilot.png",
       textColor: "text-slate-900",
-      accentColor: "bg-gradient-to-r from-[#2884FF] to-[#A342FF]", // Copilot Gradient theme
+      accentColor: "bg-linear-to-r from-[#2884FF] to-[#A342FF]", // Copilot Gradient theme
       description:
         "Enhance productivity with AI-powered assistance across Microsoft applications. Copilot helps automate tasks, generate content, analyze data, and streamline everyday work.",
       bg: "/revamp/microsoft/copilot.png",
@@ -162,7 +162,7 @@ export default function MicrosoftCarousel() {
                     </h3>
                     <Link href={product.link}>
                       <button className="flex gap-2 items-center text-lg hover:scale-105 duration-200 transition-all">Get Started <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
-                        <path d="M0.74451 7.6922L14.6406 7.6922M7.69257 14.6403L14.6406 7.6922L7.69257 0.74414" stroke="#1E1E1E" stroke-width="1.48887" stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M0.74451 7.6922L14.6406 7.6922M7.69257 14.6403L14.6406 7.6922L7.69257 0.74414" stroke="#1E1E1E" strokeWidth="1.48887" strokeLinecap="round" strokeLinejoin="round" />
                       </svg>
                       </button>
                     </Link>
@@ -216,7 +216,7 @@ export default function MicrosoftCarousel() {
                     {product.title}
                   </h3>
                   <button className="hover:scale-105 duration-200 transition-all flex gap-2 items-center">Get Started <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
-                    <path d="M0.74451 7.6922L14.6406 7.6922M7.69257 14.6403L14.6406 7.6922L7.69257 0.74414" stroke="#1E1E1E" stroke-width="1.48887" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M0.74451 7.6922L14.6406 7.6922M7.69257 14.6403L14.6406 7.6922L7.69257 0.74414" stroke="#1E1E1E" strokeWidth="1.48887" strokeLinecap="round" strokeLinejoin="round" />
                   </svg></button>
                 </div>
                 <p className="leading-relaxed text-sm">

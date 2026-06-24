@@ -1,197 +1,116 @@
 "use client";
-
-
-
-
-import Modal from "@/components/reusables/Modal";
+import "@/components/home/Home.css";
+import HoverButton from "@/components/ui/HoverButton";
+import HeroData from "@/data/home.json";
+import dynamic from "next/dynamic";
 import Image from "next/image";
-import { useState } from "react";
-import Button from "@/components/reusables/Button";
+import { Suspense, useState } from "react";
+const Modal = dynamic(() => import("@/components/reusables/Modal"), { ssr: false });
 
-function Hero() {
+function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
-  const [activeTab, setActiveTab] = useState("wordpress-hosting");
+  const [activeTab, setActiveTab] = useState("web-hosting");
+
   return (
     <>
-      <Modal
-        isModalOpen={isModalOpen}
-        setIsModalOpen={setIsModalOpen}
-        activeTab={activeTab}
-        setActiveTab={setActiveTab}
-      />
-      <div className="grid grid-cols-1 lg:grid-cols-10 gap-6 container my-3 w-full">
-        <div className="grid w-full lg:col-span-7 xl:grid-cols-2 bg-gradient-to-tl from-[#FFFFFF] via-[#F3F8FC] to-[#F6FBFF] rounded-lg">
-          <div className="pl-6 py-6 pe-6 md:pe-0 flex flex-col justify-center w-full">
-            <p className={"pb-5 font-medium leading-4 text-xs "}>
-              <span className="bg-linear-to-r from-[#2145ED1A] to-[#4767FE1A] px-3 py-2 rounded-md ">
-                <span className="bg-linear-to-r from-[#1F43ED] to-[#4969FF] bg-clip-text text-transparent">
-                  Wordpress Hosting in Nepal
-                </span>
+      <Suspense fallback={null}>
+        <Modal
+          isModalOpen={isModalOpen}
+          setIsModalOpen={setIsModalOpen}
+          activeTab={activeTab}
+          setActiveTab={setActiveTab}
+        />
+      </Suspense>
+
+      <div className="relative   overflow-hidden lg:overflow-visible  mb-12 lg:mb-0">
+        <div className="absolute hero-box left-[-10%] top-1/2 -translate-y-1/2"></div>
+
+        <div className="container grid lg:grid-cols-2 xl:grid-cols-10 gap-10 2xl:gap-10 items-center ">
+          <div className="xl:col-span-4 h-fit flex flex-col pt-4 sm:pt-8  ">
+            <div className="lg:max-w-xl">
+              <span className="home-badge  font-medium px-3 py-1 rounded-full flex w-fit mb-4">
+                {HeroData.hero.badge}
               </span>
-            </p>
-            <h1
-              className={
-                "font-bold sm:font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] " 
-              }
-            >
-              <span className="bg-linear-to-r from-[#1F43ED] to-[#4969FF] bg-clip-text text-transparent">
-                WordPress Hosting
-              </span>{" "}
-              for Seamless Performance
-            </h1>
-            <p
-              className={
-                "leading-6 sm:leading-7 text-[#242424] text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-2xl "
-              }
-            >
-              Enhance your WordPress website's performance and reliability
-              effortlessly with our speed, secure, and scalable hosting
-              solutions, custom-designed to meet your needs for speed and
-              dependability.
-            </p>
-            <ul
-              className={
-                "flex flex-col md:flex-row gap-x-8 gap-y-4 sm:gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl "
-              }
-            >
-              <div className="flex flex-col gap-4 sm:gap-6">
-                <li className="flex gap-x-1.5 items-center">
-                  <Image
-                    width={24}
-                    height={24}
-                    src="/images/optimized/webhosting/whic1.svg"
-                    alt="High Performance & Speed"
-                  />
-                  High Performance & Speed
-                </li>
-                <li className="flex gap-x-1.5 items-center">
-                  <Image
-                    width={24}
-                    height={24}
-                    src="/images/optimized/wordpress-hosting/whic2.svg"
-                    alt="Optimized for WordPress"
-                  />
-                  Optimized for WordPress
-                </li>
-              </div>
-              <div className="flex flex-col gap-4 sm:gap-6">
-                <li className="flex gap-x-1.5 items-center">
-                  <Image
-                    width={24}
-                    height={24}
-                    src="/images/optimized/webhosting/whic3.svg"
-                    alt="99% Uptime"
-                  />
-                  99% Uptime
-                </li>
-                <li className="flex gap-x-1.5 items-center">
-                  <Image
-                    width={24}
-                    height={24}
-                    src="/images/optimized/webhosting/whic4.svg"
-                    alt="24/7 Expert Support"
-                  />
-                  24/7 Expert Support
-                </li>
-              </div>
-            </ul>
-            <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-              <Button
-                href="#plans"
-                aria-label="Check available pricing and hosting plans"
-                className="bg-linear-to-r from-[#1F43ED] to-[#4969FF] text-white"
-                variant="default"
-              >
-                Check Plans
-              </Button>
-
-              <Button
-                onClick={() => setIsModalOpen(true)}
-                aria-label="Request a service quotation"
-                className=""
-                variant="outline"
-              >
-                Get a quotation
-              </Button>
-            </div>
-          </div>
-          <div className="hidden xl:flex items-end justify-end">
-            <Image
-              src="/images/optimized/wordpress-hosting/wordpresshero.png"
-              width={400}
-              height={490}
-              alt="wordpress hero"
-              className="object-contain"
-            />
-          </div>
-        </div>
-        <div className="w-full lg:col-span-3 h-full">
-          <div className="grid rounded-md grid-rows-2 gap-6 h-full">
-            <div className="bg-[url(/images/optimized/cloud-hosting/linebg.svg)] bg-cover text-center text-white flex flex-col items-center justify-center py-8 gap-2 rounded-md text-[16px] row-span-1 h-full w-full">
-              <p
-                className={
-                  "font-medium text-[15px] leading-5 text-[#EEEEEE] mb-1 "
-                }
-              >
-                3-year purchase required.
+              <h1>{HeroData.hero.title}</h1>
+              <p className="leading-tight lg:max-w-131.25 sm:leading-relaxed text-sm sm:text-lg pt-2.5 sm:pt-4.5 text-[#393939] text-left">
+                {HeroData.hero.description}
               </p>
-              <h2
-                className={
-                  "font-semibold max-w-[200px] tracking-wide text-2xl leading-8 mb-2 "
-                }
-              >
-                Starting at only Rs. 120 /mo
-              </h2>
+              <div className="py-4">
+                <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 sm:gap-6">
+                  <div className="space-y-2 w-fit">
+                    <div className="relative ">
+                      <p
+                        className={
+                          "text-sm sm:text-base lg:text-lg leading-5 sm:leading-6 tracking-wide  "
+                        }
+                      >
+                        Starting At
+                      </p>
+                    </div>
 
-              <Button
-                href="#plans"
-                aria-label="View hosting plans for hosting your website"
-                className=" "
-                variant="whitebg"
-                size="md"
-              >
-                Host Website
-              </Button>
-            </div>
-            <div className="bg-[#F1F5FF] w-full pl-6 rounded-md grid md:grid-cols-2 gap-2 row-span-1 h-full">
-              <div className="lg:max-w-45 py-3 flex flex-col items-start justify-center">
-                <h2
-                  className={
-                    "font-semibold text-lg leading-6 " 
-                  }
-                >
-                  Book an{" "}
-                  <span className="font-bold text-2xl">Appointment</span>
-                </h2>
-                <p
-                  className={
-                    "text-[15px] text-[#393939] pt-3 pb-2 leading-5 font-medium " 
-                  }
-                >
-                  Speak with our experts about your goals
-                </p>
-                <div>
-                  {" "}
-
-                  <Button
-                    onClick={() => setIsModalOpen(true)}
-                    aria-label="Schedule a call with our team"
-                    className="bg-linear-to-r from-[#1F43ED] to-[#4969FF] text-white "
-                    size="sm"
-                  >
-                    Schedule Call
-                  </Button>
+                    <div className="relative flex items-baseline gap-1 sm:gap-2">
+                      <div className="shine-bg absolute -top-2 sm:-top-3 right-8 sm:right-9 text-white font-bold text-[10px] sm:text-xs px-1.5 sm:px-2.5 py-0.5 sm:py-1.5 rounded-full shadow-md z-[1]">
+                        70% OFF
+                      </div>
+                      <p className="text-3xl sm:text-4xl lg:text-5xl font-bold">
+                        Rs 90
+                      </p>
+                      <div className={"flex items-end "}>
+                        <span className="text-sm sm:text-lg">
+                          /mo{" "}
+                          <span className="text-[10px] sm:text-xs">
+                            {" "}
+                            (Triennially)
+                          </span>
+                        </span>
+                      </div>
+                    </div>
+                  </div>
                 </div>
               </div>
-              <div className="justify-end items-end hidden xl:flex">
-                <Image
-                  width={190}
-                  height={123}
-                  src="/images/optimized/cloud-hosting/consu.svg"
-                  alt="obj"
-                  className=""
-                />
+              <div
+                className={
+                  "flex flex-row gap-4 text-center  font-semibold text-base mt-3 items-center justify-start"
+                }
+              >
+                <HoverButton
+                  href="#plans"
+                  aria-label="View available web hosting plans"
+                  className="rounded-lg bg-linear-to-br! from-[#1A326D] to-[#045DC3] text-white"
+                  variant="default"
+                >
+                  View Plans
+                </HoverButton>
+                <HoverButton
+                  aria-label="Get a service quotation"
+                  variant="outline"
+                  className=" bg-[#D4E1FF] rounded-md! text-[#1D1D1D]! border-0! sm:w-auto"
+                  onClick={() => setIsModalOpen(true)}
+                >
+                  Get a Quote
+                  <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M2 14L12 4M12 14V4H2" stroke="#1E1E1E" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
+                </HoverButton>
               </div>
+              
+            </div>
+          </div>
+
+          <div className="overflow-hidden xl:col-span-6 xl:min-h-130  relative flex justify-center items-center">
+            <div className="flex relative justify-center items-center 2xl:items-start  h-fit w-full">
+
+
+              <Image
+                width={1290}
+                height={987}
+                src="/revamp/web-hosting/webhosting.webp"
+                alt="Illustration of a woman showcasing web hosting services"
+                className="object-contain h-[85%] xl:h-full xl:object-cover relative z-15"
+                priority
+                loading="eager"
+                fetchPriority="high"
+              />
             </div>
           </div>
         </div>
@@ -200,4 +119,4 @@ function Hero() {
   );
 }
 
-export default Hero;
+export default NewHero;

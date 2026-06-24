@@ -16,7 +16,7 @@ export default function HeroSection() {
       />
       <section className="relative lg:min-h-screen w-full overflow-hidden  px-4 py-4 sm:py-12 sm:px-6 lg:px-8 flex flex-col items-center justify-between">
         {/* Top Badge */}
-        <div className="w-fit md:w-auto self-start md:self-center lg:mt-8 flex justify-start md:justify-center items-center rounded-full bg-gradient-to-r from-[#0078D4]/30 to-[#BD75FD]/30 px-4 py-1.5 text-xs font-medium text-[#1C1C1C] backdrop-blur-sm sm:text-sm">
+        <div className="w-fit md:w-auto self-start md:self-center lg:mt-8 flex justify-start md:justify-center items-center rounded-full bg-linear-to-r from-[#0078D4]/30 to-[#BD75FD]/30 px-4 py-1.5 text-xs font-medium text-[#1C1C1C] backdrop-blur-sm sm:text-sm">
           Microsoft Defender in Nepal
         </div>
 
@@ -51,7 +51,7 @@ export default function HeroSection() {
           {/* Main Heading */}
           <h1 className=" text-4xl font-extrabold tracking-tight text-slate-900 sm:text-5xl md:text-6xl">
 
-            <span className="bg-gradient-to-r from-blue-700 to-indigo-900 bg-clip-text text-transparent">
+            <span className="bg-linear-to-r from-blue-700 to-indigo-900 bg-clip-text text-transparent">
               Microsoft Defender </span> in Nepal: <br className="hidden lg:block" /> Enterprise‑Grade Security for Your Business
           </h1>
 

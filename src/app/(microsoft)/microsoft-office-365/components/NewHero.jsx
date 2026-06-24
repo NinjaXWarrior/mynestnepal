@@ -23,7 +23,7 @@ const NewHero = () => {
       show: true,
       text: "Microsoft 365 in Nepal",
       className:
-        "bg-gradient-to-r from-[#0078D4]/12 to-[#BD75FD]/12 text-[#1C1C1C]",
+        "bg-linear-to-r from-[#0078D4]/12 to-[#BD75FD]/12 text-[#1C1C1C]",
     },
 
     // Main Heading (H1)
@@ -34,7 +34,7 @@ const NewHero = () => {
       {
         text: "Microsoft 365 ",
         className:
-          "bg-gradient-to-r from-[#0078D4] to-[#BD75FD] bg-clip-text text-transparent lg:leading-[55px]!",
+          "bg-linear-to-r from-[#0078D4] to-[#BD75FD] bg-clip-text text-transparent lg:leading-[55px]!",
       },
       {
         text:"in Nepal"

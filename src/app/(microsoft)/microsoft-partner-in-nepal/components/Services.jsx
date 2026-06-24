@@ -21,7 +21,7 @@ const Services = () => {
           </h2>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-6 gap-6">
-          <div className="md:col-span-3 bg-gradient-to-br from-[#ECF7FF] to-[#E2E2FF]  flex flex-col justify-between rounded-2xl">
+          <div className="md:col-span-3 bg-linear-to-br from-[#ECF7FF] to-[#E2E2FF]  flex flex-col justify-between rounded-2xl">
             <div className="p-6">
               <Image
                 src={"/images/optimized/microsoft-partner/microsoft-office.png"}
@@ -127,7 +127,7 @@ const Services = () => {
               />
             </div>
           </div>
-          <div className="md:col-span-2 bg-gradient-to-b from-[#FEEEEE] via-[#FEEEEE] to-[#FDF6E3] rounded-2xl p-6 flex flex-col justify-between">
+          <div className="md:col-span-2 bg-linear-to-b from-[#FEEEEE] via-[#FEEEEE] to-[#FDF6E3] rounded-2xl p-6 flex flex-col justify-between">
             <div className="">
               <Image
                 src={

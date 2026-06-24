@@ -54,7 +54,7 @@ const Functionality = () => {
             </div>
           </div>
         </div>
-        <div className="lg:col-span-4 bg-gradient-to-br from-[#53B4F5] to-[#8385FF] rounded-2xl p-6 flex flex-col lg:flex-row gap-12">
+        <div className="lg:col-span-4 bg-linear-to-br from-[#53B4F5] to-[#8385FF] rounded-2xl p-6 flex flex-col lg:flex-row gap-12">
           <div className="flex justify-end items-center w-fit ">
             <div>
               <Image

@@ -23,7 +23,7 @@ function NextHero() {
             <div>
               <div
                 className={
-                  "mb-5 font-medium leading-4 text-sm bg-gradient-to-r from-[#D3E1FF] to-[#EEEFFFE5] text-[#577DC5] px-3 py-2 rounded-md w-fit "
+                  "mb-5 font-medium leading-4 text-sm bg-linear-to-r from-[#D3E1FF] to-[#EEEFFFE5] text-[#577DC5] px-3 py-2 rounded-md w-fit "
                 }
               >
                 International VPS In Nepal
@@ -53,7 +53,7 @@ function NextHero() {
                 <Button
                   href="#plans"
                   aria-label="Navigate to service plans section"
-                  className="bg-gradient-to-r from-[#70A0FC] to-[#8EB1F1] text-white"
+                  className="bg-linear-to-r from-[#70A0FC] to-[#8EB1F1] text-white"
                 >
                   Check Plans
                 </Button>
@@ -97,7 +97,7 @@ function NextHero() {
                     height={450}
                   />
                 </div>
-                <div className=" bg-gradient-to-b from-[#DDE5FC] to-[#CEDFFF] h-[350px] w-[230px] rounded-3xl   ">
+                <div className=" bg-linear-to-b from-[#DDE5FC] to-[#CEDFFF] h-[350px] w-[230px] rounded-3xl   ">
                   <div className="flex justify-start items-start h-full w-full ">
                     <Image
                       src="/images/optimized/international-vps/vpsbg.png"

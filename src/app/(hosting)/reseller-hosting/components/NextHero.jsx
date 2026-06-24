@@ -1,130 +1,109 @@
 "use client";
-
-
-
-
-import Modal from "@/components/reusables/Modal";
+import "@/components/home/Home.css";
+import HoverButton from "@/components/ui/HoverButton";
+import HeroData from "@/data/home.json";
+import dynamic from "next/dynamic";
 import Image from "next/image";
-import { useState } from "react";
-import { Phone } from "lucide-react";
-import Button from "@/components/reusables/Button";
+import { Suspense, useState } from "react";
+const Modal = dynamic(() => import("@/components/reusables/Modal"), { ssr: false });
 
-function NextHero() {
+function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
-  const [activeTab, setActiveTab] = useState("zoho-crm");
+  const [activeTab, setActiveTab] = useState("web-hosting");
+
   return (
     <>
-      <Modal
-        isModalOpen={isModalOpen}
-        setIsModalOpen={setIsModalOpen}
-        activeTab={activeTab}
-        setActiveTab={setActiveTab}
-      />
-      <div className="container my-3">
-        <div className="grid xl:grid-cols-2 relative">
-          <div className="flex flex-col justify-center">
-            <div>
-              <p className={"pb-5 font-semibold leading-4 text-xs "}>
-                <span className="bg-linear-to-r from-[#D3E1FF] to-[#EEEFFFE5] text-[#577DC5] px-3 py-2 rounded-md">
-                  <span className=" ">Reseller Hosting in Nepal</span>
-                </span>
-              </p>
-              <h1
-                className={
-                  "font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] lg:max-w-[420px] " 
-                }
-              >
-                Launch & Grow Your Brand Margin With Nest Nepal
-              </h1>
-              <p
-                className={
-                  "text-[#393939] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl "
-                }
-              >
-                Perfect reseller solutions for web designers, developers, and
-                entrepreneurs who want to expand their services and establish
-                their brand, without the need for server maintenance or
-                technical expertise.
-              </p>
-              <div className="flex flex-col sm:flex-row mt-6 gap-3 sm:gap-6">
-                <Button
-                  href="#plans"
-                  className="bg-linear-to-r from-[#3160F0] to-[#4A84F1] text-white"
-                >
-                  Check Plans
-                </Button>
+      <Suspense fallback={null}>
+        <Modal
+          isModalOpen={isModalOpen}
+          setIsModalOpen={setIsModalOpen}
+          activeTab={activeTab}
+          setActiveTab={setActiveTab}
+        />
+      </Suspense>
 
-                <Button
-                  onClick={() => setIsModalOpen(true)}
-                  className=""
-                  variant="outline"
+      <div className="relative   overflow-hidden lg:overflow-visible  mb-12 lg:mb-0">
+        <div className="absolute hero-box left-[-10%] top-1/2 -translate-y-1/2"></div>
+
+        <div className="container grid lg:grid-cols-2 xl:grid-cols-10 gap-10 2xl:gap-10 items-center ">
+          <div className="xl:col-span-4 h-fit flex flex-col pt-4 sm:pt-8  ">
+            <div className="lg:max-w-xl">
+              <span className="home-badge  font-medium px-3 py-1 rounded-full flex w-fit mb-4">
+                {HeroData.hero.badge}
+              </span>
+              <h1>{HeroData.hero.title}</h1>
+              <p className="leading-tight lg:max-w-131.25 sm:leading-relaxed text-sm sm:text-lg pt-2.5 sm:pt-4.5 text-[#393939] text-left">
+                {HeroData.hero.description}
+              </p>
+              <div className="py-4">
+                <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 sm:gap-6">
+                  <div className="space-y-2 w-fit">
+                    <div className="relative ">
+                      <p
+                        className={"text-sm sm:text-base lg:text-lg leading-5 sm:leading-6 tracking-wide  "}
+                      >
+                        Starting At
+                      </p>
+                    </div>
+
+                    <div className="relative flex items-baseline gap-1 sm:gap-2">
+                      <div className="shine-bg absolute -top-2 sm:-top-3 right-8 sm:right-9 text-white font-bold text-[10px] sm:text-xs px-1.5 sm:px-2.5 py-0.5 sm:py-1.5 rounded-full shadow-md z-[1]">
+                        70% OFF
+                      </div>
+                      <p className="text-3xl sm:text-4xl lg:text-5xl font-bold">
+                        Rs 90
+                      </p>
+                      <div className={"flex items-end "}>
+                        <span className="text-sm sm:text-lg">
+                          /mo{" "}
+                          <span className="text-[10px] sm:text-xs">
+                            {" "}
+                            (Triennially)
+                          </span>
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div
+                className={"flex flex-row gap-4 text-center  font-semibold text-base mt-3 items-center justify-start"}
+              >
+                <HoverButton
+                  href="#plans"
+                  aria-label="View available web hosting plans"
+                  className="rounded-lg bg-linear-to-br! from-[#1A326D] to-[#045DC3] text-white"
+                  variant="default"
                 >
-                  Get a quotation
-                </Button>
-              </div>
-            </div>
-            <div className={"mt-10 " }>
-              <div className="flex-wrap md:flex gap-16 text-[#547DE2]">
-                <div className="flex gap-2">
-                  <p className="text-[35px] font-semibold tracking-wide">10k+</p>
-                  <p className="text-sm font-medium flex items-center  justify-center max-w-44">
-                    Websites Hosted <br></br>for scalable businesses
-                  </p>
-                </div>
-                <div className=" flex gap-2">
-                  <p className="text-[35px] font-semibold tracking-wide">15k+</p>
-                  <p className="text-sm font-medium flex items-center justify-center  max-w-40">
-                    Customer Satisfied happy & fulfilled
-                  </p>
-                </div>
-              </div>
+                  View Plans
+                </HoverButton>
+                <HoverButton
+                  aria-label="Get a service quotation"
+                  variant="outline"
+                  className=" bg-[#D4E1FF] rounded-md! text-[#1D1D1D]! border-0! sm:w-auto"
+                  onClick={() => setIsModalOpen(true)}
+                >
+                  Get a Quote
+                  <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M2 14L12 4M12 14V4H2" stroke="#1E1E1E" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </HoverButton>
+              </div>   
             </div>
           </div>
-          <div className="relative">
-            <div className="xl:flex hidden items-end h-full w-full">
+
+          <div className="overflow-hidden xl:col-span-6 xl:min-h-130  relative flex justify-center items-center">
+            <div className="flex relative justify-center items-center 2xl:items-start  h-fit w-full">
               <Image
-                width={2000}
-                height={2000}
-                src="/images/optimized/reseller-hosting/nexthero.png"
-                alt="hero girl"
-                className="object-contain"
+                width={1290}
+                height={987}
+                src="/revamp/web-hosting/webhosting.webp"
+                alt="Illustration of a woman showcasing web hosting services"
+                className="object-contain h-[85%] xl:h-full xl:object-cover relative z-15"
+                priority
+                loading="eager"
+                fetchPriority="high"
               />
-            </div>
-            <div
-              className="absolute -left-0 -bottom-6 shadow-[0px_15px_21px_0px_#BDBDBD40] 
-  hidden xl:flex items-center gap-8 z-[1] backdrop-blur-sm"
-            >
-              <div className="bg-[#FFFFFFE5] shadow-md rounded-2xl p-4 flex flex-col items-center text-center max-w-xs">
-                <h2
-                  className={" font-bold text-lg text-[#3D4979] " }
-                >
-                  Book a call
-                </h2>
-                <p
-                  className={
-                    " font-normal text-sm text-[#000000] py-1 mt-1 max-w-[230px] " 
-                  }
-                >
-                  Talk to our experts and find the perfect solution you need
-                </p>
-                <button
-                  type="button"
-                  onClick={() => setIsModalOpen(true)}
-                  aria-label="Schedule an appointment"
-                  className={
-                    "bg-linear-to-r from-[#3161F0] to-[#4883F1] font-semibold text-[13.5px] text-[#FBFCFD] px-4 py-2 mt-2 rounded-md flex items-center gap-2 hover:scale-[1.03] transition-all ease-in-out duration-300 " 
-                  }
-                >
-                  <span
-                    className="h-8 w-8 bg-white rounded-full flex items-center justify-center"
-                    aria-hidden="true"
-                  >
-                    {" "}
-                    <Phone color="#0067FF" fill="#0067FF" size={16} />
-                  </span>
-                  Schedule an appointment
-                </button>
-              </div>
             </div>
           </div>
         </div>
@@ -133,4 +112,4 @@ function NextHero() {
   );
 }
 
-export default NextHero;
+export default NewHero;

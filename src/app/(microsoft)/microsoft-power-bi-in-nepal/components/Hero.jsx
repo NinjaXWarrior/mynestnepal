@@ -8,7 +8,7 @@ const NewHero = () => {
       show: true,
       text: "Microsoft Power BI in Nepal",
       className:
-        "bg-gradient-to-r from-[#FFAF0F]/30 to-[#FF7605]/30 text-[#1C1C1C]",
+        "bg-linear-to-r from-[#FFAF0F]/30 to-[#FF7605]/30 text-[#1C1C1C]",
     },
 
     // Main Heading (H1)
@@ -16,7 +16,7 @@ const NewHero = () => {
       {
         text: "Microsoft Power BI",
         className:
-          "bg-gradient-to-r from-[#FFAF0F] to-[#FF7605] bg-clip-text text-transparent lg:leading-[55px]!",
+          "bg-linear-to-r from-[#FFAF0F] to-[#FF7605] bg-clip-text text-transparent lg:leading-[55px]!",
       },
       {
         text: " in Nepal :  Smarter Data-Driven Decisions",
@@ -44,7 +44,7 @@ const NewHero = () => {
       href: "#plans",
       ariaLabel: "View available web hosting plans",
       className:
-        "bg-gradient-to-r from-[#FFAF0F] to-[#FF7605] text-white  active:scale-95 rounded-lg text-xs sm:text-sm md:text-base px-4 py-2 md:px-6 md:py-3 shadow-sm transition-all duration-200",
+        "bg-linear-to-r from-[#FFAF0F] to-[#FF7605] text-white  active:scale-95 rounded-lg text-xs sm:text-sm md:text-base px-4 py-2 md:px-6 md:py-3 shadow-sm transition-all duration-200",
     },
 
     // Secondary Call-to-Action Button

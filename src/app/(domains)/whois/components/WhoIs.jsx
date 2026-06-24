@@ -69,15 +69,15 @@ import Image from 'next/image';
 
 function DomainFeaturesSection() {
   return (
-    <div className="w-full  flex items-center justify-center py-16 px-6 ">
+    <div className="w-full  flex items-center justify-center py-12 px-6 ">
       <div className="container w-full grid grid-cols-1 lg:grid-cols-2 gap-12 2xl:gap-16 items-center">
         
         {/* Left Side: Mockup Image Content */}
         <div className="relative flex justify-center lg:justify-start">
          <Image
          src={"/revamp/whois/left.webp"}
-         height={900}
-         width={1200}
+         height={500}
+         width={600}
          alt='who is lookup'
          />
         </div>

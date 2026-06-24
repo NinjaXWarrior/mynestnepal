@@ -36,9 +36,9 @@ export default function Workspace() {
           },
 
         ]}
-        buttonBg="bg-gradient-to-l from-[#0078D4] to-[#8176F0]"
+        buttonBg="bg-linear-to-l from-[#0078D4] to-[#8176F0]"
         iconColor="#0078D4"
-        imageContainerClass="bg-gradient-to-bl! from-[#93c5fd]  to-[#fbcfe8]  w-fulln max-w-full! h-full p-4 rounded-xl overflow-hidden max-h-full! lg:min-h-[500px]! flex "
+        imageContainerClass="bg-linear-to-bl! from-[#93c5fd]  to-[#fbcfe8]  w-fulln max-w-full! h-full p-4 rounded-xl overflow-hidden max-h-full! lg:min-h-[500px]! flex "
       />
       <LeftRight
         title="Uninterrupted Protection with Real-Time Threat Defense"
@@ -62,9 +62,9 @@ export default function Workspace() {
           },
 
         ]}
-        buttonBg="bg-gradient-to-l from-[#0078D4] to-[#8176F0]"
+        buttonBg="bg-linear-to-l from-[#0078D4] to-[#8176F0]"
         iconColor="#0078D4"
-        imageContainerClass="bg-gradient-to-bl! from-[#93c5fd]  to-[#fbcfe8]  w-fulln max-w-full! h-full p-4 rounded-xl overflow-hidden max-h-full! lg:min-h-[500px]! flex " />
+        imageContainerClass="bg-linear-to-bl! from-[#93c5fd]  to-[#fbcfe8]  w-fulln max-w-full! h-full p-4 rounded-xl overflow-hidden max-h-full! lg:min-h-[500px]! flex " />
 
     </div>
   );

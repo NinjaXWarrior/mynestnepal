@@ -54,7 +54,7 @@ const Complete = () => {
               />
             </div>
           </div>
-          <div className="bg-gradient-to-tr from-[#47C1AE] to-[#3A8491] rounded-2xl">
+          <div className="bg-linear-to-tr from-[#47C1AE] to-[#3A8491] rounded-2xl">
             <div
               className={
                 "font-bold text-lg md:text-[40px] sm:leading-[100%] text-white p-6 "
@@ -73,7 +73,7 @@ const Complete = () => {
             </div>
           </div>
         </div>
-        <div className="md:col-span-3 md:row-span-2 bg-gradient-to-b from-[#FF7880] to-[#FFA749] rounded-2xl flex flex-col justify-between">
+        <div className="md:col-span-3 md:row-span-2 bg-linear-to-b from-[#FF7880] to-[#FFA749] rounded-2xl flex flex-col justify-between">
           <div className="p-6">
             <p
               className={
@@ -131,7 +131,7 @@ const Complete = () => {
           </div>
         </div>
 
-        <div className="md:col-span-2 bg-gradient-to-br from-[#6FB2E6] to-[#C8D2EB] rounded-2xl">
+        <div className="md:col-span-2 bg-linear-to-br from-[#6FB2E6] to-[#C8D2EB] rounded-2xl">
           <div>
             <p
               className={

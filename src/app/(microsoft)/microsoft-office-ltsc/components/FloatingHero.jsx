@@ -149,7 +149,7 @@ const FloatingIconsHero = React.forwardRef(({ className, title, subtitle, ctaTex
           <div className="flex flex-wrap gap-3 md:gap-4 items-center justify-start md:justify-center mb-5 mt-10">
             <HoverButton
               href="#plans"
-              className="inline-flex items-center justify-center font-medium text-sm md:text-base px-4 py-2 md:px-5 md:py-2.5 rounded-md bg-gradient-to-t from-[#8176F0] to-[#0078D4]"
+              className="inline-flex items-center justify-center font-medium text-sm md:text-base px-4 py-2 md:px-5 md:py-2.5 rounded-md bg-linear-to-t from-[#8176F0] to-[#0078D4]"
             >
               View Plans
             </HoverButton>

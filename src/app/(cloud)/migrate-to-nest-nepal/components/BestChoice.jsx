@@ -47,7 +47,7 @@ const BestChoice = () => {
             </div>
           </div>
         </div>
-        <div className="lg:col-span-2 bg-gradient-to-b from-[#BFE6AC] to-[#BFE6AC] lg:bg-[url('/images/optimized/migration/choice2.png')] bg-cover rounded-2xl lg:p-6 flex lg:flex-col flex-col-reverse">
+        <div className="lg:col-span-2 bg-linear-to-b from-[#BFE6AC] to-[#BFE6AC] lg:bg-[url('/images/optimized/migration/choice2.png')] bg-cover rounded-2xl lg:p-6 flex lg:flex-col flex-col-reverse">
           <div>
             <div className="flex flex-col p-6 lg:p-0 lg:pb-6 lg:items-center h-full">
               <p

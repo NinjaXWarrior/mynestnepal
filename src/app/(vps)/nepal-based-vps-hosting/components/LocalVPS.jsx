@@ -25,7 +25,7 @@ export default function LocalVPSHosting() {
       </div>
 
       <div className="grid lg:grid-cols-6 gap-8 mt-16">
-        <div className="col-span-6 md:col-span-4 bg-gradient-to-r from-[#CAE4FF] to-[#F0F7FF] shadow-2xl rounded-[22px] p-6 flex flex-col sm:flex-row relative lg:h-[350px] justify-between">
+        <div className="col-span-6 md:col-span-4 bg-linear-to-r from-[#CAE4FF] to-[#F0F7FF] shadow-2xl rounded-[22px] p-6 flex flex-col sm:flex-row relative lg:h-[350px] justify-between">
           <div className="flex-1">
             <h3
               className={
