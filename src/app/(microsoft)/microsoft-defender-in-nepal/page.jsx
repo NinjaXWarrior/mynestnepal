@@ -64,12 +64,6 @@ const page = () => {
       <PeoplesChoice />
       <Why />
       <FAQS />
-<<<<<<< Updated upstream
-      {/* </GradientWrapper> */}
-    {/* </GradientWrapper> */}
-    </div>
-  );
-=======
    </main>
      );
 >>>>>>> Stashed changes
