@@ -1,11 +1,11 @@
 const menuItem = [
   {
     question: "What is eCommerce Hosting?",
-    answer: ` eCommerce hosting is a specialized web hosting solution built for online stores. It offers the performance, security, and scalability required to run a reliable shopping experience. Features typically include SSL certificates, secure payment gateways, shopping cart support, inventory management, and fast-loading speeds, everything needed to ensure safe and smooth transactions for your customers.`,
+    answer: `eCommerce hosting represents a specialized infrastructure service optimized to run online stores with high-speed performance, secure checkout pages, and reliable database operations.`,
   },
   {
-    question: "What features does Nest Nepal offer for e-commerce hosting?",
-    answer: ` Nest Nepal’s eCommerce hosting provides everything you need to run a successful online store in Nepal. Enjoy secure cPanel hosting with NVMe SSD storage, free SSL certificates, DDoS protection, and dedicated LVE RAM. We also offer white labelled nameservers, unmetered bandwidth, load balancers, and a 100% uptime guarantee. Every plan includes free website migration and priority support to help your business run without interruption.`,
+    question: " How are online store payments processed?",
+    answer: `eCommerce stores process payments by integrating local gateway APIs like eSewa or Khalti, which securely authenticate user mobile banking or wallet transfers to confirm orders instantly. `,
   },
   {
     question: "How much does eCommerce hosting cost at Nest Nepal?",
@@ -13,23 +13,18 @@ const menuItem = [
   },
   {
     question: "Can I use my own domain name with eCommerce hosting?",
-    answer: ` Yes. You can easily connect an existing domain or purchase a new one directly from Nest Nepal. Our eCommerce hosting fully supports custom domain names and includes step-by-step guidance for DNS setup—ensuring your store appears professional and is easily accessible online.`,
+    answer: `Yes. You can easily connect your existing domain name to your hosting account, or register a new one directly through the control panel during setup. `,
   },
   {
-    question: "How can I keep my eCommerce website and customer data secure? ",
-    answer: ` Security is a top priority at Nest Nepal. Our eCommerce hosting includes free SSL encryption, DDoS protection, and regular security patches. For additional safety, we recommend using complex passwords, enabling two-factor authentication (2FA), installing firewalls, and keeping your platform and plugins up to date. We also offer automated backups to help you recover data in case of emergencies.`,
-  },
-  {
-    question:
-      "Does Nest Nepal offer migration support for e-commerce websites?",
-    answer: ` Yes, we provide free eCommerce website migration. Our technical team handles the full transfer, including files, databases, settings, and configurations, with minimal or zero downtime. Whether you're moving from shared hosting, VPS, or another provider, we’ll ensure your store is live and operational on our platform without any hassle.
-`,
+    question: " Is a free website migration service provided for online stores?",
+    answer: `Yes. Our technical engineers manage the complete transfer of your existing site assets, databases, and emails from other hosting companies with zero downtime and no fees. `,
   },
   {
     question:
-      "Can I customize the nameservers for my e-commerce website at Nest Nepal?",
-    answer: `When you host your eCommerce website with Nest Nepal, you have the freedom to customize the nameservers. This flexibility allows you to align your domain configuration according to your specific needs, ensuring seamless integration and control over your online store's web presence.`,
+      "Can I upgrade my hosting resources as my business scales?",
+    answer: `Yes. You can instantly scale your physical RAM, CPU processing cores, and storage limits directly from your control panel whenever your customer base grows.`
   },
+ 
 ];
 
 import FAQ from "@/components/reusables/FAQ";

@@ -1,43 +1,29 @@
 const menuItem = [
 	{
-		question: "What is NodeJS?",
+		question: "What is Node.js hosting?",
 		answer:
-			" NodeJS is a popular server-side JavaScript runtime environment used to      build scalable and fast applications.",
+			"Node.js hosting is a hosting environment designed to run applications built with Node.js. It allows developers to deploy web applications, APIs, real-time services, and backend systems with the performance and flexibility required for modern development.",
 	},
 	{
-		question: "What is NodeJS hosting?",
+		question: "Why choose Nest Nepal for Node.js hosting in Nepal?",
 		answer:
-			"NodeJS hosting is a type of web hosting that is optimized for running      NodeJS applications. It typically provides the necessary infrastructure,      tools, and support to run NodeJS applications.",
+			"Nest Nepal provides reliable Node.js hosting backed by high-performance infrastructure, NVMe SSD storage, free SSL certificates, automated backups, local payment options, and 24/7 support from a team that understands the needs of developers and businesses in Nepal.",
+	},
+	
+	{
+		question: " Which applications can be hosted on Node.js hosting?",
+		answer:
+			"Node.js hosting is suitable for a wide range of projects, including web applications, REST APIs, chat platforms, e-commerce solutions, SaaS applications, dashboards, booking systems, and other custom backend services.",
 	},
 	{
-		question: "What are the benefits of NodeJS hosting?",
+		question: "Can I upgrade my hosting resources as my application grows?",
 		answer:
-			"NodeJS hosting offers a range of benefits, including high-performance,      scalability, and flexibility. It's ideal for running real-time      applications, APIs, and microservices.",
+			"Absolutely. As your traffic and resource requirements increase, you can upgrade your CPU, RAM, storage, and other hosting resources without moving your application to a different server environment.",
 	},
 	{
-		question: "What kind of hosting plans are available for NodeJS?",
+		question: "Does Nest Nepal provide backups and technical support for Node.js hosting?",
 		answer:
-			"NodeJS hosting plans can vary, but generally, they include shared        hosting, VPS hosting, and dedicated server hosting.",
-	},
-	{
-		question: "Do I need any special skills to host a NodeJS application?",
-		answer:
-			"It depends on the hosting provider and the hosting plan you choose. Some        hosting providers offer managed NodeJS hosting plans that take care of        everything for you, while others require some technical knowledge to set up and manage.",
-	},
-	{
-		question: "What kind of support can I expect with NodeJS hosting?",
-		answer:
-			"The level of support varies depending on the hosting provider and plan        you choose. However, most hosting providers offer 24/7 support through various channels like phone, email, and live chat.",
-	},
-	{
-		question: "Can I install other software and packages with NodeJS hosting?",
-		answer:
-			"Yes, most NodeJS hosting providers allow you to install other software        and packages as needed to support your application.",
-	},
-	{
-		question: "How do I choose the right NodeJS hosting provider?",
-		answer:
-			"It's important to consider factors such as performance, uptime,        security, support, and pricing when choosing a NodeJS hosting provider.        Look for providers that specialize in NodeJS hosting and have a good        reputation in the industry.",
+			"Yes. All Node.js hosting plans include automated backups and access to our local support team. Whether you need assistance with deployment, configuration, troubleshooting, or general hosting queries, our experts are available 24/7 to help.",
 	},
 ];
 

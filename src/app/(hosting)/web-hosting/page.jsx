@@ -4,7 +4,7 @@ import Comparison from "./components/Comparison";
 import Hero from "./components/Hero";
 import HostingPlans from "./components/HostingPlans";
 
-import TailoredSolutions from "@/components/home/NewTailoredSolutions";
+import TailoredSolutions from "./components/NewTailored";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
@@ -19,19 +19,19 @@ import TrustedBy from "@/components/home/TrustedBy";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
-  title: "Buy Unlimited Web Hosting in Nepal | Cloud Hosting & Servers",
+  title: "Web Hosting Services in Nepal - Secure & Reliable | Nest Nepal",
   keywords:
     "web hosting in nepal, hosting in nepal, shared hosting in nepal, students hub hosting, developers hub hosting, corporate hub hosting, nest nepal hosting, cloud hosting, web host nepal, web hosting nepal, cheapest hosting in nepal, cheap hosting",
   description:
-    "Buy best unlimited web hosting in Nepal with free Domain, SSL, cPanel, unlimited Space and bandwidth. 24x7 support, money back and 99.95% uptime guarantee.",
+    "Get reliable web hosting services in Nepal with fast NVMe storage, free SSL certificates, daily backups, and 24/7 local support. ",
   alternates: {
     canonical: "web-hosting/",
   },
 
   openGraph: {
-    title: "Buy Unlimited Web Hosting in Nepal | Cloud Hosting & Servers",
+    title: "Web Hosting Services in Nepal - Secure & Reliable | Nest Nepal",
     description:
-      "Buy best unlimited web hosting in Nepal with free Domain, SSL, cPanel, unlimited Space and bandwidth. 24x7 support, money back and 99.95% uptime guarantee.",
+      "Get reliable web hosting services in Nepal with fast NVMe storage, free SSL certificates, daily backups, and 24/7 local support. ",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
     url: "web-hosting/",

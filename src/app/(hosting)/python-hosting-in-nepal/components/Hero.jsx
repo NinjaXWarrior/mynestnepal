@@ -12,9 +12,9 @@ function NewHero() {
   const [activeTab, setActiveTab] = useState("web-hosting");
 
   const checkItems = [
-    "Unlimited Bandwidth",
-    "Free SSL Certificate",
-    "24/7 Customer Support",
+    "Optimized for Django, Flask, and Python apps",
+    "NVMe SSD storage for fast performance",
+    "24/7 local Nepali support ",
   ]
   return (
     <>
