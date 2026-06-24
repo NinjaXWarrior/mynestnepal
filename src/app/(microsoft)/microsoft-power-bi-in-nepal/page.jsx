@@ -46,7 +46,6 @@ const page = () => {
 =======
     <div className="bg-gradient-to-b from-[#F5F0E5]/50 to-[#F5F0E5]/50">
       <TopHeader bgColor="bg-gradient-to-r from-[#1A326D] to-[#045DC3]" />
->>>>>>> Stashed changes
       <Header />
       <SEOScript />
       <SEOSchema />

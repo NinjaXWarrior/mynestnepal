@@ -57,11 +57,7 @@ export const UseCases = () => {
     >
       {/* Header Area */}
       <div className="max-w-7xl mx-auto w-full mb-16">
-<<<<<<< Updated upstream
-        <span className="inline-block bg-linear-to-r from-[#FFAF0F]/30 to-[#FF7605]/30 text-[#1C1C1C] text-xs md:text-sm font-medium px-3 py-1 rounded-full mb-1">
-=======
         <span className="inline-block bg-gradient-to-r from-[#FFAF0F]/30 to-[#FF7605]/30 text-[#1C1C1C] text-xs md:text-sm font-medium px-3 py-1 rounded-full mb-1">
->>>>>>> Stashed changes
           Power BI Capabilities
         </span>
         <h2 className="font-medium! tracking-tight text-[#272727]!">
