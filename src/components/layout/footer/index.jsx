@@ -78,7 +78,7 @@ const footerSections = [
             href: "/wordpress-hosting-in-nepal",
           },
           {
-            label: "Managed eCommerce Hosting",
+            label: " eCommerce Hosting in Nepal",
             href: "/ecommerce-hosting-in-nepal",
           },
           {
@@ -307,7 +307,7 @@ function Footer() {
                   <header className="text-[16px] font-bold mb-4  text-white tracking-[0.8px]">
                     {group.heading}
                   </header>
-                  <ul className="flex flex-col gap-2 md:gap-2">
+                  <ul className="flex flex-col gap-2 md:gap-3">
                     {group.links?.map((link) => (
                       <li key={link.label} className="w-fit">
                         <Link
@@ -316,7 +316,7 @@ function Footer() {
 
                         >
                           {link.label}
-                          <div className="group-hover:w-full w-0 duration-300 transition-all  h-px bg-white  mt-1"></div>
+                          <div className="group-hover:w-full w-0 duration-300 transition-all  h-px bg-white  mt-px"></div>
                         </Link>
                       </li>
                     ))}

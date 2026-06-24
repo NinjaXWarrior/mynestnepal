@@ -1,156 +1,138 @@
 "use client";
-
-import Button from "@/components/reusables/Button";
-import Modal from "@/components/reusables/Modal";
+import "@/components/home/Home.css";
+import HoverButton from "@/components/ui/HoverButton";
+import HeroData from "@/data/home.json";
+import dynamic from "next/dynamic";
 import Image from "next/image";
-import { useState } from "react";
+import { Suspense, useState } from "react";
+const Modal = dynamic(() => import("@/components/reusables/Modal"), { ssr: false });
 
-function NextHero() {
+function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
-  const [activeTab, setActiveTab] = useState("vps");
+  const [activeTab, setActiveTab] = useState("web-hosting");
+
+    const checkItems = [
+    "Unlimited Bandwidth",
+    "Free SSL Certificate",
+    "24/7 Customer Support",
+  ]
 
   return (
     <>
-      <Modal
-        isModalOpen={isModalOpen}
-        setIsModalOpen={setIsModalOpen}
-        activeTab={activeTab}
-        setActiveTab={setActiveTab}
-      />
-      <div className="container my-3">
-        <div className="grid xl:grid-cols-2 relative">
-          <div className="flex flex-col justify-center">
-            <div>
-              <div
-                className={
-                  "mb-5 font-medium leading-4 text-sm bg-linear-to-r from-[#D3E1FF] to-[#EEEFFFE5] text-[#577DC5] px-3 py-2 rounded-md w-fit "
-                }
-              >
-                International VPS In Nepal
-              </div>
-              <h1
-                className={
-                  "font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] lg:max-w-xl "
-                }
-              >
-                Power Your Digital Growth with International VPS Hosting in
-                Nepal
-              </h1>
+      <Suspense fallback={null}>
+        <Modal
+          isModalOpen={isModalOpen}
+          setIsModalOpen={setIsModalOpen}
+          activeTab={activeTab}
+          setActiveTab={setActiveTab}
+        />
+      </Suspense>
 
-              <p
-                className={
-                  "text-[#393939] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl "
-                }
-              >
-                Set the stage for your digital excellence and growth with
-                International VPS. Experience unrivaled performance,
-                scalability, and security with Nest Nepal’s scalable and
-                affordable VPS hosting solutions.
+      <div className="relative   overflow-hidden lg:overflow-visible  mb-10">
+            <div className="absolute left-0 right-0 bottom-0 top-0 max-w-screen ">
+          <div className="h-full w-full relative">
+            <div className="absolute hero-box h-50 w-70 min-[1800px]:h-80! min-[1800px]:blur-[150px]! min-[1800px]:w-70! left-[-10%] top-1/2 translate-y-[-40%]"></div>
+            <div className="absolute hero-box h-50 w-70 min-[1800px]:h-80! min-[1800px]:blur-[150px]! min-[1800px]:w-70! right-0 translate-y-[-60%] top-1/2 translate-x-[-50%]"></div>
+          </div>
+        </div>
+
+        <div className="container grid lg:grid-cols-2 xl:grid-cols-10 gap-10 2xl:gap-10 items-center ">
+          <div className="xl:col-span-4 h-fit flex flex-col pt-4 sm:pt-8  ">
+            <div className="lg:max-w-xl">
+              <span className="home-badge  font-medium px-3 py-1 rounded-full flex w-fit mb-4">
+                {HeroData.hero.badge}
+              </span>
+              <h1>{HeroData.hero.title}</h1>
+              <p className="leading-tight lg:max-w-131.25 sm:leading-relaxed text-sm sm:text-lg pt-2.5 sm:pt-4.5 text-[#393939] text-left">
+                {HeroData.hero.description}
               </p>
 
-              <div className="flex flex-col sm:flex-row mt-6 gap-3 sm:gap-6">
+                            <ul className="list-disc mt-4 mb-2 space-y-1">
+               {checkItems.map((item, index) => (
+                <li key={index} className="text-sm flex gap-2 items-center list-none sm:text-base lg:text-lg text-[#393939]">
+                  <svg width="16" height="17" viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M3 8.50529L6.00704 11.5L12 5.5" stroke="#045DC3" stroke-width="2.5" stroke-linecap="square" />
+                </svg>
+                  {item}
+                </li>
+               ))}
+              </ul>
+              <div className="py-4">
+                <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 sm:gap-6">
+                  <div className="space-y-2 w-fit">
+                    <div className="relative ">
+                      <p
+                        className={
+                          "text-sm sm:text-base lg:text-lg leading-5 sm:leading-6 tracking-wide  "
+                        }
+                      >
+                        Starting At
+                      </p>
+                    </div>
 
-                <Button
+                    <div className="relative flex items-baseline gap-1 sm:gap-2">
+                      <div className="shine-bg absolute -top-2 sm:-top-3 right-8 sm:right-9 text-white font-bold text-[10px] sm:text-xs px-1.5 sm:px-2.5 py-0.5 sm:py-1.5 rounded-full shadow-md z-[1]">
+                        70% OFF
+                      </div>
+                      <p className="text-3xl sm:text-4xl lg:text-5xl font-bold">
+                        Rs 90
+                      </p>
+                      <div className={"flex items-end "}>
+                        <span className="text-sm sm:text-lg">
+                          /mo{" "}
+                          <span className="text-[10px] sm:text-xs">
+                            {" "}
+                            (Triennially)
+                          </span>
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div
+                className={
+                  "flex flex-row gap-4 text-center  font-semibold text-base mt-3 items-center justify-start"
+                }
+              >
+                <HoverButton
                   href="#plans"
-                  aria-label="Navigate to service plans section"
-                  className="bg-linear-to-r from-[#70A0FC] to-[#8EB1F1] text-white"
+                  aria-label="View available web hosting plans"
+                  className="rounded-lg bg-linear-to-br! from-[#1A326D] to-[#045DC3] text-white"
+                  variant="default"
                 >
-                  Check Plans
-                </Button>
-
-                <Button
-                  onClick={() => setIsModalOpen(true)}
-                  aria-label="Open quotation request modal dialog"
-                  className=""
+                  View Plans
+                </HoverButton>
+                <HoverButton
+                  aria-label="Get a service quotation"
                   variant="outline"
+                  className=" bg-[#D4E1FF] rounded-md! text-[#1D1D1D]! border-0! sm:w-auto"
+                  onClick={() => setIsModalOpen(true)}
                 >
-                  Get a quotation
-                </Button>
+                  Get a Quote
+                  <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M2 14L12 4M12 14V4H2" stroke="#1E1E1E" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
+                </HoverButton>
               </div>
-            </div>
-            <div className={"mt-6 sm:mt-10 "}>
-              <div className="flex-wrap md:flex gap-16 text-[#444444]">
-                <div className="flex gap-2">
-                  <p className="text-[35px] font-semibold tracking-wide">10k+</p>
-                  <p className="text-sm  flex items-center  justify-center max-w-44">
-                    Websites Hosted <br></br>for scalable businesses
-                  </p>
-                </div>
-                <div className=" flex gap-2">
-                  <p className="text-[35px] font-semibold tracking-wide">15k+</p>
-                  <p className="text-sm  flex items-center justify-center  max-w-40">
-                    Customer Satisfied happy & fulfilled
-                  </p>
-                </div>
-              </div>
+              
             </div>
           </div>
-          <div className="xl:flex hidden bg-[url('/images/optimized/international-vps/earth.png')] bg-cover h-[500px]  ">
-            <div className="grid grid-cols-2  items-center justify-center h-full w-full">
-              <div className=" relative  flex flex-col items-center justify-center  ">
-                <div className="absolute bottom-0 flex items-end justify-center w-full h-full">
-                  <Image
-                    src="/images/optimized/international-vps/vpshero.png"
-                    alt="hero girl"
-                    className=" "
-                    width={650}
-                    height={450}
-                  />
-                </div>
-                <div className=" bg-linear-to-b from-[#DDE5FC] to-[#CEDFFF] h-[350px] w-[230px] rounded-3xl   ">
-                  <div className="flex justify-start items-start h-full w-full ">
-                    <Image
-                      src="/images/optimized/international-vps/vpsbg.png"
-                      alt="background"
-                      className="object-contain "
-                      width={230}
-                      height={300}
-                    />
-                  </div>
-                </div>
-              </div>
-              <div className="grid grid-rows-2 gap-4 flex-col items-center justify-start">
-                <div className="bg-[#E4ECFF] flex flex-col items-center justify-center rounded-3xl my-2 ">
-                  <Image
-                    src="/images/optimized/international-vps/unleash.png"
-                    alt="hero girl"
-                    className="object-contain drop-shadow-xl"
-                    height={90}
-                    width={190}
-                  />
-                  <div className="text-[#5871A6] px-6">
-                    <h2 className={"text-2xl font-bold mt-2 "}>
-                      Scalability
-                    </h2>
-                    <p
-                      className={
-                        "text-base my-2  max-w-60 "
-                      }
-                    >
-                      Scalable Plans Fit For Your Business.
-                    </p>
-                  </div>
-                </div>
-                <div className=" bg-[#E4ECFF] rounded-3xl">
-                  <div className="p-6 text-[#667FB5]">
-                    <h2 className={"text-2xl font-bold "}>
-                      Configuration
-                    </h2>
-                    <p className={"text-base  mt-1  "}>
-                      Check Plans Based On Your Needs.
-                    </p>
-                  </div>
-                  <div className="flex items-end justify-end h-full w-full">
-                    <Image
-                      src="/images/optimized/international-vps/reminder.png"
-                      alt="hero girl"
-                      className="object-cover"
-                      height={150}
-                      width={240}
-                    />
-                  </div>
-                </div>
-              </div>
+
+          <div className="overflow-hidden xl:col-span-6 xl:min-h-130  relative flex justify-center items-center">
+            <div className="flex relative justify-center items-center 2xl:items-start  h-fit w-full">
+
+
+              <Image
+                width={1290}
+                height={987}
+                src="/revamp/vps/international.webp"
+                alt="Illustration of a woman showcasing cloud hosting services"
+                className="object-contain h-[85%] xl:h-full xl:object-cover relative z-15"
+                priority
+                loading="eager"
+                fetchPriority="high"
+              />
             </div>
           </div>
         </div>
@@ -159,4 +141,4 @@ function NextHero() {
   );
 }
 
-export default NextHero;
+export default NewHero;

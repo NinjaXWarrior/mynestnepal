@@ -1,138 +1,138 @@
 "use client";
-
-
-
-
-import Button from "@/components/reusables/Button";
-import Modal from "@/components/reusables/Modal";
-import { Phone } from "lucide-react";
+import "@/components/home/Home.css";
+import HoverButton from "@/components/ui/HoverButton";
+import HeroData from "@/data/home.json";
+import dynamic from "next/dynamic";
 import Image from "next/image";
-import { useState } from "react";
-function NextHero() {
+import { Suspense, useState } from "react";
+const Modal = dynamic(() => import("@/components/reusables/Modal"), { ssr: false });
+
+function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
-  const [activeTab, setActiveTab] = useState("nepal-vps");
+  const [activeTab, setActiveTab] = useState("web-hosting");
+
+    const checkItems = [
+    "Unlimited Bandwidth",
+    "Free SSL Certificate",
+    "24/7 Customer Support",
+  ]
 
   return (
     <>
-      <Modal
-        isModalOpen={isModalOpen}
-        setIsModalOpen={setIsModalOpen}
-        activeTab={activeTab}
-        setActiveTab={setActiveTab}
-      />
-      <div className="container my-3">
-        <div className="grid xl:grid-cols-2 relative">
-          <div className="flex flex-col justify-center">
-            <div>
-              <div
-                className={
-                  "mb-5 font-semibold leading-4 text-xs bg-[#BED5FF] text-[#345EF0] px-3 py-2 rounded-md w-fit " 
-                }
-              >
-                Nepal Based VPS
-              </div>
+      <Suspense fallback={null}>
+        <Modal
+          isModalOpen={isModalOpen}
+          setIsModalOpen={setIsModalOpen}
+          activeTab={activeTab}
+          setActiveTab={setActiveTab}
+        />
+      </Suspense>
 
-              <h1
-                className={
-                  "font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] lg:max-w-xl "
-                }
-              >
-                Reliable VPS Solutions - Optimized for Nepal’s Digital Ecosystem
-              </h1>
+      <div className="relative   overflow-hidden lg:overflow-visible  mb-10">
+            <div className="absolute left-0 right-0 bottom-0 top-0 max-w-screen ">
+          <div className="h-full w-full relative">
+            <div className="absolute hero-box h-50 w-70 min-[1800px]:h-80! min-[1800px]:blur-[150px]! min-[1800px]:w-70! left-[-10%] top-1/2 translate-y-[-40%]"></div>
+            <div className="absolute hero-box h-50 w-70 min-[1800px]:h-80! min-[1800px]:blur-[150px]! min-[1800px]:w-70! right-0 translate-y-[-60%] top-1/2 translate-x-[-50%]"></div>
+          </div>
+        </div>
 
-              <p
-                className={
-                  "text-[#393939] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl "
-                }
-              >
-                Elevate your website’s performance with Nest Nepal’s fast,
-                secure, and scalable local VPS hosting solutions. Engineered to
-                elevate businesses and websites of Nepal.
+        <div className="container grid lg:grid-cols-2 xl:grid-cols-10 gap-10 2xl:gap-10 items-center ">
+          <div className="xl:col-span-4 h-fit flex flex-col pt-4 sm:pt-8  ">
+            <div className="lg:max-w-xl">
+              <span className="home-badge  font-medium px-3 py-1 rounded-full flex w-fit mb-4">
+                {HeroData.hero.badge}
+              </span>
+              <h1>{HeroData.hero.title}</h1>
+              <p className="leading-tight lg:max-w-131.25 sm:leading-relaxed text-sm sm:text-lg pt-2.5 sm:pt-4.5 text-[#393939] text-left">
+                {HeroData.hero.description}
               </p>
 
-              <div className="flex flex-col sm:flex-row mt-6 gap-3 sm:gap-6">
+                            <ul className="list-disc mt-4 mb-2 space-y-1">
+               {checkItems.map((item, index) => (
+                <li key={index} className="text-sm flex gap-2 items-center list-none sm:text-base lg:text-lg text-[#393939]">
+                  <svg width="16" height="17" viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M3 8.50529L6.00704 11.5L12 5.5" stroke="#045DC3" stroke-width="2.5" stroke-linecap="square" />
+                </svg>
+                  {item}
+                </li>
+               ))}
+              </ul>
+              <div className="py-4">
+                <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 sm:gap-6">
+                  <div className="space-y-2 w-fit">
+                    <div className="relative ">
+                      <p
+                        className={
+                          "text-sm sm:text-base lg:text-lg leading-5 sm:leading-6 tracking-wide  "
+                        }
+                      >
+                        Starting At
+                      </p>
+                    </div>
 
-                <Button
+                    <div className="relative flex items-baseline gap-1 sm:gap-2">
+                      <div className="shine-bg absolute -top-2 sm:-top-3 right-8 sm:right-9 text-white font-bold text-[10px] sm:text-xs px-1.5 sm:px-2.5 py-0.5 sm:py-1.5 rounded-full shadow-md z-[1]">
+                        70% OFF
+                      </div>
+                      <p className="text-3xl sm:text-4xl lg:text-5xl font-bold">
+                        Rs 90
+                      </p>
+                      <div className={"flex items-end "}>
+                        <span className="text-sm sm:text-lg">
+                          /mo{" "}
+                          <span className="text-[10px] sm:text-xs">
+                            {" "}
+                            (Triennially)
+                          </span>
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div
+                className={
+                  "flex flex-row gap-4 text-center  font-semibold text-base mt-3 items-center justify-start"
+                }
+              >
+                <HoverButton
                   href="#plans"
-                  aria-label="View available service plans"
-                  className="bg-linear-to-r from-[#325BF0] to-[#4C87F1] text-white"
+                  aria-label="View available web hosting plans"
+                  className="rounded-lg bg-linear-to-br! from-[#1A326D] to-[#045DC3] text-white"
+                  variant="default"
                 >
-                  Check Plans
-                </Button>
-
-                <Button
-                  onClick={() => setIsModalOpen(true)}
-                  className=""
-                  aria-label="Open modal to request a service quotation"
+                  View Plans
+                </HoverButton>
+                <HoverButton
+                  aria-label="Get a service quotation"
                   variant="outline"
+                  className=" bg-[#D4E1FF] rounded-md! text-[#1D1D1D]! border-0! sm:w-auto"
+                  onClick={() => setIsModalOpen(true)}
                 >
-                  Get a quotation
-                </Button>
+                  Get a Quote
+                  <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M2 14L12 4M12 14V4H2" stroke="#1E1E1E" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
+                </HoverButton>
               </div>
-            </div>
-            <div className={"mt-6 sm:mt-10 " }>
-              <div className="flex-wrap md:flex gap-16 text-[#444444]">
-                <div className="flex gap-2">
-                  <p className="text-[35px] font-semibold tracking-wide">10k+</p>
-                  <p className="text-sm  flex items-center  justify-center max-w-44">
-                    Websites Hosted <br></br>for scalable businesses
-                  </p>
-                </div>
-                <div className=" flex gap-2">
-                  <p className="text-[35px] font-semibold tracking-wide">15k+</p>
-                  <p className="text-sm  flex items-center justify-center  max-w-40">
-                    Customer Satisfied happy & fulfilled
-                  </p>
-                </div>
-              </div>
+              
             </div>
           </div>
-          <div className="relative">
-            <div className="xl:flex hidden items-center h-full w-full">
+
+          <div className="overflow-hidden xl:col-span-6 xl:min-h-130  relative flex justify-center items-center">
+            <div className="flex relative justify-center items-center 2xl:items-start  h-fit w-full">
+
+
               <Image
-                width={2000}
-                height={2000}
-                src="/images/optimized/nepal-vps/nexthero.png"
-                alt="hero girl"
-                className="object-contain"
+                width={1290}
+                height={987}
+                src="/revamp/vps/nepal.webp"
+                alt="Illustration of a woman showcasing cloud hosting services"
+                className="object-contain h-[85%] xl:h-full xl:object-cover relative z-15"
+                priority
+                loading="eager"
+                fetchPriority="high"
               />
-            </div>
-            <div
-              className="absolute right-6 top-[310px] shadow-[0px_15px_21px_0px_rgba(255,255,255,0.25)] 
-  hidden xl:flex items-center gap-8  z-[1] "
-            >
-              <div className="bg-[#FFFFFF]/60 shadow-md rounded-2xl p-4 flex flex-col items-center text-center max-w-xs border-[1px] border-white backdrop-blur-[16px]">
-                <h2
-                  className={" font-bold text-lg text-[#3D4979] " }
-                >
-                  Book a call
-                </h2>
-                <p
-                  className={
-                    " font-normal text-sm text-[#000000] py-1 mt-1 max-w-[230px] " 
-                  }
-                >
-                  Talk to our experts and find the perfect solution you need
-                </p>
-                <button
-                  type="button"
-                  onClick={() => setIsModalOpen(true)}
-                  aria-label="Open modal to schedule an appointment"
-                  aria-haspopup="dialog"
-                  className={
-                    "bg-linear-to-r from-[#3161F0] to-[#4883F1] font-semibold text-[13.5px] text-[#FBFCFD] px-4 py-2 mt-2 rounded-md flex items-center gap-2 hover:scale-[1.03] transition-all ease-in-out duration-300 " 
-                  }
-                >
-                  <span
-                    className="h-7 w-7 bg-white rounded-full flex items-center justify-center"
-                    aria-hidden="true"
-                  >
-                    {" "}
-                    <Phone color="#0067FF" fill="#0067FF" size={16} />
-                  </span>
-                  Schedule an appointment
-                </button>
-              </div>
             </div>
           </div>
         </div>
@@ -141,4 +141,4 @@ function NextHero() {
   );
 }
 
-export default NextHero;
+export default NewHero;

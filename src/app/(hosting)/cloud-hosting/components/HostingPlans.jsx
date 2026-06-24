@@ -133,8 +133,9 @@ const getBuyLink = (slug, billingCycle, { refFrom }) => {
 export default function HostingPlans() {
   return (
     <ReusablePricing
-      title="Choose Your <Cloud Hosting> plan !"
+      title="Choose Your Cloud Hosting plan !"
       subtitle="Tailored Plans to Elevate and Empower Every Aspect of Your Online Presence."
+      titleHighlight="Cloud Hosting"
       plans={plans}
       featuresTitle="All plans billed monthly"
       currencyLabel="All Price in NPR"

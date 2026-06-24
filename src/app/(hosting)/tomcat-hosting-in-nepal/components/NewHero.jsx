@@ -26,7 +26,7 @@ function NewHero() {
         />
       </Suspense>
 
-      <div className="relative   overflow-hidden lg:overflow-visible  mb-12 lg:mb-0">
+      <div className="relative   overflow-hidden lg:overflow-visible  mb-12 ">
         <div className="absolute hero-box left-[-10%] top-1/2 -translate-y-1/2"></div>
 
         <div className="container grid lg:grid-cols-2 xl:grid-cols-10 gap-10 2xl:gap-10 items-center ">
@@ -118,7 +118,7 @@ function NewHero() {
               <Image
                 width={1290}
                 height={987}
-                src="/revamp/web-hosting/webhosting.webp"
+                src="/revamp/tomcat/new.webp"
                 alt="Illustration of a woman showcasing web hosting services"
                 className="object-contain h-[85%] xl:h-full xl:object-cover relative z-15"
                 priority

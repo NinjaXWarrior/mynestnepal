@@ -12,42 +12,42 @@ const defaultFeatures = [
     title: "Free Migration",
     description:
       "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
-    imageSrc: "/revamp/home/cloudhosting.png",
+    imageSrc: "/temp/one.png",
     altText: "Free migration chat and confirmation interface layout",
   },
   {
     title: "NVMe SSD, Free SSL",
     description:
       "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
-    imageSrc: "/revamp/home/cloudhosting.png",
+    imageSrc: "/temp/two.png",
     altText: "Server rack with speed and uptime indicators",
   },
   {
     title: "Local Payment",
     description:
       "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
-    imageSrc: "/revamp/home/cloudhosting.png",
+    imageSrc: "/temp/three.png",
     altText: "Local payment partner gateways like eSewa, fonepay, and khalti",
   },
   {
     title: "Free Migration",
     description:
       "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
-    imageSrc: "/revamp/home/cloudhosting.png",
+    imageSrc: "/temp/one.png",
     altText: "Free migration chat and confirmation interface layout",
   },
   {
     title: "NVMe SSD, Free SSL",
     description:
       "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
-    imageSrc: "/revamp/home/cloudhosting.png",
+    imageSrc: "/temp/two.png",
     altText: "Server rack with speed and uptime indicators",
   },
   {
     title: "Local Payment",
     description:
       "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
-    imageSrc: "/revamp/home/cloudhosting.png",
+    imageSrc: "/temp/three.png",
     altText: "Local payment partner gateways like eSewa, fonepay, and khalti",
   },
 ];
@@ -62,14 +62,24 @@ const FeatureCard = memo(function FeatureCard({
 }) {
   return (
     <div
-      className={`flex flex-col group rounded-2xl bg-white ${
-        !isGridView ? "shrink-0 w-[85vw] md:w-[55vw] lg:w-[38vw] snap-center" : ""
-      } ${cardClassName ?? ""}`}
+      className={`flex flex-col group rounded-2xl overflow-hidden bg-white ${!isGridView ? "shrink-0 w-[85vw] md:w-[55vw] lg:w-[38vw] snap-center" : ""
+        } ${cardClassName ?? ""}`}
     >
       {/* Image container */}
+
+
+      {/* Text content */}
+      <div className="mb-5 p-6 text-black">
+        <h3 className="text-xl font-semibold tracking-wide mb-2">
+          {feature.title}
+        </h3>
+        <p className="text-[16px] leading-relaxed text-justify">
+          {feature.description}
+        </p>
+      </div>
+
       <div
-        className={`h-60 flex items-center justify-center overflow-hidden relative transition-transform duration-300  ${
-          imageWrapperClassName ?? ""}`}
+        className={`h-60 flex items-center translate-y-3 justify-center overflow-hidden relative transition-transform duration-300  ${imageWrapperClassName ?? ""}`}
       >
         <div className="relative w-full h-full">
           <Image
@@ -80,16 +90,6 @@ const FeatureCard = memo(function FeatureCard({
             sizes="(max-width: 768px) 85vw, (max-width: 1200px) 55vw, 38vw"
           />
         </div>
-      </div>
-
-      {/* Text content */}
-      <div className="mt-5 p-6 text-black">
-        <h3 className="text-xl font-semibold tracking-wide mb-2">
-          {feature.title}
-        </h3>
-        <p className="text-[16px] leading-relaxed text-justify">
-          {feature.description}
-        </p>
       </div>
     </div>
   );
@@ -122,7 +122,7 @@ export default function TailoredSolutions({
 
   // GSAP scale animation – only when NOT in grid view & on desktop
   useEffect(() => {
-    const shouldAnimate = window.innerWidth > 1000 ;
+    const shouldAnimate = window.innerWidth > 1000;
     if (!shouldAnimate || !tailorParentRef.current) return;
 
     const ctx = gsap.context(() => {
@@ -186,11 +186,10 @@ export default function TailoredSolutions({
 
         {/* Cards Container */}
         <div
-          className={`w-full mt-4 container mx-auto ${
-            isGridView
+          className={`w-full mt-4 container mx-auto ${isGridView
               ? `grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 ${gridClassName}`
               : "flex overflow-x-auto snap-x snap-mandatory gap-12 pb-4 scrollbar-hide"
-          }`}
+            }`}
         >
           {features.map((feature, index) => (
             <FeatureCard

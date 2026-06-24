@@ -547,8 +547,8 @@ export default function ComparisonTable1({
                                                         href={`${plan.product_url}?billingcycle=${billing}`}
                                                         rel="noopener noreferrer"
                                                         className={cn(
-                                                            "w-full rounded-3xl py-2 lg:py-3 text-sm font-bold transition-colors text-center block border border-gray-200",
-                                                            isFeatured ? "text-white " + primaryButtonClassName : "text-black " + secondaryButtonClassName
+                                                            "w-full rounded-3xl py-2 lg:py-3 text-sm font-bold transition-colors text-center block ",
+                                                            isFeatured ? "text-white " + primaryButtonClassName : "text-black border border-gray-200 " + secondaryButtonClassName
                                                         )}
                                                         title={`Buy ${plan.name} with ${billing} billing`}
                                                         aria-label={`Buy ${plan.name} with ${billing} billing`}

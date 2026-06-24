@@ -1,4 +1,3 @@
-import SecureSectionReusable from "@/components/reusables/SecureSectionResuable";
 import DomainSecureSection from "./DomainSecureSection";
 
 const SecureSection = () => {

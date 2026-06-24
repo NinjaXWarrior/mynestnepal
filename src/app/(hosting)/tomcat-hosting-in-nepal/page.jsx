@@ -13,6 +13,7 @@ import WebHosting from "../web-hosting/components/FeaturedApps";
 import Comparison from "./components/Comparison";
 import NewHero from "./components/NewHero";
 import TopHeader from "@/components/TopHeader";
+import HostingGrid from "../web-hosting/components/GridSection";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -50,7 +51,7 @@ export default async function page() {
       <TailoredSolutions />
       <Comparison />
       <DataCenter />
-      <WebHosting />
+      <HostingGrid />
       <PeoplesChoice
         showStats={true}
         trustedText="white" padding="py-18 mb-12 bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] "

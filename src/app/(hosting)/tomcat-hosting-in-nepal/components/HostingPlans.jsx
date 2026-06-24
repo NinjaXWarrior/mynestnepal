@@ -148,7 +148,8 @@ export default function HostingPlans() {
       </div>
 
       <ReusablePricing
-        title="Choose your <Tomcat Hosting> plan !"
+        title="Choose your Tomcat Hosting plan !"
+        titleHighlight="Tomcat Hosting"
         subtitle="Tailored Plans to Elevate and Empower Every Aspect of Your Online Presence."
         plans={plans}
         featuresTitle="All plans billed annually"

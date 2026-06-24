@@ -20,10 +20,10 @@ function TimelineDot({ icon, isActive }) {
 }
 
 // ─── SectionCard ─────────────────────────────────────────────────────────────
-function SectionCard({ item, index, isActive, isAdjacent, sectionRef }) {
-  const opacity = isActive ? 1 : isAdjacent ? 0.4 : 0.18;
-  const blur = isActive ? "none" : isAdjacent ? "blur(1.5px)" : "blur(3px)";
-  const scale = isActive ? "scale(1)" : "scale(0.97)";
+function SectionCard({ item, index, isActive, isAdjacent, sectionRef, isLg }) {
+  const opacity = !isLg || isActive ? 1 : isAdjacent ? 0.4 : 0.18;
+  const blur = !isLg || isActive ? "none" : isAdjacent ? "blur(1.5px)" : "blur(3px)";
+  const scale = !isLg || isActive ? "scale(1)" : "scale(0.97)";
 
   return (
     <div
@@ -89,7 +89,7 @@ function BrowserFrame({ items, activeIndex, sectionRefs, browserUrl }) {
         <div className="absolute -inset-4 rounded-3xl bg-blue-100/40 blur-2xl -z-10" />
 
         {/* Browser window */}
-        <div className="rounded-2xl overflow-hidden border border-gray-200 shadow-2xl bg-white">
+        <div className="rounded-2xl overflow-hidden border border-gray-200 shadow bg-white">
           {/* Chrome bar */}
           <div className="flex items-center gap-3 px-4 py-3 bg-gray-50 border-b border-gray-200">
             <div className="flex gap-1.5 shrink-0">
@@ -137,27 +137,7 @@ function BrowserFrame({ items, activeIndex, sectionRefs, browserUrl }) {
           </div>
         </div>
 
-        {/* Indicator dots */}
-        <div className="flex justify-center gap-2 mt-4">
-          {items.map((item, index) => (
-            <button
-              key={item.id}
-              onClick={() =>
-                sectionRefs.current[index]?.scrollIntoView({
-                  behavior: "smooth",
-                  block: "center",
-                })
-              }
-              className="rounded-full transition-all duration-300"
-              style={{
-                width: index === activeIndex ? "24px" : "8px",
-                height: "8px",
-                backgroundColor: index === activeIndex ? "#045DC3" : "#CBD5E1",
-              }}
-              aria-label={`Go to ${item.title}`}
-            />
-          ))}
-        </div>
+
       </div>
     </div>
   );
@@ -187,7 +167,15 @@ export default function ScrollFocusSection({
   className = "",
 }) {
   const [activeIndex, setActiveIndex] = useState(0);
+  const [isLg, setIsLg] = useState(false);
   const sectionRefs = useRef([]);
+
+  useEffect(() => {
+    const check = () => setIsLg(window.innerWidth >= 1024);
+    check();
+    window.addEventListener("resize", check);
+    return () => window.removeEventListener("resize", check);
+  }, []);
 
   const updateActive = useCallback(() => {
     const viewportCenter = window.innerHeight / 2;
@@ -249,6 +237,7 @@ export default function ScrollFocusSection({
                 isActive={distance === 0}
                 isAdjacent={distance === 1}
                 sectionRef={(el) => (sectionRefs.current[index] = el)}
+                isLg={isLg}
               />
             );
           })}
