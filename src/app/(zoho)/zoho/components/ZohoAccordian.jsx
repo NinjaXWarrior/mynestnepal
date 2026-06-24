@@ -71,21 +71,8 @@ const ZohoAccordian = () => {
                 Gen AI and Ask Zia
               </h2>
               <p className="text-[#1D1E20] opacity-80 text-lg">
-                Explore these features with every Zoho Mail plan.Working quietly
-                behind the scenes, Zia serves as your digital helper inside Zoho
-                Workplace, drafting email replies and summarizing long threads
-                instantly.
+                Working quietly behind the scenes, Zia serves as your digital helper inside Zoho Workplace, drafting email replies and summarizing long threads instantly.
               </p>
-            </div>
-
-            {/* MOBILE IMAGE (Hidden on LG) */}
-            <div className="block lg:hidden relative w-full h-[300px] sm:h-[400px]">
-              <Image
-                fill
-                className="rounded-xl object-cover"
-                src="/images/optimized/zoho/zoho_accordian.webp"
-                alt="zoho image mobile"
-              />
             </div>
 
             {/* ACCORDION LIST */}
@@ -96,15 +83,14 @@ const ZohoAccordian = () => {
                     onClick={() => toggleFAQ(index)}
                     className="w-full flex justify-between items-center py-3 text-left transition-colors hover:text-[#ffd6e1]"
                   >
-                    <span className="font-bold text-xl sm:text-2xl text-[#1D1E20]">
+                    <span className="font-medium text-xl sm:text-2xl text-[#1D1E20]">
                       {faq.title}
                     </span>
                     <ChevronDown
-                      className={`w-6 h-6 transition-transform duration-300 ${
-                        activeIndex === index
+                      className={`w-6 h-6 transition-transform duration-300 ${activeIndex === index
                           ? "rotate-180 text-[#ffd6e1]"
                           : "rotate-0"
-                      }`}
+                        }`}
                     />
                   </button>
 
@@ -124,7 +110,7 @@ const ZohoAccordian = () => {
 
           {/* RIGHT COLUMN: DESKTOP IMAGE */}
           {/* The div uses h-full and the Image uses fill to match the height of the left column */}
-          <div className="hidden lg:block relative w-full min-h-[500px] h-full">
+          <div className="relative w-full min-h-[500px] h-full">
             <Image
               src="/revamp/zoho/zohoaccordian.webp"
               alt="zoho_accordian"

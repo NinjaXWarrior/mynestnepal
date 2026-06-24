@@ -56,8 +56,8 @@ export default async function page() {
         </Suspense>
       </BillingCycleProvider>
       <TeamCollaboration />
-      <ZohoTools />
       <DashboardCustomizer />
+      <ZohoTools />
       <ZohoAccordian />
       <Suspense>
         <ZohoComparison />

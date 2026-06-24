@@ -15,7 +15,7 @@ export default function WorkspaceFeaturesPage() {
           width={1920} // Match your background image's actual aspect width
           height={1080} // Match your background image's actual aspect height
           priority
-          className="w-full h-full object-stretch object-center hidden md:absolute"
+          className="w-full h-full object-stretch object-center hidden md:block"
         />
       </div>
 

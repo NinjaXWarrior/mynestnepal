@@ -1,102 +1,46 @@
 "use client";
 
+import HoverButton from "@/components/ui/HoverButton";
 import Image from "next/image";
 import React from "react";
 
 export default function ZohoTools() {
-  // Configuration array for the application icons row
+  // Clean configuration array referencing sequential static image assets
   const toolIcons = [
     {
       id: "mail",
       ariaLabel: "Mail Tool",
-      strokeColor: "stroke-blue-600",
-      // Simple SVG Path representation for the mail envelope icon
-      path: (
-        <path
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          strokeWidth={2}
-          d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
-        />
-      ),
+      imageSrc: "/revamp/zoho/tool1.svg",
     },
     {
       id: "docs",
       ariaLabel: "Documents Tool",
-      strokeColor: "stroke-indigo-500",
-      path: (
-        <path
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          strokeWidth={2}
-          d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
-        />
-      ),
+      imageSrc: "/revamp/zoho/tool2.svg",
     },
     {
       id: "sheet",
       ariaLabel: "Spreadsheet Tool",
-      strokeColor: "stroke-emerald-600",
-      path: (
-        <path
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          strokeWidth={2}
-          d="M4 6h16M4 10h16M4 14h16M4 18h16M4 6v12M12 6v12M20 6v12"
-        />
-      ),
+      imageSrc: "/revamp/zoho/tool3.svg",
     },
     {
       id: "show",
       ariaLabel: "Presentation Tool",
-      strokeColor: "stroke-rose-500",
-      path: (
-        <path
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          strokeWidth={2}
-          d="M7 4v16M17 4v16M3 8h18M3 16h18"
-        />
-      ),
+      imageSrc: "/revamp/zoho/tool4.svg",
     },
     {
       id: "chat",
       ariaLabel: "Chat/Cliq Tool",
-      strokeColor: "stroke-sky-500",
-      path: (
-        <path
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          strokeWidth={2}
-          d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"
-        />
-      ),
+      imageSrc: "/revamp/zoho/tool5.svg",
     },
     {
       id: "meeting",
       ariaLabel: "Meeting Tool",
-      strokeColor: "stroke-orange-500",
-      path: (
-        <path
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          strokeWidth={2}
-          d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"
-        />
-      ),
+      imageSrc: "/revamp/zoho/tool6.svg",
     },
     {
       id: "workdrive",
       ariaLabel: "Cloud Storage Tool",
-      strokeColor: "stroke-cyan-600",
-      path: (
-        <path
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          strokeWidth={2}
-          d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"
-        />
-      ),
+      imageSrc: "/revamp/zoho/tool7.svg",
     },
   ];
 
@@ -104,10 +48,10 @@ export default function ZohoTools() {
     <section className="container relative min-h-[414px] w-full overflow-hidden bg-[#F2F3F5] px-6 py-16 md:px-12 lg:px-20 rounded-[40px] flex flex-col items-center justify-between border-2 border-gray-200/10 my-16">
       {/* Content Text Container */}
       <div className="mx-auto max-w-4xl text-center z-10 relative mt-10">
-        <h2 className="text-2xl font-bold tracking-tight text-[#1a1a1a] sm:text-3xl md:text-4xl lg:text-5xl">
+        <h2 className="font-bold tracking-tight text-[#222222]">
           Symmetrical Tools for Every Business Scenario
         </h2>
-        <p className="mt-4 text-sm md:text-base leading-relaxed text-[#444444] max-w-2xl mx-auto font-medium">
+        <p className="mt-4 text-sm sm:text-base leading-relaxed text-[#171717] max-w-2xl mx-auto font-medium">
           Enable secure collaboration and seamless communication across a
           unified suite, reducing complexity and improving productivity.
         </p>
@@ -119,33 +63,35 @@ export default function ZohoTools() {
           <button
             key={tool.id}
             aria-label={tool.ariaLabel}
-            className="h-14 w-14 sm:h-16 sm:w-16 bg-white rounded-2xl flex items-center justify-center shadow-sm border border-gray-100 hover:shadow-md hover:scale-105 transition-all duration-300 group"
+            className="h-14 w-14 sm:h-16 sm:w-16 bg-white rounded-2xl flex items-center justify-center shadow-sm border border-gray-100 hover:shadow-md hover:scale-105 transition-all duration-300 group cursor-pointer"
           >
-            <svg
-              className={`h-7 w-7 sm:h-8 sm:w-8 ${tool.strokeColor} fill-none group-hover:stroke-[2.5px] transition-all`}
-              viewBox="0 0 24 24"
-            >
-              {tool.path}
-            </svg>
+            <div className="relative h-7 w-7 sm:h-8 sm:w-8 transition-transform duration-300 group-hover:scale-110">
+              <Image
+                src={tool.imageSrc}
+                alt={tool.ariaLabel}
+                fill
+                className="object-contain"
+              />
+            </div>
           </button>
         ))}
 
         {/* Specialized Last "& more" text loop element block */}
-        <button className="h-14 w-14 sm:h-16 sm:w-16 bg-white rounded-2xl flex flex-col items-center justify-center shadow-sm border border-gray-100 text-gray-400 hover:text-black hover:shadow-md transition-all duration-300">
-          <span className="text-xs sm:text-sm font-medium leading-tight">
+        <button className="h-14 w-14 sm:h-16 sm:w-16 bg-white rounded-2xl flex flex-col items-center justify-center shadow-sm border border-gray-100 text-gray-400 hover:scale-105 transition-all duration-300 cursor-pointer">
+          <span className="text-xs sm:text-lg font-medium leading-tight">
             &amp;
           </span>
-          <span className="text-[10px] sm:text-xs font-semibold leading-tight">
+          <span className="text-sm sm:text-lg font-medium  leading-tight">
             more
           </span>
         </button>
       </div>
 
       {/* Footer Link Actions Navigation */}
-      <div className="mt-4 z-10 relative">
-        <a
+      <div className="mt-8 z-10 relative">
+        <HoverButton
           href="#plans"
-          className="inline-flex items-center gap-2 text-sm sm:text-base font-bold text-blue-600 hover:scale-105 transition-transform duration-300 group"
+          className="inline-flex items-center gap-2 text-sm sm:text-base font-bold bg-transparent text-[#6691FF] group"
         >
           View pricing plans
           <svg
@@ -161,7 +107,7 @@ export default function ZohoTools() {
               d="M14 5l7 7m0 0l-7 7m7-7H3"
             />
           </svg>
-        </a>
+        </HoverButton>
       </div>
 
       {/* Background Graphic Base Wrapper Illustration */}
