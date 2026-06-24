@@ -99,8 +99,8 @@ const FeatureCard = memo(function FeatureCard({
 export default function TailoredSolutions({
   // Data props
   features = defaultFeatures,
-  heading = "Why work with Nest Nepal?",
-  subheading = "Trusted by 25,000+ customers and powering 25,000+ websites, we drive business growth with reliable hosting, email, and security solutions.",
+  heading = "Why Choose Nest Nepal for Python Hosting?",
+  subheading = "Trusted by 20,000+ customers and powering 25,000+ websites, we drive business growth with reliable hosting, email, and security solutions.",
 
   // Layout & style overrides
   sectionClassName = " bg-linear-to-b from-[#F8F9FA] to-white",

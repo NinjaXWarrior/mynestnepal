@@ -34,7 +34,7 @@ function Hero() {
                 className={
                   "font-bold sm:font-bold text-[22px] sm:text-3xl md:text-[40px]! sm:leading-[44px] lg:leading-[120%]! max-w-2xl text-white!"}
               >
-                Authorized NordVPN Partner in Nepal - Secure and Private Internet Access
+                Authorized NordVPN Partner in Nepal 
               </h1>
 
               <p

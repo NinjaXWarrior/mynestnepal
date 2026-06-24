@@ -3,9 +3,9 @@ import FAQ from "@/components/reusables/FAQ";
 const menuItem = [
   {
     question:
-      "What is Python hosting and why is it important for website		performance?",
+      "What is Python hosting ",
     answer:
-      "		Python hosting refers to a web hosting service that is optimized for		Python-based applications. It is important for website performance		as it ensures that the application runs smoothly, securely, and		efficiently.",
+      "		  	",
   },
   {
     question:

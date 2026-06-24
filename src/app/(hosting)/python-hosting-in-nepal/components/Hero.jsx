@@ -33,12 +33,10 @@ function NewHero() {
         <div className="container grid lg:grid-cols-2 xl:grid-cols-10 gap-10 2xl:gap-10 items-center ">
           <div className="xl:col-span-4 h-fit flex flex-col pt-4 sm:pt-8  ">
             <div className="lg:max-w-xl">
-              <span className="home-badge  font-medium px-3 py-1 rounded-full flex w-fit mb-4">
-                {HeroData.hero.badge}
-              </span>
-              <h1>{HeroData.hero.title}</h1>
+          
+              <h1>Python Hosting in Nepal - Build, Scale, and Grow Your Python Applications</h1>
               <p className="leading-tight lg:max-w-131.25 sm:leading-relaxed text-sm sm:text-lg pt-2.5 sm:pt-4.5 text-[#393939] text-left">
-                {HeroData.hero.description}
+                 Launch and manage your Python projects with reliable hosting in Nepal, built for speed, security, and stability with dedicated local support and easy NPR payments.
               </p>
                             <ul className="list-disc mt-4 mb-2 space-y-1">
                {checkItems.map((item, index) => (

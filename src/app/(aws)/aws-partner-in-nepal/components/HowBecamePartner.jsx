@@ -20,18 +20,18 @@ export default function AWSPartnerSection() {
         {/* Right Side: Text Content */}
         <div className="space-y-4 text-left order-1 lg:order-2">
           <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-gray-950">
-            How did Nest Nepal become a partner for NordVPN?
+            How Nest Nepal Became an AWS Partner?
           </h2>
           
           <div className="space-y-4 text-gray-600 font-medium leading-relaxed  sm:text-lg">
             <p>
-              Nest Nepal joined the AWS Partner Network (APN) to address localized cloud adoption barriers in Nepal. Many developers and organisations struggle to build natively on AWS due to the absence of direct local payment gateways. Nest Nepal resolved this by connecting its infrastructure directly to the global AWS environment, allowing us to officially onboard users and link accounts through the centralised partner portal.
+             Nest Nepal became an AWS Partner by building strong expertise in cloud infrastructure, deployment, and application hosting. We started by helping local businesses and developers move to scalable cloud solutions, focusing on performance, security, and reliability.
 
             </p>
-            <p>
-             Today, Nest Nepal functions as a localised managed AWS service provider across the region. We combine Amazon's global cloud tools with local NPR billing support and hands-on architectural guidance. Our team provides on-the-ground technical assistance for Nepalese enterprises migrating to the cloud. This strategic evolution turned us into a vital bridge for businesses seeking secure and scalable cloud infrastructure.
+             <p>
+Over time, our technical experience and consistent service quality allowed us to meet AWS partnership standards. Today, as an AWS Partner, we help businesses in Nepal deploy and scale applications on trusted cloud infrastructure with better performance and expert support.
 
-            </p>
+            </p> 
           </div>
         </div>
 

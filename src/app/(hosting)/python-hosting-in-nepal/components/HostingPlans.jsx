@@ -129,7 +129,7 @@ export default function HostingPlans() {
   return (
     <ReusablePricing
       title="Choose your <Python Hosting> plan !"
-      subtitle="Tailored Plans to Elevate and Empower Every Aspect of Your Online Presence."
+      subtitle="Choose a plan that suits your project. Start small and scale up resources as your Python apps grow."
       plans={plans}
       featuresTitle="All plans billed monthly"
       currencyLabel="All Price in NPR"
