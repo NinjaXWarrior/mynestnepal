@@ -17,20 +17,20 @@ export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
   title:
-    "Domain Registration in Nepal | Secure Your .np & Global Domains",
+    "Domain Registration in Nepal – Get Your Domain  | Nest Nepal",
   keywords:
     "register a domain, domain registration in nepal, domain registration, domain register, cheap domain registrar, domain in nepal",
   description:
-    "Register your .np & global domains in Nepal. DNS and email management, quick approval, and reliable support are all included. Get started with Nest Nepal today!",
+    "Register your website domain name in Nepal easily with Nest Nepal, offering cheap global extensions, local payment options, and 24/7 expert local support.",
   alternates: {
     canonical: "domains/",
   },
 
   openGraph: {
     title:
-      "Domain Registration in Nepal | Secure Your .np & Global Domains",
+      "Domain Registration in Nepal – Get Your Domain  | Nest Nepal",
     description:
-      "Register your .np & global domains in Nepal. DNS and email management, quick approval, and reliable support are all included. Get started with Nest Nepal today!",
+      "Register your website domain name in Nepal easily with Nest Nepal, offering cheap global extensions, local payment options, and 24/7 expert local support.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
     url: "domains/",

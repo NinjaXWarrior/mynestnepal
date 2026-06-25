@@ -8,21 +8,21 @@ const infoCardsData = [
     imageSrc: "/revamp/domains/one.webp", // Replace with your actual asset path
     altText: "What is domain illustration",
     title: "What is domain?",
-    description: "A domain name is how people find your site online. It's much easier to remember than a lengthy IP address, so it's vital to register one.",
+    description: "A domain name is your unique digital address on the internet that visitors type into web browsers to find and open your website. ",
   },
   {
     imageSrc: "/revamp/domains/two.webp", // Replace with your actual asset path
     altText: "Domain transfer illustration",
     title: "How do I transfer my domain?",
-    description: "A domain name is how people find your site online. It's much easier to remember than a lengthy IP address, so it's vital to register one.",
+    description: "Unlock your domain at your current registrar, get the EPP code and submit it to your new provider to transfer the domain.",
     linkText: "Domain transfer",
     linkHref: "https://myaccount.nestwebhost.com/cart.php?a=add&domain=transfer",
   },
   {
     imageSrc: "/revamp/domains/three.webp", // Replace with your actual asset path
     altText: "Hosting and domain integration illustration",
-    title: "Hosting + domain",
-    description: "A domain name is how people find your site online. It's much easier to remember than a lengthy IP address, so it's vital to register one.",
+    title: "How to host a domain?",
+    description: "Connect your domain to a web hosting server by updating your nameservers to point directly to your active  hosting provider.",
   },
 ];
 
@@ -37,7 +37,7 @@ function DomainKnowledgeSection() {
               "text-3xl md:text-[44px] font-bold tracking-tight text-black leading-tight " 
             }
           >
-            Lost? Here’s what you need to know about domains
+            Things You Need to Know 
           </h2>
         </div>
 

@@ -39,7 +39,7 @@ function CompareDomainPrices() {
             "text-3xl md:text-[40px] font-bold text-center text-[#111111] mb-12 tracking-tight " 
           }
         >
-          Compare domain extension prices
+          Compare Domain Extension Prices
         </h2>
 
         {/* Filters and Inputs Layout Toolbar */}
