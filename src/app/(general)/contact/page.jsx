@@ -2,13 +2,14 @@ import Header from "@/components/layout/header/Header";
 import FAQS from "./components/FAQS";
 import Hero from "./components/Hero";
 
-import CompanyStats from "@/components/home/CompanyStats";
+import AboutStats from "@/components/home/AboutStats";
+import PeoplesChoice from "@/components/home/PeoplesChoice";
+import TrustedBy from "@/components/home/TrustedBy";
 import ContactPlan from "./components/ContactPlan";
 import EmailSpecific from "./components/EmailSpecific";
-import Address from "./components/Address";
-import TrustedBy from "@/components/home/TrustedBy";
-import PeoplesChoice from "@/components/home/PeoplesChoice";
-import AboutStats from "@/components/home/AboutStats";
+import TopHeader from "@/components/TopHeader";
+import Why from "@/components/reusables/Why";
+import AddressSection from "./components/Address";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
@@ -34,6 +35,7 @@ export const metadata = {
 export default async function page() {
   return (
     <>
+      <TopHeader />
       <Header />
       <Hero />
       <TrustedBy />
@@ -41,10 +43,14 @@ export default async function page() {
       <EmailSpecific />
       {/* <Address /> */}
       {/* <CompanyStats /> */}
-      <AboutStats />
-      <PeoplesChoice />
-      <FAQS />
-      
+      <AddressSection />
+      <PeoplesChoice
+        trustedText="white"
+        padding="py-18 mb-12 bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] "
+        textClassName={"text-white!"}
+        bgImage="radial-gradient(186.47% 128.92% at 50% 50%, #0953A8 0%, #042142 100%)"
+        showStats={true} />
+      <Why />
     </>
   );
 }

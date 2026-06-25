@@ -1,81 +1,88 @@
-"use client";
-import Modal from "@/components/reusables/Modal";
-import { Check } from "lucide-react";
-import Image from "next/image";
-import Link from "next/link";
-import { useState } from "react";
+import React from 'react';
 
-const checkItems = [
-  "Competitive Salary & Benefits",
-  "Career Growth Opportunities",
-  "Inclusive & Collaborative Culture",
-];
+const floatKeyframes = `
+  @keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-14px); }
+    100% { transform: translateY(0px); }
+  }
+`;
 
-function Hero() {
-  const [isModalOpen, setIsModalOpen] = useState(false);
-  const [activeTab, setActiveTab] = useState("zoho-crm");
+const HeroSection = () => {
+  const floatingElements = [
+    { id: 1, type: 'image', src: 'https://i.pravatar.cc/150?img=1',  top: '10%', left: '22%',  duration: '4s',   delay: '0s'    },
+    { id: 2, type: 'image', src: 'https://i.pravatar.cc/150?img=11', top: '32%', left: '10%',  duration: '5.5s', delay: '-1.5s', label: 'Surendra@yourdomain.com' },
+    { id: 3, type: 'icon',  icon: '✈️', top: '65%', left: '16%',    duration: '3.8s', delay: '-0.7s', bg: 'bg-[#8ba3b5]' },
+    { id: 4, type: 'image', src: 'https://i.pravatar.cc/150?img=12', top: '78%', left: '30%',  duration: '6s',   delay: '-2.8s', label: 'nikhillama@org.co' },
+    { id: 5, type: 'image', src: 'https://i.pravatar.cc/150?img=5',  top: '82%', right: '40%', duration: '4.5s', delay: '-1.1s', label: 'help@company.com' },
+    { id: 6, type: 'icon',  icon: '@',  top: '15%', right: '22%',   duration: '5s',   delay: '-3.2s', bg: 'bg-[#1da1f2]' },
+    { id: 7, type: 'image', src: 'https://i.pravatar.cc/150?img=8',  top: '38%', right: '12%', duration: '3.5s', delay: '-0.4s' },
+    { id: 8, type: 'image', src: 'https://i.pravatar.cc/150?img=33', top: '72%', right: '20%', duration: '5.2s', delay: '-2.1s', label: 'admin@mail.com' },
+  ];
+
   return (
-    <>
-      <Modal
-        isModalOpen={isModalOpen}
-        setIsModalOpen={setIsModalOpen}
-        activeTab={activeTab}
-        setActiveTab={setActiveTab}
-      />
+    <section className="relative w-full min-h-[80vh] flex items-center justify-center overflow-hidden pt-6 mb-12">
+      <style>{floatKeyframes}</style>
 
-      <div className=" relative">
+      {/* Floating Elements - Hidden below lg (1024px) */}
+      <div className="hidden lg:block absolute inset-0 pointer-events-none">
+        {floatingElements.map((el) => (
+          <div
+            key={el.id}
+            className="absolute flex flex-col items-center gap-2"
+            style={{
+              top: el.top,
+              left: el.left,
+              right: el.right,
+              animationName: 'float',
+              animationDuration: el.duration,
+              animationTimingFunction: 'linear',
+              animationIterationCount: 'infinite',
+              animationDelay: el.delay,
+              willChange: 'transform',
+            }}
+          >
+            {el.label && (
+              <span className="text-xs font-medium text-gray-800 bg-white/60 px-2 py-0.5 rounded-md backdrop-blur-sm whitespace-nowrap">
+                {el.label}
+              </span>
+            )}
 
-        <div className="container relative z-[2]">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center pt-4 overflow-clip  relative z-[2]">
-            {/* Left Column */}
-            <div className="flex flex-col justify-center w-full col-span-1 gap-4">
-              <h1 className="font-bold text-[32px] md:text-[48px] leading-[110%] tracking-[-3%]    max-w-[600px] ">
-                Round-the-Clock <br className="hidden lg:block" /> Assistance, Just For You!
-              </h1>
-              <p className="text-[14px] md:text-[18px] leading-[150%] tracking-normal font-normal  max-w-[600px]">
-                Empower your business with cutting-edge web hosting and cloud services designed to scale with your needs.
-              </p>
-
-              <ul className=" space-y-4">
-                {checkItems.map((item, index) => (
-                  <li
-                    key={index}
-                    className="flex gap-x-3 items-center font-normal text-[16px]  "
-                  >
-                    <button className=" bg-white rounded-full text-black  p-1 ">
-                      <Check className="size-[11px] stroke-3" />
-                    </button>
-
-                    <span className=" ">{item}</span>
-                  </li>
-                ))}
-              </ul>
-
-              <div className="mt-3 ">
-                <Link href="#openings">
-                  <button className="bg-[#0062CA] text-white hover:brightness-120 transition-all duration-200 rounded-md px-6 py-3 text-[16px]  font-medium">
-                    Join Our Team
-                  </button>
-                </Link>
-              </div>
-            </div>
-
-            {/* Right Column - Three Images Grid */}
-            <div className=" relative col-span-1 lg:justify-self-end">
-              <Image
-                quality={90}
-                className="h-auto object-contain mx-auto lg:mx-0 w-[340px] md:w-[455px] lg:w-[630px]"
-                height={531}
-                width={630}
-                src="/temp/temp.png"
-                alt="cover"
+            {el.type === 'image' ? (
+              <img
+                src={el.src}
+                alt="User Avatar"
+                className="w-16 h-16 rounded-full object-cover shadow-xl border-2 border-white pointer-events-auto hover:scale-105 transition-transform duration-300"
               />
-            </div>
+            ) : (
+              <div className={`w-14 h-14 rounded-full flex items-center justify-center text-white text-2xl shadow-lg pointer-events-auto hover:scale-105 transition-transform duration-300 ${el.bg}`}>
+                {el.icon}
+              </div>
+            )}
           </div>
+        ))}
+      </div>
+
+      <div className="relative z-10 max-w-4xl px-4 text-center flex flex-col items-center">
+        <h1 className="text-4xl md:text-5xl xl:text-[56px]! font-bold text-gray-900 tracking-tight leading-[1.15] mb-6">
+          Round-the-Clock Assistance, <br className="hidden sm:block" /> Just For You!
+        </h1>
+
+        <p className="text-base md:text-lg text-gray-600 mb-10 max-w-2xl leading-relaxed">
+          Fueling Your Vision In The Digital Age, Fast, Secure, And Future-Ready Web And Cloud Solutions From Nepal's Leading Hosting Provider.
+        </p>
+
+        <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
+          <button className="px-8 py-3.5 bg-[#173a7c] text-white rounded-lg font-medium hover:bg-blue-900 transition-colors shadow-md w-full sm:w-auto">
+            View Open Positions
+          </button>
+          <button className="px-8 py-3.5 bg-[#dbeafe] text-[#173a7c] rounded-lg font-medium hover:bg-blue-200 transition-colors shadow-sm w-full sm:w-auto">
+            About Nest Nepal
+          </button>
         </div>
       </div>
-    </>
+    </section>
   );
-}
+};
 
-export default Hero;
+export default HeroSection;

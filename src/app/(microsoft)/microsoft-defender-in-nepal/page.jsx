@@ -4,6 +4,8 @@ import TrustedBy from "@/components/home/TrustedBy";
 
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
+import { Suspense } from "react";
+import ComparisonPlansTable from "./components/ComparisonPlansTable";
 import Complete from "./components/Complete";
 import DefenderServices from "./components/DefenderServices";
 import FAQS from "./components/FAQS";
@@ -12,10 +14,6 @@ import Plans from "./components/Plans";
 import Protection from "./components/Protection";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
-import GridFeatures from "./components/Workspace";
-import ComparisonPlansTable from "./components/ComparisonPlansTable";
-import GradientWrapper from "@/app/(nord-vpn)/nord-vpn-partner-in-nepal/components/GradientWrapper";
-import { Suspense } from "react";
 import Workspace from "./components/Workspace";
 
 export const metadata = {
@@ -64,9 +62,8 @@ const page = () => {
       <PeoplesChoice />
       <Why />
       <FAQS />
-   </main>
+   </div>
      );
->>>>>>> Stashed changes
 };
 
 export default page;

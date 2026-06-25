@@ -3,6 +3,7 @@
 
 
 import Button from "@/components/reusables/Button";
+import { GoogleIcon } from "@/icons/google/Google";
 import Image from "next/image";
 import React from "react";
 
@@ -50,32 +51,89 @@ const ContactPlan = () => {
           </div>
           <div className="rounded-xl flex justify-end items-end ">
             <Image
-              src="/images/optimized/contact/livebuttom.png"
+              src="/revamp/contact/livechat.webp"
               height={490}
               width={490}
               alt="phone"
-              className="rounded-xl"
+              className="rounded-xl pt-0 p-2"
             />
           </div>
         </div>
 
-        <div className="bg-[url('/images/optimized/contact/newfeedback.png')] bg-cover bg-center w-full h-[375px] rounded-xl">
-          <p
+        <div className="bg-[linear-gradient(116deg,#1A326D_28.88%,#045DC3_98.12%)] bg-cover bg-center w-full h-93.75 rounded-xl">
+          <h3
             className={
-              "font-semibold text-lg sm:text-xl md:text-2xl leading-9 tracking-wide text-center text-[#2F4F2F] pt-10 " 
+              "font-semibold text-lg sm:text-xl md:text-2xl leading-9 tracking-wide text-center text-[#ffffff] pt-10 "
             }
           >
             Suggest feedback
-          </p>
+          </h3>
+
+          <div className="p-4 bg-white rounded-[9px] max-w-90 mx-auto m-4">
+            <div className="flex justify-between items-center gap-4">
+              <GoogleIcon className="size-7" />
+
+              <div className="flex gap-1 items-center">
+                {[...Array(5)].map((_, index) => (
+                  <svg key={index} width="13" height="12" viewBox="0 0 13 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M5.7702 0.198438C5.85862 -0.0655605 6.23203 -0.0655613 6.32044 0.198437L7.57588 3.94709C7.61519 4.06445 7.72462 4.14396 7.84839 4.14507L11.8015 4.18067C12.0799 4.18318 12.1953 4.53831 11.9715 4.70398L8.79432 7.05636C8.69485 7.13001 8.65305 7.25866 8.69023 7.37671L9.87796 11.1474C9.96161 11.4129 9.65952 11.6324 9.43281 11.4708L6.21374 9.17599C6.11296 9.10414 5.97769 9.10414 5.87691 9.17599L2.65784 11.4708C2.43113 11.6324 2.12904 11.4129 2.21268 11.1474L3.40041 7.37671C3.4376 7.25866 3.3958 7.13001 3.29633 7.05636L0.119101 4.70398C-0.104655 4.53831 0.0107343 4.18318 0.289133 4.18067L4.24226 4.14507C4.36603 4.14396 4.47546 4.06445 4.51477 3.94709L5.7702 0.198438Z" fill="#FFC107" />
+                  </svg>
+                ))}
+              </div>
+
+            </div>
+            <div className="my-3 text-sm">
+              <p>The team at Nest Nepal helped me set up my WordPress hosting, and the entire process was smooth. I am very satisfied with their customer service and quick support. I highly recommend Nest to anyone looking </p>
+
+            </div>
+
+            <div className="flex gap-4 items-center">
+              <div className="size-7 rounded-full bg-blue-600"></div>
+              <p>Krishna Dhakal</p>
+            </div>
+
+
+          </div>
+          <div className="flex justify-center font-medium items-center gap-2 mt-4 text-white">
+            <button>Send A Review</button>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M3.33203 8.00065H12.6654M7.9987 12.6673L12.6654 8.00065L7.9987 3.33398" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
         </div>
-        <div className="bg-[url('/images/optimized/contact/emailus.png')] bg-cover bg-center w-full h-[375px] rounded-xl">
-          <p
+
+        <div className=" bg-cover bg-center w-full p-8 h-[375px] bg-[#E6F5FF] rounded-xl">
+
+          <div className="">
+            <Image
+              src="/revamp/contact/books.webp"
+              height={163}
+              width={120}
+              alt="email"
+              className=""
+            />
+          </div>
+          <h3
             className={
-              "font-semibold text-lg sm:text-xl md:text-2xl leading-6 tracking-wide text-center text-[#5A4B00] pt-10 " 
+              "font-semibold text-lg sm:text-xl md:text-2xl leading-6 tracking-wide  text-[#212121] pt-10 "
             }
           >
-            Email Us
+            Knowledge Base
+          </h3>
+          <p className={"font-normal mb-4 text-sm sm:text-base max-w-62.5 leading-6 text-[#393939] py-2 "}>
+            Don't hesitate to reach out to us -
+            whether by email, WhatsApp, or AI
+            chat.
           </p>
+
+          <Button
+            onClick={() => {
+              window?.$chatwoot.toggle();
+            }}
+            variant="blackbg"
+          >
+            Chat Now
+          </Button>
         </div>
 
         <div className="col-span-1 lg:col-span-2 grid grid-cols-1 sm:grid-cols-2 bg-linear-to-r from-[#EFF8F7] to-[#F7F8FA33] to-20% rounded-xl ">
@@ -120,7 +178,7 @@ const ContactPlan = () => {
             </div>
             <div className="lg:flex hidden md:mt-0">
               <Image
-                src="/images/optimized/contact/contactbg.png"
+                src="/revamp/contact/guys.webp"
                 height={300}
                 width={350}
                 alt="background"
