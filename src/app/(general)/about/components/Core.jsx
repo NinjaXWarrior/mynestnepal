@@ -6,20 +6,20 @@ import React from "react";
 
 const Core = () => {
   return (
-    <div className="container my-12" id="values">
+    <div className="container my-10 sm:my-12" id="values">
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <div className="grid lg:grid-rows-12 gap-6">
           <div className="lg:row-span-2">
             <h2
               className={
-                "font-semibold text-[22px] sm:text-3xl md:text-4xl lg:text-5xl leading-[44px] text-[#2F2F2F] " 
+                " " 
               }
             >
               Our Core Values
             </h2>
             <h3
               className={
-                "font-normal sm:font-medium text-sm sm:text-lg leading-6 text-[#282828] md:pt-4 max-w-[610px] "
+                "font-normal sm:font-medium sm:text-lg leading-6 text-[#282828] md:pt-4 max-w-[610px] "
               }
             >
               At Nest Nepal, we're all about honesty, trustworthiness, and
@@ -28,8 +28,8 @@ const Core = () => {
             </h3>
           </div>
 
-          <div className="bg-[#FFF9E0] relative  xl:h-112! lg:overflow-hidden lg:row-span-6 rounded-lg">
-            <div className="p-6 pb-0 flex flex-col gap-2 ">
+          <div className="bg-[#FFF9E0] relative h-full xl:h-112! lg:overflow-hidden lg:row-span-6 rounded-lg">
+            <div className="p-6  flex flex-col gap-2 ">
               <p
                 className={
                   "font-semibold text-lg sm:text-xl md:text-2xl lg:text-3xl leading-8  "
@@ -85,7 +85,7 @@ const Core = () => {
               </p>
               <p
                 className={
-                  "font-normal text-sm sm:text-base max-w-[383px]"
+                  "font-normal  max-w-[383px]"
                 }
               >
                 We provide rock-solid digital secure infrastructure you can
@@ -109,7 +109,7 @@ const Core = () => {
                 />
               </div>
               <div className="hidden lg:block"></div>
-              <div className="flex flex-col justify-end p-6 pt-0">
+              <div className="flex flex-col justify-end p-6 lg:pt-0">
                 <p
                   className={
                     "font-semibold text-lg sm:text-xl md:text-2xl lg:text-3xl lg:text-[30px] "
@@ -119,7 +119,7 @@ const Core = () => {
                 </p>
                 <p
                   className={
-                    "font-normal text-sm sm:text-base pt-2 " 
+                    "font-normal  pt-2 " 
                   }
                 >
                   We simplify technology with easy to understand, use, and trust
@@ -148,7 +148,7 @@ const Core = () => {
                 </p>
                 <p
                   className={
-                    "font-normal text-sm sm:text-base  lg:max-w-[140px] pt-2 " 
+                    "font-normal   lg:max-w-[140px] pt-2 " 
                   }
                 >
                   Curiosity fuels our innovation and smarter solutions every
@@ -177,7 +177,7 @@ const Core = () => {
               </p>
               <p
                 className={
-                  "font-normal text-sm sm:text-base  lg:max-w-[240px] pt-2 "
+                  "font-normal   lg:max-w-[240px] pt-2 "
                 }
               >
                 We embrace change and push boundaries to unlock new

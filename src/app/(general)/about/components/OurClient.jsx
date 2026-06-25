@@ -159,24 +159,24 @@ const OurClient = () => {
       <div className="flex flex-col items-center justify-center">
         <h2
           className={
-            "font-bold text-[28px] sm:text-4xl  lg:text-[44px] leading-[44px] md:leading-[65px] text-center text-[#393939] "
+            " text-center text-[#393939] "
           }
         >
           Our Client
         </h2>
         <h3
           className={
-            "font-normal text-sm sm:text-base lg:text-[18px] leading-6 sm:leading-7 tracking-wide text-center text-[#393939] pb-16 pt-2 sm:pt-4 max-w-[600px] "
+            "font-normal text-base lg:text-[18px] leading-6 sm:leading-7 tracking-wide text-center text-[#393939] pb-16 pt-2 sm:pt-4 max-w-[600px] "
           }
         >
           Get to know the remarkable clients who inspire us and discover how
           their collaboration and trust drive our company forward.
         </h3>
-        <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-10 py-8 justify-center items-center w-full">
+        <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5 sm:gap-10 py-8 justify-center items-center w-full">
           {clients?.map((client, index) => (
             <div
               key={index}
-              className="flex justify-center group hover:shadow-lg items-center  sm:shadow h-[150px] w-full rounded-lg overflow-hidden"
+              className="flex justify-center group hover:shadow-lg items-center  sm:shadow sm:h-[150px] w-full rounded-lg overflow-hidden"
             >
               <div
                 className={cn(

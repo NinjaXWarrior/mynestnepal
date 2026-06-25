@@ -78,7 +78,7 @@ const GoogleWorkspaceUI = () => {
            Google Workspace includes:
           </p>
         </header>
-        <section className="flex flex-wrap justify-center gap-4 xl:gap-6 container mx-auto mb-12">
+        <section className="flex flex-wrap justify-center gap-4 xl:gap-6 container mx-auto mb-6 sm:mb-12">
           {apps.map((app, index) => (
             <div className="" key={index}>
               <div className=" flex items-center justify-center mb-2">
@@ -97,7 +97,7 @@ const GoogleWorkspaceUI = () => {
           ))}
         </section>
         <div className="flex flex-col items-center gap-4">
-          <HoverButton className="bg-[#0056ff]  text-white font-semibold px-8 py-3.5 rounded-full transition-all duration-200  ">
+          <HoverButton className="bg-[#0056ff]  text-white font-semibold  px-6 sm:px-8 py-3 sm:py-3.5 rounded-full transition-all duration-200  ">
             Get Google Workspace
           </HoverButton>
         </div>

@@ -42,10 +42,10 @@ export default function MissionVisionSection() {
           <ul className="space-y-2">
             {points.map((text, idx) => (
               <li key={idx} className="flex items-start space-x-3 text-[#1A1A1A]">
-                <div className="mt-1 flex-shrink-0">
-                  <Check className="w-4 h-4 text-blue-600 stroke-[3]" />
+                <div className="mt-1 shrink-0">
+                  <Check className="w-4 h-4 text-blue-600 stroke-3" />
                 </div>
-                <span className="text-gray-700 text-sm sm:text-[16px]">
+                <span className="text-gray-700 text-[16px]">
                   {text}
                 </span>
               </li>
@@ -54,11 +54,11 @@ export default function MissionVisionSection() {
 
 
           <div className="mt-8 flex gap-4 flex-wrap items-center">
-            <HoverButton type="button" className="bg-linear-to-tr w-full sm:w-fit from-[#1A326D] via-[#045DC3] to-[#286EF1]" onClick={() => setIsModalOpen(true)}>
-              View Open Position
+            <HoverButton type="button" className="bg-linear-to-tr w-fit from-[#1A326D] via-[#045DC3] to-[#286EF1]" onClick={() => setIsModalOpen(true)}>
+              View Openings
             </HoverButton>
-              <HoverButton type="button" className="bg-[#D4E1FF] w-full sm:w-fit text-black rounded-full " onClick={() => setIsModalOpen(true)}>
-              View Open Position
+              <HoverButton type="button" className="bg-[#D4E1FF] w-fit text-black rounded-full " onClick={() => setIsModalOpen(true)}>
+              About Nest Nepal
             </HoverButton>
           </div>
         </div>

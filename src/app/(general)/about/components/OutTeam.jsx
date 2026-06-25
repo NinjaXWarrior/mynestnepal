@@ -43,7 +43,7 @@ export default function OurTeam() {
     <section className="w-full container mx-auto px-4  py-12 bg-white sm:px-6 lg:px-8">
       {/* Page Heading */}
       <div className="text-center mb-10">
-        <h1 className="text-4xl md:text-5xl font-normal text-gray-900 tracking-tight">
+        <h1 className="t">
           Our Team
         </h1>
       </div>
@@ -53,7 +53,7 @@ export default function OurTeam() {
         {departments.map((dept) => (
           <div key={dept.title} className="space-y-6">
             {/* Department Title */}
-            <h2 className="text-[32px] font-medium text-gray-900 tracking-tight">
+            <h2 className="text-2xl lg:text-[32px] font-medium text-gray-900 tracking-tight">
               {dept.title}
             </h2>
 
@@ -80,10 +80,10 @@ export default function OurTeam() {
 
                   {/* Member Meta Info */}
                   <div className="flex flex-col space-y-0.5 pl-1">
-                    <h3 className="text-2xl font-semibold text-gray-900 leading-tight">
+                    <h3 className="text-xl sm:text-2xl font-semibold text-gray-900 leading-tight">
                       {member.name}
                     </h3>
-                    <p className="text-2xl font-normal text-gray-500">
+                    <p className=" text-xl sm:text-2xl font-normal text-gray-500">
                       {member.role}
                     </p>
                   </div>

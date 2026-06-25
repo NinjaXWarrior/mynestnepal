@@ -119,7 +119,7 @@ export default function Plans() {
       plans={plans}
       featuresTitle="All plans billed monthly"
       currencyLabel="All Price in NPR"
-      disclaimer="Business Starter, Business Standard, and Business Plus plans can be purchased for a maximum of 300 users. There is no minimum or maximum user limit for Enterprise plans. Google Workspace customers may have access to additional features for a limited promotional period."
+      disclaimer="Business Starter, Business Standard, and Business Plus plans can be purchased for a maximum of 300 users."
       activeOffer="nestnew81"
       refFrom="none"
       defaultBillingCycle="triennially"

@@ -33,7 +33,7 @@ function NewHero() {
           <div className="xl:col-span-4 h-fit flex flex-col pt-4 sm:pt-8  ">
             <div className="lg:max-w-xl">
              
-              <h1>Node.js Hosting in Nepal - Set Up, Scale and Grow Your Node.js Applications</h1>
+              <h1>Node.js Hosting in Nepal - Scale Backend Applications</h1>
               <p className="leading-tight lg:max-w-131.25 sm:leading-relaxed text-sm sm:text-lg pt-2.5 sm:pt-4.5 text-[#393939] text-left">
                 If you are building modern web applications with Node.js, you need hosting that keeps up with your development. Nest Nepal offers Node.js hosting in Nepal with the speed, flexibility, and support you need. Deploy Express apps, real-time applications, APIs, and microservices with ease.
               </p>

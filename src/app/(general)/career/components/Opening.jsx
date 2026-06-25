@@ -141,7 +141,7 @@ export default function Vacancy() {
                 <Link
                   href={job.applyLink}
                   className={
-                    "flex items-center text-nowrap gap-1 font-bold text-xl md:text-[20px] leading-6 text-black hover:underline self-end md:self-auto mt-2 md:mt-0 " 
+                    "flex items-center text-nowrap gap-1 font-bold text-xl md:text-[20px] leading-6 text-black hover:underline  md:self-auto mt-2 md:mt-0 " 
                   }
                 >
                     {job.buttonName} <svg xmlns="http://www.w3.org/2000/svg" width="36" height="28" viewBox="0 0 36 28" fill="none">
@@ -221,7 +221,7 @@ export default function Vacancy() {
                 <Link
                   href={specialJob.applyLink}
                   className={
-                    "flex items-center gap-1 font-bold text-xl md:text-[30px] leading-6 text-black hover:underline self-end md:self-auto mt-2 md:mt-0 " 
+                    "flex items-center gap-1 font-bold text-xl md:text-[30px] leading-6 text-black hover:underline smself-end md:self-auto mt-2 md:mt-0 " 
                   }
                 >
                   {specialJob.buttonName}{" "}
@@ -232,7 +232,7 @@ export default function Vacancy() {
           </>
         )}
       </div>
-      <div className="lg:sticky top-5 h-fit rounded-2xl space-y-4 p-4 xl:p-6 text-white w-full bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)]">
+      <div className="lg:sticky top-5 h-fit rounded-2xl space-y-4 p-8 sm:p-6 text-white w-full bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)]">
           <h3 className="text-[20px] font-bold">Stay Updated on Openings</h3>
 
           <p>Don't worry if you don't see the perfect role for you right now. Be sure to follow Nest Nepal on LinkedIn and you'll see all our roles as they go live!</p>

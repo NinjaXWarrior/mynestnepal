@@ -60,7 +60,7 @@ const ContactPlan = () => {
           </div>
         </div>
 
-        <div className="bg-[linear-gradient(116deg,#1A326D_28.88%,#045DC3_98.12%)] bg-cover bg-center w-full h-93.75 rounded-xl">
+        <div className="bg-[linear-gradient(116deg,#1A326D_28.88%,#045DC3_98.12%)] px-5 bg-cover bg-center w-full h-93.75 rounded-xl">
           <h3
             className={
               "font-semibold text-lg sm:text-xl md:text-2xl leading-9 tracking-wide text-center text-[#ffffff] pt-10 "
@@ -69,7 +69,7 @@ const ContactPlan = () => {
             Suggest feedback
           </h3>
 
-          <div className="p-4 bg-white rounded-[9px] max-w-90 mx-auto m-4">
+          <div className="p-4 mt-4 bg-white rounded-[9px] max-w-90 mx-auto ">
             <div className="flex justify-between items-center gap-4">
               <GoogleIcon className="size-7" />
 

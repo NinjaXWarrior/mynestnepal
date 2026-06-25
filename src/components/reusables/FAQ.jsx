@@ -10,7 +10,7 @@ import { cn } from "@/lib/utils";
 
 function FAQ({ menuItem, primaryColor = "#2246EE" ,containerClass ="pb-14"}) {
   return (
-    <section className="px-4 lg:px-16 py-14 w-full md:w-[70%] mx-auto">
+    <section className={`px-4 lg:px-16 py-14 w-full md:w-[70%] mx-auto ${containerClass}`}>
       <div className="container mx-auto md:4/4">
         <h2
           className={
@@ -33,14 +33,14 @@ function FAQ({ menuItem, primaryColor = "#2246EE" ,containerClass ="pb-14"}) {
             >
               <AccordionTrigger
                 className={cn(
-                  "text-start font-normal text-[#111111] text-lg sm:text-[22px] cursor-pointer"
+                  "text-start font-medium text-[#111111] text-lg sm:text-[22px] cursor-pointer"
                 )}
               >
                 {item.question}
               </AccordionTrigger>
               <AccordionContent
                 className={cn(
-                  "text-sm sm:text-[18px] leading-6 sm:leading-8"
+                  "text-base sm:text-[18px] leading-6 sm:leading-8"
                 )}
               >
                 <div dangerouslySetInnerHTML={{ __html: item.answer }}></div>

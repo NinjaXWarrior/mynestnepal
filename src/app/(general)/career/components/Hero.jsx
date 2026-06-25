@@ -24,7 +24,7 @@ function StaticHero() {
       {/* <div className="pointer-events-none absolute -top-40 -right-40 w-[560px] h-[560px] rounded-full bg-blue-100/30 blur-3xl" />
       <div className="pointer-events-none absolute -bottom-40 -left-40 w-[480px] h-[480px] rounded-full bg-indigo-50/40 blur-3xl" /> */}
 
-      <div className="container relative z-10 grid grid-cols-1 sm:grid-cols-2 items-center gap-10 sm:gap-8 py-4 lg:py-28">
+      <div className="container relative z-10 grid grid-cols-1 sm:grid-cols-2 items-center gap-10 sm:gap-8 py-2 lg:py-6">
 
         {/* ── Text column ── */}
         <div className="space-y-5 text-center sm:text-left">
@@ -32,9 +32,9 @@ function StaticHero() {
             We&apos;re Hiring
           </span>
 
-          <h1 className="text-[2.5rem] sm:text-5xl leading-[1.1] font-bold text-slate-900 tracking-tight">
+          <h1 className="">
             Kickstart Your Career
-            <br />
+            <br className="hidden md:block"/>
             with Nest Nepal
           </h1>
 

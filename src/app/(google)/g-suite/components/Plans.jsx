@@ -1,874 +1,118 @@
 "use client";
 
-import Image from "next/image";
-import { useMemo, useState } from "react";
+import ReusablePricing from "@/components/pricing/ReusablePricing";
 
-import EachPlans from "@/components/reusables/universal/EachPlans";
-import whmcsData from "../../../../../data/whmcs.json";
-import { GoogleWorkspaceWord } from "./NewHero";
+const GSUITE_BASE = "https://myaccount.nestwebhost.com/index.php?rp=/store/gsuite";
+const GSUITE_PROMO = "GOOGLENEW";
+
+const gsuitePlans = [
+  {
+    slug: "gsuite-business-starter",
+    name: "Business Starter",
+    motto: "Look professional with a personalised email",
+    features: [
+      "<strong>30GB Pooled</strong> Storage per user",
+      "Secured & Personalized Gmail",
+      "Always in Track with Schedule",
+      "HD Video Calls <strong>(100 Users)</strong>",
+      "Group Chat with Google Chat",
+      "Documents with Google Docs",
+      "Data Insights with Google Sheets",
+      "Present with Google Slides",
+      "Surveys, To-dos and Many More",
+      "<strong>Basic</strong> Security & Admin Control",
+      "<strong>Standard</strong> Endpoint Management",
+      "<s>Smart Search with Workspace</s>",
+      "<s>Vault for eDiscovery</s>",
+      "<s>Backup options for Drive and Gmail</s>",
+    ],
+  },
+  {
+    slug: "gsuite-business-standard",
+    name: "Business Standard",
+    motto: "Get all the tools your team needs to collaborate",
+    features: [
+      "<strong>2TB Pooled</strong> Storage per user",
+      "Secured & Personalized Gmail",
+      "Always in Track with Schedule",
+      "HD Video Calls with record <strong>(150 Users)</strong>",
+      "Group Chat with Google Chat",
+      "Documents with Google Docs",
+      "Data Insights with Google Sheets",
+      "Present with Google Slides",
+      "Surveys, To-dos and Many More",
+      "<strong>Standard</strong> Security & Admin Control",
+      "<strong>Standard</strong> Endpoint Management",
+      "Smart Search with Workspace",
+      "<s>Vault for eDiscovery</s>",
+      "<s>Backup options for Drive and Gmail</s>",
+    ],
+  },
+  {
+    slug: "gsuite-business-plus",
+    name: "Business Plus",
+    motto: "Get the right set of tools for your growing business",
+    features: [
+      "<strong>5TB Pooled</strong> Storage per user",
+      "Secured & Personalized Gmail",
+      "Always in Track with Schedule",
+      "HD Video Calls with recording & attendance tracking <strong>(250 Users)</strong>",
+      "Group Chat with Google Chat",
+      "Documents with Google Docs",
+      "Data Insights with Google Sheets",
+      "Present with Google Slides",
+      "Surveys, To-dos and Many More",
+      "<strong>Enhanced</strong> Security & Admin Control",
+      "<strong>Advanced</strong> Endpoint Management",
+      "Smart Search with Workspace",
+      "Vault for eDiscovery",
+      "<s>Backup options for Drive and Gmail</s>",
+    ],
+  },
+  {
+    slug: "gsuite-enterprise",
+    name: "Enterprise",
+    motto: "Use intelligent, cloud-based apps to collaborate",
+    features: [
+      "<strong>5TB+ Pooled</strong> Storage per user",
+      "Secured & Personalized Gmail",
+      "Always in Track with Schedule",
+      "HD Video Calls with recording, attendance tracking & live streaming <strong>(250/500 Users)</strong>",
+      "Group Chat with Google Chat",
+      "Documents with Google Docs",
+      "Data Insights with Google Sheets",
+      "Present with Google Slides",
+      "Surveys, To-dos and Many More",
+      "<strong>Advanced</strong> Security & Admin Control",
+      "<strong>Enterprise</strong> Endpoint Management",
+      "Smart Search with Workspace",
+      "Vault for eDiscovery",
+      "Backup options for Drive and Gmail",
+    ],
+  },
+];
 
 function Plans() {
-
-  const [billingCycle, setBillingCycle] = useState("annually");
-
-  const [updatedPrices, setUpdatedPrices] = useState({
-    "business-starter": {
-      monthly: 0,
-      annually: 0,
-    },
-    "business-standard": {
-      monthly: 0,
-      annually: 0,
-    },
-    "business-plus": {
-      monthly: 0,
-      annually: 0,
-    },
-  });
-
-
-
-
-
-  useMemo(() => {
-    const getPrices = async () => {
-      const data = whmcsData.products.product;
-
-      data.map((item) => {
-        if (item.slug === "gsuite-business-starter") {
-          setUpdatedPrices((prev) => ({
-            ...prev,
-            "business-starter": {
-              monthly: item.pricing.NPR.monthly,
-              annually: item.pricing.NPR.annually,
-            },
-          }));
-        } else if (item.slug === "gsuite-business-standard") {
-          setUpdatedPrices((prev) => ({
-            ...prev,
-            "business-standard": {
-              monthly: item.pricing.NPR.monthly,
-              annually: item.pricing.NPR.annually,
-            },
-          }));
-        } else if (item.slug === "gsuite-business-plus") {
-          setUpdatedPrices((prev) => ({
-            ...prev,
-            "business-plus": {
-              monthly: item.pricing.NPR.monthly,
-              annually: item.pricing.NPR.annually,
-            },
-          }));
-        }
-      });
-    };
-    getPrices();
-  }, []);
-
   return (
-    <section
-      className="py-12 sm:py-16 relative max-w-[100vw] overflow-hidden"
-      id="plans"
-    >
-
-      <div className="container relative z-30  mx-auto">
-        <div className="mx-auto flex flex-col text-center sm:text-left gap-1 items-center">
-          <h2
-            className={
-              "" 
-            }
-            id="plans"
-          >
-            Choose the Best <GoogleWorkspaceWord /> Plan 
-          </h2>
-          <h3
-            className={
-              "text-center text-[#424B57] font-normal text-sm sm:text-base md:text-lg max-w-190 sm:mt-2" 
-            }
-          >
-           Compare Google Workspace pricing in Nepal and choose the right plan for your business needs.
-
-          </h3>
-        </div>
-        <div className="grid grid-cols-1 bg-white rounded-2xl xl:p-4 md:grid-cols-2 xl:grid-cols-4 mt-6 gap-6 mx-auto">
-            <EachPlans
-              height={""}
-              activeBtn="bg-[#1A73E8]"
-              border=""
-              productTitle="Business Starter"
-              productMoto="Look professional with a personalised email"
-              renewOption={"different"}
-              price={
-                billingCycle === "monthly"
-                  ? updatedPrices["business-starter"].monthly
-                  : billingCycle === "annually"
-                    ? 5988
-                    : 0
-              }
-              billingCycle={billingCycle}
-              buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/gsuite/gsuite-business-starter&billingcycle=annually&promocode=GOOGLENEW"
-              duration="user/mo"
-              buttonName={"Buy Now"}
-              savings={
-                billingCycle === "monthly"
-                  ? "No Savings"
-                  : billingCycle === "annually"
-                    ? "25% savings"
-                    : ""
-              }
-            >
-              <div >
-                <div className="mt-2 space-y-3">
-                  <div>
-                    <h3 className="font-semibold">Storage</h3>
-                    <ul className="space-y-3 mt-2">
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i1.png"
-                          width={25}
-                          height={25}
-                          alt="Google drive"
-                        />
-                        <p className="text-sm">
-                          <span className="font-semibold">
-                            30GB Pooled&nbsp;
-                          </span>
-                          Storage per user
-                        </p>
-                      </li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h3 className="font-semibold">Communicate</h3>
-                    <ul className="space-y-3 mt-2">
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i2.png"
-                          width={25}
-                          height={25}
-                          alt="gmail"
-                        />
-                        <p className="text-sm">Secured & Personalized Gmail</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i3.png"
-                          width={25}
-                          height={25}
-                          alt="google calendar"
-                        />
-                        <p className="text-sm">Always in Track with Schedule</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i4.png"
-                          width={25}
-                          height={25}
-                          alt="google meet"
-                        />
-                        <p className="text-sm">
-                          HD Video Calls{" "}
-                          <span className="font-semibold">(100 Users)</span>
-                        </p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i5.png"
-                          width={25}
-                          height={25}
-                          alt="google chat"
-                        />
-                        <p className="text-sm">Gossip Secretly in your Group</p>
-                      </li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h3 className="font-semibold">Collaborate</h3>
-                    <ul className="space-y-3 mt-2">
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i6.png"
-                          width={25}
-                          height={25}
-                          alt="google docs"
-                        />
-                        <p className="text-sm">Documents with Google Docs</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i7.png"
-                          width={25}
-                          height={25}
-                          alt="google sheets"
-                        />
-                        <p className="text-sm">
-                          Data Insights with Google Sheets
-                        </p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i8.png"
-                          width={25}
-                          height={25}
-                          alt="google slides"
-                        />
-                        <p className="text-sm">Present with Google Slides</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i9.png"
-                          width={25}
-                          height={25}
-                          alt="google surveys"
-                        />
-                        <p className="text-sm">Surveys, To-dos and Many More</p>
-                      </li>
-                    </ul>
-                  </div>
-
-                  <div>
-                    <h3 className="font-semibold">Control</h3>
-                    <ul className="space-y-3 mt-2">
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i10.png"
-                          width={25}
-                          height={25}
-                          alt="google admin console"
-                        />
-                        <p className="text-sm">
-                          <span className="font-semibold">Basic </span>
-                          Security & Admin Control
-                        </p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i11.png"
-                          width={25}
-                          height={25}
-                          alt="google endpoint"
-                        />
-                        <p className="text-sm">
-                          <span className="font-semibold">Standard </span>
-                          Endpoint Management
-                        </p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i12.png"
-                          width={25}
-                          height={25}
-                          alt="smart search"
-                        />
-                        <s className="text-sm">Smart Search with Workspace</s>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i13.png"
-                          width={25}
-                          height={25}
-                          alt="vault"
-                        />
-                        <s className="text-sm">Vault for eDiscovery</s>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i1.png"
-                          width={25}
-                          height={25}
-                          alt="google drive"
-                        />
-                        <s className="text-sm">
-                          Backup options for Drive and Gmail
-                        </s>
-                      </li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-            </EachPlans>
-            <EachPlans
-              border=""
-              height={""}
-              activeBtn="bg-[#1A73E8]"
-              productTitle="Business Standard"
-              productMoto="Get all the tools your team needs to collaborate"
-              renewOption={"different"}
-              price={
-                billingCycle === "monthly"
-                  ? updatedPrices["business-standard"].monthly
-                  : billingCycle === "annually"
-                    ? updatedPrices["business-standard"].annually
-                    : 0
-              }
-              billingCycle={billingCycle}
-              buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/gsuite/gsuite-business-standard&billingcycle=annually&promocode=GOOGLENEW"
-              duration="user/mo"
-              buttonName={"Buy Now"}
-              savings={
-                billingCycle === "monthly"
-                  ? "No Savings"
-                  : billingCycle === "annually"
-                    ? "25% savings"
-                    : ""
-              }
-            >
-              <div >
-                <div className="mt-2 space-y-3">
-                  <div>
-                    <h3 className="font-semibold">Storage</h3>
-                    <ul className="space-y-3 mt-2">
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i1.png"
-                          width={25}
-                          height={25}
-                          alt="Google drive"
-                        />
-                        <p className="text-sm">
-                          <span className="font-semibold">
-                            2TB Pooled&nbsp;
-                          </span>
-                          Storage per user
-                        </p>
-                      </li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h3 className="font-semibold">Communicate</h3>
-                    <ul className="space-y-3 mt-2">
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i2.png"
-                          width={25}
-                          height={25}
-                          alt="gmail"
-                        />
-                        <p className="text-sm">Secured & Personalized Gmail</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i3.png"
-                          width={25}
-                          height={25}
-                          alt="google calendar"
-                        />
-                        <p className="text-sm">Always in Track with Schedule</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i4.png"
-                          width={25}
-                          height={25}
-                          alt="google meet"
-                        />
-                        <p className="text-sm">
-                          HD Video Calls with record{" "}
-                          <span className="font-semibold">(150 Users)</span>
-                        </p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i5.png"
-                          width={25}
-                          height={25}
-                          alt="google chat"
-                        />
-                        <p className="text-sm">Gossip Secretly in your Group</p>
-                      </li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h3 className="font-semibold">Collaborate</h3>
-                    <ul className="space-y-3 mt-2">
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i6.png"
-                          width={25}
-                          height={25}
-                          alt="google docs"
-                        />
-                        <p className="text-sm">Documents with Google Docs</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i7.png"
-                          width={25}
-                          height={25}
-                          alt="google sheets"
-                        />
-                        <p className="text-sm">
-                          Data Insights with Google Sheets
-                        </p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i8.png"
-                          width={25}
-                          height={25}
-                          alt="google slides"
-                        />
-                        <p className="text-sm">Present with Google Slides</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i9.png"
-                          width={25}
-                          height={25}
-                          alt="google surveys"
-                        />
-                        <p className="text-sm">Surveys, To-dos and Many More</p>
-                      </li>
-                    </ul>
-                  </div>
-
-                  <div>
-                    <h3 className="font-semibold">Control</h3>
-                    <ul className="space-y-3 mt-2">
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i10.png"
-                          width={25}
-                          height={25}
-                          alt="google admin console"
-                        />
-                        <p className="text-sm">
-                          <span className="font-semibold">Standard </span>
-                          Security & Admin Control
-                        </p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i11.png"
-                          width={25}
-                          height={25}
-                          alt="google endpoint"
-                        />
-                        <p className="text-sm">
-                          <span className="font-semibold">Standard </span>
-                          Endpoint Management
-                        </p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i12.png"
-                          width={25}
-                          height={25}
-                          alt="smart search"
-                        />
-                        <p className="text-sm">Smart Search with Workspace</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i13.png"
-                          width={25}
-                          height={25}
-                          alt="vault"
-                        />
-                        <s className="text-sm">Vault for eDiscovery</s>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i1.png"
-                          width={25}
-                          height={25}
-                          alt="google drive"
-                        />
-                        <s className="text-sm">
-                          Backup options for Drive and Gmail
-                        </s>
-                      </li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-            </EachPlans>
-            <EachPlans
-              border=""
-              height={""}
-              activeBtn="bg-[#1A73E8]"
-              productTitle="Business Plus"
-              productMoto="Get the right set of tools for your growing  business"
-              renewOption={"different"}
-              price={
-                billingCycle === "monthly"
-                  ? updatedPrices["business-plus"].monthly
-                  : billingCycle === "annually"
-                    ? updatedPrices["business-plus"].annually
-                    : 0
-              }
-              billingCycle={billingCycle}
-              buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/gsuite/gsuite-business-plus&billingcycle=annually&promocode=GOOGLENEW"
-              duration="user/mo"
-              buttonName={"Buy Now"}
-              featured={true}
-              savings={
-                billingCycle === "monthly"
-                  ? "No Savings"
-                  : billingCycle === "annually"
-                    ? "25% savings"
-                    : ""
-              }
-            >
-              <div >
-                <div className="mt-2 space-y-3">
-                  <div>
-                    <h3 className="font-semibold">Storage</h3>
-                    <ul className="space-y-3 mt-2">
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i1.png"
-                          width={25}
-                          height={25}
-                          alt="Google drive"
-                        />
-                        <p className="text-sm">
-                          <span className="font-semibold">
-                            5TB Pooled&nbsp;
-                          </span>
-                          Storage per user
-                        </p>
-                      </li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h3 className="font-semibold">Communicate</h3>
-                    <ul className="space-y-3 mt-2">
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i2.png"
-                          width={25}
-                          height={25}
-                          alt="gmail"
-                        />
-                        <p className="text-sm">Secured & Personalized Gmail</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i3.png"
-                          width={25}
-                          height={25}
-                          alt="google calendar"
-                        />
-                        <p className="text-sm">Always in Track with Schedule</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i4.png"
-                          width={25}
-                          height={25}
-                          alt="google meet"
-                        />
-                        <p className="text-sm">
-                          HD Video Calls with recording and attendance tracking{" "}
-                          <span className="font-semibold">(250 Users)</span>
-                        </p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i5.png"
-                          width={25}
-                          height={25}
-                          alt="google chat"
-                        />
-                        <p className="text-sm">Gossip Secretly in your Group</p>
-                      </li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h3 className="font-semibold">Collaborate</h3>
-                    <ul className="space-y-3 mt-2">
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i6.png"
-                          width={25}
-                          height={25}
-                          alt="google docs"
-                        />
-                        <p className="text-sm">Documents with Google Docs</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i7.png"
-                          width={25}
-                          height={25}
-                          alt="google sheets"
-                        />
-                        <p className="text-sm">
-                          Data Insights with Google Sheets
-                        </p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i8.png"
-                          width={25}
-                          height={25}
-                          alt="google slides"
-                        />
-                        <p className="text-sm">Present with Google Slides</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i9.png"
-                          width={25}
-                          height={25}
-                          alt="google surveys"
-                        />
-                        <p className="text-sm">Surveys, To-dos and Many More</p>
-                      </li>
-                    </ul>
-                  </div>
-
-                  <div>
-                    <h3 className="font-semibold">Control</h3>
-                    <ul className="space-y-3 mt-2">
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i10.png"
-                          width={25}
-                          height={25}
-                          alt="google admin console"
-                        />
-                        <p className="text-sm">
-                          <span className="font-semibold">Enhanced </span>
-                          Security & Admin Control
-                        </p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i11.png"
-                          width={25}
-                          height={25}
-                          alt="google endpoint"
-                        />
-                        <p className="text-sm">
-                          <span className="font-semibold">Advanced </span>
-                          Endpoint Management
-                        </p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i12.png"
-                          width={25}
-                          height={25}
-                          alt="smart search"
-                        />
-                        <p className="text-sm">Smart Search with Workspace</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i13.png"
-                          width={25}
-                          height={25}
-                          alt="vault"
-                        />
-                        <p className="text-sm">Vault for eDiscovery</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i1.png"
-                          width={25}
-                          height={25}
-                          alt="google drive"
-                        />
-                        <s className="text-sm">
-                          Backup options for Drive and Gmail
-                        </s>
-                      </li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-            </EachPlans>
-            <EachPlans
-              height={""}
-              activeBtn="bg-[#1A73E8]"
-              inActiveBtn="text-[#1A73E8]"
-              border=""
-              productTitle="Enterprise"
-              productMoto="Use intelligent, cloud-based apps to collaborate"
-              renewOption={"different"}
-              price="X,XXX"
-              buyLink="https://myaccount.nestwebhost.com/submitticket.php?step=2&deptid=2"
-              duration="user/mo"
-              buttonName="Get A Quotation"
-              renews="Our team will contact you with a custom quote as per your requirements."
-              savings="Contact for Quotation"
-            >
-              <div >
-                <div className="mt-2 space-y-3">
-                  <div>
-                    <h3 className="font-semibold">Storage</h3>
-                    <ul className="space-y-3 mt-2">
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i1.png"
-                          width={25}
-                          height={25}
-                          alt="Google drive"
-                        />
-                        <p className="text-sm">
-                          <span className="font-semibold">
-                            5TB Pooled&nbsp;
-                          </span>
-                          Storage per user
-                        </p>
-                      </li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h3 className="font-semibold">Communicate</h3>
-                    <ul className="space-y-3 mt-2">
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i2.png"
-                          width={25}
-                          height={25}
-                          alt="gmail"
-                        />
-                        <p className="text-sm">Secured & Personalized Gmail</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i3.png"
-                          width={25}
-                          height={25}
-                          alt="google calendar"
-                        />
-                        <p className="text-sm">Always in Track with Schedule</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i4.png"
-                          width={25}
-                          height={25}
-                          alt="google meet"
-                        />
-                        <p className="text-sm">
-                          HD Video Calls with recording, <br /> attendance tracking and
-                          in-domain live streaming{" "}
-                          <span className="font-semibold">(250/500 Users)</span>
-                        </p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i5.png"
-                          width={25}
-                          height={25}
-                          alt="google chat"
-                        />
-                        <p className="text-sm">Gossip Secretly in your Group</p>
-                      </li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h3 className="font-semibold">Collaborate</h3>
-                    <ul className="space-y-3 mt-2">
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i6.png"
-                          width={25}
-                          height={25}
-                          alt="google docs"
-                        />
-                        <p className="text-sm">Documents with Google Docs</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i7.png"
-                          width={25}
-                          height={25}
-                          alt="google sheets"
-                        />
-                        <p className="text-sm">
-                          Data Insights with Google Sheets
-                        </p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i8.png"
-                          width={25}
-                          height={25}
-                          alt="google slides"
-                        />
-                        <p className="text-sm">Present with Google Slides</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i9.png"
-                          width={25}
-                          height={25}
-                          alt="google surveys"
-                        />
-                        <p className="text-sm">Surveys, To-dos and Many More</p>
-                      </li>
-                    </ul>
-                  </div>
-
-                  <div>
-                    <h3 className="font-semibold">Control</h3>
-                    <ul className="space-y-3 mt-2">
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i10.png"
-                          width={25}
-                          height={25}
-                          alt="google admin console"
-                        />
-                        <p className="text-sm">
-                          <span className="font-semibold">Advanced </span>
-                          Security & Admin Control
-                        </p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i11.png"
-                          width={25}
-                          height={25}
-                          alt="google endpoint"
-                        />
-                        <p className="text-sm">
-                          <span className="font-semibold">Enterprise </span>
-                          Endpoint Management
-                        </p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i12.png"
-                          width={25}
-                          height={25}
-                          alt="smart search"
-                        />
-                        <p className="text-sm">Smart Search with Workspace</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i13.png"
-                          width={25}
-                          height={25}
-                          alt="vault"
-                        />
-                        <p className="text-sm">Vault for eDiscovery</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image
-                          src="/images/optimized/g-suite/i1.png"
-                          width={25}
-                          height={25}
-                          alt="google drive"
-                        />
-                        <p className="text-sm">
-                          Backup options for Drive and Gmail
-                        </p>
-                      </li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-            </EachPlans>
-        </div>
-      </div>
-    </section>
+    <ReusablePricing
+      title="Choose the Best Google Workspace Plan"
+      titleHighlight="Google Workspace"
+      subtitle="Compare Google Workspace pricing in Nepal and choose the right plan for your business needs."
+      plans={gsuitePlans}
+      featuredPlanSlug="gsuite-business-plus"
+      featuredCardClassName="border-[4px]! border-[#1A73E8] rounded-2xl"
+      defaultBillingCycle="annually"
+      activeOffer={GSUITE_PROMO}
+      refFrom={GSUITE_PROMO}
+      featuresTitle="All plans billed annually"
+      currencyLabel="All Price in NPR"
+      getBuyLink={(slug, billingCycle) => {
+        if (slug === "gsuite-enterprise") {
+          return "https://myaccount.nestwebhost.com/submitticket.php?step=2&deptid=2";
+        }
+        return `${GSUITE_BASE}/${slug}&billingcycle=${billingCycle}&promocode=${GSUITE_PROMO}`;
+      }}
+    />
   );
 }
 

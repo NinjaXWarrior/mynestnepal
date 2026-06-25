@@ -61,7 +61,7 @@ const TrustedBy = ({ bgColor = "", showBorder=true }) => {
               <div className="flex items-center">
                 {validLogos.map(({ src, alt, className }, index) => (
                   <div
-                    className={`${index < 2 ? "flex-[0_0_50%] md:flex-[0_0_30%]" : "flex-[0_0_40%] md:flex-[0_0_20%]"} min-w-0 px-4`}
+                    className={`${index < 2 ? "flex-[0_0_20%] sm:flex-[0_0_40%] md:flex-[0_0_30%]" : "flex-[0_0_40%] md:flex-[0_0_20%]"} min-w-0 px-2 sm:px-4`}
                     key={`${src}-${index}`}
                   >
                     <div className={`relative flex items-center justify-center ${index < 2 ? "h-20" : "h-15"}`}>

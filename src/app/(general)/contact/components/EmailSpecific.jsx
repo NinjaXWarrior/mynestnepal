@@ -6,12 +6,12 @@ export default function ContactOffices() {
     <section className="container mx-auto px-4 py-12">
       {/* Header Section */}
       <div className="text-center mb-12">
-        <h3 className=" font-medium text-[#282828] tracking-wider uppercase mb-1">
+        <p className=" font-medium text-[#282828] tracking-wider uppercase mb-1">
           Contact Press, Media and Legal
-        </h3>
-        <h1 className="text-[#282828]">
+        </p>
+        <h2 className="text-[#282828]">
           Email specific programs & offices.
-        </h1>
+        </h2>
       </div>
 
       {/* Grid Container */}

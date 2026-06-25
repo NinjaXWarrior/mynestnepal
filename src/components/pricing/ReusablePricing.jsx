@@ -151,7 +151,7 @@ const ReusablePricing = ({
             <span className="text-[#2267ee]">{titleHighlight}</span>
             {title.split(titleHighlight)[1] ?? ""}
           </h2>
-          <p className="text-center text-[#424B57] font-normal text-sm sm:text-base md:text-lg max-w-4xl">
+          <p className="text-center text-[#424B57] font-normal text-base md:text-lg max-w-4xl">
             {subtitle}
           </p>
         </div>
@@ -176,7 +176,7 @@ const ReusablePricing = ({
 
         {/* Billing Toggle + Money‑back / Support */}
         <div className="flex justify-between mb-4 mt-8 items-center gap-10 flex-wrap">
-          <div className="flex gap-4 items-center flex-wrap">
+          <div className="flex hidden lg:block gap-4 items-center flex-wrap">
             <p className="flex gap-2 items-center text-sm text-gray-600">
               <span>30-day money-back guarantee</span>
             </p>

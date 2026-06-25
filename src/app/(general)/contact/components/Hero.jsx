@@ -15,8 +15,8 @@ const HeroSection = () => {
   ];
 
   return (
-    <section className="relative w-full min-h-[80vh] flex items-center justify-center  pt-6 mb-12">
-      {/* Floating Elements - Hidden below lg (1024px) */}
+    <section className="relative w-full lg:min-h-[80vh] flex items-center justify-center  pt-6 mb-12">
+
       <div className="hidden lg:block absolute inset-0 pointer-events-none">
         {floatingElements.map((el) => (
           <div
@@ -48,20 +48,20 @@ const HeroSection = () => {
       </div>
 
       <div className="relative z-10 max-w-4xl px-4 text-center flex flex-col items-center">
-        <h1 className="text-4xl md:text-5xl xl:text-[56px]! font-bold text-gray-900 tracking-tight leading-[1.15] mb-6">
+        <h1 className=" mb-6">
           Round-the-Clock Assistance, <br className="hidden sm:block" /> Just For You!
         </h1>
 
-        <p className="text-base md:text-lg text-gray-600 mb-10 max-w-2xl leading-relaxed">
+        <p className="sm:text-lg text-[#202020] mb-10 max-w-2xl leading-relaxed">
           Fueling Your Vision In The Digital Age, Fast, Secure, And Future-Ready Web And Cloud Solutions From Nepal's Leading Hosting Provider.
         </p>
 
-        <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
-          <HoverButton className="px-8 py-3.5 bg-[#173a7c] text-white rounded-lg font-medium hover:bg-blue-900 transition-colors  w-full sm:w-auto">
-            View Open Positions
+        <div className="flex  gap-4 w-full  justify-center items-center">
+          <HoverButton className="px-8 py-3.5 bg-[#173a7c] text-white rounded-lg font-medium hover:bg-blue-900 transition-colors  w-auto">
+            View Openings
           </HoverButton>
-          <HoverButton className="px-8 py-3.5 bg-[#dbeafe] text-[#173a7c] rounded-lg font-medium hover:bg-blue-200 transition-colors  w-full sm:w-auto">
-            About Nest Nepal
+          <HoverButton className="px-8 py-3.5 bg-[#dbeafe] text-[#173a7c] rounded-lg font-medium hover:bg-blue-200 transition-colors  w-auto">
+            About Us
           </HoverButton>
         </div>
       </div>

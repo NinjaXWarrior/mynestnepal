@@ -133,7 +133,7 @@ const DEFAULT_PLATFORMS = [
 
 const DEFAULT_CATEGORIES = [
   { value: "all",        label: "All" },
-  { value: "code-based", label: "Code-Based" },
+  { value: "code-based", label: "Framework" },
   { value: "hosting",    label: "Hosting" },
   { value: "vps",        label: "VPS" },
   { value: "business",   label: "Business" },
@@ -211,7 +211,7 @@ const PlatformIconGrid = memo(function PlatformIconGrid({
       {/* Filter tabs */}
       <ToggleGroup
         type="single"
-        className="bg-[linear-gradient(116deg,#1A326D_28.88%,#045DC3_98.12%)] w-fit p-1.5 rounded-lg flex flex-wrap items-center gap-1 md:gap-2"
+        className="bg-[linear-gradient(116deg,#1A326D_28.88%,#045DC3_98.12%)] w-fit p-1.5 rounded-lg flex overflow-x-auto text-nowrap items-center gap-1 md:gap-2"
         value={activeTab}
         onValueChange={onTabChange}
       >
@@ -219,7 +219,7 @@ const PlatformIconGrid = memo(function PlatformIconGrid({
           <ToggleGroupItem
             key={cat.value}
             value={cat.value}
-            className="bg-transparent data-[state=on]:bg-white data-[state=on]:text-slate-950 text-slate-300 hover:text-white text-sm font-medium px-4 py-2 rounded-lg transition-colors duration-150"
+            className="bg-transparent data-[state=on]:bg-white data-[state=on]:text-slate-950 text-slate-300 hover:text-white text-sm font-medium  px-3 sm:px-4 py-1.5 sm:py-2 rounded-lg transition-colors duration-150"
           >
             {cat.label}
           </ToggleGroupItem>
@@ -360,13 +360,13 @@ export default function FeaturedApps({
     <div className="grid grid-cols-1 py-12 lg:grid-cols-12 gap-10 lg:gap-12 items-center container antialiased">
       {layout === "content-left" ? (
         <>
-          <div className="order-1 lg:order-0 lg:col-span-7">{contentPanel}</div>
-          <div className="order-2 lg:order-0 lg:col-span-5">{gridPanel}</div>
+          <div className="order-2 lg:order-0 lg:col-span-7">{contentPanel}</div>
+          <div className="order-1 lg:order-0 lg:col-span-5">{gridPanel}</div>
         </>
       ) : (
         <>
-          <div className="order-2 lg:order-1 lg:col-span-5">{gridPanel}</div>
-          <div className="order-1 lg:order-2 lg:col-span-7">{contentPanel}</div>
+          <div className="order-1 lg:order-1 lg:col-span-5">{gridPanel}</div>
+          <div className="order-2 lg:order-2 lg:col-span-7">{contentPanel}</div>
         </>
       )}
     </div>

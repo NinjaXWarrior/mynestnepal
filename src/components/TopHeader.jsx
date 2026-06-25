@@ -52,7 +52,7 @@ const TopHeader = ({
 
   return (
     <div 
-      className={`relative z-[40] ${isTailwindBg ? bgColor : ""} ${wrapperClassName}`} 
+      className={`relative hidden sm:block z-[40] ${isTailwindBg ? bgColor : ""} ${wrapperClassName}`} 
       style={{ 
         backgroundColor: !isTailwindBg ? bgColor : undefined, 
         color: textColor 

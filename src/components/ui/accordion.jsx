@@ -23,14 +23,14 @@ const AccordionTrigger = React.forwardRef(
       <AccordionPrimitive.Trigger
         ref={ref}
         className={cn(
-          "flex flex-1 text-lg items-center justify-between py-4 font-medium transition-all [&[data-state=open]>svg:first-of-type]:hidden [&[data-state=closed]>svg:last-of-type]:hidden",
+          "flex flex-1 text-lg items-center justify-between py-4 font-medium duration-300 transition-all [&[data-state=open]>svg:first-of-type]:hidden [&[data-state=closed]>svg:last-of-type]:hidden",
           className
         )}
         {...props}
       >
         {children}
-        <Plus className="h-4 w-4 shrink-0 transition-transform duration-200" />
-        <Minus className="h-4 w-4 shrink-0 transition-transform duration-200" />
+        <Plus className="h-4 w-4 shrink-0 transition-transform duration-300" />
+        <Minus className="h-4 w-4 shrink-0 transition-transform duration-300" />
       </AccordionPrimitive.Trigger>
     </AccordionPrimitive.Header>
   )

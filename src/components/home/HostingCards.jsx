@@ -46,12 +46,12 @@ export default function HostingCards() {
     };
 
     return (
-        <div className="w-full container bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] p-4! py-10! px-10! sm:p-10 flex items-center justify-center sm:rounded-2xl">
+        <div className="w-full container bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] p-4! py-10! sm:px-10! sm:p-10 flex items-center justify-center sm:rounded-2xl">
             <div className=" w-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
                 {hostingData.map((card, index) => (
                     <div
                         key={index}
-                        className="bg-white rounded-3xl hover:bg-gray-200 cursor-pointer p-6 flex flex-col justify-between shadow-xl transition-all duration-300  hover:shadow-2xl overflow-hidden "
+                        className="bg-white rounded-2xl sm:rounded-3xl hover:bg-gray-200 cursor-pointer p-6 flex flex-col justify-between shadow-xl transition-all duration-300  hover:shadow-2xl overflow-hidden "
                         onMouseEnter={handleCardMouseEnter}
                         onMouseLeave={handleCardMouseLeave}
                     >

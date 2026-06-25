@@ -28,7 +28,7 @@ function SectionCard({ item, index, isActive, isAdjacent, sectionRef, isLg }) {
   return (
     <div
       ref={sectionRef}
-      className="relative pl-6 md:pl-14 lg:pl-20 py-10 md:py-14 lg:py-20"
+      className="relative  md:pl-14 lg:pl-20 py-10 md:py-14 lg:py-20"
       style={{
         opacity,
         filter: blur,
@@ -206,14 +206,14 @@ export default function ScrollFocusSection({
     <section className={`pt-16 container text-gray-900 ${className}`}>
       {/* Header */}
       {(heading || subheading) && (
-        <div className="pb-10 mb-8 md:mb-12">
+        <div className="pb-5 sm:pb-10 mb-8 text-center sm:text-left md:mb-12">
           {heading && (
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight text-slate-900 max-w-xl">
               {heading}
             </h2>
           )}
           {subheading && (
-            <p className="text-sm md:text-lg text-[#393939] mt-4 leading-relaxed">
+            <p className="text-base md:text-lg text-[#393939] mt-4 leading-relaxed">
               {subheading}
             </p>
           )}

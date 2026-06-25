@@ -28,7 +28,7 @@ function NewHero() {
 
 
         <div className="absolute left-0 right-0 bottom-0 top-0 max-w-screen ">
-          <div className="h-full w-full relative">
+          <div className="h-full w-full hidden md:block relative">
             <div className="absolute hero-box h-70 w-80 min-[1800px]:h-80! blur-[500px]! min-[1800px]:blur-[150px]! min-[1800px]:w-70! left-[-10%] top-1/2 translate-y-[-40%]"></div>
             <div className="absolute hero-box h-50 w-80 min-[1800px]:h-80! min-[1800px]:blur-[150px]! min-[1800px]:w-70! right-0 translate-y-[-60%] top-1/2 translate-x-[-50%]"></div>
           </div>
@@ -300,7 +300,7 @@ function NewHero() {
                 height={987}
                 src="/revamp/home/newhero.webp"
                 alt="Illustration of a woman showcasing web hosting services"
-                className="object-contain h-[85%] xl:h-full xl:object-cover relative z-15"
+                className="object-contain h-full sm:h-[85%] xl:h-full xl:object-cover relative z-15"
                 priority
                 loading="eager"
                 fetchPriority="high"
