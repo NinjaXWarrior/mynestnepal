@@ -1,10 +1,10 @@
-import TailoredSolutions from "@/components/home/NewTailoredSolutions";
+import TailoredSolutions from "./components/NewTailoredSolutions";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
 import Ratings from "@/components/home/Ratings";
 import TrustedBy from "@/components/home/TrustedBy";
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
-import DataCenter from "../web-hosting/components/DataCenter";
+import DataCenter from "./components/DataCenter";
 import WebHosting from "../web-hosting/components/FeaturedApps";
 import Comparision from "./components/Comparision";
 import FAQS from "./components/FAQS";
@@ -19,20 +19,20 @@ export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
   title:
-    "#1 Managed Cloud Hosting in Nepal | NVMe SSD & LiteSpeed | Nest Nepal",
+    "Best Cloud Hosting in Nepal - Flexible Infrastructure | Nest Nepal",
   keywords:
     "cloud hosting, managed cloud hosting, nest nepal cloud hosting, nest nepal cloud storage, free cloud hosting, cloud hosting platform, cloud hosting in nepal, cloud web hosting, google cloud hosting, self hosted cloud storage, cloud hosting linux, best cloud website hosting, cheap cloud hosting providers, data center, python cloud hosting, windows cloud hosting , local server in nepal, local web server linux, npm local server, cloud data center, buy cloud hosting, cheap cloud hosting, cloud hosting solutions, enterprise cloud hosting, reseller cloud hosting, secure cloud hosting, cheap cloud vps hosting, cloud application hosting, cloud email hosting, cloud website hosting, cloud vps server hosting, best cloud server hosting company, cloud computing hosting services, google cloud cpanel hosting, data center in nepal, cloud vps server hosting, cpanel cloud hosting, government integrated data center nepal, best cloud hosting for ecommerce, best cloud hosting with cpanel, nepali hosting company, server uptime guarantee, 24/7 hosting support nepal, free cloud hosting with cpanel, host security in cloud computing",
   description:
-    "Get the best and fastest cloud hosting in Nepal at an affordable. Enjoy free domain name, SSL certification, and 99% guaranteed uptime with each purchase.",
+    "Set up and scale applications with trusted cloud hosting in Nepal. Enjoy flexible resources, fast NVMe storage, strong security, and 24/7 expert local support.",
   alternates: {
     canonical: "cloud-hosting/",
   },
 
   openGraph: {
     title:
-      "#1 Managed Cloud Hosting in Nepal | NVMe SSD & LiteSpeed | Nest Nepal",
+      "Best Cloud Hosting in Nepal - Flexible Infrastructure | Nest Nepal",
     description:
-      "Get the best and fastest cloud hosting in Nepal at an affordable. Enjoy free domain name, SSL certification, and 99% guaranteed uptime with each purchase.",
+      "Set up and scale applications with trusted cloud hosting in Nepal. Enjoy flexible resources, fast NVMe storage, strong security, and 24/7 expert local support.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
     url: "cloud-hosting/",

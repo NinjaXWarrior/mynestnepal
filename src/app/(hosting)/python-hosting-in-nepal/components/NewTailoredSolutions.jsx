@@ -9,46 +9,46 @@ gsap.registerPlugin(ScrollTrigger);
 // ------------------- Default Data -------------------
 const defaultFeatures = [
   {
-    title: "Free Migration",
+    title: "Free site Migration",
     description:
-      "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+      "Our expert team transfers your existing Python applications, databases, and files with zero downtime. We handle everything so you don't have to worry about a thing.",
     imageSrc: "/revamp/home/cloudhosting.png",
     altText: "Free migration chat and confirmation interface layout",
   },
   {
-    title: "NVMe SSD, Free SSL",
+    title: "Local Payment Options",
     description:
-      "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
-    imageSrc: "/revamp/home/cloudhosting.png",
-    altText: "Server rack with speed and uptime indicators",
-  },
-  {
-    title: "Local Payment",
-    description:
-      "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+      "Pay for your Python hosting in Nepali Rupees using eSewa, Khalti, Fonepay, or direct bank transfer. No international transaction fees, no hassle.",
     imageSrc: "/revamp/home/cloudhosting.png",
     altText: "Local payment partner gateways like eSewa, fonepay, and khalti",
   },
   {
-    title: "Free Migration",
+    title: "14-Day Money Back Guarantee",
     description:
-      "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+      "If we cannot deliver a specific feature you need for your Python hosting, you can request a full refund within 14 days. Our primary focus is users satisfaction.",
     imageSrc: "/revamp/home/cloudhosting.png",
-    altText: "Free migration chat and confirmation interface layout",
+    altText: "",
   },
   {
-    title: "NVMe SSD, Free SSL",
+    title: "On Demand Resource Scaling",
     description:
-      "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+      "Upgrade your RAM, CPU, and storage resources whenever your application grows, ensuring consistent speed and reliable performance.",
     imageSrc: "/revamp/home/cloudhosting.png",
-    altText: "Server rack with speed and uptime indicators",
+    altText: "On demand resource scaling interface",
   },
   {
-    title: "Local Payment",
+    title: " Automated Daily Backups",
     description:
-      "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+      "Keep your Python projects and databases protected with automatic daily backups that allow quick and easy restoration when needed.",
     imageSrc: "/revamp/home/cloudhosting.png",
-    altText: "Local payment partner gateways like eSewa, fonepay, and khalti",
+    altText: "Automated daily backups interface",
+  },
+  {
+    title: " 24/7 Local Support",
+    description:
+      "Get assistance anytime from our experienced Nepal based support team through live chat, phone calls, and support tickets.",
+    imageSrc: "/revamp/home/cloudhosting.png",
+    altText: "24/7 local support interface",
   },
 ];
 

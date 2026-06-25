@@ -1,39 +1,33 @@
-import Header from "@/components/layout/header/Header";
-import FAQS from "./components/FAQS";
-import HostingPlans from "./components/HostingPlans";
-import SEOSchema from "./components/SEOSchema";
-import SEOScript from "./components/SEOScript";
-
-import NewHero from "./components/NewHero";
-
 import PeoplesChoice from "@/components/home/PeoplesChoice";
 import TrustedBy from "@/components/home/TrustedBy";
+import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
-import DataCenter from "../web-hosting/components/DataCenter";
-import WebHosting from "../web-hosting/components/FeaturedApps";
-import AboutStats from "./components/AboutStats";
-import NodeAccordion from "./components/NodeAccordion";
-import Workspace from "./components/Workspace";
-import Comparision from "./components/Comparison";
-import TailoredSolutions from "@/components/home/NewTailoredSolutions";
 import HostingGrid from "../web-hosting/components/GridSection";
+import Comparision from "./components/Comparison";
+import DataCenter from "./components/DataCenter";
+import FAQS from "./components/FAQS";
+import HostingPlans from "./components/HostingPlans";
+import NewHero from "./components/NewHero";
+import NewTailored from "./components/NewTailored";
+import SEOSchema from "./components/SEOSchema";
+import SEOScript from "./components/SEOScript";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
-  title: "Nodejs Hosting in Nepal | Best Nodejs Hosting - Nest Nepal",
+  title: "Node.js Hosting in Nepal - Fast, Scalable & Secure | Nest Nepal",
   keyword:
-    "Python hosting in Nepal, web hosting, server hosting, Python web applications, Django Hosting in Nepal, Django web hosting, Django host, Flask, WSGI, Python hosting plans, Python hosting providers, reliable hosting, fast hosting, affordable hosting",
+    "Node.js hosting in Nepal, web hosting, server hosting, Node.js web applications, Express.js hosting in Nepal, Express.js web hosting, Express.js host, MERN stack, full-stack development, Node.js hosting plans, Node.js hosting providers, reliable hosting, fast hosting, affordable hosting",
   description:
-    "Deploy Node.js or MERN stack apps with Nest Nepal in minutes. Start with basic Node.js hosting and scale up to dedicated servers as your needs grow.",
+    "Launch and scale Node.js applications with reputable hosting in Nepal. Support for Express, NestJS & real-time apps with NVMe SSD and 24/7 local support.",
   alternates: {
     canonical: "nodejs-hosting-in-nepal/",
   },
 
   openGraph: {
-    title: "Nodejs Hosting in Nepal | Best Nodejs Hosting - Nest Nepal",
+    title: "Node.js Hosting in Nepal - Fast, Scalable & Secure | Nest Nepal",
     description:
-      "Deploy Node.js or MERN stack apps with Nest Nepal in minutes. Start with basic Node.js hosting and scale up to dedicated servers as your needs grow.",
+      "Launch and scale Node.js applications with reputable hosting in Nepal. Support for Express, NestJS & real-time apps with NVMe SSD and 24/7 local support.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
     url: "nodejs-hosting-in-nepal/",
@@ -48,9 +42,8 @@ export default async function page() {
       <SEOSchema />
       <NewHero />
       <TrustedBy />
-      {/* <Star /> */}
-      <HostingPlans />
-      <TailoredSolutions/>
+      <HostingPlans /> 
+      <NewTailored />
       <Comparision />
       <DataCenter />
       <HostingGrid />

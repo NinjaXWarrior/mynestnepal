@@ -11,8 +11,8 @@ function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [activeTab, setActiveTab] = useState("web-hosting");
   const checkItems = [
-    "Unlimited Bandwidth",
-    "Free SSL Certificate",
+    "Support for Node.js, Express, and NextJS",
+    "NVMe SSD for fast performance",
     "24/7 Customer Support",
   ]
   return (
@@ -32,12 +32,10 @@ function NewHero() {
         <div className="container grid lg:grid-cols-2 xl:grid-cols-10 gap-10 2xl:gap-10 items-center ">
           <div className="xl:col-span-4 h-fit flex flex-col pt-4 sm:pt-8  ">
             <div className="lg:max-w-xl">
-              <span className="home-badge  font-medium px-3 py-1 rounded-full flex w-fit mb-4">
-                {HeroData.hero.badge}
-              </span>
-              <h1>{HeroData.hero.title}</h1>
+             
+              <h1>Node.js Hosting in Nepal - Set Up, Scale and Grow Your Node.js Applications</h1>
               <p className="leading-tight lg:max-w-131.25 sm:leading-relaxed text-sm sm:text-lg pt-2.5 sm:pt-4.5 text-[#393939] text-left">
-                {HeroData.hero.description}
+                If you are building modern web applications with Node.js, you need hosting that keeps up with your development. Nest Nepal offers Node.js hosting in Nepal with the speed, flexibility, and support you need. Deploy Express apps, real-time applications, APIs, and microservices with ease.
               </p>
                             <ul className="list-disc mt-4 mb-2 space-y-1">
                {checkItems.map((item, index) => (

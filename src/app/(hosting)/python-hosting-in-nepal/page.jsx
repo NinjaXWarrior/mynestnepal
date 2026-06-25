@@ -8,13 +8,12 @@ import PeoplesChoice from "@/components/home/PeoplesChoice";
 import Ratings from "@/components/home/Ratings";
 import TrustedBy from "@/components/home/TrustedBy";
 import Header from "@/components/layout/header/Header";
-import DataCenter from "../web-hosting/components/DataCenter";
-import WebHosting from "../web-hosting/components/FeaturedApps";
+import HostingGrid from "../web-hosting/components/GridSection";
 import Comparision from "./components/Comparison";
+import DataCenter from "./components/DataCenter";
+import TailoredSolutions from "./components/NewTailoredSolutions";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
-import TailoredSolutions from "./components/NewTailoredSolutions";
-import HostingGrid from "../web-hosting/components/GridSection";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),

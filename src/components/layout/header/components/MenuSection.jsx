@@ -32,8 +32,8 @@ const MenuSection = React.memo(({
               <div className={cn("h-[40px] flex justify-center items-center w-[40px]", item.iconClass)}>
                 <Image
                   src={item.icon}
-                  width={item.iconSize?.w || 40}
-                  height={item.iconSize?.h || 40}
+                  width={item.iconSize?.w || 30}
+                  height={item.iconSize?.h || 30}
                   alt={item.name}
                 />
               </div>

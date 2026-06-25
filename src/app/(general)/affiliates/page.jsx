@@ -11,6 +11,7 @@ import TopHeader from '@/components/TopHeader'
 import Why from '@/components/reusables/Why'
 import NestAffiliateSection from './components/ForWho'
 import AffiliateMarketingSection from './components/AffiliateMarketing'
+import AffiliateAssets from './components/AffiliateSection'
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -47,6 +48,7 @@ const page = () => {
       <Workspace /> */}
       <AffiliateMarketingSection/>
       <NestAffiliateSection/>
+      <AffiliateAssets />
       <PeoplesChoice trustedText="white" padding="py-18 mb-12 bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] " textClassName={"text-white!"} bgImage="radial-gradient(186.47% 128.92% at 50% 50%, #0953A8 0%, #042142 100%)" />
       <Why />
       <FAQ containerClass={"mt-0! pt-0!"} />
