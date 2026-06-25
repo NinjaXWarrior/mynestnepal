@@ -208,7 +208,6 @@ const Plans = () => {
                     <Link
                       href={content.link}
                       className="inline-flex w-full items-center justify-center rounded-full bg-gradient-to-r from-[#FFD74E] to-[#FF7C05] px-6 py-4 text-sm font-semibold text-slate-950 shadow-sm transition hover:scale-[1.02]"
->>>>>>> Stashed changes
                     >
                       {CONFIG.pageText.buyButton}
                     </Link>

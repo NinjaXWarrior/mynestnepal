@@ -17,6 +17,7 @@ import SEOScript from "./component/SEOScript";
 import TeamCollaboration from "./component/TeamCollaboration";
 import ZiaAgentsSection from "./component/ZiaAgents";
 import AppIntegrations from "./component/AppIntegrations";
+import { Suspense } from "react";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -55,7 +56,10 @@ function page() {
         <HostingPlans />
         <TeamCollaboration />
         <Features />
+        <Suspense>
+
         <Comparision />
+        </Suspense>
         <ZiaAgentsSection />
         <AppIntegrations />
         <FullDegree />|

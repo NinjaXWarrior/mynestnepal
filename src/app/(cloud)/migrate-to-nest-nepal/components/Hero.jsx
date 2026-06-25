@@ -35,39 +35,22 @@ function NewHero() {
               <p className="leading-tight lg:max-w-131.25 sm:leading-relaxed text-sm sm:text-lg pt-2.5 sm:pt-4.5 text-[#393939] text-left">
                 {HeroData.hero.description}
               </p>
-              <div className="py-4">
-                <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 sm:gap-6">
-                  <div className="space-y-2 w-fit">
-                    <div className="relative ">
-                      <p
-                        className={
-                          "text-sm sm:text-base lg:text-lg leading-5 sm:leading-6 tracking-wide  "
-                        }
-                      >
-                        Starting At
-                      </p>
-                    </div>
-
-                    <div className="relative flex items-baseline gap-1 sm:gap-2">
-                      <div className="shine-bg absolute -top-2 sm:-top-3 right-8 sm:right-9 text-white font-bold text-[10px] sm:text-xs px-1.5 sm:px-2.5 py-0.5 sm:py-1.5 rounded-full shadow-md z-[1]">
-                        70% OFF
-                      </div>
-                      <p className="text-3xl sm:text-4xl lg:text-5xl font-bold">
-                        Rs 90
-                      </p>
-                      <div className={"flex items-end "}>
-                        <span className="text-sm sm:text-lg">
-                          /mo{" "}
-                          <span className="text-[10px] sm:text-xs">
-                            {" "}
-                            (Triennially)
-                          </span>
-                        </span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
+                {/* Checkbox List Features */}
+            <div className="mt-4 space-y-2 text-sm sm:text-base text-[#1a1a1a]">
+              <div className="flex items-center gap-2">
+                <span className="text-[#3160F0] font-bold">✓</span>
+                <p>Ultrafast and reliable website performance</p>
               </div>
+              <div className="flex items-center gap-2">
+                <span className="text-[#3160F0] font-bold">✓</span>
+                <p>Bullet-proof security for your peace of mind</p>
+              </div>
+              <div className="flex items-center gap-2">
+                <span className="text-[#3160F0] font-bold">✓</span>
+                <p>24/7 expert human support</p>
+              </div>
+            </div>
+              
               <div
                 className={
                   "flex flex-row gap-4 text-center  font-semibold text-base mt-3 items-center justify-start"
@@ -104,7 +87,7 @@ function NewHero() {
               <Image
                 width={700}
                 height={800}
-                src="/revamp/migrate/newhero.webp"
+                src="/revamp/migrate/hero.webp"
                 alt="Illustration of a woman showcasing web hosting services"
                 className="object-contain drop-shadow h-[85%] xl:h-full xl:object-contain  relative z-15"
                 priority
