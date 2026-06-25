@@ -100,7 +100,7 @@ export default function TailoredSolutions({
   // Data props
   features = defaultFeatures,
   heading = "Why Choose Nest Nepal for Reseller Hosting?",
-  subheading = "Launch and scale your hosting business with powerful tools, local support, and flexible hosting",
+  subheading = "Trusted by 20,000+ customers and powering 25,000+ websites, we drive business growth with reliable hosting, email, and security solutions.",
 
   // Layout & style overrides
   sectionClassName = " bg-linear-to-b from-[#F8F9FA] to-white",

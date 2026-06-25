@@ -11,9 +11,9 @@ function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [activeTab, setActiveTab] = useState("web-hosting");
   const checkItems = [
-    "Automatic updates & security",
-    "99.99% uptime guarantee",
-    "Daily backups & free SSL",
+    "Automatic Updates and Security",
+    "99.99% Reliable Uptime Guarantee",
+    "Daily Backups & Free SSL Certificates",
   ]
   return (
     <>
@@ -33,7 +33,7 @@ function NewHero() {
           <div className="xl:col-span-4 h-fit flex flex-col pt-4 sm:pt-8  ">
             <div className="lg:max-w-xl">
              
-              <h1>WordPress Hosting in Nepal - Managed & Optimized for Performance</h1>
+              <h1>WordPress Hosting in Nepal - Optimized for Performance</h1>
               <p className="leading-tight lg:max-w-131.25 sm:leading-relaxed text-sm sm:text-lg pt-2.5 sm:pt-4.5 text-[#393939] text-left">
                 Grow your online presence with WordPress hosting in Nepal, featuring high-speed NVMe SSD performance, automatic updates, and 24/7 local support.
               </p>

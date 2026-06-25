@@ -5,7 +5,8 @@ import React from "react";
 
 const DomainSecureSection = ({
   title,
-  content,
+  content1,
+  content2 = "",
   link,
   list,
   image,
@@ -26,7 +27,10 @@ const DomainSecureSection = ({
           {title}
         </h3>
         <p className="font-normal text-[14px] md:text-[18px]  leading-[130%] md:leading-[140%] xl:leading-[145%] 2xl:leading-[155%] tracking-[0px] xl:max-w-xl 2xl:max-w-3xl text-justify md:text-left lg:text-justify xl:text-left">
-          {content}
+          {content1}
+        </p>
+        <p className="font-normal text-[14px] md:text-[18px]  leading-[130%] md:leading-[140%] xl:leading-[145%] 2xl:leading-[155%] tracking-[0px] xl:max-w-xl 2xl:max-w-3xl text-justify md:text-left lg:text-justify xl:text-left">
+          {content2}
         </p>
 
         <div className="space-y-3 mt-2">

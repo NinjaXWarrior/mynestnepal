@@ -26,14 +26,14 @@ const defaultFeatures = [
   {
     title: "On-Demand Resource Scaling",
     description:
-      "As your website attracts more visitors and content grows, easily upgrade your hosting resources whenever required. Expand your storage, bandwidth, and capacity without complicated migrations",
+      "As your website grows, easily increase storage, bandwidth, and resources whenever needed, ensuring high performance without migrations.",
     imageSrc: "/revamp/home/cloudhosting.png",
     altText: "Free migration chat and confirmation interface layout",
   },
   {
     title: "Automated Backups",
     description:
-      "Your website data is automatically backed up on a regular basis, so you always have a secure copy when you need it. Restore your WordPress site quickly and continue with peace of mind.",
+      "Regular automated backups ensure your website data remains protected, making it easy to recover your site quickly in the event of loss or issues",
     imageSrc: "/revamp/home/cloudhosting.png",
     altText: "Server rack with speed and uptime indicators",
   },

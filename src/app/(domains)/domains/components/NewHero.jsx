@@ -82,7 +82,7 @@ const NewHero = () => {
             }}
           >
             <div className="text-white z-10">
-              <h3 className="text-[32px] font-bold leading-none">25,000+</h3>
+              <h3 className="text-[32px] font-bold leading-none">10,000+</h3>
               <p className="text-[16px]  mt-1">Domains Registered</p>
             </div>
 

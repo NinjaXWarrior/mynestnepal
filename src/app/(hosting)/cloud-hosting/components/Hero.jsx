@@ -107,7 +107,7 @@ Manage your websites and applications with high-performance cloud hosting in Nep
                   className=" bg-[#D4E1FF] rounded-md! text-[#1D1D1D]! border-0! sm:w-auto"
                   onClick={() => setIsModalOpen(true)}
                 >
-                  Get a Quote
+                  Get a Quotation
                   <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <path d="M2 14L12 4M12 14V4H2" stroke="#1E1E1E" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" />
                   </svg>
