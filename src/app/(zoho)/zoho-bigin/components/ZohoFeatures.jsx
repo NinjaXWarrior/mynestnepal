@@ -7,23 +7,23 @@ const TempData = [
     "label": "Featured solutions",
     "accordion": [
       {
-        "title": "Cloud Productivity Suite",
-        "content": "Access Word, Excel, PowerPoint, Outlook, and more from anywhere with cloud-powered Microsoft 365 apps for seamless productivity across devices.",
+        "title": "Multiple Visual Pipelines",
+        "content": "Track separate sales, onboarding, and service processes. Move deals through custom visual stages to keep your customer journey organized in one place.",
         "image": "/revamp/microsoft/research.avif"
       },
       {
-        "title": "Collaboration & Communication",
-        "content": "Enhance teamwork with Teams, SharePoint, and OneDrive integration for real-time collaboration, file sharing, and communication.",
+        "title": "Built-In Telephony",
+        "content": "Make and receive business calls directly from your dashboard. Keep detailed call logs, record conversations, and add notes before closing local deals.",
         "image": "/revamp/microsoft/protect.avif"
       },
       {
-        "title": "Advanced Security & Compliance",
-        "content": " Protect sensitive business data with Office 365 enterprise security tools, compliance features, and identity management across your environment.",
+        "title": "Customizable Dashboard",
+        "content": "Build custom fields and modules to match your terminology. Structure unique sales processes and track real-time business metrics to organize your workflows.",
         "image": "/revamp/microsoft/plans.avif"
       },
       {
-        "title": "AI & Automation Tools",
-        "content": "Leverage Microsoft 365 AI features like Editor, Designer, and Power Automate to streamline workflows and improve productivity.",
+        "title": "WhatsApp Business Sync",
+        "content": "Connect your custom WhatsApp Business numbers to send automated message alerts, route client chats to sales reps, and share documents from your phone.",
         "image": "/revamp/microsoft/planit.avif"
       }
     ]
@@ -32,8 +32,8 @@ const TempData = [
 
 const ZohoFeatures = ({
   tabsData = TempData,
-  title = "Here's a list of features that Bigin offers for your business:",
-  badge = "Solutions",
+  title = "Core Capabilities of Zoho Bigin",
+  badge = "Zoho Bigin Potentials",
   customBg = true,
   activeBarColor = "#ffffff",
   textColor = "text-white!",

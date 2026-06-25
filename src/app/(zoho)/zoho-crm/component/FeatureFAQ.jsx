@@ -35,7 +35,7 @@ const tabsData = [
 export default function FeatureFAQ() {
   return (
     <AccordionSection
-      badge="solutions"
+      badge="Sales Force Automation"
       title="Optimize Your Sales Pipeline with Advanced SFA Tools"
       tabsData={tabsData}
       background={{

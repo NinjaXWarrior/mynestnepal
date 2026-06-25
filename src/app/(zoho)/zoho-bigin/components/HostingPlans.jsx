@@ -262,11 +262,10 @@ function HostingPlans() {
               className="text-center font-bold sm:font-bold leading-[44px] text-[22px] sm:text-4xl md:text-5xl mb-0"
               id="plans"
             >
-              Choose Your <span className="">Bigin</span> Plan
+              Choose the <span className="">Best Zoho Bigin Plan for </span> Your Business
             </h2>
             <p className="text-center text-[#393939] font-normal text-sm sm:text-lg max-w-[700px]">
-              Boost productivity with Bigin by Zoho - the ultimate CRM for small
-              businesses. Contact us today for seamless integration & expert guidance.
+              Select a plan to simplify pipelines and accelerate business growth. 
             </p>
           </div>
 

@@ -3,7 +3,7 @@ import Link from "next/link";
 import React from "react";
 
 const TopHeader = ({ 
-  bgColor = "bg-linear-to-r from-[#1A326D] to-[#045DC3]", 
+  bgColor = "bg-gradient-to-r from-[#1A326D] to-[#045DC3]", 
   textColor = "#FFFFFF", 
   wrapperClassName = "" 
 }) => {

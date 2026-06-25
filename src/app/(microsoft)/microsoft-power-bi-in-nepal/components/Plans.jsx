@@ -12,9 +12,9 @@ gsap.registerPlugin(MotionPathPlugin);
 
 const CONFIG = {
   pageText: {
-    heading: "Choose the Right <span class='bg-linear-to-r from-[#FFAA00] to-[#F56F00] bg-clip-text text-transparent font-bold'> Power BI </span> Plan with Nest Nepal",
+    heading: "Choose the Right <span class='bg-gradient-to-r from-[#FFAA00] to-[#F56F00] bg-clip-text text-transparent font-bold'> Power BI </span> Plan with Nest Nepal",
     className:
-      "bg-linear-to-r from-[#FFAF0F]/30 to-[#FF7605]/30 text-[#1C1C1C]",
+      "bg-gradient-to-r from-[#FFAF0F]/30 to-[#FF7605]/30 text-[#1C1C1C]",
     subtitle:
       "Select the right Power BI license to turn data into useful business intelligence. ",
     billedText: "All plans billed monthly",
@@ -155,7 +155,7 @@ const Plans = () => {
                 <div className="p-1 rounded-full border border-gray-200">
                   <button
                     type="button"
-                    className="bg-linear-to-r from-[#FFD74E] to-[#FF7C05] text-[#141414] font-medium text-sm px-5 py-1.5 rounded-full"
+                    className="bg-gradient-to-r from-[#FFD74E] to-[#FF7C05] text-[#141414] font-medium text-sm px-5 py-1.5 rounded-full"
                   >
                     Annual
                   </button>
@@ -207,7 +207,8 @@ const Plans = () => {
                   <div className="mt-4">
                     <Link
                       href={content.link}
-                      className="inline-flex w-full items-center justify-center rounded-full bg-linear-to-r from-[#FFD74E] to-[#FF7C05] px-6 py-4 text-sm font-semibold text-slate-950 shadow-sm transition hover:scale-[1.02]"
+                      className="inline-flex w-full items-center justify-center rounded-full bg-gradient-to-r from-[#FFD74E] to-[#FF7C05] px-6 py-4 text-sm font-semibold text-slate-950 shadow-sm transition hover:scale-[1.02]"
+>>>>>>> Stashed changes
                     >
                       {CONFIG.pageText.buyButton}
                     </Link>

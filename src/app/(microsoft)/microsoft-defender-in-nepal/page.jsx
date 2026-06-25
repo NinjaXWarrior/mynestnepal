@@ -64,10 +64,9 @@ const page = () => {
       <PeoplesChoice />
       <Why />
       <FAQS />
-      {/* </GradientWrapper> */}
-    {/* </GradientWrapper> */}
-    </div>
-  );
+   </main>
+     );
+>>>>>>> Stashed changes
 };
 
 export default page;

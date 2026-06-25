@@ -1,239 +1,168 @@
-"use client";
+"use client"
+import React from 'react';
+import ComparisonTable1 from "@/components/reusables/ComparisonTable1";
 
-import ComparisonSection from "@/components/reusables/ReusableComparison";
-import { useState } from "react";
-
-// ─── Billing cycle helpers ────────────────────────────────────────────────────
-function getRenewalDate(billingCycle) {
-  const now = new Date();
-  const d = new Date(now);
-
-  if (billingCycle === "monthly") d.setMonth(d.getMonth() + 1);
-  else if (billingCycle === "annually") d.setFullYear(d.getFullYear() + 1);
-  else if (billingCycle === "triennially") d.setFullYear(d.getFullYear() + 3);
-
-  return d.toLocaleDateString("en-US", {
-    day: "numeric",
-    month: "long",
-    year: "numeric",
-  });
-}
-
-// ─── Static plan data ─────────────────────────────────────────────────────────
-const CRM_PLANS = [
-  {
-    planName: "CRM Standard",
-    price: {
-      monthly: 1200,
-      annually: 11520,
-      triennially: 25920,
-    },
-    planLink:
-      "https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-thikka",
-    features: [
-      "1",
-      "5 GB",
-      "Unlimited",
-      "Weekly",
-      "10",
-      "✓",
-      "10",
-      "✓",
-      "✓",
-      "✓",
-      "✓",
-      "✓",
-      "✓",
-      "Single",
-      "✓",
-      "2 GB",
-      "-",
-      "-",
-      "-",
-      "-",
-    ],
-  },
-  {
-    planName: "CRM lorem",
-    price: {
-      monthly: 2400,
-      annually: 23040,
-      triennially: 51840,
-    },
-    planLink:
-      "https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-ramro",
-    features: [
-      "5",
-      "Unlimited",
-      "Unlimited",
-      "Daily",
-      "30",
-      "✓",
-      "50",
-      "✓",
-      "✓",
-      "✓",
-      "✓",
-      "✓",
-      "✓",
-      "Single",
-      "✓",
-      "2 GB",
-      "-",
-      "-",
-      "✓",
-      "-",
-    ],
-  },
-  {
-    planName: "CRM lorem",
-    price: {
-      monthly: 4800,
-      annually: 46080,
-      triennially: 103680,
-    },
-    planLink:
-      "https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-babaal",
-    features: [
-      "Unlimited",
-      "Unlimited",
-      "Unlimited",
-      "Daily",
-      "Unlimited",
-      "Unlimited",
-      "Unlimited",
-      "✓",
-      "✓",
-      "✓",
-      "✓",
-      "✓",
-      "✓",
-      "Multiple",
-      "✓",
-      "2 GB",
-      "✓",
-      "✓",
-      "✓",
-      "-",
-
-    ],
-  },
-  {
-    planName: "CRM lorem",
-    price: {
-      monthly: 8000,
-      annually: 76800,
-      triennially: 172800,
-    },
-    planLink:
-      "https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-babaal",
-    features: [
-      "Unlimited",
-      "Unlimited",
-      "Unlimited",
-      "Daily",
-      "Unlimited",
-      "Unlimited",
-      "Unlimited",
-      "✓",
-      "✓",
-      "✓",
-      "✓",
-      "✓",
-      "✓",
-      "Multiple",
-      "✓",
-      "4 GB",
-      "✓",
-      "✓",
-      "✓",
-      "✓",
-    ],
-  },
-];
-
-const CRM_FEATURES = [
-  // "Websites",
-  // "NVMe SSD Storage",
-  // "Bandwidth",
-  // "Backups",
-  // "MySQL Databases",
-  // "Free SSL Certificate",
-  // "Email Accounts",
-  // "cPanel + 1-Click Install",
-  // "Managed WordPress",
-  // "Multiple PHP Versions",
-  // "PHP, Node.js & Python Support",
-  // "Free Website Migration",
-  // "24/7 Support",
-  // "Data Centers",
-  // "99.9% Uptime",
-  // "LVE RAM",
-  // "Free .COM/.NET/.ORG Domain",
-  // "Anycast Nameservers",
-  // "SSH Access",
-  // "Google Workspace Account",
-  "Lorem ipsum",
-  "Lorem ipsum",
-  "Lorem ipsum",
-  "Lorem ipsum",
-  "Lorem ipsum",
-  "Lorem ipsum",
-  "Lorem ipsum",
-  "Lorem ipsum",
-  "Lorem ipsum",
-  "Lorem ipsum",
-  "Lorem ipsum",
-  "Lorem ipsum",
-  "Lorem ipsum",
-  "Lorem ipsum",
-  "Lorem ipsum",
-  "Lorem ipsum",
-  "Lorem ipsum",
-  "Lorem ipsum",
-  "Lorem ipsum",
-];
-
-const BILLING_CYCLES = [
-  { value: "monthly", label: "Monthly" },
-  { value: "annually", label: "Annually" },
-  { value: "triennially", label: "3 Years" },
-];
-
-const SAVINGS_MAP = {
-  monthly: "nothing",
-  annually: "50%",
-  triennially: "70%",
-};
-
-const TERM_LABEL_MAP = {
-  monthly: "Monthly",
-  annually: "1 Year",
-  triennially: "3 Year",
-};
-
-// ─── Page ─────────────────────────────────────────────────────────────────────
-export default function ZohoComparison() {
-  const [billingCycle, setBillingCycle] = useState("annually");
-
+const ZohoPageComparisonTable = () => {
   return (
-    <div>
-
-
-      {/* The reusable comparison section */}
-      <ComparisonSection
-        plans={CRM_PLANS}
-        features={CRM_FEATURES}
-        billingCycle={billingCycle}
-        currencySymbol="रू."
-        savingsMap={SAVINGS_MAP}
-        termLabelMap={TERM_LABEL_MAP}
-        renewalDateString={getRenewalDate(billingCycle)}
-        headerTitle="Lorem"
-        colsOnDesktop={3}
-        colsOnMobile={1}
-        buttonLabel="Select Plan"
-      />
-    </div>
+    <ComparisonTable1
+      baseMonthlyPrices={{
+        starter: 5,       // corresponds to index 0: Starter
+        growth: 15,       // index 1: Professional
+        babal: 25,        // index 2: Business
+        ultimate: 50,     // index 3: Enterprise
+      }}
+      featuredIndex={2}   // highlights the Business plan
+      planInfo={ALL_PLANS.ZOHO_PAGE}
+      slugs={COMPARISON_SLUGS['zoho-page']}
+      sections={ZOHO_PAGE_SECTIONS}
+      billingOptions={BILLING_CONFIGS['zoho-page']}
+      headerBg="bg-[#FDFDF7]"
+      primaryButtonClass={"#E42527"}
+      borderClass={"3px solid #E42527"}
+    />
   );
-}
+};
+
+export default ZohoPageComparisonTable;
+// zohoPageComparisonData.js
+export const COMPARISON_SLUGS = {
+  "zoho-page": [
+    "zoho-page-starter",
+    "zoho-page-professional",
+    "zoho-page-business",
+    "zoho-page-enterprise"
+  ],
+};
+
+export const ALL_PLANS = {
+  ZOHO_PAGE: {
+    title: [
+      "Starter",
+      "Professional",
+      "Business",
+      "Enterprise"
+    ],
+    description: [
+      "Ideal for individuals who want a simple landing page with basic customization.",
+      "For freelancers and small teams needing more design flexibility and custom domains.",
+      "Best for growing businesses that require A/B testing, advanced analytics, and lead management.",
+      "Enterprise-grade solution with unlimited pages, priority support, and advanced integrations."
+    ],
+  },
+};
+
+export const BILLING_CONFIGS = {
+  "zoho-page": [
+    { label: "Annually", value: "annually", divisor: 12 },
+    { label: "Monthly", value: "monthly", divisor: 1 },
+  ],
+};
+
+export const ZOHO_PAGE_SECTIONS = [
+  {
+    id: "pages_basics",
+    title: "Pages & Basics",
+    rows: [
+      {
+        label: "Landing Pages",
+        values: ["1", "10", "50", "∞"],
+        mixedInfinite: [false, false, false, true],
+      },
+      {
+        label: "Pop-ups & Sticky Bars",
+        values: [false, true, true, true],
+      },
+      {
+        label: "Custom Domain",
+        values: [false, true, true, true],
+      },
+      {
+        label: "SSL Certificate",
+        values: [true, true, true, true],
+      },
+      {
+        label: "Subscribers",
+        values: ["500", "10,000", "50,000", "∞"],
+        mixedInfinite: [false, false, false, true],
+      },
+    ],
+  },
+  {
+    id: "design_conversion",
+    title: "Design & Conversion Tools",
+    rows: [
+      {
+        label: "Drag & Drop Editor",
+        values: [true, true, true, true],
+      },
+      {
+        label: "A/B Testing",
+        values: [false, false, true, true],
+      },
+      {
+        label: "Countdown Timer",
+        values: [true, true, true, true],
+      },
+      {
+        label: "Built-in Analytics",
+        values: ["Basic", "Basic", "Advanced", "Advanced"],
+      },
+      {
+        label: "Custom Code (HTML/CSS/JS)",
+        values: [false, true, true, true],
+      },
+    ],
+  },
+  {
+    id: "marketing_integrations",
+    title: "Marketing & Integrations",
+    rows: [
+      {
+        label: "Email Marketing Integration",
+        values: ["Basic", "Basic", "Advanced", "Advanced"],
+      },
+      {
+        label: "Zoho CRM Sync",
+        values: [false, true, true, true],
+      },
+      {
+        label: "Payment Gateways",
+        values: [false, false, true, true],
+      },
+      {
+        label: "Webhooks & API Access",
+        values: [false, false, false, true],
+      },
+      {
+        label: "Zapier Integration",
+        values: [false, true, true, true],
+      },
+    ],
+  },
+  {
+    id: "support_security",
+    title: "Support & Security",
+    rows: [
+      {
+        label: "24/7 Chat Support",
+        values: [false, true, true, true],
+      },
+      {
+        label: "Phone Support",
+        values: [false, false, false, true],
+      },
+      {
+        label: "99.9% Uptime SLA",
+        values: [false, true, true, true],
+      },
+      {
+        label: "GDPR Compliance",
+        values: [true, true, true, true],
+      },
+      {
+        label: "Team Accounts",
+        values: [false, false, true, true],
+      },
+    ],
+  },
+];

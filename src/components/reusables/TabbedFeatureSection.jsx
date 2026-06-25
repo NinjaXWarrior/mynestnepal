@@ -1,48 +1,6 @@
 "use client";
 import React, { useState, useEffect, useRef } from "react";
 
-/**
- * TabbedFeatureSection
- *
- * A fully reusable auto-playing tabbed feature showcase with a progress bar.
- *
- * Props
- * ─────────────────────────────────────────────────────────────────────────
- * @prop {Object[]}  features            – Array of feature objects (required)
- *   @prop {number|string} features[].id           – Unique key
- *   @prop {string}        features[].tabTitle      – Tab button label
- *   @prop {string}        features[].contentTitle  – Card heading
- *   @prop {string}        features[].description   – Card body text
- *   @prop {string}        features[].image         – Image src for the card
- *   @prop {string}        [features[].imageAlt]    – Alt text (falls back to contentTitle)
- *
- * @prop {number}    [autoplayDuration=5000]  – Ms before advancing to next tab
- * @prop {number}    [initialIndex=0]         – Which tab is active on mount
- * @prop {string}    [sectionTitle]           – Hero heading (supports JSX too)
- * @prop {string}    [sectionSubtitle]        – Hero subheading
- *
- * @prop {string}    [bgColor="#042f22"]         – Outer section background
- * @prop {string}    [cardBgColor="#031d17"]     – Inner card background
- * @prop {string}    [accentColor="#34d399"]     – Progress bar & active ring
- * @prop {string}    [className]                 – Extra classes on <section>
- * @prop {string}    [cardClassName]             – Extra classes on card container
- * @prop {string}    [titleClassName]            – Extra classes on content title
- * @prop {string}    [activeIconColor]           – Color for active tab icon
- * @prop {string}    [inactiveIconColor]         – Color for inactive tab icon
- *
- * @prop {boolean}   [showProgressBar=true]      – Show/hide progress bar
- * @prop {boolean}   [showCardTitle=true]        – Show/hide card title
- *
- * @prop {Function}  [onTabChange]   – Callback (index, feature) on tab change
- *
- * ─────────────────────────────────────────────────────────────────────────
- * Slot / render-prop overrides (optional)
- * @prop {Function}  [renderTabIcon]   – (isActive, feature, index) => ReactNode
- * @prop {Function}  [renderImage]     – (feature, isTransitioning) => ReactNode
- *                                       Replaces the default <img> block entirely.
- * ─────────────────────────────────────────────────────────────────────────
- */
-
 /* ─── Default icon renders ─── */
 const ActiveIcon = ({ color = "#40AD77" }) => (
   <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none">
@@ -69,6 +27,30 @@ const InactiveIcon = ({ color = "#90F89B" }) => (
   </svg>
 );
 
+/* ─── Mobile prev/next chevron ─── */
+const ChevronButton = ({ direction = "left", onClick }) => (
+  <button
+    type="button"
+    onClick={onClick}
+    aria-label={direction === "left" ? "Previous feature" : "Next feature"}
+    className="w-11 h-11 rounded-full flex items-center justify-center border border-white/15 bg-[#04221a] text-white shrink-0 transition-colors hover:bg-[#06301f] active:scale-95"
+  >
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="18"
+      height="18"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      {direction === "left" ? <path d="M15 18l-6-6 6-6" /> : <path d="M9 6l6 6-6 6" />}
+    </svg>
+  </button>
+);
+
 /* ─── Main component ─── */
 export default function TabbedFeatureSection({
   features = [],
@@ -89,19 +71,29 @@ export default function TabbedFeatureSection({
   onTabChange,
   renderTabIcon,
   renderImage,
-  titleColor="text-white!",
+  titleColor = "text-white!",
   subtitleClassName,
-  cardDescClassName
+  cardDescClassName,
 }) {
   const [activeIndex, setActiveIndex] = useState(
     Math.max(0, Math.min(initialIndex, features.length - 1))
   );
   const [progress, setProgress] = useState(0);
   const [isTransitioning, setIsTransitioning] = useState(false);
+  const [isMobile, setIsMobile] = useState(false);
 
   const intervalRef = useRef(null);
   const rafRef = useRef(null);
   const startTimeRef = useRef(null);
+
+  /* ─── Detect <sm screens (Tailwind's sm breakpoint is 640px) ─── */
+  useEffect(() => {
+    const mql = window.matchMedia("(max-width: 639px)");
+    const update = () => setIsMobile(mql.matches);
+    update();
+    mql.addEventListener("change", update);
+    return () => mql.removeEventListener("change", update);
+  }, []);
 
   /* ─── Timer helpers ─── */
   const clearTimers = () => {
@@ -137,10 +129,17 @@ export default function TabbedFeatureSection({
 
   useEffect(() => {
     if (features.length === 0) return;
+    // Stop the autoplay/progress animation entirely on mobile —
+    // navigation there is manual via the chevrons.
+    if (isMobile) {
+      clearTimers();
+      setProgress(0);
+      return;
+    }
     startProgress();
     return clearTimers;
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [activeIndex, features.length]);
+  }, [activeIndex, features.length, isMobile]);
 
   /* ─── Manual tab click ─── */
   const handleTabClick = (index) => {
@@ -154,6 +153,16 @@ export default function TabbedFeatureSection({
     }, 300);
   };
 
+  const handlePrev = () => {
+    const prevIndex = activeIndex === 0 ? features.length - 1 : activeIndex - 1;
+    handleTabClick(prevIndex);
+  };
+
+  const handleNext = () => {
+    const nextIndex = activeIndex === features.length - 1 ? 0 : activeIndex + 1;
+    handleTabClick(nextIndex);
+  };
+
   if (features.length === 0) return null;
 
   const current = features[activeIndex];
@@ -162,6 +171,12 @@ export default function TabbedFeatureSection({
   const defaultRenderTabIcon = (isActive) =>
     isActive ? <ActiveIcon color={activeIconColor} /> : <InactiveIcon color={inactiveIconColor} />;
 
+  const PlusCircleIcon = ({ color = "#90F89B" }) => (
+  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none">
+    <circle cx="12" cy="12" r="9.5" stroke={color} strokeWidth="1.5" />
+    <path d="M12 8v8M8 12h8" stroke={color} strokeWidth="1.5" strokeLinecap="round" />
+  </svg>
+);
   return (
     <section
       className={`min-h-screen text-white py-16 px-4 flex flex-col items-center justify-center rounded-2xl overflow-hidden ${className}`}
@@ -183,19 +198,19 @@ export default function TabbedFeatureSection({
         </div>
       )}
 
-      {/* ── Tabs ── */}
-      <div className="flex flex-wrap justify-center gap-3 mb-8">
+      {/* ── Tabs (sm and up) ── */}
+      <div className="hidden sm:flex flex-wrap justify-center gap-3 mb-8">
         {features.map((feature, index) => {
           const isActive = index === activeIndex;
           return (
             <button
               key={feature.id}
               onClick={() => handleTabClick(index)}
-              className={`px-5 py-2.5 rounded-full text-sm transition-all duration-300 flex items-center gap-2 border shadow-[0_2px_8px_rgba(0,0,0,0.08)]
+              className={`px-5 py-2.5 rounded-full text-sm sm:text-base transition-all duration-300 flex items-center gap-2 border shadow-[0_2px_8px_rgba(0,0,0,0.08)]
                 ${
                   isActive
                     ? "bg-white text-gray-900 border-white font-medium"
-                    : "bg-white text-gray-700 border-gray-200 font-medium hover:bg-gray-50"
+                    : "bg-[#065133] text-[#90F89B] border-none font-medium"
                 }`}
             >
               <span className="w-5 h-5 flex items-center justify-center shrink-0">
@@ -209,6 +224,18 @@ export default function TabbedFeatureSection({
         })}
       </div>
 
+    {/* ── Mobile switcher (<sm) ── */}
+<div className="flex sm:hidden items-center justify-center gap-4 mb-8 w-full px-2">
+  <ChevronButton direction="left" onClick={handlePrev} />
+  <div className="px-5 py-2.5 rounded-full text-sm transition-all duration-300 flex items-center gap-2 border-none bg-[#065133] text-[#90F89B] font-medium flex-1 justify-center min-w-0">
+    <span className="w-5 h-5 flex items-center justify-center shrink-0">
+      <PlusCircleIcon color={inactiveIconColor} />
+    </span>
+    <span className="truncate">{current.tabTitle}</span>
+  </div>
+  <ChevronButton direction="right" onClick={handleNext} />
+</div>
+
       {/* ── Card ── */}
       <div
         className={`w-full max-w-4xl border border-emerald-900/40 rounded-3xl p-8 md:p-10 ${cardClassName}`}
@@ -216,83 +243,57 @@ export default function TabbedFeatureSection({
       >
         <div className="max-w-2xl mx-auto">
           {/* Content title */}
-        {showCardTitle && (
-          <div className="pb-4">
-            <h3
-              className={`text-xl font-medium text-white tracking-wide transition-all duration-300 ${titleClassName} ${
-                isTransitioning ? "opacity-0 translate-y-1" : "opacity-100 translate-y-0"
-              }`}
-            >
-              {current.contentTitle}
-            </h3>
-          </div>
-        )}
+          {showCardTitle && (
+            <div className="pb-4">
+              <h3
+                className={`text-xl font-medium text-white tracking-wide transition-all duration-300 ${titleClassName} ${
+                  isTransitioning ? "opacity-0 translate-y-1" : "opacity-100 translate-y-0"
+                }`}
+              >
+                {current.contentTitle}
+              </h3>
+            </div>
+          )}
 
-        {/* Progress bar */}
-        {showProgressBar && (
-          <div className="relative w-full h-px bg-emerald-900/50 mb-6 overflow-hidden rounded-full">
-            <div
-              className="absolute left-0 top-0 h-full rounded-full"
-              style={{
-                width: `${progress}%`,
-                backgroundColor: accentColor,
-                transition: progress === 0 ? "none" : "width 0.05s linear",
-              }}
-            />
-          </div>
-        )}
+          {/* Progress bar — hidden on mobile since autoplay is off */}
+          {showProgressBar && (
+            <div className="relative w-full h-px bg-emerald-900/50 mb-6 overflow-hidden rounded-full hidden sm:block">
+              <div
+                className="absolute left-0 top-0 h-full rounded-full"
+                style={{
+                  width: `${progress}%`,
+                  backgroundColor: accentColor,
+                  transition: progress === 0 ? "none" : "width 0.05s linear",
+                }}
+              />
+            </div>
+          )}
 
-        {/* Description */}
-        <p
-          className={`text-lg md:text-lg text-white/90 max-w-2xl mb-10 leading-relaxed min-h-14 transition-all duration-300 ${
-            isTransitioning ? "opacity-0 translate-y-2" : "opacity-100 translate-y-0"
-          } ${cardDescClassName}`}
-        >
-          {current.description}
-        </p>
+          {/* Description */}
+          <p
+            className={`text-lg md:text-lg text-white/90 max-w-2xl mb-10 leading-relaxed min-h-14 transition-all duration-300 ${
+              isTransitioning ? "opacity-0 translate-y-2" : "opacity-100 translate-y-0"
+            } ${cardDescClassName}`}
+          >
+            {current.description}
+          </p>
 
-        {/* Image / custom render */}
-        {renderImage ? (
-          renderImage(current, isTransitioning)
-        ) : (
-          <div className="relative rounded-xl overflow-hidden  border-emerald-900/30 shadow-inner">
-            <img
-              src={current.image}
-              alt={current.imageAlt ?? current.contentTitle}
-              className={`w-full h-auto object-cover max-h-[500px] transition-all duration-500 ${
-                isTransitioning ? "opacity-0 scale-[1.01]" : "opacity-100 scale-100"
-              }`}
-            />
-          </div>
-        )}
+          {/* Image / custom render */}
+          {renderImage ? (
+            renderImage(current, isTransitioning)
+          ) : (
+            <div className="relative rounded-xl overflow-hidden border-emerald-900/30 shadow-inner">
+              <img
+                src={current.image}
+                alt={current.imageAlt ?? current.contentTitle}
+                className={`w-full h-auto object-cover max-h-[500px] transition-all duration-500 ${
+                  isTransitioning ? "opacity-0 scale-[1.01]" : "opacity-100 scale-100"
+                }`}
+              />
+            </div>
+          )}
         </div>
       </div>
     </section>
   );
 }
-
-/* ─────────────────────────────────────────────────────────────────────────
- * Usage example — drop this in any page:
- *
- * import TabbedFeatureSection from "@/components/TabbedFeatureSection";
- *
- * const AI_FEATURES = [
- *   {
- *     id: 1,
- *     tabTitle: "AI Agents",
- *     contentTitle: "AI for Workflows",
- *     description: "Deploy intelligent AI agents that proactively handle customer queries...",
- *     image: "/revamp/zoho/card.png",
- *   },
- *   // …more features
- * ];
- *
- * <TabbedFeatureSection
- *   features={AI_FEATURES}
- *   sectionTitle="Meaningful AI. Right where you need it."
- *   sectionSubtitle="Bigin includes a built-in intelligence layer — powered by Zia…"
- *   autoplayDuration={5000}
- *   initialIndex={0}
- *   onTabChange={(index, feature) => console.log("switched to", feature.tabTitle)}
- * />
- * ───────────────────────────────────────────────────────────────────────── */

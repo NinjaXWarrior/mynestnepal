@@ -9,12 +9,10 @@ export default function AllInOne() {
         {/* Left Column: Text Content */}
         <div className="lg:col-span-6 space-y-6 max-w-xl">
           <h2 className="text-4xl md:text-5xl font-bold tracking-tight text-[#0f172a] leading-tight">
-            All your customer information in one place
+ View All Customer Data in One Unified Screen
           </h2>
           <p className="text-lg md:text-xl text-[#334155] leading-relaxed">
-            Stop digging through spreadsheets for customer info. Bigin gives you a 
-            360° view so you can track every conversation, plan follow-ups, and stay 
-            on top of everything in one place.
+           Stop juggling scattered data. Bigin gives you a 360° view so you can track every conversation, plan follow-ups, and manage records from a single, organized workspace.
           </p>
         </div>
 

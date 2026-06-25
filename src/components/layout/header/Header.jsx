@@ -156,6 +156,7 @@ function Header({ desktopNavTextClassName, desktopNavHoverClassName }) {
   const isNordVPNPage = pathname ===
     "/nord-vpn-partner-in-nepal/" ||
     pathname === "/nord-vpn-in-nepal/" ||
+    pathname === "/zoho-bigin/" ||
     pathname === "/zoom-partner-in-nepal/";
   return (
     <div className="w-full z-[999]  py-3  top-0 header">
