@@ -51,14 +51,14 @@ export default function Workspace() {
         points={[
           {
             point:
-              "Stay protected even without internet connectivity",
+              "Stay protected even without any active internet networks.",
           },
           {
-            point: "Secure sensitive data on local devices",
+            point: "Secure your sensitive business data on all local devices",
           },
           {
             point:
-              "Control security without unwanted updates",
+              "Control system security without any unwanted updates.",
           },
 
         ]}
