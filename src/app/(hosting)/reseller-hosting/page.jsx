@@ -14,7 +14,7 @@ import DataCenter from "./components/DataCenter";
 import WebHosting from "../web-hosting/components/FeaturedApps";
 import NextHero from "./components/NextHero";
 import TopHeader from "@/components/TopHeader";
-import HostingGrid from "../web-hosting/components/GridSection";
+import HostingGrid from "./components/GridSection";
 // import WebHostingBenefit from "@/components/reusables/WebHostingBenefit";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),

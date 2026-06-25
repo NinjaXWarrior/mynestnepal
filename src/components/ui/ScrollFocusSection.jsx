@@ -221,7 +221,7 @@ export default function ScrollFocusSection({
       )}
 
       {/* Two-column layout */}
-      <div className="relative md:grid md:grid-cols-12 md:gap-10 lg:gap-16">
+      <div className="relative  md:grid md:grid-cols-12 md:gap-10 lg:gap-16">
         {/* Left: stacked focus sections */}
         <div className="md:col-span-6 flex flex-col">
           {/* Vertical timeline line */}

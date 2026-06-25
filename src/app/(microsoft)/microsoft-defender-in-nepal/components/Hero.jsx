@@ -52,7 +52,7 @@ export default function HeroSection() {
           <h1 className=" text-4xl font-extrabold tracking-tight text-slate-900 sm:text-5xl md:text-6xl">
 
             <span className="bg-linear-to-r from-blue-700 to-indigo-900 bg-clip-text text-transparent">
-              Microsoft Defender </span> in Nepal: <br className="hidden lg:block" /> Enterprise‑Grade Security for Your Business
+              Microsoft Defender </span> in Nepal: <br className="hidden lg:block" /> Advanced Security for Your Business
           </h1>
 
           {/* Subtitle */}

@@ -14,7 +14,7 @@ function NewHero() {
     const checkItems = [
     "Advanced DDoS Attack Protection",
     "High-Speed NVMe SSD Storage",
-    "99.99% Uptime Guarantee ",
+    "99.99% Reliable Uptime Guarantee ",
   ]
 
   return (
@@ -37,8 +37,7 @@ function NewHero() {
            
               <h1>Power Your Online Store with eCommerce Hosting in Nepal </h1>
               <p className="leading-tight lg:max-w-131.25 sm:leading-relaxed text-sm sm:text-lg pt-2.5 sm:pt-4.5 text-[#393939] text-left">
-Grow your online shop easily with powerful hosting tools built specifically for online businesses in Nepal
-              </p>
+ Grow your online shop easily with powerful hosting tools built specifically for online businesses in Nepal, backed by 24/7 local support from Nest Nepal.</p>
                             <ul className="list-disc mt-4 mb-2 space-y-1">
                {checkItems.map((item, index) => (
                 <li key={index} className="text-sm flex gap-2 items-center list-none sm:text-base lg:text-lg text-[#393939]">

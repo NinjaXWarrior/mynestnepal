@@ -9,22 +9,22 @@ const steps = [
     stepLabel: "Step 01",
     title: "Contact Us",
     content:
-      "Reach out to our team to discuss your website migration needs. We'll provide personalized guidance and assistance to help you get started.",
+      "Contact our team to discuss your website migration requirements. We’ll provide you with customized support and help you get started.",
     image: "/images/optimized/migration/image1.png",
     points: [
       {
         title: "Live Chat, Email, and More",
-        description: "Our team of expert is always just a message away.",
+        description: "Access our expert engineers via live chat, email, or phone support whenever you need help. ",
         icon: "/images/optimized/migration/step1.png",
       },
       {
         title: "Multi-Language Fluency",
-        description: "We make sure our support is smooth and effortless.",
+        description: "Receive technical assistance in the language you feel most comfortable using for clarity. ",
         icon: "/images/optimized/migration/step2.png",
       },
       {
         title: "No Long Waits Here",
-        description: "We boast an average response time of under 2 minutes.",
+        description: "Get the critical help you need right away with an average response time under 2 minutes. ",
         icon: "/images/optimized/migration/step3.png",
       },
     ],
@@ -38,17 +38,17 @@ const steps = [
     points: [
       {
         title: "Infrastructure Assessment",
-        description: "Your current setup is reviewed in-depth at first.",
+        description: "We analyze your existing environment to identify your needs and potential migration issues. ",
         icon: "/images/optimized/migration/step4.png",
       },
       {
         title: "Custom Migration Strategy",
-        description: "We plan every detail—so nothing is missed.",
+        description: "All migrations are customized to the needs of your website so you will have a smooth process. ",
         icon: "/images/optimized/migration/step5.png",
       },
       {
         title: "Pre-Migration Testing & Coordination",
-        description: "We test and fine-tune before moving for zero-disruption.",
+        description: "Our team carefully reviews and coordinates every setup phase to minimize downtime risks ",
         icon: "/images/optimized/migration/step6.png",
       },
     ],
@@ -57,23 +57,23 @@ const steps = [
     stepLabel: "Step 03",
     title: "Migration Process",
     content:
-      "Our team will take care of transferring your website's files, databases, and settings to our platform, ensuring everything is set up correctly.",
+      "Our team will handle the migration of your website files, databases and settings to our platform, making sure everything is configured properly.",
     image: "/images/optimized/migration/image3.png",
     points: [
       {
         title: "Full Data Transfer",
-        description: "We securely move your files, databases & settings.",
+        description: "We safely move all your website files, relational databases, and emails without any loss. ",
         icon: "/images/optimized/migration/step7.png",
       },
       {
-        title: "Clean Setup",
-        description: "100% configuration and optimization on the servers.",
+        title: "Clean Server Setup",
+        description: "Our team handles 100% of the backend configuration and core optimization on our platform.",
         icon: "/images/optimized/migration/step8.png",
       },
       {
-        title: "Smooth Launch",
+        title: "Smooth Platform Launch",
         description:
-          "We verify the site is live, functional and ready for traffic with no downtime.",
+          "We verify your site is fully live, functional, and ready for traffic with zero downtime. ",
         icon: "/images/optimized/migration/step9.png",
       },
     ],
@@ -82,23 +82,23 @@ const steps = [
     stepLabel: "Step 04",
     title: "Post Migration Support",
     content:
-      "Once the migration is complete, our support team will be on hand to assist with any questions or issues you may encounter. ",
+      "Once migration is complete, our support team will be available to assist with any questions or issues you may have",
     image: "/images/optimized/migration/image4.png",
     points: [
       {
         title: "Dedicated Support Access",
-        description: "Reach us via live chat or email anytime..",
+        description: "Reach out directly via active live chat or corporate ticketing systems at any hour of day.",
         icon: "/images/optimized/migration/step10.png",
       },
       {
         title: "Performance Checkups",
-        description: "We monitor your site post-migration as well.",
+        description: "We monitor your website speeds and server resource loads long after the launch is complete",
         icon: "/images/optimized/migration/step11.png",
       },
       {
         title: "Troubleshooting & Tweaks",
         description:
-          "Need help with domains, emails, or CMS setup? We’re on it—fast!",
+          "Get immediate expert assistance configuring custom domains, emails, or advanced CMS tweaks",
         icon: "/images/optimized/migration/step12.png",
       },
     ],

@@ -34,7 +34,7 @@ function NewHero() {
           <div className="xl:col-span-4 h-fit flex flex-col pt-4 sm:pt-8  ">
             <div className="lg:max-w-xl">
           
-              <h1>Python Hosting in Nepal - Build, Scale, and Grow Your Python Applications</h1>
+              <h1> Python Hosting in Nepal - Grow Your Web Projects</h1>
               <p className="leading-tight lg:max-w-131.25 sm:leading-relaxed text-sm sm:text-lg pt-2.5 sm:pt-4.5 text-[#393939] text-left">
                  Launch and manage your Python projects with reliable hosting in Nepal, built for speed, security, and stability with dedicated local support and easy NPR payments.
               </p>

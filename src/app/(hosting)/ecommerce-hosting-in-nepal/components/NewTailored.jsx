@@ -51,7 +51,7 @@ const NewTailored = () => {
     <div>
       <NewTailoredSolutions 
        features = {defaultFeatures}
-  heading = "Why Choose Nest Nepal for Reseller Hosting?"
+  heading = "Why Choose Nest Nepal for eCommerce Hosting?"
   subheading = "Build and grow your online storefront using advanced features, local assistance, and fully adaptable hosting packages."
 
   // Layout & style overrides

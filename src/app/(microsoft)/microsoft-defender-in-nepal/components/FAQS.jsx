@@ -10,7 +10,7 @@ const menuItem = [
   },
   {
     question:
-      ". Can Nest Nepal help with Microsoft Defender setup and configuration?",
+      "Can Nest Nepal help with Microsoft Defender setup and configuration?",
     answer: `Yes. Our team can assist with installation, policy configuration, device onboarding, and security best practices to ensure your organization gets the most from Microsoft Defender.`,
   },
   {

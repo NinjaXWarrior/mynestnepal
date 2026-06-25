@@ -4,10 +4,10 @@ import React from "react";
 
 
 const DataCenter = ({
-  sectionTitle = " Local Data Center for Better Performance",
+  sectionTitle = "Nepal-Based Data Centers for Faster Performance",
   sectionParagraphs = [
-    "Our local Nepal data centers eliminate latency and boost speeds for your Python applications. By hosting closer to your users, your apps respond faster, improving user experience and API performance.",
-    "Keep your data secure within national borders for full compliance. Powered by NVMe SSD storage, our infrastructure provides 99.99% uptime and seamless local experiences."
+    "Our local Nepal data centers eliminate network latency and boost loading speeds for your Python applications. By hosting closer to your users, your apps respond faster, improving user experience .",
+    "We run our server infrastructure in a secure data center in Nepal with high-speed NVMe SSD storage to provide a stable 99.99% uptime guarantee, ultra-low latency, and reliable performance online ."
   ],
 
 }) => {

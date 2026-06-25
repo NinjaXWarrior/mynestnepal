@@ -11,70 +11,61 @@ export default function HostingPlans() {
     {
       id: 1,
       icon: "/revamp/migrate/Background.png",
-      title: 'Drive impact with AI',
-      description: 'Boost collaboration through AI Companion, included at no additional cost.',
+      title: 'Web Hosting',
+      description: 'Fast, affordable, and highly reliable shared hosting plans built for small-to-mid websites',
     },
     {
       id: 2,
         icon: "/revamp/migrate/Background-1.png",
 
-      title: 'Improve meeting outcomes',
-      description: 'Increase meeting effectiveness with modern collaboration solutions and seamless workflows.',
+      title: 'Cloud Hosting',
+      description: 'Highly scalable server infrastructure providing peak speeds and strong uptime protection.',
     },
     {
       id: 3,
            icon: "/revamp/migrate/Background-2.png",
-      title: 'Work from anywhere',
-      description: 'Communicate and collaborate effortlessly across locations and devices.',
+      title: 'Wordpress Hosting  ',
+      description: 'Fully optimized speed setups featuring automatic core updates and managed protection.',
     },
     {
       id: 4,
       icon: "/revamp/migrate/Background-3.png",
-      title: 'Major broadcast networks',
-      description: 'Boost collaboration through AI Companion, included at no additional cost.',
+      title: 'eCommerce Hosting',
+      description: 'Secure, high-capacity shopping cart servers designed to drive massive online sales.',
     },
     {
       id: 5,
       icon: "/revamp/migrate/Background-4.png",
-      title: 'All-in-one platform',
-      description: 'Increase meeting effectiveness with modern collaboration solutions and seamless workflows.',
+      title: 'Node.js Hosting',
+      description: 'Specialized environments built specifically for fast, modern asynchronous frameworks.',
     },
     {
       id: 6,
       icon: "/revamp/migrate/Background-5.png",
-      title: 'All-in-one platform',
-      description: 'Communicate and collaborate effortlessly across locations and devices.',
+      title: 'Python Hosting',
+      description: 'Premium environment optimized to deploy complex Django and Flask applications smoothly',
     },
         {
       id: 7,
       icon: "/revamp/migrate/Background-6.png",
-      title: 'Drive impact with AI',
-      description: 'Communicate and collaborate effortlessly across locations and devices.',
+      title: 'Tomcat Hosting',
+      description: 'High-performance enterprise server instances tailored for your heavy Java app deployments',
     },
     {
         id: 8,
         icon: "/revamp/migrate/Group.png",
-        title: 'Improve meeting outcomes',
-        description: 'Communicate and collaborate effortlessly across locations and devices.',
-
-    },{
         id: 9,
         icon: "/revamp/migrate/Frame 2147232582.png",
-        title: 'Work from anywhere',
-        description: 'Communicate and collaborate effortlessly across locations and devices.',
+        title: 'Reseller Hosting',
+        description: 'White-label hosting packages built to let you launch your own independent hosting brand',
     },
     {
         id: 10,
         icon: "/revamp/migrate/10.png",
-        title: 'Major broadcast networks',
-        description: 'Communicate and collaborate effortlessly across locations and devices.',
+        title: 'VPS Hosting',
+        description: 'Dedicated virtual server resources providing full root access and complete configurations',
     },
-    {
-        id: 11,
-        icon: "/revamp/migrate/11.png",
-        title: 'All-in-one platform',
-        description: 'Communicate and collaborate effortlessly across locations and devices.',
-    }
+
   ];
 
   return (
@@ -87,10 +78,10 @@ export default function HostingPlans() {
         {/* Section Header */}
         <div className="mb-16">
           <span className="inline-block px-4 py-1.5 mb-5 text-xs font-semibold tracking-wider text-gray-800 bg-[#E7F2FF] rounded-full border border-gray-100">
-            BEGINNER? NO PROBLEM
+            Services
           </span>
           <h2 className="">
-            Hosting Plans
+             Our Hosting Plans
           </h2>
         </div>
 

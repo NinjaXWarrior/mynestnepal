@@ -5,42 +5,42 @@ const defaultFeatures = [
   {
     title: "Site Migration for Free",
     description:
-      "Are you considering moving your current Node.js site over here? Don’t worry, we’ll do that for you with no downtime at all.",
+      "Our technical team will migrate your existing Node.js site and databases over to our system with absolutely zero business downtime.",
     imageSrc: "/revamp/home/cloudhosting.png",
     altText: "Free migration chat and confirmation interface layout",
   },
   {
     title: "Payment Options for Locals",
     description:
-      "Use eSewa, Khalti, Fonepay, or transfer directly from your bank in NPR to pay for your Node.js hosting. You don’t need to pay any foreign fees or worry about hitting credit card limits.",
+      "Easily pay for your Node.js hosting in NPR using local digital wallets like eSewa, Khalti, Fonepay, or direct bank transfers now",
     imageSrc: "/revamp/home/cloudhosting.png",
     altText: "Server rack with speed and uptime indicators",
   },
   {
     title: "14-Day Money Back Guarantee",
     description:
-      "We promise to offer you a complete refund within 14 days in case we can’t provide a specific feature that you request.",
+      "We provide a full refund within 14 days if our platform fails to deliver any specific technical feature your Node.js application needs.",
     imageSrc: "/revamp/home/cloudhosting.png",
     altText: "Local payment partner gateways like eSewa, fonepay, and khalti",
   },
   {
     title: "On-Demand Resource Scaling",
     description:
-      "Need more CPU, RAM, or storage? Scale up instantly with a few clicks. No downtime, no migration, no stress.",
+      "Instantly scale up your server CPU cores, RAM allocations, and cloud storage capacity with a few simple clicks and zero downtime.",
     imageSrc: "/revamp/home/cloudhosting.png",
     altText: "Free migration chat and confirmation interface layout",
   },
   {
     title: "Automated Daily Backups",
     description:
-      "We back up your Node.js applications and databases every day but weekly on starter pack. One click is all it takes to restore anything you need",
+      "We run automated routine backups of your Node.js files, with a standard weekly option included on our basic hosting packages today",
     imageSrc: "/revamp/home/cloudhosting.png",
     altText: "Server rack with speed and uptime indicators",
   },
   {
     title: "24/7 Local Support",
     description:
-      "Our team is available for 24/7 local support. Whether you need help with deployment or debugging, we are always here to help.",
+      "Our experienced Nepal-based technical support team is continuously available via phone call, live chat, or ticket to help you debug.",
     imageSrc: "/revamp/home/cloudhosting.png",
     altText: "Local payment partner gateways like eSewa, fonepay, and khalti",
   },

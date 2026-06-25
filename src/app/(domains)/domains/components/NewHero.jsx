@@ -9,7 +9,7 @@ const NewHero = () => {
 
         {/* Main Header */}
         <h1 className="text-[36px] md:text-[48px] font-semibold text-[#1A1A1A] tracking-tight text-center mb-6">
-          Search for a domain name
+          Search for Your Domain Name
         </h1>
 
         {/* Pill-shaped Search Form */}
@@ -23,7 +23,7 @@ const NewHero = () => {
           <input
             type="text"
             name="query"
-            placeholder="Type the domain you want"
+            placeholder="Enter your domain name"
             className="w-full py-2.5 px-3 text-[14.5px] text-gray-700 placeholder-gray-400 border-none outline-none bg-transparent"
           />
           <div>
@@ -43,13 +43,13 @@ const NewHero = () => {
         {/* Mini Trust Badges Row */}
         <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-xs md:text-[13px] text-[#4A4A4A] font-medium mb-12">
           <span className="flex items-center gap-1.5">
-            <ShieldAlert className="w-4 h-4 text-gray-600" /> 1-year Free Domain Privacy
+            <ShieldAlert className="w-4 h-4 text-gray-600" /> Instant Registration	
           </span>
           <span className="flex items-center gap-1.5">
-            <ShieldCheck className="w-4 h-4 text-gray-600" /> 2-factor Authentication
+            <ShieldCheck className="w-4 h-4 text-gray-600" /> DNS Management
           </span>
           <span className="flex items-center gap-1.5">
-            <Headset className="w-4 h-4 text-gray-600" /> 24/7 Expert Support
+            <Headset className="w-4 h-4 text-gray-600" />  24/7 local support
           </span>
         </div>
 
@@ -67,11 +67,11 @@ const NewHero = () => {
                 %
               </div>
               <h2 className="text-[26px] md:text-[32px] text-white! font-semibold leading-tight tracking-tight ">
-                Register .com domain for only $0.01*/1st yr
+               Register .com domain for just Rs. 2500/year
               </h2>
             </div>
             <p className="text-[16px]  leading-relaxed mt-6 ">
-              *Applicable when you choose a 3-year term. Standard renewal rates apply after year one.*Applicable when you choose a 3-year term. Standard renewal rates apply after year one.
+             Secure your unique digital identity online with the most trusted global domain name extension. Launch your website instantly with easy local payments.
             </p>
           </div>
 
@@ -82,8 +82,8 @@ const NewHero = () => {
             }}
           >
             <div className="text-white z-10">
-              <h3 className="text-[32px] font-bold leading-none">15,000+</h3>
-              <p className="text-[16px]  mt-1">domains registered</p>
+              <h3 className="text-[32px] font-bold leading-none">10,000+</h3>
+              <p className="text-[16px]  mt-1">Domains Registered</p>
             </div>
 
             <div className="absolute inset-0 flex justify-end items-end " >
@@ -119,9 +119,9 @@ const NewHero = () => {
             </div>
 
             <div>
-              <h3 className="text-[24px] font-medium mb-2">Domain transfer</h3>
+              <h3 className="text-[24px] font-medium mb-2">Domain Transfer</h3>
               <p className="text-[16px] leading-relaxed ">
-                We made domain transfer easy - .com from $9.99. We made domain transfer easy - .com from $9.99
+               Move your website domain names to Nest Nepal easily with zero downtime and free local expert support.
               </p>
             </div>
           </div>

@@ -11,42 +11,42 @@ const defaultFeatures = [
   {
     title: "Free site Migration",
     description:
-      "Switching from traditional hosting or another cloud provider? We migrate your applications safely with minimal downtime.",
+      "We safely migrate your applications from traditional providers to our cloud platform with minimal business service downtime.",
     imageSrc: "/revamp/home/cloudhosting.png",
     altText: "Free migration chat and confirmation interface layout",
   },
   {
     title: " Local Payment Flexibility",
     description:
-      "Pay easily using eSewa, Khalti, Fonepay, or direct bank transfer in NPR without international payment barriers.",
+      "Easily pay for your cloud resources in NPR using eSewa, Khalti, Fonepay, or bank transfers without any international barriers",
     imageSrc: "/revamp/home/cloudhosting.png",
     altText: "Local payment partner gateways like eSewa, fonepay, and khalti",
   },
   {
     title: "14-Day Money Back Guarantee",
     description:
-      "Try our cloud hosting risk-free. If we fail to meet the committed service standards, you can request a full refund within 14 days",
+      "Try our cloud platform risk-free today and request a full refund within 14 days if our services do not meet your standards.",
     imageSrc: "/revamp/home/cloudhosting.png",
     altText: "",
   },
   {
     title: " Elastic Scalability on Demand",
     description:
-      "Scale your infrastructure instantly during traffic spikes or business growth without service interruption.",
+      "Scale your computing infrastructure instantly during heavy traffic spikes or business growth without any network disruptions.",
     imageSrc: "/revamp/home/cloudhosting.png",
     altText: "On demand resource scaling interface",
   },
   {
     title: " Automated Daily Backups",
     description:
-      "Your cloud environment is regularly backed up to ensure fast restoration and business continuity.",
+      "Our cloud system regularly backs up your entire server environment automatically to ensure fast data restoration anytime",
     imageSrc: "/revamp/home/cloudhosting.png",
     altText: "Automated daily backups interface",
   },
   {
     title: " 24/7 Local Support",
     description:
-      "Our local experts are always available to help with setup, optimization, debugging, and infrastructure management.",
+      "Our local support experts are continuously available to help your team with server setup, debugging, and management.",
     imageSrc: "/revamp/home/cloudhosting.png",
     altText: "24/7 local support interface",
   },

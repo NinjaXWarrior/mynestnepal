@@ -9,8 +9,8 @@ export default function WhyWork() {
             }}
         >
 
-            <h2 className="text-white!">Why Work With Nest Nepal ?</h2>
-            <p className="sm:text-xl text-white max-w-5xl mx-auto text-center mt-2">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Suscipit corrupti accusamus ullam molestiae deleniti repellat velit maxime cupiditate modi voluptate.</p>
+            <h2 className="text-white!">Why Choose Nest Nepal for Domain Registration?</h2>
+            <p className="sm:text-xl text-white max-w-5xl mx-auto text-center mt-2">Secure your unique web identity with our fast and trusted services.</p>
 
             <div className="mt-9 grid md:grid-cols-2 gap-10 p-6 lg:grid-cols-3">
                 {DATA.map((items, idx)=>(
@@ -34,23 +34,23 @@ export default function WhyWork() {
 
 const DATA = [
   {
-    title: "Free Migration",
+    title: "Instant Activation",
     description:
-      "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+      "Launch your website name immediately with our fully automated system that activates your new domain instantly. ",
     imageSrc: "/revamp/home/cloudhosting.png",
     altText: "Free migration chat and confirmation interface layout",
   },
   {
-    title: "NVMe SSD, Free SSL",
+    title: "Local Payment",
     description:
-      "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+      "Pay for your domain names easily using local payments, including eSewa, Khalti, FonePay, and bank transfer.",
     imageSrc: "/revamp/home/cloudhosting.png",
     altText: "Server rack with speed and uptime indicators",
   },
   {
-    title: "Local Payment",
+    title: "24/7 Local Support",
     description:
-      "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+      "Get immediate technical help from our friendly local expert support team through a phone call or live chat. ",
     imageSrc: "/revamp/home/cloudhosting.png",
     altText: "Local payment partner gateways like eSewa, fonepay, and khalti",
   },
