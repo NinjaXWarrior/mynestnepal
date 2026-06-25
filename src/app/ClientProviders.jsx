@@ -1,16 +1,18 @@
 "use client";
 
 import NextTopLoader from "nextjs-toploader";
-import { ToastContainer } from "react-toastify";
 import dynamic from "next/dynamic";
+
+const ToastContainer = dynamic(
+  () => import("react-toastify").then((m) => ({ default: m.ToastContainer })),
+  { ssr: false }
+);
 
 const SendToTop = dynamic(() => import("@/components/layout/SendToTop"), {
   ssr: false,
 });
 
-const OfferModal = dynamic(() => import("@/components/reusables/OfferModal"), {
-  ssr: false,
-});
+
 
 const Chatwoot = dynamic(() => import("./Chatwoot"), {
   ssr: false,
@@ -25,7 +27,7 @@ export default function ClientProviders() {
     <>
       <NextTopLoader color="#2563eb" height={3} showSpinner={false} />
 
-      <OfferModal />
+      {/* <OfferModal /> */}
       <SendToTop />
 
       {process.env.NODE_ENV === "production" && (

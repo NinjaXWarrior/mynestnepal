@@ -15,7 +15,7 @@ export default function Access() {
         activeTab={activeTab}
         setActiveTab={setActiveTab}
       />
-      <div className="bg-[#E3ECFF]"
+      <div 
         style={{
           background: "linear-gradient(0deg, #FFFFFF 0%, #EAF0FF 100%);"
 

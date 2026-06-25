@@ -20,28 +20,28 @@ const nextConfig = {
       },
     ];
   },
-  webpack: (config) => {
-    config.optimization.splitChunks = config.optimization.splitChunks || {};
-    if (typeof config.optimization.splitChunks === "object") {
-      config.optimization.splitChunks.minSize = 100_000;
-    }
-    return config;
+  devIndicators: false,
+  experimental: {
+    optimizePackageImports: [
+      "lucide-react",
+      "framer-motion",
+      "@radix-ui/react-accordion",
+      "@radix-ui/react-dropdown-menu",
+      "@radix-ui/react-navigation-menu",
+      "embla-carousel-react",
+    ],
   },
   images: {
     remotePatterns: [
       {
         protocol: "https",
         hostname: "imagedelivery.net",
-        // Allow all Cloudflare Image Delivery paths
       },
       {
         protocol:"https",
         hostname:"res.cloudinary.com"
       }
     ],
-  },
-  compiler: {
-    styledComponents: true,
   },
   trailingSlash: true,
   env: {

@@ -1,21 +1,18 @@
 
-import Header from "@/components/layout/header/Header";
-import { Suspense } from "react";
 import OurClient from "./components/OurClient";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 
-import TopHeader from "@/components/TopHeader";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
 import Ratings from "@/components/home/Ratings";
 import Why from "@/components/reusables/Why";
-import OurTeam from "./components/OutTeam";
 import AboutWeWork from "./components/AboutWeWork";
 import Banner from "./components/CTA";
 import Core from "./components/Core";
 import FAQS from "./components/FAQS";
 import Journey from "./components/Journey";
 import NextHero from "./components/NextHero";
+import OurTeam from "./components/OutTeam";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -41,9 +38,8 @@ export const metadata = {
 
 const About = () => {
   return (
-    <Suspense>
-      <TopHeader />
-      <Header />
+    <div>
+      
       <SEOScript />
       <SEOSchema />
       <NextHero />
@@ -61,7 +57,7 @@ const About = () => {
       <Why />
       <FAQS />
       
-    </Suspense>
+    </div>
   );
 };
 

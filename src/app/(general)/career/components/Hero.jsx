@@ -128,7 +128,7 @@ function DesktopHero() {
       className="flex w-full h-full min-h-[90vh] justify-center items-center overflow-hidden"
     >
       <motion.div
-        className="z-50 text-center space-y-4 flex flex-col items-center"
+        className="z-20 text-center space-y-4 flex flex-col items-center"
         initial={{ opacity: 0, y: 10 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.88, delay: 1.5 }}

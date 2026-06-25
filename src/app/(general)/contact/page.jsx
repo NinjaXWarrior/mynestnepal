@@ -1,15 +1,11 @@
-import Header from "@/components/layout/header/Header";
-import FAQS from "./components/FAQS";
 import Hero from "./components/Hero";
 
-import AboutStats from "@/components/home/AboutStats";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
 import TrustedBy from "@/components/home/TrustedBy";
-import ContactPlan from "./components/ContactPlan";
-import EmailSpecific from "./components/EmailSpecific";
-import TopHeader from "@/components/TopHeader";
 import Why from "@/components/reusables/Why";
 import AddressSection from "./components/Address";
+import ContactPlan from "./components/ContactPlan";
+import EmailSpecific from "./components/EmailSpecific";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
@@ -35,8 +31,6 @@ export const metadata = {
 export default async function page() {
   return (
     <>
-      <TopHeader />
-      <Header />
       <Hero />
       <TrustedBy />
       <ContactPlan />

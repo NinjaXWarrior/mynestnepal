@@ -6,7 +6,6 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useContext, useEffect, useState } from "react";
 import ClipLoader from "react-spinners/ClipLoader";
-import { toast } from "react-toastify";
 
 function NewHero() {
   const [isMobile, setIsMobile] = useState(false);
