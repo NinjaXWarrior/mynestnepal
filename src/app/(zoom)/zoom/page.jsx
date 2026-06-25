@@ -8,7 +8,7 @@ import TopHeader from '@/components/TopHeader'
 import { Suspense } from 'react'
 import FAQS from './components/FAQS'
 import FeatureFAQ from './components/FeatureFAQ'
-import HeroSection from './components/Hero'
+import Hero from './components/Hero'
 import HostingPlans from './components/Plans'
 import ZoomComparison from './components/ZoomComparison'
 import ZoomServicesSection from './components/ZoomFeatures'
@@ -17,25 +17,25 @@ import ZoomServicesSlider from './components/ZoomServicesSlider'
 import WorkspaceFeatures from './components/WorkspaceFeature'
 
 export const metadata = {
-  metadataBase: new URL("https://nestnepal.com/"),
+    metadataBase: new URL("https://nestnepal.com/"),
 
-  title: "Buy Zoom Pro License in Nepal | Secure Video Meetings ",
-  keywords:
-    "",
-  description:
-    "Get a Zoom License in Nepal. Buy Pro, Business, or Large Meeting plans with professional enterprise tools and 24/7 local support.",
-  alternates: {
-    canonical: "zoom/",
-  },
-
-  openGraph: {
     title: "Buy Zoom Pro License in Nepal | Secure Video Meetings ",
+    keywords:
+        "",
     description:
-      "Get a Zoom License in Nepal. Buy Pro, Business, or Large Meeting plans with professional enterprise tools and 24/7 local support.",
-    images:
-      "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
-    url: "zoom/",
-  },
+        "Get a Zoom License in Nepal. Buy Pro, Business, or Large Meeting plans with professional enterprise tools and 24/7 local support.",
+    alternates: {
+        canonical: "zoom/",
+    },
+
+    openGraph: {
+        title: "Buy Zoom Pro License in Nepal | Secure Video Meetings ",
+        description:
+            "Get a Zoom License in Nepal. Buy Pro, Business, or Large Meeting plans with professional enterprise tools and 24/7 local support.",
+        images:
+            "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
+        url: "zoom/",
+    },
 };
 
 export default function Page() {
@@ -44,7 +44,12 @@ export default function Page() {
             <GradientWrapper
                 gradientUrl={null}
                 customGradientStyle={{
-                    background: "linear-gradient(358deg, #FFF -53.78%, #FFF -20.69%, #E3E2FE -4.15%, #C7C5FD -0.84%, rgba(154, 103, 250, 0.60) 2.47%, rgba(96, 90, 210, 0.80) 15.71%, #264CAB 38.88%, #132864 62.04%, #00031D 124.57%, #00031D 277.14%)",
+                    background: `linear-gradient(0deg, #FFFFFF 0%, rgba(255, 255, 255, 0) 20%),
+                    radial-gradient(61.69% 61.69% at 50% 100%, #FFFFFF 0%, rgba(11, 92, 255, 0) 100%),
+    radial-gradient(101.75% 101.75% at 50% 79.94%, #0B5CFF 0%, rgba(11, 92, 255, 0) 100%),
+    linear-gradient(0deg, #00010C, #00010C)`,
+
+
                     minHeight: ""
                 }}
                 gradientClassName={"opacity-100"}
@@ -55,7 +60,7 @@ export default function Page() {
                     desktopNavTextClassName="text-white"
                     desktopNavHoverClassName="hover:text-white/80"
                 />
-                <HeroSection />
+                <Hero />
             </GradientWrapper>
             <TrustedBy showBorder={false} bgColor='bg-[#F8F9FA]' />
             <Suspense fallback={<div>Loading Plans...</div>}>
@@ -64,10 +69,9 @@ export default function Page() {
             <FeatureFAQ />
             <ZoomServicesSection />
             <GradientWrapper gradientUrl='https://res.cloudinary.com/dltfmxs9j/image/upload/v1782041560/Image_u2whz1.png' gradientClassName={"opacity-100"} whiteOverlay={false}>
-            <Suspense>
-
-                <ZoomComparison />
-            </Suspense>
+                <Suspense>
+                    <ZoomComparison />
+                </Suspense>
                 <ZoomMate />
                 <WorkspaceFeatures />
             </GradientWrapper>

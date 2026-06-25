@@ -1,7 +1,6 @@
 "use client";
 import Modal from "@/components/reusables/Modal";
 import HoverButton from "@/components/ui/HoverButton";
-import { ImageData } from "@/images/cloudinary";
 import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";

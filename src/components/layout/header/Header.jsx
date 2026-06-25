@@ -157,6 +157,7 @@ function Header({ desktopNavTextClassName, desktopNavHoverClassName }) {
     "/nord-vpn-partner-in-nepal/" ||
     pathname === "/nord-vpn-in-nepal/" ||
     pathname === "/zoho-bigin/" ||
+    pathname === "/zoom/" ||
     pathname === "/zoom-partner-in-nepal/";
   return (
     <div className="w-full z-[999]  py-3  top-0 header">

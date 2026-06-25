@@ -28,7 +28,7 @@ export default function TeamCollaboration() {
           "Work from anywhere using secure business email, online meetings, calling, and team chat on any device.",
         bgStyle: "bg-indigo-50/60",
         mediaType: "video",
-        mediaSrc: "/video/zoho/zoho_clip1.mp4",
+        mediaSrc: "/video/zoho/zoho_clip2.mp4",
       },
       {
         id: "Engagement",
@@ -37,7 +37,7 @@ export default function TeamCollaboration() {
           "Connect your whole company using live town halls, forum posts, shared events, and active peer recognition tools.",
         bgStyle: "bg-teal-50/60",
         mediaType: "video",
-        mediaSrc: "/video/zoho/zoho_clip1.mp4",
+        mediaSrc: "/video/zoho/zoho_clip3.mp4",
       },
     ],
   };

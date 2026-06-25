@@ -12,7 +12,7 @@
           //   babal: 1400,
           //   ultimate: 2400,
           // }}
-          featuredIndex={0}
+          featuredIndex={1}
           planInfo={ALL_PLANS.MICROSOFT_POWERBI}
           slugs={COMPARISON_SLUGS["microsoft-powerbi"]}
           sections={MICROSOFT_POWERBI_SECTIONS}

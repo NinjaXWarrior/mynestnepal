@@ -40,10 +40,6 @@ export const metadata = {
 
 const page = () => {
   return (
-<<<<<<< Updated upstream
-    <div className="bg-linear-to-b from-[#F5F0E5]/50 to-[#F5F0E5]/50">
-      <TopHeader bgColor="bg-linear-to-r from-[#1A326D] to-[#045DC3]" />
-=======
     <div className="bg-gradient-to-b from-[#F5F0E5]/50 to-[#F5F0E5]/50">
       <TopHeader bgColor="bg-gradient-to-r from-[#1A326D] to-[#045DC3]" />
       <Header />
@@ -55,7 +51,6 @@ const page = () => {
       <FeatureAccordian />
       <UseCases />
       <Suspense>
-
       <ComparisonPlansTable />
       </Suspense>
       <PowerBiCTA />
