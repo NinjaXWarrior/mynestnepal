@@ -26,14 +26,14 @@ function NewHero() {
         />
       </Suspense>
 
-      <div className="relative   overflow-hidden lg:overflow-visible  mb-12 lg:mb-0">
+      <div className="relative   overflow-hidden lg:overflow-visible  mb-12 lg:mb-8">
         <div className="absolute hero-box left-[-10%] top-1/2 -translate-y-1/2"></div>
 
         <div className="container grid lg:grid-cols-2 xl:grid-cols-10 gap-10 2xl:gap-10 items-center ">
           <div className="xl:col-span-4 h-fit flex flex-col pt-4 sm:pt-8  ">
             <div className="lg:max-w-xl">
              
-              <h1>WordPress Hosting in Nepal - Managed & Optimized for Performance</h1>
+              <h1>WordPress Hosting in Nepal -  Optimized for Performance</h1>
               <p className="leading-tight lg:max-w-131.25 sm:leading-relaxed text-sm sm:text-lg pt-2.5 sm:pt-4.5 text-[#393939] text-left">
                 Grow your online presence with WordPress hosting in Nepal, featuring high-speed NVMe SSD performance, automatic updates, and 24/7 local support.
               </p>
@@ -114,11 +114,11 @@ function NewHero() {
 
 
               <Image
-                width={1290}
-                height={987}
-                src="/revamp/web-hosting/hero.webp"
+                width={700}
+                height={587}
+                src="/revamp/wordpress/wordpress.webp"
                 alt="Illustration of a woman showcasing web hosting services"
-                className="object-contain h-[85%] xl:h-full xl:object-cover relative z-15"
+                className=" relative z-15"
                 priority
                 loading="eager"
                 fetchPriority="high"
