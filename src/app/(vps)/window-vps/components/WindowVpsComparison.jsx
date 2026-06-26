@@ -35,7 +35,7 @@ const SECTIONS = [
     rows: [
       { label: "Bandwidth", values: ["20 TB", "20 TB", "20 TB", "20 TB"] },
       { label: "Dedicated IP", values: [true, true, true, true] },
-      { label: "1 GBPS Network", values: [true, true, true, true] },
+      { label: "1 Gbps Network", values: [true, true, true, true] },
     ],
   },
   {

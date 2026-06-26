@@ -160,7 +160,7 @@ export const WEB_HOSTING_SECTIONS = [
         values: [true, true, true, true],
       },
       {
-        label: "99.99% Uptime Guarantee",
+        label: "99.9% Uptime Guarantee",
         values: [true, true, true, true],
       },
       {

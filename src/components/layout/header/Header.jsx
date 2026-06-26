@@ -146,7 +146,7 @@ function Header({ desktopNavTextClassName, desktopNavHoverClassName }) {
       height: 200,
     },
     default: {
-      src: "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ea7085ec-6936-4b54-5dea-b2139c6a7000/public",
+      src: "https://res.cloudinary.com/dltfmxs9j/image/upload/v1782462595/Nest-Nepal-Title-dark-1080x216_1_1_rw3gzb.png",
       alt: "Nest Nepal Logo",
       width: 191,
       height: 25,
@@ -167,7 +167,7 @@ function Header({ desktopNavTextClassName, desktopNavHoverClassName }) {
               src={
                 isNordVPNPage
                   ? "/revamp/logo.png"
-                  : "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/4c2f68d4-02fc-4d38-3a34-e48555ecbb00/public"
+                  : "https://res.cloudinary.com/dltfmxs9j/image/upload/v1782462595/Nest-Nepal-Title-dark-1080x216_1_1_rw3gzb.png"
               }
               width={50}
               height={10}

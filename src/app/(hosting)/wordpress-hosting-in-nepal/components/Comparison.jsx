@@ -51,7 +51,7 @@ const SECTIONS = [
     rows: [
       { label: "Free SSL Certificate",          values: [true, true, true, true]                     },
       { label: "Free Website Migration",        values: [true, true, true, true]                     },
-      { label: "24/7 Uptime & 99.99% Uptime",   values: [true, true, true, true]                     },
+      { label: "24/7 Uptime & 99.9% Uptime",   values: [true, true, true, true]                     },
       { label: "Data Center",                   values: ["Single", "Single", "Multiple", "Multiple"] },
       { label: "Free .COM/.NET/.ORG Domain",    values: [false, false, true, true]                   },
     ],

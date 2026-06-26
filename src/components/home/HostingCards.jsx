@@ -9,28 +9,28 @@ const hostingData = [
         description: 'Build and grow your site with our fast & reliable hosting.',
         buttonText: 'VIEW PLANS',
         altText: 'Cloud hosting dashboard preview',
-        video:"/video/home/web_hosting_en.webm"
+        video:"https://res.cloudinary.com/dltfmxs9j/video/upload/v1782462870/web_hosting_en_jzhbx8.webm"
     },
     {
         title: 'Ecommerce Hosting',
         description: 'Build your online store easily and start selling within hours.',
         buttonText: 'TRY FREE',
         altText: 'Ecommerce store product layout preview',
-        video:"/video/home/online_store_en.webm"
+        video:"https://res.cloudinary.com/dltfmxs9j/video/upload/v1782463154/online_store_en_mbdwz0.webm"
     },
     {
         title: 'Wordpress Hosting',
         description: 'Build your online store easily and start selling within hours.',
         buttonText: 'TRY FREE',
         altText: 'WordPress admin dashboard preview',
-        video:"/video/home/wordpress_hosting_en.webm"
+        video:"https://res.cloudinary.com/dltfmxs9j/video/upload/v1782462870/wordpress_hosting_en_bf9ccx.webm"
     },
     {
         title: 'Reseller Hosting',
         description: 'Build your online store easily and start selling within hours.',
         buttonText: 'TRY FREE',
         altText: 'Reseller interface and management preview',
-        video:"/video/home/email_marketing.webm"
+        video:"https://res.cloudinary.com/dltfmxs9j/video/upload/v1782462870/reseller_x1ymn7.webm"
     },
 ];
 

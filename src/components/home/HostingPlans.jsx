@@ -597,7 +597,7 @@ const cloudRamro = [
     bg: "",
   },
   {
-    feature: "<b>99.99%</b> Uptime Guarantee",
+    feature: "<b>99.9%</b> Uptime Guarantee",
     bg: "",
   },
   {
@@ -670,7 +670,7 @@ const cloudThikka = [
     bg: "",
   },
   {
-    feature: "<b>99.99%</b> Uptime Guarantee",
+    feature: "<b>99.9%</b> Uptime Guarantee",
     bg: "",
   },
   {
@@ -740,7 +740,7 @@ const cloudBabaal = [
     bg: "",
   },
   {
-    feature: "<b>99.99%</b> Uptime Guarantee",
+    feature: "<b>99.9%</b> Uptime Guarantee",
     bg: "",
   },
 
@@ -823,7 +823,7 @@ const cloudMazzako = [
     bg: "",
   },
   {
-    feature: "<b>99.99%</b> Uptime Guarantee",
+    feature: "<b>99.9%</b> Uptime Guarantee",
     bg: "",
   },
 

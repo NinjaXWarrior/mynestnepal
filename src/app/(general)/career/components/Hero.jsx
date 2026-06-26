@@ -6,11 +6,12 @@ import HoverButton from "@/components/ui/HoverButton"
 import Floating, { FloatingElement } from "../../about/components/ParallexFloating"
 
 const images = [
-  { url: "/revamp/about/one.webp",   alt: "Nest Nepal team" },
-  { url: "/revamp/about/two.webp",   alt: "Team collaboration" },
+  { url: "https://res.cloudinary.com/dltfmxs9j/image/upload/v1782462378/rfmp0oow5amkmsojrdn9_gtksds.webp",   alt: "Nest Nepal team" },
+  { url: "https://res.cloudinary.com/dltfmxs9j/image/upload/v1782462393/wgp04uconwvcoyyetcpz_j97ynf.webp", 
+      alt: "Team collaboration" },
   { url: "/revamp/about/three.webp", alt: "Our office" },
   { url: "/revamp/about/four.webp",  alt: "Team member" },
-  { url: "/revamp/about/five.webp",  alt: "Team event" },
+  { url: "https://res.cloudinary.com/dltfmxs9j/image/upload/v1782462378/t1wo5holpkjawylhvij9_dqkcab.webp",  alt: "Team event" },
   { url: "/revamp/about/six.webp",   alt: "Workspace" },
   { url: "/revamp/about/two.webp",   alt: "Team gathering" },
   { url: "/revamp/about/two.webp",   alt: "Office life" },

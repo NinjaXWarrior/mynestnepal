@@ -13,7 +13,7 @@ const AMD_BASE_FEATURES = [
   "<b>Linux</b> Operating Systems",
   "<b>VPS</b> Management Interface",
   "<b>1 Dedicated</b> IP",
-  "<b>1 GBPS</b> Network",
+  "<b>1 Gbps</b> Network",
   "<b>20 TB</b> Bandwidth",
 ];
 

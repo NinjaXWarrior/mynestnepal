@@ -8,7 +8,7 @@ const SEOScript = () => {
         "@context": "http://schema.org/",
         "@type": "Product","name": "Wordpress Hosting in Nepal",
         "image": "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ea7085ec-6936-4b54-5dea-b2139c6a7000/public",
-        "description": "Nest Nepal offers cheap & optimized wordpress cloud hosting in Nepal that is faster than ever included with free domain name, SSL & 99.99% guaranteed uptime.",
+        "description": "Nest Nepal offers cheap & optimized wordpress cloud hosting in Nepal that is faster than ever included with free domain name, SSL & 99.9% guaranteed uptime.",
         "sku": "Wordpress Hosting",
         "brand": { "@type": "Brand", "name": "Nest Nepal" },
         "review": {

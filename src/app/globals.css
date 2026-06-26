@@ -448,3 +448,7 @@ background: #242424;
     filter: blur(100px);
     opacity: 0.4;
 }
+
+.primary-gradient {
+    @apply bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)];
+}

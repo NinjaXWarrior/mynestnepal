@@ -22,12 +22,38 @@ export default function OurTeam() {
       })),
     },
     {
-      title: 'Front-End Department',
-      members: Array.from({ length: 4 }, (_, i) => ({
-        id: `frontend-${i}`,
-        name: 'Brad Pitt',
-        role: 'Sales Lead',
-      })),
+      title: 'Development Department',
+      members: [
+        {
+          id:1,
+          name:"Surendra Upreti",
+          role:"Front-End Developer",
+          imageSrc:"https://res.cloudinary.com/dltfmxs9j/image/upload/v1782465148/WhatsApp_Image_2026-06-26_at_14.55.13_sifp5y.jpg"
+        },
+        {
+          id:2,
+          name:"Nikhil Limbu",
+          role:"Front-End Intern",
+          imageSrc:"https://res.cloudinary.com/dltfmxs9j/image/upload/v1782465143/WhatsApp_Image_2026-06-26_at_14.55.13_1_yg0ebk.jpg"
+        },
+        {
+          id:3,
+          name:"Basant Bhatt",
+          role:"Front-End Intern",
+          imageSrc:"https://res.cloudinary.com/dltfmxs9j/image/upload/v1782465143/WhatsApp_Image_2026-06-26_at_14.55.12_1_pi2c4j.jpg"
+        },
+        
+        {
+          id:4,
+          name:"Prashant Joshi",
+          role:"SEO Executive",
+          imageSrc:"https://res.cloudinary.com/dltfmxs9j/image/upload/v1782465146/WhatsApp_Image_2026-06-26_at_14.55.05_2_elipkf.jpg"
+
+        },
+        {
+
+        }
+      ]
     },
     {
       title: 'Tech Department',
@@ -83,7 +109,7 @@ export default function OurTeam() {
                     <h3 className="text-xl sm:text-2xl font-semibold text-gray-900 leading-tight">
                       {member.name}
                     </h3>
-                    <p className=" text-xl sm:text-2xl font-normal text-gray-500">
+                    <p className=" text-xl sm:text-xl font-normal text-gray-500">
                       {member.role}
                     </p>
                   </div>

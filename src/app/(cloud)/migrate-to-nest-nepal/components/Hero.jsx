@@ -1,7 +1,6 @@
 "use client";
 import "@/components/home/Home.css";
 import HoverButton from "@/components/ui/HoverButton";
-import HeroData from "@/data/home.json";
 import dynamic from "next/dynamic";
 import Image from "next/image";
 import { Suspense, useState } from "react";
@@ -81,16 +80,16 @@ function NewHero() {
             </div>
           </div>
 
-          <div className="overflow-hidden xl:col-span-6 xl:min-h-110  relative flex justify-center items-center">
+          <div className=" xl:col-span-6 xl:min-h-110  relative flex justify-center items-center">
             <div className="flex relative justify-center items-center 2xl:items-start  h-fit w-full">
 
 
               <Image
                 width={700}
                 height={800}
-                src="/revamp/migrate/hero.webp"
+                src="https://res.cloudinary.com/dltfmxs9j/image/upload/v1782462445/Group_1171275366_rhsrxn.webp"
                 alt="Illustration of a woman showcasing web hosting services"
-                className="object-contain drop-shadow h-[85%] xl:h-full xl:object-contain  relative z-15"
+                className="object-contain drop-shadow-2xl h-[85%] xl:h-full xl:object-contain  relative z-15"
                 priority
                 loading="eager"
                 fetchPriority="high"

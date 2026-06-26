@@ -257,7 +257,7 @@ function Footer() {
         <section className="container mt-4 pb-6 md:pb-10 lg:pb-14 grid gap-6 lg:grid-cols-2">
           <Link href="/">
             <img
-              src="/images/optimized/footer/footerl_logo.png"
+              src="https://res.cloudinary.com/dltfmxs9j/image/upload/v1782462567/Nest-Nepal-Title-dark-1080x216_1_rlripi.png"
               alt="Nest Nepal logo"
               className="w-64 h-auto object-contain"
               loading="lazy"

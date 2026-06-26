@@ -1,7 +1,6 @@
 "use client";
 import "@/components/home/Home.css";
 import HoverButton from "@/components/ui/HoverButton";
-import HeroData from "@/data/home.json";
 import dynamic from "next/dynamic";
 import Image from "next/image";
 import { Suspense, useState } from "react";
@@ -28,7 +27,7 @@ function NewHero() {
         />
       </Suspense>
 
-      <div className="relative   overflow-hidden lg:overflow-visible  mb-12 lg:mb-0">
+      <div className="relative   overflow-hidden lg:overflow-visible  mb-12 lg:mb-6">
         <div className="absolute hero-box left-[-10%] top-1/2 -translate-y-1/2"></div>
 
         <div className="container grid lg:grid-cols-2 xl:grid-cols-10 gap-10 2xl:gap-10 items-center ">
@@ -118,7 +117,7 @@ function NewHero() {
               <Image
                 width={1290}
                 height={987}
-                src="/revamp/web-hosting/webhosting.webp"
+                src="https://res.cloudinary.com/dltfmxs9j/image/upload/v1782461713/Frame-2147233196.png_vb4kn4.webp"
                 alt="Illustration of a woman showcasing web hosting services"
                 className="object-contain h-[85%] xl:h-full xl:object-cover relative z-15"
                 priority

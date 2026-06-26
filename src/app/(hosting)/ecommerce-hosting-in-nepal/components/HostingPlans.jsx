@@ -75,7 +75,7 @@ const PLANS = [
       "<b>Global</b> Data Center",
       "<b>NVMe</b> SSD Storage",
       "<b>IPv4 &amp; IPv6</b> Support",
-      "<b>99.99%</b> Uptime Guarantee",
+      "<b>99.9%</b> Uptime Guarantee",
       "<b>DDoS</b> Protection",
       "<b>High Speed</b> Connectivity",
       "<b>Free</b> Website Migration",
