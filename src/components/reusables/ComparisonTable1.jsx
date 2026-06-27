@@ -2,7 +2,7 @@
 
 import { ChevronDown, ChevronLeft, ChevronRight } from "lucide-react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import { useEffect, useRef, useState } from "react";
+import { Suspense, useEffect, useRef, useState } from "react";
 import whmcsData from "../../../data/whmcs.json";
 
 function cn(...inputs) {
@@ -384,6 +384,9 @@ export default function ComparisonTable1({
 
     return (
         <div className={`container pt-4  lg:pt-8 pb-5 ${containerClassName}`} id="comparePlans">
+            <Suspense>
+
+            
             <div className="mx-auto">
                 <div className="w-full relative">
                     {/* ── Title ── */}
@@ -750,6 +753,8 @@ export default function ComparisonTable1({
                     </div>
                 </div>
             </div>
+
+            </Suspense>
         </div>
     );
 }

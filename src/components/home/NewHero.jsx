@@ -17,10 +17,8 @@ function NewHero() {
     <>
       <Suspense fallback={null}>
         <Modal
-          isModalOpen={isModalOpen}
-          setIsModalOpen={setIsModalOpen}
-          activeTab={activeTab}
-          setActiveTab={setActiveTab}
+          isOpen={isModalOpen}
+          onClose={() => setIsModalOpen(false)}
         />
       </Suspense>
 

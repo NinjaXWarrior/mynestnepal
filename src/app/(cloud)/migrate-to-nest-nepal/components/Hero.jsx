@@ -5,10 +5,12 @@ import dynamic from "next/dynamic";
 import Image from "next/image";
 import { Suspense, useState } from "react";
 const Modal = dynamic(() => import("@/components/reusables/Modal"), { ssr: false });
+const Migration = dynamic(() => import("./Migrate"), { ssr: false });
 
 function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [activeTab, setActiveTab] = useState("web-hosting");
+  const [isMigrateOpen, setIsMigrateOpen] = useState(false);
 
   return (
     <>
@@ -19,6 +21,10 @@ function NewHero() {
           activeTab={activeTab}
           setActiveTab={setActiveTab}
         />
+      </Suspense>
+
+      <Suspense fallback={null}>
+        <Migration isOpen={isMigrateOpen} onClose={() => setIsMigrateOpen(false)} />
       </Suspense>
 
       <div className="relative   overflow-hidden lg:overflow-visible  mb-12 lg:mb-6 xl:pt-4">
@@ -57,10 +63,10 @@ function NewHero() {
                 }
               >
                 <HoverButton
-                  href="#plans"
-                  aria-label="View available web hosting plans"
+                  aria-label="Get started with migration"
                   className="rounded-lg bg-linear-to-br! from-[#1A326D] to-[#045DC3] text-white"
                   variant="default"
+                  onClick={() => setIsMigrateOpen(true)}
                 >
                 Get Started
                 </HoverButton>

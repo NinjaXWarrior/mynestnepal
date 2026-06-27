@@ -50,6 +50,7 @@ const page = () => {
       <Ratings />
       <HostingPlans />
       <TailoredSolutions/>
+      
       <Comparision />
        <DataCenter />
       <HostingGrid/>

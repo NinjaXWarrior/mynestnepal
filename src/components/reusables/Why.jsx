@@ -16,7 +16,7 @@ const Why = ({
   const [knowledgebaseSearch, setKnowledgebaseSearch] = useState("");
 
   return (
-    <div className={`container  sm:p-8 lg:p-10 mb-12 md:mb-12  ${containerClass}`}>
+    <div className={`container  sm:p-8 lg:p-10 mb-12 md:mb-1  ${containerClass}`}>
 
       <div className="relative w-full  py-8 rounded-3xl sm:min-h-75 md:min-h-112.5 lg:min-h-100 2xl:min-h-105 py-7 md:py-10 lg:py-12 overflow-hidden px-4 content-start sm:content-center bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] sm:bg-transparent ">
         <Image
