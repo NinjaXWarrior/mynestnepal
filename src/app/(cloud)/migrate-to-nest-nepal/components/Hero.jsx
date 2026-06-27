@@ -9,17 +9,14 @@ const Migration = dynamic(() => import("./Migrate"), { ssr: false });
 
 function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
-  const [activeTab, setActiveTab] = useState("web-hosting");
   const [isMigrateOpen, setIsMigrateOpen] = useState(false);
 
   return (
     <>
       <Suspense fallback={null}>
         <Modal
-          isModalOpen={isModalOpen}
-          setIsModalOpen={setIsModalOpen}
-          activeTab={activeTab}
-          setActiveTab={setActiveTab}
+          isOpen={isModalOpen}
+          onClose={() => setIsModalOpen(false)}
         />
       </Suspense>
 

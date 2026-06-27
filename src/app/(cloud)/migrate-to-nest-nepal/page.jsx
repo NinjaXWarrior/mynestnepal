@@ -1,17 +1,16 @@
-import FAQS from "./components/FAQS";
-import NewHero from "./components/Hero";
-import SEOSchema from "./components/SEOSchema";
-import SEOScript from "./components/SEOScript";
-import Header from "@/components/layout/header/Header";
-import TailoredSolutions from "./components/TailoredSolutions";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
 import Ratings from "@/components/home/Ratings";
 import TrustedBy from "@/components/home/TrustedBy";
+import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
-import HowToMigrate from "./components/HowToMigrate";
-import HostingPlans from "./components/HostingPlansGrid";
 import TopHeader from "@/components/TopHeader";
-import Migration from "./components/Migrate";
+import FAQS from "./components/FAQS";
+import NewHero from "./components/Hero";
+import HostingPlans from "./components/HostingPlansGrid";
+import HowToMigrate from "./components/HowToMigrate";
+import SEOSchema from "./components/SEOSchema";
+import SEOScript from "./components/SEOScript";
+import TailoredSolutions from "./components/TailoredSolutions";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
