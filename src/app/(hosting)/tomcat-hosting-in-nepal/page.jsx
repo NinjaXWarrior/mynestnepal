@@ -13,6 +13,7 @@ import HostingPlans from "./components/HostingPlans";
 import NewHero from "./components/NewHero";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
+import { Suspense } from "react";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -48,7 +49,10 @@ export default async function page() {
       <Ratings />
       <HostingPlans />
       <TailoredSolutions />
+      <Suspense>
+
       <Comparison />
+      </Suspense>
       <DataCenter />
       <HostingGrid />
       <PeoplesChoice
