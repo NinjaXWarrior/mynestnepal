@@ -17,12 +17,10 @@ function NewHero() {
   return (
     <>
       <Suspense fallback={null}>
-        <Modal
-          isModalOpen={isModalOpen}
-          setIsModalOpen={setIsModalOpen}
-          activeTab={activeTab}
-          setActiveTab={setActiveTab}
-        />
+               <Modal
+                isOpen={isModalOpen}
+                onClose={() => setIsModalOpen(false)}
+              />
       </Suspense>
 
       <div className="relative   overflow-hidden lg:overflow-visible  mb-12 ">

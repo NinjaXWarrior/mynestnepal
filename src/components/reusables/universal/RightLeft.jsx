@@ -19,12 +19,10 @@ function RightLeft(props) {
       style={props.style ? props.style : null}
     >
       <Suspense fallback={null}>
-        <Modal
-          isModalOpen={isModalOpen}
-          setIsModalOpen={setIsModalOpen}
-          activeTab={activeTab}
-          setActiveTab={setActiveTab}
-        />
+               <Modal
+                isOpen={isModalOpen}
+                onClose={() => setIsModalOpen(false)}
+              />
       </Suspense>
       <div className=" grid lg:grid-cols-2 justify-around gap-8 lg:items-center h-full w-full">
 

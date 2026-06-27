@@ -6,16 +6,16 @@ import { useState } from "react";
 
 
 const initialDomainData= [
-  { extension: ".com", firstYear: "$0.01", secondYear: "$19.99/yr", thirdYear: "$9.99" },
-  { extension: ".tech", firstYear: "$6.99", secondYear: "$63.99/yr", thirdYear: "$53.99" },
-  { extension: ".xyz", firstYear: "$0.99", secondYear: "$18.99/yr", thirdYear: "$13.99" },
-  { extension: ".shop", firstYear: "$0.99", secondYear: "$34.99/yr", thirdYear: "$27.99" },
-  { extension: ".org", firstYear: "$8.99", secondYear: "$17.99/yr", thirdYear: "$12.99" },
-  { extension: ".online", firstYear: "$0.99", secondYear: "$35.99/yr", thirdYear: "$30.99" },
-  { extension: ".pro", firstYear: "$2.99", secondYear: "$28.99/yr", thirdYear: "$20.99" },
-  { extension: ".store", firstYear: "$0.99", secondYear: "$54.99/yr", thirdYear: "$46.99" },
-  { extension: ".space", firstYear: "$0.99", secondYear: "$32.99/yr", thirdYear: "$27.99" },
-  { extension: ".site", firstYear: "$0.99", secondYear: "$38.99/yr", thirdYear: "$32.99" },
+  { extension: ".com", firstYear: "Rs. 0.01", secondYear: "Rs. 19.99/yr", thirdYear: "Rs. 9.99" },
+  { extension: ".tech", firstYear: "Rs. 6.99", secondYear: "Rs. 63.99/yr", thirdYear: "Rs. 53.99" },
+  { extension: ".xyz", firstYear: "Rs. 0.99", secondYear: "Rs. 18.99/yr", thirdYear: "Rs. 13.99" },
+  { extension: ".shop", firstYear: "Rs. 0.99", secondYear: "Rs. 34.99/yr", thirdYear: "Rs. 27.99" },
+  { extension: ".org", firstYear: "Rs. 8.99", secondYear: "Rs. 17.99/yr", thirdYear: "Rs. 12.99" },
+  { extension: ".online", firstYear: "Rs. 0.99", secondYear: "Rs. 35.99/yr", thirdYear: "Rs. 30.99" },
+  { extension: ".pro", firstYear: "Rs. 2.99", secondYear: "Rs. 28.99/yr", thirdYear: "Rs. 20.99" },
+  { extension: ".store", firstYear: "Rs. 0.99", secondYear: "Rs. 54.99/yr", thirdYear: "Rs. 46.99" },
+  { extension: ".space", firstYear: "Rs. 0.99", secondYear: "Rs. 32.99/yr", thirdYear: "Rs. 27.99" },
+  { extension: ".site", firstYear: "Rs. 0.99", secondYear: "Rs. 38.99/yr", thirdYear: "Rs. 32.99" },
 ];
 
 function CompareDomainPrices() {
