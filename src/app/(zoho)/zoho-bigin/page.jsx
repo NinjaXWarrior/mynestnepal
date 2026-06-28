@@ -4,6 +4,7 @@ import PeoplesChoice from "@/components/home/PeoplesChoice";
 import TrustedBy from "@/components/home/TrustedBy";
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
+import { Suspense } from "react";
 import AllInOne from "./components/AllInOne";
 import ZohoComparison from "./components/BiginComparison";
 import FAQS from "./components/FAQS";
@@ -14,7 +15,6 @@ import MeaningfulAiSection from "./components/MeaningfulAiSection";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import WhyLtsc from "./components/ZohoFeatures";
-import LightRays from "@/components/reusables/LightRays";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -48,17 +48,7 @@ function page() {
         whiteOverlay={false}
       >
         <div className="relative z-20">
-          <div className="absolute inset-0 overflow-hidden pointer-events-none">
-            <LightRays
-              raysOrigin="top-left"
-              raysColor="#ffffff"
-              raysSpeed={1}
-              lightSpread={0.8}
-              rayLength={1.5}
-              followMouse={false}
-              className="w-full h-full"
-            />
-          </div>
+        
           <TopHeader
             bgColor=""
             textColor="#fff"
@@ -79,7 +69,10 @@ function page() {
       </div>
       <WhyLtsc />
       <AllInOne />
+      <Suspense>
+
       <ZohoComparison />
+      </Suspense>
       <FeatureCards />
       <MeaningfulAiSection />
       <PeoplesChoice padding="py-16" bgImage="/revamp/zoho/trustedbg.svg" />

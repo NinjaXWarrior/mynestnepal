@@ -13,7 +13,7 @@ import Hero from "./components/Hero";
 import HostingPlans from "./components/HostingPlans";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
-import HostingGrid from "../web-hosting/components/GridSection";
+import HostingGrid from "./components/GridSection";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),

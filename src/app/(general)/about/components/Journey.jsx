@@ -122,12 +122,12 @@ export default function Journey() {
               className="hidden lg:block absolute left-0 top-3 bottom-3 w-px bg-linear-to-b from-transparent via-gray-300 to-transparent"
             />
 
-            <div className="space-y-16 sm:space-y-24 lg:space-y-36">
+            <div className="space-y-12 sm:space-y-24 lg:space-y-36">
               {solutions.map((item, index) => (
                 <div
                   key={item.id}
                   ref={(el) => (sectionRefs.current[index] = el)}
-                  className="relative lg:pl-20"
+                  className="relative flex flex-col-reverse gap-6 sm:block lg:pl-20"
                 >
                   {/* Step circle — desktop only */}
                   <div
@@ -138,7 +138,7 @@ export default function Journey() {
                   </div>
 
                   {/* Inline image — mobile & tablet only */}
-                  <div className="lg:hidden mb-5 rounded-xl overflow-hidden shadow-md aspect-4/3">
+                  <div className="lg:hidden mb-5 rounded-xl overflow-hidden  aspect-4/3">
                     <Image
                       src={item.image}
                       width={800}

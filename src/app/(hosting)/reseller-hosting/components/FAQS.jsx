@@ -8,8 +8,8 @@ const menuItem = [
     answer: `CageFS operates as a virtualized file system encapsulating each client account to stop cross-site malware transmission and block unauthorized directory file system access`,
   },
   {
-    question: "What is Web Host Manager?",
-    answer: `Web Host Manager represents an administrative control panel utilized to partition bulk storage space, establish server resource limits, and configure individual client packages`,
+    question: "Why choose reseller hosting from Nest Nepal?",
+    answer: `We provide white-label control panels, local payment options, and 24/7 expert support to help you launch and grow your own hosting business smoothly without any issues.`,
   },
   {
     question:

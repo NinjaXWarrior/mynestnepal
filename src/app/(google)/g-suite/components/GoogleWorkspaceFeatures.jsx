@@ -74,22 +74,22 @@ export default function GoogleWorkspaceFeatures() {
         <div className=" flex flex-col items-center justify-center p-6 pt-10 sm:pt-12 lg:pt-16 text-gray-800">
 
             {/* Header */}
-            <h2 className="mb-12 max-w-2xl text-center mx-auto">
+            <h2 className="mb-4 md:mb-12 max-w-2xl text-center mx-auto">
               Premium Workspace Tools and Features
             </h2>
 
             {/* Main Container */}
-            <div className="w-full max-w-7xl px-4 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div className="w-full max-w-7xl sm:px-4 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
 
                 {/* Left Side: Dynamic Mockup Presentation */}
-                <div className="lg:col-span-7 flex justify-center relative min-h">
+                <div className="lg:col-span-7 flex justify-center relative ">
 
                     <Image
                         height={1200}
                         width={1200}
                         src={activeFeature.image}
                         alt="Workspace presentation"
-                        className="w-full h-80 2xl:h-100 object-contain object-center"
+                        className="w-full sm:h-80 2xl:h-100 object-contain object-center"
                     />
 
 

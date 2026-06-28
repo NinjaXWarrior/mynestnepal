@@ -109,7 +109,7 @@ export default function ApplicationJourney() {
             </div>
           ))}
         </div>
-        <div className="lg:sticky col-span-2 lg:col-span-1 top-5 h-fit rounded-2xl space-y-4 p-4 xl:p-6 text-white w-full! bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)]">
+        <div className="lg:sticky col-span-2 lg:col-span-1 top-5 h-fit rounded-2xl space-y-4 p-8 sm:p-6 text-white w-full! bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)]">
           <h3 className="text-[20px] font-bold">Stay Updated on Openings</h3>
 
           <p>Don't worry if you don't see the perfect role for you right now. Be sure to follow Nest Nepal on LinkedIn and you'll see all our roles as they go live!</p>

@@ -3,7 +3,7 @@ import NewHero from "./components/Hero";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import Header from "@/components/layout/header/Header";
-import TailoredSolutions from "@/components/home/NewTailoredSolutions";
+import TailoredSolutions from "./components/TailoredSolutions";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
 import Ratings from "@/components/home/Ratings";
 import TrustedBy from "@/components/home/TrustedBy";

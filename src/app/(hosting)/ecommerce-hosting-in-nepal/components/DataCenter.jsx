@@ -7,7 +7,7 @@ const DataCenter = ({
   sectionTitle = "Local Data Center for Better Performance",
   sectionParagraphs = [
     "Hosting e-commerce servers directly with Nest Nepal in Nepal ensures near-instant checkout speeds for buyers. Because data does not travel outside the country, payment processing times drop to just a few milliseconds.",
-    "Direct connection to domestic internet exchanges ensures all platform traffic stays securely within Nepal. This infrastructure guarantees superior website uptime, consistent system stability, and lightning-fast search catalog loading as your online business scales."
+    "Direct connection to domestic internet exchanges ensures all platform traffic stays securely within Nepal. This guarantees superior website uptime, consistent stability, and lightning-fast search catalog loading as your online business scales."
   ],
 
 }) => {

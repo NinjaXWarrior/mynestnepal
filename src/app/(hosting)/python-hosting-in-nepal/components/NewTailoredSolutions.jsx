@@ -11,7 +11,7 @@ const defaultFeatures = [
   {
     title: "Free site Migration",
     description:
-      "Our expert team transfers your existing Python applications, databases, and files with zero downtime. We handle everything so you don't have to worry about a thing.",
+      "Our expert team transfers your existing Python applications, databases, and files with zero downtime, handling everything so you will have peace of mind.",
     imageSrc: "/revamp/home/cloudhosting.png",
     altText: "Free migration chat and confirmation interface layout",
   },

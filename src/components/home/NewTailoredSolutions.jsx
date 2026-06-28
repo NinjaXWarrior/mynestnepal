@@ -69,7 +69,7 @@ const FeatureCard = memo(function FeatureCard({
 
 
       {/* Text content */}
-      <div className="mb-5 p-6 text-black">
+      <div className="sm:mb-5 p-6 text-black">
         <h3 className="text-xl font-semibold tracking-wide mb-2">
           {feature.title}
         </h3>
@@ -174,7 +174,7 @@ export default function TailoredSolutions({
         style={{ zIndex: 10, isolation: "isolate" }}
       >
         {/* Header */}
-        <div className="max-w-3xl w-full text-center mb-12 flex flex-col items-center">
+        <div className="max-w-3xl w-full text-center mb-5 sm:mb-12 flex flex-col items-center">
           <h2 className="text-3xl sm:text-4xl lg:text-[42px] font-bold tracking-tight mb-4 text-white!">
             {heading}
           </h2>

@@ -5,7 +5,6 @@ import TrustedBy from "@/components/home/TrustedBy";
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
 import DataCenter from "./components/DataCenter";
-import WebHosting from "../web-hosting/components/FeaturedApps";
 import Comparision from "./components/Comparision";
 import FAQS from "./components/FAQS";
 import Hero from "./components/Hero";
@@ -13,7 +12,7 @@ import HostingPlans from "./components/HostingPlans";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import TopHeader from "@/components/TopHeader";
-import HostingGrid from "../web-hosting/components/GridSection";
+import HostingGrid from "./components/GridSection";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),

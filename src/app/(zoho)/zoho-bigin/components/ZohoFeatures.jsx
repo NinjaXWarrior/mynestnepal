@@ -41,21 +41,7 @@ const ZohoFeatures = ({
   // Custom background component with LightRays
   const customBackground = customBg ? (
     <div className="absolute zoho-hero-gradient inset-0 z-10 pointer-events-none">
-      <LightRays
-        raysOrigin="top-center"
-        raysColor="#169C5D"
-        raysSpeed={1}
-        lightSpread={0.4}
-        rayLength={4}
-        followMouse={true}
-        mouseInfluence={0.1}
-        noiseAmount={0}
-        distortion={0.1}
-        className="custom-rays"
-        pulsating={false}
-        fadeDistance={0.6}
-        saturation={1}
-      />
+      
     </div>
   ) : null;
 

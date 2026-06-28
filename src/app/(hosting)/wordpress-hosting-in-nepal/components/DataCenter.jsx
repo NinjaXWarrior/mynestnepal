@@ -6,8 +6,8 @@ import React from "react";
 const DataCenter = ({
   sectionTitle = "Nepal-Based Data Centers for Faster Performance",
   sectionParagraphs = [
-    "Host your WordPress website on servers located right here in Nepal. Local data centers mean faster loading speeds for Nepali visitors, lower latency, and better SEO performance.",
-    "Enjoy reliable performance with 99.99% uptime and disaster recovery. Your data stays within Nepal, ensuring compliance with local regulations and faster response times."
+    "Host your WordPress website on servers located in a Nepal-based data center. Shorter network routes help reduce latency and deliver faster loading speeds for visitors throughout Nepal and nearby.",
+    "Enjoy reliable performance with 99.99% uptime and automated data recovery loops. Our advanced cloud infrastructure ensures unmetered bandwidth, modern caching, and consistently faster page response times."
   ],
 
 }) => {

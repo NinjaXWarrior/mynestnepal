@@ -1,17 +1,13 @@
 import PeoplesChoice from '@/components/home/PeoplesChoice'
 import TrustedBy from '@/components/home/TrustedBy'
-import Header from '@/components/layout/header/Header'
-import WhyPromote from './components/Affiliate'
+import Why from '@/components/reusables/Why'
+import AffiliateMarketingSection from './components/AffiliateMarketing'
+import AffiliateAssets from './components/AffiliateSection'
 import FAQ from './components/FAQS'
+import NestAffiliateSection from './components/ForWho'
 import Hero from './components/Hero'
 import SEOSchema from './components/SEOSchema'
 import StepsSection from './components/StepsSection'
-import Workspace from './components/Workspace'
-import TopHeader from '@/components/TopHeader'
-import Why from '@/components/reusables/Why'
-import NestAffiliateSection from './components/ForWho'
-import AffiliateMarketingSection from './components/AffiliateMarketing'
-import AffiliateAssets from './components/AffiliateSection'
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -38,8 +34,6 @@ export const metadata = {
 const page = () => {
   return (
     <div>
-      <TopHeader/>
-      <Header />
       <SEOSchema />
       <Hero />
       <TrustedBy />

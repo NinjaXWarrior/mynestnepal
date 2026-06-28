@@ -6,47 +6,47 @@ const SERVICES_DATA = [
   {
     "icon": "/revamp/microsoft-defender/service2.svg",
     "title": "Endpoint Detection & Response (EDR)",
-    "description": "Real‑time behaviour monitoring, automated alert prioritisation, and deep investigation tools to uncover hidden attacks."
+    "description": "Real-time behavior tracking, automated alert rankings, and deep tools to find and stop hidden cyber attacks instantly."
   },
   {
     "icon": "/revamp/microsoft-defender/service11.svg",
     "title": "Automated Investigation & Remediation",
-    "description": "Self‑healing endpoints that contain and remove threats without manual intervention - saving your IT team hours."
+    "description": "Self-healing systems that contain and remove network threats without manual work, saving your IT team precious hours."
   },
   {
     "icon": "/revamp/microsoft-defender/service12.svg",
     "title": "Cross‑Platform Coverage",
-    "description": "Protect Windows, macOS, Linux, Android, and iOS from a single console."
+    "description": "Protect all Windows, macOS, Linux, Android, and iOS devices from a single, unified administrative security console."
   },
   {
     "icon": "/revamp/microsoft-defender/service5.svg",
     "title": "Identity & Access Management",
-    "description": "Integrate with Microsoft Entra ID to enforce conditional access and multi‑factor authentication."
+    "description": "Integrate with Microsoft Entra ID to enforce smart conditional access rules and secure multi-factor authentication."
   },
   {
     "icon": "/revamp/microsoft-defender/service16.svg",
     "title": "Vulnerability Management",
-    "description": "Discover, assess, and prioritize security gaps. Patch what matters first based on real-world exploit risk."
+    "description": "Discover, assess, and prioritize security gaps to patch critical software bugs first based on real-world threat risks."
   },
   {
     "icon": "/revamp/microsoft-defender/service1.svg",
     "title": "Threat Intelligence Integration",
-    "description": "Leverages global Microsoft threat data to detect emerging attacks faster and improve detection accuracy."
+    "description": "Leverages global Microsoft threat data networks to detect emerging attacks faster and improve asset detection trends."
   },
   {
     "icon": "/revamp/microsoft-defender/service13.svg",
     "title": "Cloud Security Posture Management",
-    "description": "Continuously monitors cloud workloads and configurations to identify misconfigurations and reduce attack surface."
+    "description": "Continuously monitors active cloud workloads and system setups to find misconfigurations and reduce attack surfaces."
   },
   {
     "icon": "/revamp/microsoft-defender/service14.svg",
     "title": "Centralized Security Dashboard",
-    "description": "Unified security view across endpoints, identities, emails, and cloud apps for simplified monitoring and control."
+    "description": "Unified security views across all endpoints, identities, emails, and cloud applications for simple everyday control."
   },
   {
     "icon": "/revamp/microsoft-defender/service15.svg",
     "title": "Advanced Email & Phishing Protection",
-    "description": " Blocks malicious emails, phishing attempts, and unsafe attachments before they reach users."
+    "description": "Blocks malicious incoming emails, phishing scams, and unsafe file attachments before they ever reach your daily users."
   },
 ];
 

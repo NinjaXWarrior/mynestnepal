@@ -58,10 +58,10 @@ function NewDomainNames() {
         {/* Header Section */}
         <div className="flex mb-16 flex-col justify-center items-center text-center text-white">
           <h2 className="text-3xl md:text-[40px] font-semibold tracking-tight mb-3 text-white!">
-            Choose from the most popular domains
-          </h2>
+           Choose The Most Popular Domain Extension
+           </h2>
           <p className="font-light text-base md:text-lg opacity-90 max-w-2xl">
-            we drive business growth with reliable hosting, email, and security solutions.
+Whether you’re starting something new or expanding your brand, the right extension sets expectations and builds trust.
           </p>
         </div>
 
@@ -100,7 +100,7 @@ function NewDomainNames() {
                   variant="pricing"
                   className=" bg-[#1A4391] hover:bg-[#123475] text-white py-3 rounded-lg font-medium text-sm transition-colors text-center block mb-4"
                 >
-                  Check availability
+                  Get Now 
                 </Button>
 
                 {/* Inline Renewal & Saving Footer */}
@@ -150,7 +150,7 @@ function NewDomainNames() {
                   variant="pricing"
                   className="w-full bg-[#1A4391] hover:bg-[#123475] text-white py-3 rounded-lg font-medium text-sm transition-colors text-center block mb-4"
                 >
-                  Check availability
+                 Get Now 
                 </Button>
 
                 <p className="text-[#707070] text-[13px]">

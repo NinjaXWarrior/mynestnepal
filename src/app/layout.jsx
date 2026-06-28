@@ -1,9 +1,6 @@
-import "react-toastify/dist/ReactToastify.css";
 import "./globals.css";
-
 import { helvetica } from "@/components/font/helvetica";
 import Footer from "@/components/layout/footer";
-import AdContext from "@/context/AdContext";
 import NavbarMenuContext from "@/context/NavbarMenuContext";
 import WhoisContext from "@/context/WhoisContext";
 import Script from "next/script";
@@ -84,7 +81,7 @@ export default function RootLayout({ children }) {
         {/* <OfferContext> */}
           {/* <OfferBar /> */}
           <WhoisContext>
-            <AdContext>
+            {/* <AdContext> */}
               <NavbarMenuContext>
                 <ClientProviders />
                 <main>
@@ -92,7 +89,7 @@ export default function RootLayout({ children }) {
                   <Footer />
                </main>           
                   </NavbarMenuContext>
-            </AdContext>
+            {/* </AdContext> */}
           </WhoisContext>
         {/* </OfferContext> */}
         </>

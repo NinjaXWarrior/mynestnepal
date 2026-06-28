@@ -8,7 +8,7 @@ import PeoplesChoice from "@/components/home/PeoplesChoice";
 import Ratings from "@/components/home/Ratings";
 import TrustedBy from "@/components/home/TrustedBy";
 import Header from "@/components/layout/header/Header";
-import HostingGrid from "../web-hosting/components/GridSection";
+import HostingGrid from "./components/GridSection";
 import Comparision from "./components/Comparison";
 import DataCenter from "./components/DataCenter";
 import TailoredSolutions from "./components/NewTailoredSolutions";

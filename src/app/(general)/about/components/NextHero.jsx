@@ -201,7 +201,7 @@ export default function HeroSection() {
                     key={slide.id}
                     className="min-w-0 flex-[0_0_88%] sm:flex-[0_0_70%] md:flex-[0_0_56%] lg:flex-[0_0_25%] flex items-end"
                   >
-                    <div className={`relative overflow-hidden w-full ${idx % 2 === 0 ? "h-[45vh] lg:h-[50vh]" : "h-[25vh] lg:h-[40vh]"}`}>
+                    <div className={`relative overflow-hidden w-full ${idx % 2 === 0 ? "h-[45vh] lg:h-[50vh]" : "h-[40vh] lg:h-[40vh]"}`}>
                       <img
                         src={slide.src}
                         alt={slide.alt}

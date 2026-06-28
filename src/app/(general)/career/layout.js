@@ -5,11 +5,7 @@ import TopHeader from "@/components/TopHeader";
 const Layout = ({ children }) => {
   return (
     <div>
-      
-      <TopHeader />
-      <Header />
       {children}
-      
     </div>
   );
 };

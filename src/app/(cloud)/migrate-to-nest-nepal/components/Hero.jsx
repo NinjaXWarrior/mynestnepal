@@ -29,45 +29,29 @@ function NewHero() {
           <div className="xl:col-span-4 h-fit flex flex-col pt-4 sm:pt-8  ">
             <div className="lg:max-w-xl">
               <span className="home-badge  font-medium px-3 py-1 rounded-full flex w-fit mb-4">
-                {HeroData.hero.badge}
+               Migration
               </span>
-              <h1>{HeroData.hero.title}</h1>
+              <h1>Migrate Your Website to Nest Nepal with Smoother Transition</h1>
               <p className="leading-tight lg:max-w-131.25 sm:leading-relaxed text-sm sm:text-lg pt-2.5 sm:pt-4.5 text-[#393939] text-left">
-                {HeroData.hero.description}
+                Transfers your files, emails, and databases smoothly, and our technical team handles the entire migration process with zero downtime, optimal server tuning, and reliable 24/7 local support.
               </p>
-              <div className="py-4">
-                <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 sm:gap-6">
-                  <div className="space-y-2 w-fit">
-                    <div className="relative ">
-                      <p
-                        className={
-                          "text-sm sm:text-base lg:text-lg leading-5 sm:leading-6 tracking-wide  "
-                        }
-                      >
-                        Starting At
-                      </p>
-                    </div>
-
-                    <div className="relative flex items-baseline gap-1 sm:gap-2">
-                      <div className="shine-bg absolute -top-2 sm:-top-3 right-8 sm:right-9 text-white font-bold text-[10px] sm:text-xs px-1.5 sm:px-2.5 py-0.5 sm:py-1.5 rounded-full shadow-md z-[1]">
-                        70% OFF
-                      </div>
-                      <p className="text-3xl sm:text-4xl lg:text-5xl font-bold">
-                        Rs 90
-                      </p>
-                      <div className={"flex items-end "}>
-                        <span className="text-sm sm:text-lg">
-                          /mo{" "}
-                          <span className="text-[10px] sm:text-xs">
-                            {" "}
-                            (Triennially)
-                          </span>
-                        </span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
+                {/* Checkbox List Features */}
+            <div className="mt-4 space-y-2 text-sm sm:text-base text-[#1a1a1a]">
+              <div className="flex items-center gap-2">
+                <span className="text-[#3160F0] font-bold">✓</span>
+                <p>Free SSL certificate reconfiguration </p>
               </div>
+              <div className="flex items-center gap-2">
+                <span className="text-[#3160F0] font-bold">✓</span>
+                <p>Zero-Downtime Migration & Launch</p>
+              </div>
+              <div className="flex items-center gap-2">
+                <span className="text-[#3160F0] font-bold">✓</span>
+                <p>Post-Migration Performance Tuning</p>
+
+              </div>
+            </div>
+              
               <div
                 className={
                   "flex flex-row gap-4 text-center  font-semibold text-base mt-3 items-center justify-start"
@@ -79,7 +63,7 @@ function NewHero() {
                   className="rounded-lg bg-linear-to-br! from-[#1A326D] to-[#045DC3] text-white"
                   variant="default"
                 >
-                  View Plans
+                Get Started
                 </HoverButton>
                 <HoverButton
                   aria-label="Get a service quotation"
@@ -87,7 +71,7 @@ function NewHero() {
                   className=" bg-[#D4E1FF] rounded-md! text-[#1D1D1D]! border-0! sm:w-auto"
                   onClick={() => setIsModalOpen(true)}
                 >
-                  Get a Quote
+                  Get a Quotation
                   <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <path d="M2 14L12 4M12 14V4H2" stroke="#1E1E1E" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" />
                   </svg>
@@ -104,7 +88,7 @@ function NewHero() {
               <Image
                 width={700}
                 height={800}
-                src="/revamp/migrate/newhero.webp"
+                src="/revamp/migrate/hero.webp"
                 alt="Illustration of a woman showcasing web hosting services"
                 className="object-contain drop-shadow h-[85%] xl:h-full xl:object-contain  relative z-15"
                 priority

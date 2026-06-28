@@ -49,7 +49,7 @@ export default function CoreValues() {
 
         {/* Main Section Header */}
         <div className="text-center">
-          <h2 className="font-medium!">
+          <h2 className="">
             Our Core Values
           </h2>
         </div>

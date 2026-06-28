@@ -114,6 +114,6 @@ export const helvetica = localFont({
     },
   ],
   variable: "--font-helvetica",
-  fallback: ["system-ui", "sans-serif"],
+  fallback: ["system-ui"],
   display: "swap",
 });

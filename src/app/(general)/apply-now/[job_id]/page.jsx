@@ -1,6 +1,4 @@
-import React from "react";
 import Hero from "./components/Hero";
-import Header from "@/components/layout/header/Header";
 
 
 export const metadata = {
@@ -28,7 +26,6 @@ export const metadata = {
 const ApplyNow = ({ params }) => {
   return (
     <>
-      <Header />
       <Hero job_id={params.job_id} />
       
     </>

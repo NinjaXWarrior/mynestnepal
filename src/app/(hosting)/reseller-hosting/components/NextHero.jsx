@@ -11,9 +11,9 @@ function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [activeTab, setActiveTab] = useState("web-hosting");
   const checkItems = [
-    "Unlimited Bandwidth",
-    "Free SSL Certificate",
-    "24/7 Customer Support",
+    "Advanced CageFS Protection ",
+    "Powerful cPanel & WHM Access ",
+    "Easy Account Management ",
   ]
   return (
     <>
@@ -35,7 +35,7 @@ function NewHero() {
               
               <h1>Best Reseller Hosting in Nepal with WHM & cPanel</h1>
               <p className="leading-tight lg:max-w-131.25 sm:leading-relaxed text-sm sm:text-lg pt-2.5 sm:pt-4.5 text-[#393939] text-left">
-                Launch your own web hosting brand with premium reseller hosting in Nepal, featuring high-speed NVMe SSD performance, complete white-label control, and 24/7 local support. 
+ Launch your own web hosting brand with premium reseller hosting in Nepal, featuring high-speed NVMe SSD performance, complete white-label control, and 24/7 local support from Nest Nepal.
 
               </p>
                             <ul className="list-disc mt-4 mb-2 space-y-1">

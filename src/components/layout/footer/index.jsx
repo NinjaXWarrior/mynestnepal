@@ -246,6 +246,7 @@ const legalLinks = [
 ];
 
 function Footer() {
+  const currentYear = new Date().getFullYear();
   return (
     <footer
       className="w-full text-gray-300 py-6 md:py-10 lg:py-10 relative  overflow-x-clip bg-cover md:rounded-t-xl bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)]"
@@ -344,9 +345,9 @@ function Footer() {
               <p className="text-base">Payment Gateways</p>
 
               <div className="flex items-center gap-2 mt-4">
-                {["/temp/paymentfirst.png", "/temp/payment0.png", "/temp/payment1.png", "/temp/payment2.png", "/temp/payment3.png", "/temp/payment4.png"].map((src) => (
+                {["/temp/paymentfirst.png", "/temp/payment0.png", "/temp/payment1.png", "/temp/payment2.png", "/temp/payment3.png", "/temp/payment4.png"].map((src, idx) => (
                   <Image
-                    src={src}
+                  key={idx}
                     height={40}
                     width={60}
                     alt="accepted payments"
@@ -400,7 +401,7 @@ function Footer() {
 
           <div className="lg:col-span-10 flex gap-4 items-center flex-wrap justify-between">
             <p className="text-left leading-[160%] tracking-[0.3px]">
-              © 2004-2026 Nest Nepal – Launch, grow, and succeed online, supported by AI that puts the power in your hands.
+              © 2018-{currentYear} Nest Nepal – Launch, grow, and succeed online, supported by AI that puts the power in your hands.
             </p>
 
             <p>Prices are listed without VAT</p>
