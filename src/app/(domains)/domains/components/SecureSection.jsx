@@ -44,7 +44,7 @@ const SecureSection = () => {
         title={"How to Register a .np Domain for Free in Nepal?"}
         content1={
           "Registering a local .np domain in Nepal is completely free of charge and helps establish a strong local online presence. Mercantile Communications is the sole provider of all free .np domain names in Nepal. The registration process is straightforward and open to individuals and businesses, simply pick an exact name and upload your documents."}
-          content2=""
+          content2={"Checking your Domain metrics is a simple step to find your ranking potential on search engine result pages. By using trusted online platforms like Ahrefs, Semrush, or Moz, you can instantly evaluate your specific Domain Authority or Domain Rating score, analyze backlink profiles, and track competitive digital growth across Nepal."}
         link="#"
         list={features}
         image={"/revamp/domains/Background.webp"}
