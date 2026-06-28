@@ -12,6 +12,8 @@ import NewTailored from "./components/NewTailored";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import { Suspense } from "react";
+import CoreFeautures from "./components/CoreFeautures";
+import TopHeader from "@/components/TopHeader";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -38,23 +40,24 @@ export const metadata = {
 export default async function page() {
   return (
     <>
+      <TopHeader />
       <Header />
       <SEOScript />
       <SEOSchema />
       <NewHero />
       <TrustedBy />
-      <HostingPlans /> 
-      <NewTailored />
+      <HostingPlans />
+      <CoreFeautures />
       <Suspense>
-
-      <Comparision />
+        <Comparision />
       </Suspense>
+      <NewTailored />
       <DataCenter />
       <HostingGrid />
       <PeoplesChoice showStats={true} trustedText="white" padding="py-18 mb-12 bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] " textClassName={"text-white!"} bgImage="radial-gradient(186.47% 128.92% at 50% 50%, #0953A8 0%, #042142 100%)" />
       <Why />
       <FAQS />
-      
+
     </>
   );
 }

@@ -120,9 +120,10 @@ const getBuyLink = (slug, billingCycle) => {
 export default function HostingPlans() {
   return (
     <ReusablePricing
-      title="Choose the Perfect <Wordpress Hosting> Plan"
-      subtitle="Get fast, secure, and optimized WordPress hosting, perfect for blogs, business websites, and growing eCommerce sites."
+      title="Choose Your WordPress Hosting Plan"
+      subtitle="Launch your WordPress site with a plan that fits your needs and scale as you grow."
       plans={plans}
+      titleHighlight="WordPress Hosting"
       featuresTitle="All plans billed monthly"
       currencyLabel="All Price in NPR"
       disclaimer=""

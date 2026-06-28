@@ -15,7 +15,7 @@ import DataCenter from "./components/DataCenter";
 import HostingGrid from "./components/GridSection";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
-import WhyWork from "@/components/home/WhyWork";
+import WhyWork from "@/components/home/CoreFeaturesSection";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),

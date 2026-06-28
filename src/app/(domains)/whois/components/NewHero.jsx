@@ -55,7 +55,7 @@ function NewHero() {
 
         {/* Main Header */}
         <h1 className="text-[40px] md:text-[54px] font-semibold text-[#1F2937] tracking-tight text-center mb-8">
-        WHOIS Domain Lookup
+          WHOIS Domain Lookup
         </h1>
 
         {/* Search Bar Form */}
@@ -105,59 +105,70 @@ function NewHero() {
           </Link>
         </div>
 
-        {/* Three-Column Feature Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 w-full mt-4">
+        {/* Three-Column Feature Grid (Updated with Custom Graphics) */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 w-full mt-4">
 
-          {/* Card 1 */}
-          <div className="bg-linear-to-b from-[#0B41A8] to-[#062F87] rounded-[24px] p-8 text-center text-white flex flex-col items-center shadow-lg">
-            <div className="w-20 h-20 mb-6 flex items-center justify-center relative">
+          {/* Card 1: Check domain name availability */}
+          <div className="flex flex-col text-left">
+            {/* Image Container with relative positioning and defined height */}
+            <div className="relative w-full min-h-65 rounded-xl overflow-hidden mb-5">
               <Image
-                src={"/revamp/whois/search.webp"}
-                height={86}
-                width={86}
-                alt="check domaim"
+                src="/revamp/whois/one.webp"
+                alt="Check domain name availability graphic"
+                fill
+                className="object-cover"
+                sizes="(max-w-768px) 100vw, 33vw"
+                priority
               />
             </div>
-            <h3 className="text-[20px] font-semibold mb-3 leading-snug">
-              Check Domain Availability
+
+            <h3 className="text-[22px] font-bold text-gray-800 mb-2 tracking-tight">
+              Check domain name availability
             </h3>
-            <p className="text-[16px] text-blue-100/80 leading-relaxed font-medium">
-Instantly search on our lookup tool to see if your domain name is available for registration or if it is already taken by someone else.            </p>
+            <p className="text-[15px] text-gray-600 leading-relaxed">
+              A domain name is how people find your site online. It's much easier to remember than a lengthy IP address, so it's vital to register one.
+            </p>
           </div>
 
-          {/* Card 2 */}
-          <div className="bg-linear-to-b from-[#0B41A8] to-[#062F87] rounded-[24px] p-8 text-center text-white flex flex-col items-center shadow-lg">
-            <div className="w-20 h-20 mb-6 flex items-center justify-center">
+          {/* Card 2: Find a domain name owner */}
+          <div className="flex flex-col text-left">
+            {/* Image Container with relative positioning and defined height */}
+            <div className="relative w-full min-h-65 rounded-xl overflow-hidden mb-5">
               <Image
-                src={"/revamp/whois/whois.webp"}
-                height={86}
-                width={86}
-                alt="check domaim"
+                src="/revamp/whois/two.webp" 
+                alt="Find a domain name owner graphic"
+                fill
+                className="object-cover"
+                sizes="(max-w-768px) 100vw, 33vw"
               />
             </div>
-            <h3 className="text-[20px] font-semibold mb-3 leading-snug">
-             Find a Domain Owner Info
+
+            <h3 className="text-[22px] font-bold text-gray-800 mb-2 tracking-tight">
+              Find a domain name owner
             </h3>
-            <p className="text-[16px] text-blue-100/80 leading-relaxed font-medium">
-              Find verified contact details, organization names, and complete registration histories of website owners through our domain lookup tool.            </p>
+            <p className="text-[15px] text-gray-600 leading-relaxed">
+              A domain name is how people find your site online. It's much easier to remember than a lengthy IP address, so it's vital to register one.
+            </p>
           </div>
 
-          {/* Card 3 */}
-          <div className="bg-linear-to-b from-[#0B41A8] to-[#062F87] rounded-[24px] p-8 text-center text-white flex flex-col items-center shadow-lg">
-            <div className="w-20 h-20 mb-6 flex items-center justify-center">
+          {/* Card 3: See the domain expiration date */}
+          <div className="flex flex-col text-left">
+            {/* Image Container with relative positioning and defined height */}
+            <div className="relative w-full min-h-65 rounded-xl overflow-hidden mb-5">
               <Image
-                src={"/revamp/whois/check.webp"}
-                height={86}
-                width={86}
-                alt="check domaim"
+                src="/revamp/whois/three.webp"
+                alt="See the domain expiration date graphic"
+                fill
+                className="object-cover"
+                sizes="(max-w-768px) 100vw, 33vw"
               />
             </div>
-            <h3 className="text-[20px] font-semibold mb-3 leading-snug">
-             See Domain Expiration Date 
-           </h3>
-            <p className="text-[16px] text-blue-100/80 leading-relaxed font-medium">
-             Check the exact registration and expiration date to track when a targeted web address goes back on the market or requires a renewal. 
 
+            <h3 className="text-[22px] font-bold text-gray-800 mb-2 tracking-tight">
+              See the domain expiration date
+            </h3>
+            <p className="text-[15px] text-gray-600 leading-relaxed">
+              A domain name is how people find your site online. It's much easier to remember than a lengthy IP address, so it's vital to register one.
             </p>
           </div>
 

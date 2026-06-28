@@ -14,6 +14,7 @@ import SEOScript from "./components/SEOScript";
 import TopHeader from "@/components/TopHeader";
 import HostingGrid from "./components/GridSection";
 import { Suspense } from "react";
+import CoreFeautures from "./components/CoreFeautures";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -50,11 +51,11 @@ const page = () => {
       <TrustedBy/>
       <Ratings />
       <HostingPlans />
-      <TailoredSolutions/>
+      <CoreFeautures />
       <Suspense>
-
       <Comparision />
       </Suspense>
+      <TailoredSolutions/>
        <DataCenter />
       <HostingGrid/>
       <PeoplesChoice showStats={true} trustedText="white" padding="py-18 mb-12 bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] " textClassName={"text-white!"} bgImage="radial-gradient(186.47% 128.92% at 50% 50%, #0953A8 0%, #042142 100%)" />

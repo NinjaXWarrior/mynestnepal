@@ -84,7 +84,7 @@ const AffiliateMarketingSection = () => {
                     <Image
                         height={1200}
                         width={1200}
-                        src="/revamp/domains/anant.webp"
+                        src="/revamp/affiliates/hero1.webp"
                         alt="Affiliate marketer working on laptop"
                         className="w-full h-full object-cover object-center"
                     />

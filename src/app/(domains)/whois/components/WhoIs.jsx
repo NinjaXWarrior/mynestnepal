@@ -15,31 +15,31 @@ function DomainFeaturesSection() {
   return (
     <div className="w-full  flex items-center justify-center py-12 px-6 ">
       <div className="container w-full grid grid-cols-1 lg:grid-cols-2 gap-12 2xl:gap-16 items-center">
-        
+
         {/* Left Side: Mockup Image Content */}
         <div className="relative flex justify-center lg:justify-start">
-         <Image
-         src={"/revamp/whois/left.webp"}
-         height={500}
-         width={600}
-         alt='who is lookup'
-         />
+          <Image
+            src={"/revamp/whois/left.webp"}
+            height={500}
+            width={600}
+            alt='who is lookup'
+          />
         </div>
 
         {/* Right Side: Text & Features Content */}
         <div className="flex flex-col items-start ">
           {/* Tag Pill */}
           <span
-          style={{
-            background:"linear-gradient(94deg, #89BFFF 0%, #E6F2FF 20%, #EBF4FF 80%, #89BFFF 100%)"
-          }}
-          className=" text-[#1A326D] text-[14px] font-semibold px-4 py-1.5 rounded-full  mb-5">
-WHOIS Guide
+            style={{
+              background: "linear-gradient(94deg, #89BFFF 0%, #E6F2FF 20%, #EBF4FF 80%, #89BFFF 100%)"
+            }}
+            className=" text-[#1A326D] text-[14px] font-semibold px-4 py-1.5 rounded-full  mb-5">
+            WHOIS Guide
           </span>
 
           {/* Main Heading */}
           <h2 className="text-[#1A1A1A] text-[36px] md:text-[40px] font-bold tracking-tight leading-[115%] mb-6">
-         What is a WHOIS lookup and how does it work? 
+            What is a WHOIS lookup and how does it work?
           </h2>
 
           {/* Paragraph description */}

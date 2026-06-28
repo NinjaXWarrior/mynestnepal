@@ -7,7 +7,7 @@ import homeData from "../../data/home.json";
 const renderTitle = (title) =>
   title.split("\n").map((line, idx) => (idx === 0 ? line : [<br key={idx} />, line]));
 
-const WhyWork = ({
+const CoreFeautures = ({
   DATA = homeData.why
 }) => {
   const featuresData = {
@@ -35,4 +35,4 @@ const WhyWork = ({
   );
 };
 
-export default WhyWork;
+export default CoreFeautures;

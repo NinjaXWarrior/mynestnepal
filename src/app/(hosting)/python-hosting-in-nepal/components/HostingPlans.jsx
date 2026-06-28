@@ -128,8 +128,9 @@ const getBuyLink = (slug, billingCycle, { refFrom }) => {
 export default function HostingPlans() {
   return (
     <ReusablePricing
-      title="Choose your <Python Hosting> plan !"
+      title="Choose Your Python Hosting Plan"
       subtitle="Choose a plan that suits your project. Start small and scale up resources as your Python apps grow."
+      titleHighlight="Python Hosting"
       plans={plans}
       featuresTitle="All plans billed monthly"
       currencyLabel="All Price in NPR"

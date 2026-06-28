@@ -2,7 +2,6 @@ import Why from "@/components/reusables/Why";
 import FAQS from "./components/FAQS";
 import Hero from "./components/Hero";
 import HostingPlans from "./components/HostingPlans";
-
 import TopHeader from "@/components/TopHeader";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
 import Ratings from "@/components/home/Ratings";
@@ -15,6 +14,7 @@ import TailoredSolutions from "./components/NewTailoredSolutions";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import { Suspense } from "react";
+import CoreFeautures from "./components/CoreFeautures";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -49,16 +49,16 @@ export default async function page() {
       <TrustedBy />
       <Ratings />
       <HostingPlans />
-      <TailoredSolutions/>
+      <CoreFeautures />
       <Suspense>
-
       <Comparision />
-      </Suspense>      <DataCenter />
+      </Suspense>      
+      <TailoredSolutions/>
+      <DataCenter />
       <HostingGrid/>
       <PeoplesChoice showStats={true} trustedText="white" padding="py-18 mb-12 bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] " textClassName={"text-white!"} bgImage="radial-gradient(186.47% 128.92% at 50% 50%, #0953A8 0%, #042142 100%)" />
       <Why />
       <FAQS />
-      
     </>
   );
 }

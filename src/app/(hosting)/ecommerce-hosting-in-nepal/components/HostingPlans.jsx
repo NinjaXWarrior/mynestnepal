@@ -95,8 +95,9 @@ const getBuyLink = (slug, billingCycle) => {
 function HostingPlans() {
   return (
     <ReusablePricing
-      title="Choose your eCommerce"
-      subtitle="Tailored Plans to Elevate and Empower Every Aspect of Your Online Presence."
+      title="Choose the Ideal eCommerce Hosting Plan for Your Store"
+      subtitle="Launch and extend your online store with high-performance eCommerce hosting in Nepal."
+      titleHighlight="eCommerce Hosting"
       plans={PLANS}
       featuredPlanSlug="ecommerce-extreme"
       defaultBillingCycle="annually"
