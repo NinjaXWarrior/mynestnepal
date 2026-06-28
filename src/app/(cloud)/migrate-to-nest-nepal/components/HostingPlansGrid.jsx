@@ -36,14 +36,14 @@ export default function HostingPlans() {
     {
       id: 5,
       icon: "/revamp/migrate/Background-4.png",
-      title: 'Node.js Hosting',
-      description: 'Specialized environments built specifically for fast, modern asynchronous frameworks.',
+      title: 'Python Hosting',
+      description: 'Premium environment optimized to deploy complex Django and Flask applications smoothly',
     },
     {
       id: 6,
       icon: "/revamp/migrate/Background-5.png",
-      title: 'Python Hosting',
-      description: 'Premium environment optimized to deploy complex Django and Flask applications smoothly',
+      title: 'Node.js Hosting',
+      description: 'Specialized environments built specifically for fast, modern asynchronous frameworks.',
     },
         {
       id: 7,
