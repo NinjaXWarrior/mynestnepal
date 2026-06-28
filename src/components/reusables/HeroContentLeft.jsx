@@ -26,12 +26,10 @@ export default function HeroContentLeft({
 
   return (
     <>
-      <Modal
-        isModalOpen={isModalOpen}
-        setIsModalOpen={setIsModalOpen}
-        activeTab={activeTab}
-        setActiveTab={setActiveTab}
-      />
+     <Modal
+          isOpen={isModalOpen}
+          onClose={() => setIsModalOpen(false)}
+        />
       <div className="flex flex-col my-2 sm:my-3 md:my-4 lg:my-6 xl:my-4">
         {badge?.show && (
           <span

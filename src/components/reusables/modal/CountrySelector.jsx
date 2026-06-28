@@ -42,9 +42,9 @@ function CountrySelector({ selectedCountry, onCountryChange, phoneValue, onPhone
             <button
               type="button"
               onClick={handleToggle}
-              className="flex items-center justify-between gap-1.5 px-2.5 border border-r-0 border-gray-200 rounded-l-md text-sm bg-gray-50/50 hover:bg-gray-100 transition-colors h-full min-h-9.5 shrink-0 w-30"
+              className="flex items-center justify-between gap-1 px-2.5 border border-r-0 border-gray-200 rounded-l-md text-sm bg-gray-50/50 hover:bg-gray-100 transition-colors h-full min-h-9.5 shrink-0 w-25"
             >
-              <div className="flex gap-4 items-center">
+              <div className="flex gap-2 items-center">
                 <Image
                 src={selectedCountry.flagSrc}
                 alt={selectedCountry.name}
@@ -60,7 +60,6 @@ function CountrySelector({ selectedCountry, onCountryChange, phoneValue, onPhone
           content={
             <div className="w-full max-w-100 bg-white border border-gray-200! rounded-md  z-50">
               <div className="flex items-center px-2.5 border-b border-gray-100 bg-gray-50/50">
-                <Search size={14} className="text-gray-400 mr-2 shrink-0" />
                 <input
                   type="text"
                   placeholder="Search..."

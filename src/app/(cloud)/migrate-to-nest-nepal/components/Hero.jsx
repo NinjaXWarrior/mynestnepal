@@ -17,6 +17,7 @@ function NewHero() {
         <Modal
           isOpen={isModalOpen}
           onClose={() => setIsModalOpen(false)}
+          onMigrateClick={() => { setIsModalOpen(false); setIsMigrateOpen(true); }}
         />
       </Suspense>
 

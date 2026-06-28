@@ -49,6 +49,17 @@ const Migration = ({ isOpen, onClose }) => {
   const [step, setStep] = useState(1);
   const [formData, setFormData] = useState(INITIAL_FORM);
   const [errors, setErrors] = useState({});
+  const [visible, setVisible] = useState(false);
+
+  // Trigger slide-in animation after mount
+  useEffect(() => {
+    if (isOpen) {
+      const id = requestAnimationFrame(() => setVisible(true));
+      return () => cancelAnimationFrame(id);
+    } else {
+      setVisible(false);
+    }
+  }, [isOpen]);
 
   // Lock background scroll when modal is open
   useEffect(() => {
@@ -110,13 +121,13 @@ const Migration = ({ isOpen, onClose }) => {
       onClick={onClose}
     >
       <div
-        className="relative w-full max-w-6xl transition-all duration-300 max-h-[90vh] overflow-y-auto rounded-2xl shadow-2xl"
+        className={`relative w-full max-w-6xl max-h-[90vh] overflow-y-auto rounded-2xl shadow-2xl transition-all duration-300 ease-out ${visible ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'}`}
         onClick={(e) => e.stopPropagation()}
       >
         {/* Close button */}
         <button
           onClick={onClose}
-          className="absolute top-4 right-4 z-20 size-10 flex items-center justify-center rounded-full bg-white/80 text-red-500 hover:bg-white hover:scale-110 transition-all shadow"
+          className="absolute top-4 right-4 z-20 size-10 flex items-center justify-center rounded-full  text-red-500 hover:bg-white hover:scale-110 transition-all "
           aria-label="Close"
         >
           <CloseIcon className="text-2xl shrink-0" />
@@ -155,7 +166,10 @@ const Migration = ({ isOpen, onClose }) => {
             </div>
 
             {/* Navigation controls */}
-            <div className={`mt-8 pt-6 border-t border-gray-100 flex items-center ${step === 1 ? 'justify-end' : 'justify-between'}`}>
+            <div className={`mt-8 pt-6 border-t border-gray-100 flex gap-4 items-center ${step === 1 ? 'justify-end' : 'justify-between'}`}>
+               <button onClick={onClose}  className="border   hover:scale-105 transition-all duration-100! rounded-lg border-gray-200 px-8 py-2.5">
+            Cancel
+          </button>
               {step > 1 && (
                 <button
                   onClick={handleBack}
