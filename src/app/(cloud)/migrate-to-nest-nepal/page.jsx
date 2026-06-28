@@ -1,16 +1,16 @@
-import FAQS from "./components/FAQS";
-import NewHero from "./components/Hero";
-import SEOSchema from "./components/SEOSchema";
-import SEOScript from "./components/SEOScript";
-import Header from "@/components/layout/header/Header";
-import TailoredSolutions from "./components/TailoredSolutions";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
 import Ratings from "@/components/home/Ratings";
 import TrustedBy from "@/components/home/TrustedBy";
+import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
-import HowToMigrate from "./components/HowToMigrate";
-import HostingPlans from "./components/HostingPlansGrid";
 import TopHeader from "@/components/TopHeader";
+import FAQS from "./components/FAQS";
+import NewHero from "./components/Hero";
+import HostingPlans from "./components/HostingPlansGrid";
+import HowToMigrate from "./components/HowToMigrate";
+import SEOSchema from "./components/SEOSchema";
+import SEOScript from "./components/SEOScript";
+import TailoredSolutions from "./components/TailoredSolutions";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -40,6 +40,7 @@ export default async function page() {
     <TopHeader/>
       <Header />
       <SEOSchema />
+      {/* <Migration /> */}
       <SEOScript />
       <NewHero />
       <TrustedBy />
@@ -48,7 +49,7 @@ export default async function page() {
       <TailoredSolutions />
       <HostingPlans/>
       <PeoplesChoice trustedText="white" padding="py-18 mb-12 bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] " textClassName={"text-white!"} bgImage="radial-gradient(186.47% 128.92% at 50% 50%, #0953A8 0%, #042142 100%)" />
-      <Why />
+      <Why containerClass="lg:mb-0!" />
       <FAQS />
 
     </>

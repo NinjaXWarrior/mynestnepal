@@ -20,7 +20,7 @@ const cloudThikka = [
   { feature: "<b>Free</b> Website Migration" },
   { feature: "<b>24/7</b> Support" },
   { feature: "<b>Single</b> Data Centers" },
-  { feature: "<b>99.99%</b> Uptime Guarantee" },
+  { feature: "<b>99.9%</b> Uptime Guarantee" },
   { feature: "<b>2GB LVE RAM</b>" },
 ];
 
@@ -39,7 +39,7 @@ const cloudRamro = [
   { feature: "<b>Free</b> Website Migration" },
   { feature: "<b>24/7</b> Support" },
   { feature: "<b>Single</b> Data Centers" },
-  { feature: "<b>99.99%</b> Uptime Guarantee" },
+  { feature: "<b>99.9%</b> Uptime Guarantee" },
   { feature: "<b>2GB LVE RAM</b>" },
   { feature: "<b>SSH Access</b>" },
 ];
@@ -59,7 +59,7 @@ const cloudBabaal = [
   { feature: "<b>Free</b> Website Migration" },
   { feature: "<b>24/7</b> Support" },
   { feature: "<b>Multiple</b> Data Centers" },
-  { feature: "<b>99.99%</b> Uptime Guarantee" },
+  { feature: "<b>99.9%</b> Uptime Guarantee" },
   { feature: "<b>2GB LVE RAM</b>" },
   { feature: "<b>Free .COM/.NET/.ORG Domain</b>" },
   { feature: "<b>Anycast Nameservers</b>" },
@@ -81,7 +81,7 @@ const cloudMazzako = [
   { feature: "<b>Free</b> Website Migration" },
   { feature: "<b>24/7</b> Support" },
   { feature: "<b>Multiple</b> Data Centers" },
-  { feature: "<b>99.99%</b> Uptime Guarantee" },
+  { feature: "<b>99.9%</b> Uptime Guarantee" },
   { feature: "<b>4GB LVE RAM</b>" },
   { feature: "<b>Free .COM/.NET/.ORG Domain</b>" },
   { feature: "<b>Anycast Nameservers</b>" },
@@ -128,7 +128,8 @@ const getBuyLink = (slug, billingCycle, { refFrom }) => {
 export default function HostingPlans() {
   return (
     <ReusablePricing
-      title="Choose your <Node.js Hosting> plan !"
+      title="Choose your Node.js Hosting plan !"
+      titleHighlight="Node.js Hosting"
       subtitle="Tailored Plans to Elevate and Empower Every Aspect of Your Online Presence."
       plans={plans}
       featuresTitle="All plans billed monthly"

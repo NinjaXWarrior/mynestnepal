@@ -4,7 +4,7 @@ import ReusablePricing from "@/components/pricing/ReusablePricing";
 
 const SHARED_FEATURES = [
   "<b>1 Dedicated</b> IP",
-  "<b>1 GBPS</b> Network",
+  "<b>1 Gbps</b> Network",
   "<b>20 TB</b> Bandwidth",
   "<b>Full</b> Root Access",
   "<b>Linux</b> Operating Systems",

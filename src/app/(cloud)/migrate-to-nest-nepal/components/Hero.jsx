@@ -1,25 +1,27 @@
 "use client";
 import "@/components/home/Home.css";
 import HoverButton from "@/components/ui/HoverButton";
-import HeroData from "@/data/home.json";
 import dynamic from "next/dynamic";
 import Image from "next/image";
 import { Suspense, useState } from "react";
 const Modal = dynamic(() => import("@/components/reusables/Modal"), { ssr: false });
+const Migration = dynamic(() => import("./Migrate"), { ssr: false });
 
 function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
-  const [activeTab, setActiveTab] = useState("web-hosting");
+  const [isMigrateOpen, setIsMigrateOpen] = useState(false);
 
   return (
     <>
       <Suspense fallback={null}>
         <Modal
-          isModalOpen={isModalOpen}
-          setIsModalOpen={setIsModalOpen}
-          activeTab={activeTab}
-          setActiveTab={setActiveTab}
+          isOpen={isModalOpen}
+          onClose={() => setIsModalOpen(false)}
         />
+      </Suspense>
+
+      <Suspense fallback={null}>
+        <Migration isOpen={isMigrateOpen} onClose={() => setIsMigrateOpen(false)} />
       </Suspense>
 
       <div className="relative   overflow-hidden lg:overflow-visible  mb-12 lg:mb-6 xl:pt-4">
@@ -58,10 +60,10 @@ function NewHero() {
                 }
               >
                 <HoverButton
-                  href="#plans"
-                  aria-label="View available web hosting plans"
+                  aria-label="Get started with migration"
                   className="rounded-lg bg-linear-to-br! from-[#1A326D] to-[#045DC3] text-white"
                   variant="default"
+                  onClick={() => setIsMigrateOpen(true)}
                 >
                 Get Started
                 </HoverButton>
@@ -81,16 +83,16 @@ function NewHero() {
             </div>
           </div>
 
-          <div className="overflow-hidden xl:col-span-6 xl:min-h-110  relative flex justify-center items-center">
+          <div className=" xl:col-span-6 xl:min-h-110  relative flex justify-center items-center">
             <div className="flex relative justify-center items-center 2xl:items-start  h-fit w-full">
 
 
               <Image
                 width={700}
                 height={800}
-                src="/revamp/migrate/hero.webp"
+                src="https://res.cloudinary.com/dltfmxs9j/image/upload/v1782462445/Group_1171275366_rhsrxn.webp"
                 alt="Illustration of a woman showcasing web hosting services"
-                className="object-contain drop-shadow h-[85%] xl:h-full xl:object-contain  relative z-15"
+                className="object-contain drop-shadow-2xl h-[85%] xl:h-full xl:object-contain  relative z-15"
                 priority
                 loading="eager"
                 fetchPriority="high"

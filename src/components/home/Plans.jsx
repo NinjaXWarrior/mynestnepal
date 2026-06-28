@@ -18,7 +18,7 @@ const cloudThikka = [
   { feature: "<b>Free</b> Website Migration" },
   { feature: "<b>24/7</b> Support" },
   { feature: "<b>Single</b> Data Centers" },
-  { feature: "<b>99.99%</b> Uptime Guarantee" },
+  { feature: "<b>99.9%</b> Uptime Guarantee" },
 ];
 
 const cloudRamro = [
@@ -36,7 +36,7 @@ const cloudRamro = [
   { feature: "<b>Free</b> Website Migration" },
   { feature: "<b>24/7</b> Support" },
   { feature: "<b>Single</b> Data Centers" },
-  { feature: "<b>99.99%</b> Uptime Guarantee" },
+  { feature: "<b>99.9%</b> Uptime Guarantee" },
 ];
 
 const cloudBabaal = [
@@ -54,7 +54,7 @@ const cloudBabaal = [
   { feature: "<b>Free</b> Website Migration" },
   { feature: "<b>24/7</b> Support" },
   { feature: "<b>Multiple</b> Data Centers" },
-  { feature: "<b>99.99%</b> Uptime Guarantee" },
+  { feature: "<b>99.9%</b> Uptime Guarantee" },
 ];
 
 const cloudMazzako = [
@@ -72,7 +72,7 @@ const cloudMazzako = [
   { feature: "<b>Free</b> Website Migration" },
   { feature: "<b>24/7</b> Support" },
   { feature: "<b>Multiple</b> Data Centers" },
-  { feature: "<b>99.99%</b> Uptime Guarantee" },
+  { feature: "<b>99.9%</b> Uptime Guarantee" },
 ];
 
 // Build the plans array from the feature arrays

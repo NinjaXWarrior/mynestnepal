@@ -15,7 +15,7 @@ const RootedTrust = () => {
       content: "Safe and secure domain registration in Nepal.",
     },
     {
-      num: "99.99% ",
+      num: "99.9% ",
       title: "Uptime ",
       content: "Hosting you can rely on.",
     },

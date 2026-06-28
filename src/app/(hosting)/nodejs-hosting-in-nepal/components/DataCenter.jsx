@@ -7,7 +7,7 @@ const DataCenter = ({
   sectionTitle = "Local Data Center for Better Performance",
   sectionParagraphs = [
     "Your Node.js applications live on servers located right here in Nepal. That means faster response times for users in Nepal, lower latency, and better overall performance. When your server is closer to your audience, your applications feel faster and more responsive.",
-    "Your data stays within Nepal, so you don't have to worry about cross-border compliance issues. NVMe SSD storage and 99.99% uptime keep your applications running smoothly. You get local support when you need it."
+    "Your data stays within Nepal, so you don't have to worry about cross-border compliance issues. NVMe SSD storage and 99.9% uptime keep your applications running smoothly. You get local support when you need it."
   ],
 
 }) => {

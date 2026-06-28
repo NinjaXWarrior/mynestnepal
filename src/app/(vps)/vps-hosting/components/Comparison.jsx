@@ -52,7 +52,7 @@ const SECTIONS_AMD = [
     rows: [
       { label: "Bandwidth", values: ["20 TB", "20 TB", "20 TB"] },
       { label: "Dedicated IP", values: ["1", "1", "1"] },
-      { label: "Network Speed", values: ["1 GBPS", "1 GBPS", "1 GBPS"] },
+      { label: "Network Speed", values: ["1 Gbps", "1 Gbps", "1 Gbps"] },
     ],
   },
   {

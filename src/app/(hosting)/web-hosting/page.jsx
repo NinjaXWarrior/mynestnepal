@@ -15,6 +15,7 @@ import DataCenter from "./components/DataCenter";
 import HostingGrid from "./components/GridSection";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
+import WhyWork from "@/components/home/WhyWork";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -47,18 +48,19 @@ const page = () => {
       <SEOScript />
       <Hero />
       <TrustedBy />
-      <Ratings  />
+      <Ratings />
       <HostingPlans />
-      <TailoredSolutions showViewToggle={false}/>
+      <WhyWork />
       <Suspense>
-      <Comparison />
+        <Comparison />
       </Suspense>
+      <TailoredSolutions showViewToggle={false} />
       <DataCenter />
-      <HostingGrid/>
+      <HostingGrid />
       <PeoplesChoice showStats={true} trustedText="white" padding="py-18 mb-12 bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] " textClassName={"text-white!"} bgImage="radial-gradient(186.47% 128.92% at 50% 50%, #0953A8 0%, #042142 100%)" />
       <Why />
       <FAQS />
-   </div>  );
+    </div>);
 };
 
 export default page;

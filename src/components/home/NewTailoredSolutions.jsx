@@ -11,44 +11,51 @@ const defaultFeatures = [
   {
     title: "Free Migration",
     description:
-      "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
-    imageSrc: "/temp/one.png",
+      "Polish your brand, protect your inbox, and grow your business with tools that keep you in the driver’s seat.",
+    imageSrc: "https://res.cloudinary.com/dltfmxs9j/image/upload/v1782462483/migration_ouxn9e.webp",
     altText: "Free migration chat and confirmation interface layout",
+    imageClassName: "w-[380px] h-[220px] object-contain drop-shadow-2xl",
   },
   {
-    title: "NVMe SSD, Free SSL",
+    title: "Elastic Scalability on Demand",
     description:
-      "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
-    imageSrc: "/temp/two.png",
+      "LPolish your brand, protect your inbox, and grow your business with tools that keep you in the driver’s seat.",
+    imageSrc: "https://res.cloudinary.com/dltfmxs9j/image/upload/v1782462484/secure_dtxdht.webp",
     altText: "Server rack with speed and uptime indicators",
+    imageClassName: " h-full w-full object-left object-cover",
   },
   {
     title: "Local Payment",
     description:
-      "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
-    imageSrc: "/temp/three.png",
+      "Pay easily using eSewa, Khalti, Fonepay, or direct bank transfer in NPR without international payment barriers.",
+    imageSrc: "/revamp/home/tailored/payments.webp",
     altText: "Local payment partner gateways like eSewa, fonepay, and khalti",
+    imageClassName: "w-[350px]  h-[170px] object-contain",
+    imageText:"Payment Methods"
   },
   {
-    title: "Free Migration",
+    title: "Automated Daily Backups",
     description:
-      "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
-    imageSrc: "/temp/one.png",
+      "LPolish your brand, protect your inbox, and grow your business with tools that keep you in the driver’s seat.",
+    imageSrc: "https://res.cloudinary.com/dltfmxs9j/image/upload/v1782462483/backups_y83cby.webp",
     altText: "Free migration chat and confirmation interface layout",
+    imageClassName: "object-contain object-top w-[340px] mx-8 mb-4 drop-shadow-2xl",
   },
   {
-    title: "NVMe SSD, Free SSL",
+    title: "14 Day Money-back Guarantee",
     description:
-      "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
-    imageSrc: "/temp/two.png",
+      "Polish your brand, protect your inbox, and grow your business with tools that keep you in the driver’s seat.",
+    imageSrc: "https://res.cloudinary.com/dltfmxs9j/image/upload/v1782462484/moeyback_i6fz1j.webp",
     altText: "Server rack with speed and uptime indicators",
+    imageClassName: "object-contain w-[280px] -translate-y-12 drop-shadow-2xl  ",
   },
   {
-    title: "Local Payment",
+    title: "24/7 Technical Assistance",
     description:
-      "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
-    imageSrc: "/temp/three.png",
+      "Polish your brand, protect your inbox, and grow your business with tools that keep you in the driver’s seat.",
+    imageSrc: "/revamp/contact/livechat.webp",
     altText: "Local payment partner gateways like eSewa, fonepay, and khalti",
+    imageClassName: "object-contain w-[95%] object-left object-cover rounded-lg  overflow-hidden m-2",
   },
 ];
 
@@ -69,27 +76,30 @@ const FeatureCard = memo(function FeatureCard({
 
 
       {/* Text content */}
-      <div className="sm:mb-5 p-6 text-black">
-        <h3 className="text-xl font-semibold tracking-wide mb-2">
+      <div className=" p-6 xl:p-8 text-black ">
+        <h3 className="text-2xl font-semibold tracking-wide mb-2">
           {feature.title}
         </h3>
-        <p className="text-[16px] leading-relaxed text-justify">
+        <p className="text-[16px] text-[#222225] leading-relaxed text-justify">
           {feature.description}
         </p>
       </div>
 
       <div
-        className={`h-60 flex items-center translate-y-3 justify-center overflow-hidden relative transition-transform duration-300  ${imageWrapperClassName ?? ""}`}
+        className={`h-60  flex flex-col  items-center    overflow- relative   ${imageWrapperClassName ?? ""}`}
       >
-        <div className="relative w-full h-full">
+        {feature.imageText && (<p className="text-black text-xl font-medium text-left w-full px-6 xl:px-8">{feature.imageText}</p>)}
           <Image
             src={feature.imageSrc}
             alt={feature.altText}
-            fill
-            className={`object-contain object-center ${imageClassName ?? ""}`}
-            sizes="(max-width: 768px) 85vw, (max-width: 1200px) 55vw, 38vw"
+            height={360}
+            width={360}
+            priority
+            loading="eager"
+            fetchPriority="high"
+            className={` ${imageClassName ?? ""} b`}
+            // sizes="(max-width: 768px) 85vw, (max-width: 1200px) 55vw, 38vw"
           />
-        </div>
       </div>
     </div>
   );
@@ -103,17 +113,12 @@ export default function TailoredSolutions({
   subheading = "Trusted by 20,000+ customers and powering 25,000+ websites, we drive business growth with reliable hosting, email, and security solutions.",
 
   // Layout & style overrides
-  sectionClassName = " bg-linear-to-b from-[#F8F9FA] to-white",
+  sectionClassName = "",
   gridClassName = "",
   cardClassName = "",
   imageWrapperClassName = "",
   imageClassName = "",
 
-  // Toggle button
-  showViewToggle = true,
-  buttonTextGridView = "View Carousel",
-  buttonTextCarouselView = "View All",
-  buttonClassName = "",
 }) {
   const [isGridView, setIsGridView] = useState(true); // default to grid
   const tailorParentRef = useRef(null);
@@ -135,9 +140,9 @@ export default function TailoredSolutions({
           ease: "linear",
           scrollTrigger: {
             trigger: tailorParentRef.current,
-            start: "top 60%",
-            end: "top 5%",
-            scrub: 1,
+            start: "top 50%",
+            end: "top top",
+            scrub: 0.8,
           },
         }
       );
@@ -166,11 +171,12 @@ export default function TailoredSolutions({
 
   return (
     <section
-      className={`max-w-screen overflow-hidden min-h-screen ${sectionClassName}`}
+            ref={tailorParentRef}
+      className={`max-w-screen overflow-hidden mt-6 h-full min-h-screen ${sectionClassName}`}
     >
       <div
-        ref={tailorParentRef}
-        className="relative  overflow-hidden mx-auto bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] text-white py-20 px-4 sm:px-6 lg:px-8 flex flex-col items-center justify-center"
+
+        className="relative  overflow-hidden mx-auto bg-[linear-gradient(116deg,#1A326D_28.88%,#045DC3_98.12%)] text-white py-20 px-4 sm:px-6 lg:px-8 flex flex-col items-center justify-center"
         style={{ zIndex: 10, isolation: "isolate" }}
       >
         {/* Header */}
@@ -198,7 +204,7 @@ export default function TailoredSolutions({
               isGridView={isGridView}
               cardClassName={cardClassName}
               imageWrapperClassName={imageWrapperClassName}
-              imageClassName={imageClassName}
+              imageClassName={feature.imageClassName}
             />
           ))}
         </div>

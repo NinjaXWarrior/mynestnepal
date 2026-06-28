@@ -40,7 +40,7 @@ export const metadata = {
 
 const page = () => {
   return (
-    <div className="bg-linear-to-b from-[#F5F0E5]/50 to-[#F5F0E5]/50">
+    <div className="bg-gradient-to-b from-[#F5F0E5]/50 to-[#F5F0E5]/50">
       <TopHeader bgColor="bg-gradient-to-r from-[#1A326D] to-[#045DC3]" />
       <Header />
       <SEOScript />
@@ -51,7 +51,7 @@ const page = () => {
       <FeatureAccordian />
       <UseCases />
       <Suspense>
-      <ComparisonPlansTable />
+        <ComparisonPlansTable />
       </Suspense>
       <PowerBiCTA />
       <FeaturesList />
@@ -59,7 +59,7 @@ const page = () => {
       <Why />
       <FAQS />
     </div>
-    );
+  );
 };
 
 export default page;

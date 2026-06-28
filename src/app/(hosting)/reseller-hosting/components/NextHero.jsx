@@ -1,7 +1,6 @@
 "use client";
 import "@/components/home/Home.css";
 import HoverButton from "@/components/ui/HoverButton";
-import HeroData from "@/data/home.json";
 import dynamic from "next/dynamic";
 import Image from "next/image";
 import { Suspense, useState } from "react";
@@ -18,12 +17,10 @@ function NewHero() {
   return (
     <>
       <Suspense fallback={null}>
-        <Modal
-          isModalOpen={isModalOpen}
-          setIsModalOpen={setIsModalOpen}
-          activeTab={activeTab}
-          setActiveTab={setActiveTab}
-        />
+               <Modal
+                isOpen={isModalOpen}
+                onClose={() => setIsModalOpen(false)}
+              />
       </Suspense>
 
       <div className="relative   overflow-hidden lg:overflow-visible  mb-12 ">
@@ -105,14 +102,14 @@ function NewHero() {
             </div>
           </div>
 
-          <div className="overflow-hidden xl:col-span-6 xl:min-h-100  relative flex justify-center items-center">
+          <div className=" xl:col-span-6 xl:min-h-100  relative flex justify-center items-center">
             <div className="flex relative justify-center items-center     ">
               <Image
                 width={1300}
                 height={1000}
-                src="/revamp/reseller/hero.webp"
+                src="https://res.cloudinary.com/dltfmxs9j/image/upload/v1782461711/Frame-2147233107.png_zqp5ln.webp"
                 alt="Illustration of a woman showcasing web hosting services"
-                className=" relative z-15"
+                className=" relative z-15 drop-shadow-2xl"
                 priority
                 loading="eager"
                 fetchPriority="high"

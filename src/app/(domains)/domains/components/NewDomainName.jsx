@@ -9,16 +9,22 @@ const recommendedDomains = [
     key: "com",
     price: "2500",
     image: "/images/optimized/domains/com.svg",
+    height: 50,
+    width: 180,
   },
   {
     key: "org",
     price: "2500",
     image: "/images/optimized/domains/org.webp",
+    height: 50,
+    width: 80,
   },
   {
     key: "net",
     price: "2500",
     image: "/images/optimized/domains/net.png",
+    height: 50,
+    width: 120,
   },
 ];
 
@@ -27,21 +33,29 @@ const regularDomains = [
     key: "xyz",
     price: "2500",
     image: "/images/optimized/domains/xyz.png",
+    height: 50,
+    width: 120,
   },
   {
     key: "info",
     price: "2500",
     image: "/images/optimized/domains/info.avif",
+    height: 50,
+    width: 120,
   },
   {
     key: "online",
     price: "2500",
     image: "/images/optimized/domains/online.png",
+    height: 50,
+    width: 150,
   },
   {
     key: "io",
     price: "2500",
     image: "/images/optimized/domains/io.png",
+    height: 50,
+    width: 90,
   },
 ];
 
@@ -58,33 +72,33 @@ function NewDomainNames() {
         {/* Header Section */}
         <div className="flex mb-16 flex-col justify-center items-center text-center text-white">
           <h2 className="text-3xl md:text-[40px] font-semibold tracking-tight mb-3 text-white!">
-           Choose The Most Popular Domain Extension
-           </h2>
-          <p className="font-light text-base md:text-lg opacity-90 max-w-2xl">
-Whether you’re starting something new or expanding your brand, the right extension sets expectations and builds trust.
+            Choose The Most Popular Domain Extension
+          </h2>
+          <p className=" text-lg md:text-xl opacity-90 max-w-2xl">
+            Whether you’re starting something new or expanding your brand, the right extension sets expectations and builds trust.
           </p>
         </div>
 
         {/* Top Row: 3 Recommended Domain Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8  mx-auto mb-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6  mx-auto mb-6">
           {recommendedDomains.map((domain) => (
             <div
               key={domain.key}
               className="relative bg-white flex flex-col justify-between items-center text-center rounded-2xl p-8 pt-10 shadow-md min-h-[340px] w-full"
             >
               {/* Pinned Top-Center Recommended Badge */}
-              <div className="absolute -top-3 left-1/2 -translate-x-1/2 bg-[#A2C7FF]  text-xs font-semibold px-4 py-1 rounded-md shadow-sm">
+              <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-[#A6CBFF]  text-lg  px-4 py-1 rounded-md shadow">
                 Recommended
               </div>
 
               {/* Logo */}
-              <div className="h-14 flex items-center justify-center mt-2">
+              <div className="h-14 flex items-center justify-center mt-6">
                 <Image
                   src={domain.image}
                   alt={`${domain.key} domain`}
-                  width={110}
-                  height={50}
-                  className="object-contain"
+                  width={domain.width}
+                  height={domain.height}
+                  className="object-contain "
                 />
               </div>
 
@@ -98,15 +112,15 @@ Whether you’re starting something new or expanding your brand, the right exten
                   href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
                   aria-label={`Check availability for ${domain.key} domain`}
                   variant="pricing"
-                  className=" bg-[#1A4391] hover:bg-[#123475] text-white py-3 rounded-lg font-medium text-sm transition-colors text-center block mb-4"
+                  className=" bg-[#1A4391] min-w-55 hover:bg-[#123475] text-white py-3 rounded-lg font-medium text-sm transition-colors text-center block mb-4"
                 >
-                  Get Now 
+                  Get Now
                 </Button>
 
                 {/* Inline Renewal & Saving Footer */}
-                <div className="flex items-center justify-center gap-2 text-[#707070] text-[13px]">
+                <div className="flex items-center justify-center gap-2 text-[#132828] text-[16px]">
                   <span>Renews at Rs.{domain.price}/year</span>
-                  <span className="bg-[#E3F7EA] text-[#24A15A] text-xs font-medium px-2 py-0.5 rounded">
+                  <span className="bg-[#E3F7EA] text-[#24A15A] text-sm font-medium px-2 py-0.5 rounded">
                     70% Saving
                   </span>
                 </div>
@@ -123,17 +137,17 @@ Whether you’re starting something new or expanding your brand, the right exten
               className="relative bg-white flex flex-col justify-between items-center text-center rounded-2xl p-7 pt-12 shadow-md min-h-[320px] w-full"
             >
               {/* Pinned Top-Right Savings Badge */}
-              <div className="absolute top-4 right-4 bg-[#E3F7EA] text-[#24A15A] text-xs font-medium px-2 py-0.5 rounded">
+              <div className="absolute top-4 right-4 bg-[#E3F7EA] text-[#24A15A] text-sm font-medium px-2 py-0.5 rounded">
                 70% Saving
               </div>
 
               {/* Logo */}
-              <div className="h-12 flex items-center justify-center mt-2">
+              <div className="h-12 flex items-center justify-center mt-5">
                 <Image
                   src={domain.image}
                   alt={`${domain.key} domain`}
-                  width={90}
-                  height={45}
+                  width={domain.width}
+                  height={domain.height}
                   className="object-contain"
                 />
               </div>
@@ -150,10 +164,10 @@ Whether you’re starting something new or expanding your brand, the right exten
                   variant="pricing"
                   className="w-full bg-[#1A4391] hover:bg-[#123475] text-white py-3 rounded-lg font-medium text-sm transition-colors text-center block mb-4"
                 >
-                 Get Now 
+                  Get Now
                 </Button>
 
-                <p className="text-[#707070] text-[13px]">
+                <p className="text-[#132828] text-[16px]">
                   Renews at <span className="font-medium">Rs.{domain.price}/year</span>
                 </p>
               </div>

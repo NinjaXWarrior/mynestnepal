@@ -3,7 +3,6 @@
 import { cn } from "@/lib/utils";
 import useEmblaCarousel from "embla-carousel-react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
-import Image from "next/image";
 import { useCallback } from "react";
 
 export default function FeatureCarousel({
@@ -15,10 +14,6 @@ export default function FeatureCarousel({
   const [emblaRef, emblaApi] = useEmblaCarousel({
     align: "start",
     slidesToScroll: 1,
-    breakpoints: {
-      "(min-width: 768px)": { slidesToScroll: 2 },
-      "(min-width: 1280px)": { slidesToScroll: 4 },
-    },
   });
 
   const scrollPrev = useCallback(() => emblaApi?.scrollPrev(), [emblaApi]);
@@ -26,21 +21,13 @@ export default function FeatureCarousel({
 
   return (
     <section
-      className={`relative w-full overflow-hidden py-[4.5rem] ${bgImage ? "" : "bg-[#EBF3FF]"}`}
+      className={`relative w-full overflow-hidden py-18 bg-[linear-gradient(116deg,#1A326D_28.88%,#045DC3_98.12%)] "}`}
     >
       <div className="container">
-        {bgImage && (
-          <Image
-            fill
-            src="/images/optimized/home/blue_frame.png"
-            alt="curve"
-            className="object-cover"
-          />
-        )}
 
-        <section className="relative z-[2]">
+        <section className="relative z-2">
           {/* Header row */}
-          <div className="relative z-10 mb-[58px] flex flex-col gap-14 md:flex-row md:items-end md:justify-between">
+          <div className="relative z-10 mb-14.5 flex flex-col gap-14 md:flex-row md:items-end md:justify-between">
             <div>
               <h2
                 className={cn(
@@ -55,7 +42,7 @@ export default function FeatureCarousel({
               {subtitle && (
                 <p
                   className={cn(
-                    "mt-4 text-lg text-white font-normal max-w-md lg:max-w-xl",
+                    "mt-4 text-lg text-white font-normal max-w-md lg:max-w-2xl",
                     bgImage ? "text-white" : "text-black",
                   )}
                 >
@@ -99,9 +86,9 @@ export default function FeatureCarousel({
               {features?.map((feature, idx) => (
                 <div
                   key={idx}
-                  className="min-w-0 flex-[0_0_85%] sm:flex-[0_0_60%] md:flex-[0_0_45%] lg:flex-[0_0_28%] 2xl:flex-[0_0_28%]"
+                  className="min-w-0 cursor-grab  flex-[0_0_85%] sm:flex-[0_0_60%] md:flex-[0_0_45%] lg:flex-[0_0_28%] 2xl:flex-[0_0_28%]"
                 >
-                  <div className="h-full rounded-2xl bg-white p-6 shadow-lg transition-transform duration-300">
+                  <div className="h-full rounded-2xl bg-white p-8 shadow-lg transition-transform duration-300">
                     {/* Icon container */}
                     <div
                       className={cn(
@@ -113,12 +100,12 @@ export default function FeatureCarousel({
                     </div>
 
                     {/* Title */}
-                    <h3 className="mb-5 text-2xl font-medium text-[#000000]">
+                    <h3 className="mb-5 text-2xl font-medium text-[#1A2324]">
                       {feature.title}
                     </h3>
 
                     {/* Description */}
-                    <p className="text-sm leading-6 text-[#222] font-medium max-w-[90%]">
+                    <p className="text-lg leading-6 text-[#414141] font-medium max-w-[90%]">
                       {feature.description}
                     </p>
                   </div>

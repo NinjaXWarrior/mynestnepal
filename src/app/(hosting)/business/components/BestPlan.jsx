@@ -1122,7 +1122,7 @@ const BestPlan = () => {
                       <div className="bg-white absolute bottom-28 -left-32 py-3 px-4 rounded-[8px] items-center justify-start gap-2 hidden md:flex">
                         <Image
                           src="/images/optimized/wordpress-hosting/i3.png"
-                          alt="99.99% Uptime Guarantee"
+                          alt="99.9% Uptime Guarantee"
                           width={30}
                           height={30}
                         />
@@ -1130,7 +1130,7 @@ const BestPlan = () => {
                           <div
                             className={"font-medium text-[12px] "}
                           >
-                            99.99 %
+                            99.9 %
                           </div>
                           <div
                             className={"font-[300] text-[10px] "}

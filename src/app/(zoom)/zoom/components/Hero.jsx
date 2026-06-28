@@ -107,12 +107,10 @@ export default function ZoomPartnerHero() {
   return (
     <div className="w-full">
       <div className="relative overflow-hidden">
-        <Modal
-          isModalOpen={isModalOpen}
-          setIsModalOpen={setIsModalOpen}
-          activeTab={activeTab}
-          setActiveTab={setActiveTab}
-        />
+               <Modal
+                isOpen={isModalOpen}
+                onClose={() => setIsModalOpen(false)}
+              />
 
         <div className="relative mx-auto max-w-5xl px-6 pb-10 pt-14 text-center">
           <h1 className="gap-3 text-white text-[30px] sm:text-[36px]! lg:text-[54px]! font-semibold tracking-tight">

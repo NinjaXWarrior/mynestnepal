@@ -34,7 +34,7 @@ function optimize() {
         title="Performance and Reliability You Can Trust"
         image="/images/optimized/window-vps/rightleft.png"
         alt="Performance and Reliability"
-        des="Hosted in Nepal-based data centers, our Windows VPS ensures fast, low-latency performance for both local and global traffic. With a 99.99% uptime guarantee and robust DDoS protection, your services will remain secure and always available."
+        des="Hosted in Nepal-based data centers, our Windows VPS ensures fast, low-latency performance for both local and global traffic. With a 99.9% uptime guarantee and robust DDoS protection, your services will remain secure and always available."
         buttonName="See Plans & Pricing"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Unparalleled Performance and Security"
@@ -45,7 +45,7 @@ function optimize() {
           },
           {
             point:
-              "Enjoy a 99.99% uptime guarantee, ensuring minimal downtime and uninterrupted service.",
+              "Enjoy a 99.9% uptime guarantee, ensuring minimal downtime and uninterrupted service.",
           },
           {
             point:

@@ -64,6 +64,16 @@
         "icon": "/revamp/home/agency.svg",
         "title": "For Digital Agencies",
         "description": "Simplify Client Website Management with Scalable Agency Hosting Infrastructure"
+      },
+           {
+        "icon": "/revamp/home/bloggers.svg",
+        "title": "For Bloggers",
+        "description": "Enhance Your Blogging Experience with SEO Tools and Simplified Management"
+      },
+      {
+        "icon": "/revamp/home/developers.svg",
+        "title": "For Developers",
+        "description": "Streamline Development Workflows with Advanced Tools and Staging Environments"
       }
     ]
   },

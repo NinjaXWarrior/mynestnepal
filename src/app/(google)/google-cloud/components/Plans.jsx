@@ -611,7 +611,7 @@ const webEssential = [
     bg: "",
   },
   {
-    feature: "<b>99.99%</b> Uptime Guarantee",
+    feature: "<b>99.9%</b> Uptime Guarantee",
     bg: "",
   },
 
@@ -685,7 +685,7 @@ const webPlus = [
     bg: "",
   },
   {
-    feature: "<b>99.99%</b> Uptime Guarantee",
+    feature: "<b>99.9%</b> Uptime Guarantee",
     bg: "",
   },
 
@@ -759,7 +759,7 @@ const webPro = [
     bg: "",
   },
   {
-    feature: "<b>99.99%</b> Uptime Guarantee",
+    feature: "<b>99.9%</b> Uptime Guarantee",
     bg: "",
   },
 
@@ -841,7 +841,7 @@ const webUltimate = [
     bg: "",
   },
   {
-    feature: "<b>99.99%</b> Uptime Guarantee",
+    feature: "<b>99.9%</b> Uptime Guarantee",
     bg: "",
   },
 

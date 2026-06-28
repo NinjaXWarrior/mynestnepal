@@ -19,14 +19,19 @@ function NewHero() {
 
   return (
     <>
-      <Suspense fallback={null}>
-        <Modal
-          isModalOpen={isModalOpen}
-          setIsModalOpen={setIsModalOpen}
-          activeTab={activeTab}
-          setActiveTab={setActiveTab}
-        />
-      </Suspense>
+      {/* <Suspense fallback={null}>
+               <Modal
+                isOpen={isModalOpen}
+                onClose={() => setIsModalOpen(false)}
+              />
+      </Suspense> */}
+
+           <Suspense fallback={null}>
+              <Modal
+                isOpen={isModalOpen}
+                onClose={() => setIsModalOpen(false)}
+              />
+            </Suspense>
 
       <div className="relative   overflow-hidden lg:overflow-visible  mb-10">
             <div className="absolute left-0 right-0 bottom-0 top-0 max-w-screen ">

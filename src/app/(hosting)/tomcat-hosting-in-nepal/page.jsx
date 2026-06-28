@@ -1,19 +1,19 @@
-import Header from "@/components/layout/header/Header";
-import FAQS from "./components/FAQS";
-import HostingPlans from "./components/HostingPlans";
-import SEOSchema from "./components/SEOSchema";
-import SEOScript from "./components/SEOScript";
 import TailoredSolutions from "@/components/home/NewTailoredSolutions";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
 import Ratings from "@/components/home/Ratings";
 import TrustedBy from "@/components/home/TrustedBy";
+import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
-import DataCenter from "../web-hosting/components/DataCenter";
-import WebHosting from "../web-hosting/components/FeaturedApps";
-import Comparison from "./components/Comparison";
-import NewHero from "./components/NewHero";
 import TopHeader from "@/components/TopHeader";
+import DataCenter from "../web-hosting/components/DataCenter";
 import HostingGrid from "../web-hosting/components/GridSection";
+import Comparison from "./components/Comparison";
+import FAQS from "./components/FAQS";
+import HostingPlans from "./components/HostingPlans";
+import NewHero from "./components/NewHero";
+import SEOSchema from "./components/SEOSchema";
+import SEOScript from "./components/SEOScript";
+import { Suspense } from "react";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -49,7 +49,10 @@ export default async function page() {
       <Ratings />
       <HostingPlans />
       <TailoredSolutions />
+      <Suspense>
+
       <Comparison />
+      </Suspense>
       <DataCenter />
       <HostingGrid />
       <PeoplesChoice

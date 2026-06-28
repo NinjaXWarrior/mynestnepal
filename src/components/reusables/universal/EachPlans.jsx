@@ -83,21 +83,22 @@ function EachPlans({
           Recommended
           <div className={`w-0 h-0 border-l-[20px] border-l-transparent border-r-[20px] border-r-transparent border-b-[20px] ${chevronColor} absolute right-[50%] left-[50%] -bottom-3 -translate-x-[50%] rotate-180`}></div>
         </div> */}
-        <div
+        {showRenew && (
+            <span
+              className={
+                "bg-[#E6F4EA] w-fit mx-4 text-[#217B40] font-medium text-sm px-2 py-0.5 rounded-full "}
+            >
+              {savings}
+            </span>
+          )}
+        <h3
           className={
             `px-5 mt-4 py-1 flex justify-between items-center w-full font-semibold text-black  text-xl leading-[21px] `}
         >
           {productTitle}
 
-          {showRenew && (
-            <span
-              className={
-                "bg-[#E6F4EA] text-[#217B40] font-medium text-sm px-2 py-0.5 rounded-full "}
-            >
-              {savings}
-            </span>
-          )}
-        </div>
+          
+        </h3>
 
 
 

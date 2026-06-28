@@ -7,7 +7,7 @@ const DataCenter = ({
   sectionTitle = "Nepal-Based Data Centers for Faster Performance",
   sectionParagraphs = [
     "Our local Nepal data centers eliminate network latency and boost loading speeds for your Python applications. By hosting closer to your users, your apps respond faster, improving user experience .",
-    "We run our server infrastructure in a secure data center in Nepal with high-speed NVMe SSD storage to provide a stable 99.99% uptime guarantee, ultra-low latency, and reliable performance online ."
+    "We run our server infrastructure in a secure data center in Nepal with high-speed NVMe SSD storage to provide a stable 99.9% uptime guarantee, ultra-low latency, and reliable performance online ."
   ],
 
 }) => {

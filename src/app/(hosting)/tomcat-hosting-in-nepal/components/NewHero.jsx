@@ -18,19 +18,17 @@ function NewHero() {
   return (
     <>
       <Suspense fallback={null}>
-        <Modal
-          isModalOpen={isModalOpen}
-          setIsModalOpen={setIsModalOpen}
-          activeTab={activeTab}
-          setActiveTab={setActiveTab}
-        />
+               <Modal
+                isOpen={isModalOpen}
+                onClose={() => setIsModalOpen(false)}
+              />
       </Suspense>
 
       <div className="relative   overflow-hidden lg:overflow-visible  mb-12 ">
         <div className="absolute hero-box left-[-10%] top-1/2 -translate-y-1/2"></div>
 
         <div className="container grid lg:grid-cols-2 xl:grid-cols-10 gap-10 2xl:gap-10 items-center ">
-          <div className="xl:col-span-4 h-fit flex flex-col pt-4 sm:pt-8  ">
+          <div className="xl:col-span-4 h-fit flex flex-col pt-4 sm:pt-4  ">
             <div className="lg:max-w-xl">
               <span className="home-badge  font-medium px-3 py-1 rounded-full flex w-fit mb-4">
                 {HeroData.hero.badge}
@@ -111,14 +109,14 @@ function NewHero() {
             </div>
           </div>
 
-          <div className="overflow-hidden xl:col-span-6 xl:min-h-130  relative flex justify-center items-center">
+          <div className="overflow-hidden xl:col-span-6 xl:min-h-120  relative flex justify-center items-center">
             <div className="flex relative justify-center items-center 2xl:items-start  h-fit w-full">
 
 
               <Image
                 width={1290}
                 height={987}
-                src="/revamp/tomcat/new.webp"
+                src="https://res.cloudinary.com/dltfmxs9j/image/upload/v1782461712/Frame-2147233136.png_kuxuxj.webp"
                 alt="Illustration of a woman showcasing web hosting services"
                 className="object-contain h-[85%] xl:h-full xl:object-cover relative z-15"
                 priority

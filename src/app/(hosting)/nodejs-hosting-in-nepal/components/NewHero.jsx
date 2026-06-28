@@ -17,15 +17,13 @@ function NewHero() {
   return (
     <>
       <Suspense fallback={null}>
-        <Modal
-          isModalOpen={isModalOpen}
-          setIsModalOpen={setIsModalOpen}
-          activeTab={activeTab}
-          setActiveTab={setActiveTab}
-        />
+               <Modal
+                isOpen={isModalOpen}
+                onClose={() => setIsModalOpen(false)}
+              />
       </Suspense>
 
-      <div className="relative   overflow-hidden lg:overflow-visible  mb-12 lg:mb-0">
+      <div className="relative   overflow-hidden lg:overflow-visible  mb-12 lg:mb-10">
         <div className="absolute hero-box left-[-10%] top-1/2 -translate-y-1/2"></div>
 
         <div className="container grid lg:grid-cols-2 xl:grid-cols-10 gap-10 2xl:gap-10 items-center ">
@@ -108,16 +106,16 @@ function NewHero() {
             </div>
           </div>
 
-          <div className="overflow-hidden xl:col-span-6 xl:min-h-130  relative flex justify-center items-center">
+          <div className=" xl:col-span-6 xl:min-h-130  relative flex justify-center items-center">
             <div className="flex relative justify-center items-center 2xl:items-start  h-fit w-full">
 
 
               <Image
                 width={1290}
                 height={987}
-                src="/revamp/web-hosting/webhosting.webp"
+                src="https://res.cloudinary.com/dltfmxs9j/image/upload/v1782461711/Frame-2147233131.png_lwkati.webp"
                 alt="Illustration of a woman showcasing web hosting services"
-                className="object-contain h-[85%] xl:h-full xl:object-cover relative z-15"
+                className="object-contain h-[85%] xl:h-full xl:object-cover drop-shadow-2xl relative z-15"
                 priority
                 loading="eager"
                 fetchPriority="high"
