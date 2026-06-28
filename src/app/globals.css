@@ -1,19 +1,6 @@
 @import "tailwindcss";
 
-/* ---------- Font Weight Custom Utilities ---------- */
-@layer utilities {
-  .font-hairline {
-    font-weight: 100;
-  }
-  .font-extralight-250 {
-    font-weight: 250;
-  }
-  .font-extrablack {
-    font-weight: 950;
-  }
-}
-
-/* ---------- CSS Variables ---------- */
+/* ─── CSS Variables ──────────────────────────────────────────────────────── */
 :root {
   --background: hsl(0 0% 100%);
   --foreground: hsl(222.2 84% 4.9%);
@@ -37,168 +24,80 @@
   --radius: 0.5rem;
 }
 
-/* ---------- Base Styles ---------- */
+/* ─── Base Styles ────────────────────────────────────────────────────────── */
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
 
-html {
-  scroll-behavior: smooth;
+button {
+  cursor: pointer !important;
 }
 
-/* ---------- Colors (as utilities) ---------- */
-.text-primaryBlue {
-  color: #1818b3;
-}
-.text-secondaryBlue {
-  color: #242472;
-}
-.text-lightBlue {
-  color: #3166c2;
-}
-.text-primaryOrange {
-  color: #f58400;
-}
-
-.bg-primaryBlue {
-  background-color: #1818b3;
-}
-.bg-secondaryBlue {
-  background-color: #242472;
-}
-.bg-lightBlue {
-  background-color: #3166c2;
-}
-.bg-primaryOrange {
-  background-color: #f58400;
-}
-
-/* ---------- Border Radius ---------- */
-.rounded-lg {
-  border-radius: var(--radius);
-}
-.rounded-md {
-  border-radius: calc(var(--radius) - 2px);
-}
-.rounded-sm {
-  border-radius: calc(var(--radius) - 4px);
-}
-
-/* ---------- Box Shadows ---------- */
-.shadow-custom-card {
-  box-shadow: 0px 4px 10px 0px #00000014;
-}
-
-/* ---------- Animations ---------- */
-@keyframes accordion-down {
-  from {
-    height: 0;
-  }
-  to {
-    height: var(--radix-accordion-content-height);
-  }
-}
-@keyframes accordion-up {
-  from {
-    height: var(--radix-accordion-content-height);
-  }
-  to {
-    height: 0;
-  }
-}
-@keyframes marquee {
-  0% {
-    transform: translateX(0%);
-  }
-  100% {
-    transform: translateX(-50%);
-  }
-}
-@keyframes marquee2 {
-  0% {
-    transform: translateX(100%);
-  }
-  100% {
-    transform: translateX(0%);
-  }
-}
-@keyframes loop-scroll {
-  from {
-    transform: translateX(0%);
-  }
-  to {
-    transform: translateX(-100%);
-  }
-}
-
-.animate-accordion-down {
-  animation: accordion-down 0.2s ease-out;
-}
-.animate-accordion-up {
-  animation: accordion-up 0.2s ease-out;
-}
-.animate-marquee {
-  animation: marquee 20s infinite linear;
-}
-.animate-marquee2 {
-  animation: marquee2 20s infinite linear;
-}
-.animate-loop-scroll {
-  animation: loop-scroll 200s linear infinite;
-}
-
+/* ─── @layer base — Typography & Layout ─────────────────────────────────── */
 @layer base {
+  h1 {
+    font-size: 1.875rem;
+    line-height: 110% !important;
+    letter-spacing: -0.01em;
+    font-weight: 700;
+    @media (min-width: 1024px) { font-size: 2.5rem; }
+    @media (min-width: 1280px) { font-size: 2.75rem; line-height: 120%; }
+  }
+
+  h2 {
+    font-size: 1.75rem;
+    font-weight: 600;
+    letter-spacing: -0.8px;
+    color: #242424;
+    @media (min-width: 1024px) { font-size: 2.25rem; }
+  }
+
   .font-heading {
     font-family: var(--font-heading);
-  }
-
-  .heading1 {
-    @apply font-bold text-[32px] md:text-[48px]  leading-[110%] sm:leading-[120%] md:leading-[100%] tracking-[-0.01em];
-  }
-  .heading2 {
-    @apply font-semibold text-[28px] sm:text-[32px] md:text-[38px] lg:text-[48px]  leading-[115%] lg:leading-[115%] md:leading-12 2xl:leading-[110%] tracking-normal  md:tracking-[-1px];
-  }
-
-  .heading3 {
-    @apply font-medium text-[28px]! md:text-[34px]! leading-[110%] tracking-normal;
-  }
-
-  .heading5 {
-    @apply font-[550] text-[18px] md:text-[20px] lg:text-[22px] text-zinc-800 leading-[130%] md:leading-[125%] tracking-[0.1px] md:tracking-[-0.1px];
-  }
-
-  .heading6 {
-    @apply font-normal text-[22px] xl:text-[24px] leading-[100%] tracking-normal;
   }
 
   .paragraph {
     @apply font-normal text-[16px] sm:text-[18px] leading-[150%] tracking-normal;
   }
-
   .caption {
     @apply font-[300] text-[14px] leading-[100%] tracking-normal;
   }
 
   .container {
-    @apply px-4 sm:px-8 lg:px-10 xl:px-8 max-w-[392px] min-[500px]:max-w-[550px] sm:max-w-[600px] md:max-w-[768px] lg:max-w-[1280px] 2xl:max-w-[1650px] mx-auto;
+    @apply px-4 sm:px-8 lg:px-10 xl:px-8;
   }
-
   .consistent-lg {
-    @apply px-4 sm:px-8 lg:px-10 xl:px-8  lg:max-w-[1280px] 2xl:max-w-[1650px] mx-auto;
+    @apply px-4 sm:px-8 lg:px-10 xl:px-8 lg:max-w-[1280px] 2xl:max-w-[1650px] mx-auto;
   }
 
   .section-gap {
     @apply my-[4rem] lg:my-[6rem];
   }
-
   .section-gap-p {
     @apply py-16 lg:py-24;
   }
 }
 
-/* ---------- Animations ---------- */
+/* ─── @layer utilities — Font Weights ───────────────────────────────────── */
+@layer utilities {
+  .font-hairline {
+    font-weight: 100;
+  }
+  .font-extralight-250 {
+    font-weight: 250;
+  }
+  .font-extrablack {
+    font-weight: 950;
+  }
+}
+
+/* ─── Keyframes ──────────────────────────────────────────────────────────── */
 @keyframes accordion-down {
   from {
     height: 0;
@@ -224,70 +123,43 @@ html {
   }
 }
 @keyframes marquee {
-  0% {
-    transform: translateX(0%);
-  }
-  100% {
-    transform: translateX(-50%);
-  }
+  from { transform: translateX(0%); }
+  to   { transform: translateX(-50%); }
 }
 @keyframes marquee2 {
-  0% {
-    transform: translateX(100%);
-  }
-  100% {
-    transform: translateX(0%);
-  }
+  from { transform: translateX(100%); }
+  to   { transform: translateX(0%); }
 }
 @keyframes loop-scroll {
-  from {
-    transform: translateX(0%);
-  }
-  to {
-    transform: translateX(-100%);
-  }
+  from { transform: translateX(0%); }
+  to   { transform: translateX(-100%); }
 }
 @keyframes float-diagonal {
-  0% {
-    transform: translate3d(0, 0, 0);
-  }
-  50% {
-    transform: translate3d(-24px, 24px, 0);
-  }
-  100% {
-    transform: translate3d(0, 0, 0);
-  }
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50%       { transform: translate3d(-24px, 24px, 0); }
+}
+@keyframes float-diagonal-right {
+  0%, 100% { transform: translateX(0) translateY(0); }
+  50%       { transform: translateX(25px) translateY(25px); }
 }
 @keyframes float-diagonal-reverse {
-  0% {
-    transform: translate3d(0, 0, 0);
-  }
-  50% {
-    transform: translate3d(-24px, -24px, 0);
-  }
-  100% {
-    transform: translate3d(0, 0, 0);
-  }
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50%       { transform: translate3d(-24px, -24px, 0); }
 }
 @keyframes float-right-down {
-  0%,
-  100% {
-    transform: translate(0, 0);
-  }
-  50% {
-    transform: translate(20px, 15px);
-  }
+  0%, 100% { transform: translate(0, 0); }
+  50%       { transform: translate(20px, 15px); }
 }
 @keyframes float-left-up {
-  0%,
-  100% {
-    transform: translate(0, 0);
-  }
-  50% {
-    transform: translate(-20px, -15px);
-  }
+  0%, 100% { transform: translate(0, 0); }
+  50%       { transform: translate(-20px, -15px); }
+}
+@keyframes shineBgMove {
+  from { background-position: -200% 0; }
+  to   { background-position: 200% 0; }
 }
 
+/* ─── Animation Utilities ────────────────────────────────────────────────── */
 .animate-accordion-down {
   animation: accordion-down 0.44s cubic-bezier(0.16, 1, 0.3, 1);
 }
@@ -315,8 +187,12 @@ html {
   animation: float-diagonal 7.5s ease-in-out 1.2s infinite;
   will-change: transform;
 }
+.animate-float-diagonal-right {
+  animation: float-diagonal-right 4s linear infinite;
+  will-change: transform;
+}
 .animate-float-diagonal-reverse {
-  animation: float-diagonal-reverse 4s ease-in-out infinite;
+  animation: float-diagonal-reverse 4s linear infinite;
   will-change: transform;
 }
 .animate-float-right-down {
@@ -328,20 +204,36 @@ html {
   will-change: transform;
 }
 
-/* 
-html {
-  scrollbar-width: none; 
+/* ─── Border Radius ──────────────────────────────────────────────────────── */
+.rounded-lg { border-radius: var(--radius); }
+.rounded-md { border-radius: calc(var(--radius) - 2px); }
+.rounded-sm { border-radius: calc(var(--radius) - 4px); }
+
+/* ─── Colors ─────────────────────────────────────────────────────────────── */
+.text-primaryBlue    { color: #1818b3; }
+.text-secondaryBlue  { color: #242472; }
+.text-lightBlue      { color: #3166c2; }
+.text-primaryOrange  { color: #f58400; }
+
+.bg-primaryBlue      { background-color: #1818b3; }
+.bg-secondaryBlue    { background-color: #242472; }
+.bg-lightBlue        { background-color: #3166c2; }
+.bg-primaryOrange    { background-color: #f58400; }
+
+/* ─── Box Shadows ────────────────────────────────────────────────────────── */
+.shadow-custom-card {
+  box-shadow: 0px 4px 10px 0px #00000014;
 }
 
-html ::-webkit-scrollbar {
-  display: none;
-} */
+/* ─── Component Styles ───────────────────────────────────────────────────── */
+.home-badge {
+  background: linear-gradient(94deg, #89bfff 0%, #e6f2ff 20%, #ebf4ff 80%, #89bfff 100%);
+}
 
-.zoho-crm-text-gradient {
-  background: linear-gradient(to right, #1f43ed, #4969ff);
-  background-clip: text; /* Standard property */
-  -webkit-background-clip: text; /* Vendor-prefixed for WebKit-based browsers */
-  -webkit-text-fill-color: transparent;
+.hero-box {
+  background: #045dc3;
+  filter: blur(100px);
+  opacity: 0.4;
 }
 
 .shine-bg {
@@ -350,17 +242,35 @@ html ::-webkit-scrollbar {
   background-size: 200% 100%;
 }
 
-@keyframes shineBgMove {
-  0% {
-    background-position: -200% 0;
-  }
-  100% {
-    background-position: 200% 0;
-  }
+.button-gradient {
+  background: #242424;
 }
 
-button {
-  cursor: pointer !important;
+.whywork-gradient {
+  border-radius: 22px;
+  border: 1px solid #f0f0f0;
+  background: radial-gradient(217.29% 151.81% at 50% 50%, #0953a8 22.03%, #042142 86.66%);
+  box-shadow: 0 4px 21px 0 rgba(0, 0, 0, 0.03);
+}
+
+.border-gradient-blue {
+  border: 4px solid transparent;
+  background:
+    linear-gradient(#fff, #fff) padding-box,
+    linear-gradient(90deg, #00195f 0%, #4889cc 50%, #3e5fff 100%) border-box;
+  border-radius: 12px;
+}
+
+/* ─── Gradients ──────────────────────────────────────────────────────────── */
+.primary-gradient {
+  background: radial-gradient(186.47% 128.92% at 50% 50%, #0953a8 0%, #042142 100%);
+}
+
+.zoho-crm-text-gradient {
+  background: linear-gradient(to right, #1f43ed, #4969ff);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .g-suite-gradient {
@@ -380,75 +290,13 @@ button {
   background-position: center;
 }
 
-h2 {
-  @apply text-[28px] lg:text-[36px] font-semibold tracking-[-0.8px] text-[#242424] 
-}
-
-h1 {
-    @apply  text-[30px] lg:text-[40px] xl:text-[44px]  leading-[110%]! xl:leading-[120%]  tracking-[-0.01em]  font-bold;
-  }
-
-
-
-.button-gradient {
-background: #242424;
-}
-
-.button-gradient {
-  background: #242424;
-}
-
-.whywork-gradient {
-  border-radius: 22px;
-  border: 1px solid #f0f0f0;
-  background: radial-gradient(
-    217.29% 151.81% at 50% 50%,
-    #0953a8 22.03%,
-    #042142 86.66%
-  );
-  box-shadow: 0 4px 21px 0 rgba(0, 0, 0, 0.03);
-}
-
+/* ─── Container Breakpoints ──────────────────────────────────────────────── */
 .container {
   width: 100%;
-  @media (width >= 40rem /* 640px */) {
-    max-width: 40rem /* 640px */;
-  }
-  @media (width >= 48rem /* 768px */) {
-    max-width: 48rem /* 768px */;
-  }
-  @media (width >= 64rem /* 1024px */) {
-    max-width: 64rem /* 1024px */;
-  }
-  @media (width >= 80rem /* 1280px */) {
-    max-width: 80rem /* 1280px */;
-  }
-  @media (width >= 90rem /* 1536px */) {
-    max-width: 88rem /* 1408px */;
-  }
-}
-
-.border-gradient-blue {
-  border: 4px solid transparent;
-  background:
-    linear-gradient(#fff, #fff) padding-box,
-    linear-gradient(90deg, #00195f 0%, #4889cc 50%, #3e5fff 100%) border-box;
-  border-radius: 12px; /* This will now work perfectly! */
-}
-
-
-.home-badge {
-    background: linear-gradient(94deg, #89BFFF 0%, #E6F2FF 20%, #EBF4FF 80%, #89BFFF 100%);
-}
-
-
-
-.hero-box {
-    background: #045DC3;
-    filter: blur(100px);
-    opacity: 0.4;
-}
-
-.primary-gradient {
-    @apply bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)];
+  @media (width >= 40rem) { max-width: 40rem; }
+  @media (width >= 48rem) { max-width: 48rem; }
+  @media (width >= 64rem) { max-width: 64rem; }
+  @media (width >= 80rem) { max-width: 80rem; }
+  @media (width >= 90rem) { max-width: 88rem; }
+  margin:auto
 }

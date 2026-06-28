@@ -1,5 +1,7 @@
 "use client";
 import "@/components/home/Home.css";
+import HeroBadge from "@/components/reusables/HeroBadge";
+import HeroBlurBg from "@/components/reusables/HeroBlurBg";
 import HoverButton from "@/components/ui/HoverButton";
 import HeroData from "@/data/home.json";
 import dynamic from "next/dynamic";
@@ -27,19 +29,21 @@ function NewHero() {
       </Suspense>
 
       <div className="relative   overflow-hidden lg:overflow-visible  mb-10">
-            <div className="absolute left-0 right-0 bottom-0 top-0 max-w-screen ">
-          <div className="h-full w-full relative">
-            <div className="absolute hero-box h-50 w-70 min-[1800px]:h-80! min-[1800px]:blur-[150px]! min-[1800px]:w-70! left-[-10%] top-1/2 translate-y-[-40%]"></div>
-            <div className="absolute hero-box h-50 w-70 min-[1800px]:h-80! min-[1800px]:blur-[150px]! min-[1800px]:w-70! right-0 translate-y-[-60%] top-1/2 translate-x-[-50%]"></div>
-          </div>
-        </div>
+        <HeroBlurBg color="#045DC3" />
 
         <div className="container grid lg:grid-cols-2 xl:grid-cols-10 gap-10 2xl:gap-10 items-center ">
           <div className="xl:col-span-4 h-fit flex flex-col pt-4 sm:pt-8  ">
             <div className="lg:max-w-xl">
-              <span className="home-badge  font-medium px-3 py-1 rounded-full flex w-fit mb-4">
-                {HeroData.hero.badge}
-              </span>
+              <HeroBadge>
+                <div className="flex">
+                  <Image
+                   src="/revamp/vps/Ellipse 46962.svg" height={20} width={16} alt="Nepal VPS Hosting" />
+                   <Image
+                   src="/revamp/vps/flag-round-250 2.svg" className="-ml-2" height={20} width={16} alt="Nepal VPS Hosting" />
+                    <Image
+                   src="/revamp/vps/istockphoto-530750206-612x612_3_vg1jiq.svg" className="-ml-2" height={20} width={16} alt="Nepal VPS Hosting" />
+                </div>
+                Managed International Hosting </HeroBadge>
               <h1>{HeroData.hero.title}</h1>
               <p className="leading-tight lg:max-w-131.25 sm:leading-relaxed text-sm sm:text-lg pt-2.5 sm:pt-4.5 text-[#393939] text-left">
                 {HeroData.hero.description}
@@ -117,16 +121,16 @@ function NewHero() {
             </div>
           </div>
 
-          <div className="overflow-hidden xl:col-span-6 xl:min-h-130  relative flex justify-center items-center">
+          <div className=" xl:col-span-6 xl:min-h-130  relative flex justify-center items-center">
             <div className="flex relative justify-center items-center 2xl:items-start  h-fit w-full">
 
 
               <Image
                 width={1290}
                 height={987}
-                src="/revamp/vps/international.webp"
+                src="https://res.cloudinary.com/dltfmxs9j/image/upload/v1782644491/Frame_2147233134_endkup.webp"
                 alt="Illustration of a woman showcasing cloud hosting services"
-                className="object-contain h-[85%] xl:h-full xl:object-cover relative z-15"
+                className="object-contain h-[85%] xl:h-full xl:object-cover relative z-15 drop-shadow-2xl"
                 priority
                 loading="eager"
                 fetchPriority="high"

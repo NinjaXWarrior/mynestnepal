@@ -8,7 +8,6 @@ const Modal = dynamic(() => import("@/components/reusables/Modal"), { ssr: false
 
 function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
-  const [activeTab, setActiveTab] = useState("web-hosting");
   const checkItems = [
     "Support for Node.js, Express, and NextJS",
     "NVMe SSD for fast performance",
@@ -17,10 +16,10 @@ function NewHero() {
   return (
     <>
       <Suspense fallback={null}>
-               <Modal
-                isOpen={isModalOpen}
-                onClose={() => setIsModalOpen(false)}
-              />
+        <Modal
+          isOpen={isModalOpen}
+          onClose={() => setIsModalOpen(false)}
+        />
       </Suspense>
 
       <div className="relative   overflow-hidden lg:overflow-visible  mb-12 lg:mb-10">
@@ -29,20 +28,31 @@ function NewHero() {
         <div className="container grid lg:grid-cols-2 xl:grid-cols-10 gap-10 2xl:gap-10 items-center ">
           <div className="xl:col-span-4 h-fit flex flex-col pt-4 sm:pt-8  ">
             <div className="lg:max-w-xl">
-             
-              <h1>Node.js Hosting in Nepal - Scale Your Backend Infrastructure</h1>
-              <p className="leading-tight lg:max-w-131.25 sm:leading-relaxed text-sm sm:text-lg pt-2.5 sm:pt-4.5 text-[#393939] text-left">
-               Launch Express apps and APIs easily with high-speed Node.js hosting in Nepal from Nest Nepal, featuring flexible cloud servers and 24/7 local support.
+
+              <p className="flex w-fit px-2 mb-4 py-1 gap-1 rounded-[6px] bg-[linear-gradient(93deg,rgba(48,110,59,0.63)_-25.45%,rgba(228,255,233,0.63)_36.83%,rgba(228,255,233,0.63)_77.02%,rgba(48,110,59,0.63)_140.07%)] items-center">
+                <Image
+                  src="/revamp/node/node.png"
+                  alt="Node.js Hosting Icon"
+                  width={20}
+                  height={20}
+                  className="mr-2"
+                />
+                Managed Node.js Hosting
               </p>
-                            <ul className="list-disc mt-4 mb-2 space-y-1">
-               {checkItems.map((item, index) => (
-                <li key={index} className="text-sm flex gap-2 items-center list-none sm:text-base lg:text-lg text-[#393939]">
-                  <svg width="16" height="17" viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M3 8.50529L6.00704 11.5L12 5.5" stroke="#045DC3" stroke-width="2.5" stroke-linecap="square" />
-                </svg>
-                  {item}
-                </li>
-               ))}
+
+              <h1> <span className="text-[#387430]">Node.js Hosting</span> in Nepal - Scale Your Backend Applications</h1>
+              <p className="leading-tight lg:max-w-131.25 sm:leading-relaxed text-sm sm:text-lg pt-2.5 sm:pt-4.5 text-[#393939] text-left">
+                Launch Express apps and APIs easily with high-speed Node.js hosting in Nepal from Nest Nepal, featuring flexible cloud servers and 24/7 local support.
+              </p>
+              <ul className="list-disc mt-4 mb-2 space-y-1">
+                {checkItems.map((item, index) => (
+                  <li key={index} className="text-sm flex gap-2 items-center list-none sm:text-base lg:text-lg text-[#393939]">
+                    <svg width="16" height="17" viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M3 8.50529L6.00704 11.5L12 5.5" stroke="#045DC3" stroke-width="2.5" stroke-linecap="square" />
+                    </svg>
+                    {item}
+                  </li>
+                ))}
               </ul>
               <div className="py-4">
                 <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 sm:gap-6">
@@ -78,9 +88,7 @@ function NewHero() {
                 </div>
               </div>
               <div
-                className={
-                  "flex flex-row gap-4 text-center  font-semibold text-base mt-3 items-center justify-start"
-                }
+                className={"flex flex-row gap-4 text-center  font-semibold text-base mt-3 items-center justify-start"}
               >
                 <HoverButton
                   href="#plans"
@@ -102,14 +110,11 @@ function NewHero() {
                   </svg>
                 </HoverButton>
               </div>
-              
             </div>
           </div>
 
           <div className=" xl:col-span-6 xl:min-h-130  relative flex justify-center items-center">
             <div className="flex relative justify-center items-center 2xl:items-start  h-fit w-full">
-
-
               <Image
                 width={1290}
                 height={987}

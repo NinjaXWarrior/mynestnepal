@@ -1,5 +1,7 @@
 "use client";
 import "@/components/home/Home.css";
+import HeroBadge from "@/components/reusables/HeroBadge";
+import HeroBlurBg from "@/components/reusables/HeroBlurBg";
 import HoverButton from "@/components/ui/HoverButton";
 import dynamic from "next/dynamic";
 import Image from "next/image";
@@ -8,7 +10,6 @@ const Modal = dynamic(() => import("@/components/reusables/Modal"), { ssr: false
 
 function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
-  const [activeTab, setActiveTab] = useState("web-hosting");
 
   const checkItems = [
     "Fast and reliable hosting infrastructure",
@@ -19,32 +20,47 @@ function NewHero() {
   return (
     <>
       <Suspense fallback={null}>
-               <Modal
-                isOpen={isModalOpen}
-                onClose={() => setIsModalOpen(false)}
-              />
+        <Modal
+          isOpen={isModalOpen}
+          onClose={() => setIsModalOpen(false)}
+        />
       </Suspense>
 
       <div className="relative   overflow-hidden lg:overflow-visible  mb-12 lg:mb-6">
-        <div className="absolute hero-box left-[-10%] top-1/2 -translate-y-1/2"></div>
+        <HeroBlurBg color="#045DC3" />
+
 
         <div className="container grid lg:grid-cols-2 xl:grid-cols-10 gap-10 2xl:gap-10 items-center ">
           <div className="xl:col-span-4 h-fit flex flex-col pt-4 sm:pt-8  ">
             <div className="lg:max-w-xl">
-              
-              <h1>Web Hosting Services in Nepal for Every Website</h1>
+              <HeroBadge icon={
+                <svg width="17" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <g clipPath="url(#clip0_59994_22380)">
+                    <path d="M2.1224 8.49935H14.8724M1.41406 8.49935C1.41406 4.58722 4.58527 1.41602 8.4974 1.41602C12.4095 1.41602 15.5807 4.58722 15.5807 8.49935C15.5807 12.4115 12.4095 15.5827 8.4974 15.5827C4.58527 15.5827 1.41406 12.4115 1.41406 8.49935Z" stroke="#114390" strokeWidth="1.2" strokeLinecap="square" />
+                    <path d="M8.14597 15.5746C8.38217 15.5864 8.61881 15.5864 8.85501 15.5746C12.1226 11.4903 12.1226 5.50914 8.85501 1.42489C8.61881 1.41306 8.38217 1.41306 8.14597 1.42489C4.87843 5.50914 4.87843 11.4903 8.14597 15.5746Z" stroke="#114390" strokeWidth="1.2" strokeLinecap="square" />
+                  </g>
+                  <defs>
+                    <clipPath id="clip0_59994_22380">
+                      <rect width="17" height="17" fill="white" />
+                    </clipPath>
+                  </defs>
+                </svg>
+              }>
+                Managed Web Hosting
+              </HeroBadge>
+              <h1> <span className="text-[#114490]" >Web Hosting </span>  Services in Nepal for Every Website</h1>
               <p className="leading-tight lg:max-w-131.25 sm:leading-relaxed text-sm sm:text-lg pt-2.5 sm:pt-4.5 text-[#393939] text-left">
                 Build your online presence with trusted web hosting services in Nepal. Whether you're launching a business website, blog, portfolio, or eCommerce store, Nest Nepal provides the speed, security, and reliability to keep your website running smoothly.
               </p>
               <ul className="list-disc mt-4 mb-2 space-y-1">
-               {checkItems.map((item, index) => (
-                <li key={index} className="text-sm flex gap-2 items-center list-none sm:text-base lg:text-lg text-[#393939]">
-                  <svg width="16" height="17" viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M3 8.50529L6.00704 11.5L12 5.5" stroke="#045DC3" stroke-width="2.5" stroke-linecap="square" />
-                </svg>
-                  {item}
-                </li>
-               ))}
+                {checkItems.map((item, index) => (
+                  <li key={index} className="text-sm flex gap-2 items-center list-none sm:text-base lg:text-lg text-[#393939]">
+                    <svg width="16" height="17" viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M3 8.50529L6.00704 11.5L12 5.5" stroke="#045DC3" stroke-width="2.5" stroke-linecap="square" />
+                    </svg>
+                    {item}
+                  </li>
+                ))}
               </ul>
               <div className="py-4">
                 <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 sm:gap-6">

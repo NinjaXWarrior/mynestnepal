@@ -117,26 +117,7 @@ function NewHero() {
                   name="query"
                   placeholder="Search your domain.."
                   className="w-full py-2.5 px-3 text-sm text-gray-700 placeholder-gray-400 border-none outline-none bg-transparent"
-                />
-                <div className="h-6 w-px bg-gray-200 shrink-0 mx-1" />
-                <div className="relative shrink-0">
-                  <select
-                    name="category"
-                    value={category}
-                    onChange={(e) => setCategory(e.target.value)}
-                    className="pl-3 pr-6 py-2 text-sm text-gray-700 bg-transparent border-none outline-none appearance-none cursor-pointer"
-                  >
-                    <option value="All">All</option>
-                    <option value="Popular">Popular</option>
-                    <option value="Tech">Tech</option>
-                    <option value="Commerce">Commerce</option>
-                  </select>
-                  <div className="absolute inset-y-0 right-0 flex items-center pointer-events-none text-gray-500">
-                    <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
-                    </svg>
-                  </div>
-                </div>
+                />       
                 <button
                   type="submit"
                   aria-label="Search domain"
