@@ -42,7 +42,7 @@ export default function ReusableFAQSection() {
         textColor="text-black"
         badgeClassName='bg-linear-to-r from-[#0078D41F] to-[#BD75FD1F]'
         imageBg={"bg-transparent!"}
-        tabelBorder={" divide-[#BDC5D2]! "}
+        tabBorder={" divide-[#BDC5D2]! "}
       />
     </div>
   )

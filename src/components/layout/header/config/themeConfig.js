@@ -31,10 +31,10 @@ export const dropdownBgColorMap = {
   "/zoho-partner-in-nepal/": "bg-linear-to-b from-[#DDF7F2] to-[#EAF9F5] ",
   "/google-cloud/": "bg-[#EBF1FF]",
   "/zoho-mail/": " bg-linear-to-l from-[#D5DBFD] via-white to-white",
-  "/zoom/":"bg-[#0D1C4D]",
+  "/zoom/":"bg-linear-to-r from-[#02143f] via-[#031c55] to-[#02143f]",
   "/": "bg-[#F8F9FA]",
   "/microsoft-defender-in-nepal/": "bg-[#cde1fd]",
-  "/microsoft-azure/": " bg-[#f4faff]! ",
+  "/microsoft-azure/": " bg-linear-to-r from-[#f4faff] via-[#f4faff] to-[#d9ecf8]! ",
   "/microsoft-copilot-in-nepal/": " bg-[#fff8f3] ",
   default: "bg-white shadow! "
 };

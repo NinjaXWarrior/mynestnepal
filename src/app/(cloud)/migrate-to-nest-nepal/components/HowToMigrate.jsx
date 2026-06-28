@@ -162,7 +162,7 @@ export default function HowToMigrate() {
               {idx < steps.length - 1 && (
                 <div className="flex-1 relative h-0.5 min-w-6 mx- bg-[#E2E8F0]">
                   {idx < currentStep && (
-                    <div className="absolute inset-0 bg-[#1A326D]" />
+                    <div className="absolute inset-0 bg-[#1A326D] h-[3px]" />
                   )}
                   {idx === currentStep && (
                     <div

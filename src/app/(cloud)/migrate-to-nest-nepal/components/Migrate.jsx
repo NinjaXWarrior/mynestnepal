@@ -167,9 +167,11 @@ const Migration = ({ isOpen, onClose }) => {
 
             {/* Navigation controls */}
             <div className={`mt-8 pt-6 border-t border-gray-100 flex gap-4 items-center ${step === 1 ? 'justify-end' : 'justify-between'}`}>
-               <button onClick={onClose}  className="border   hover:scale-105 transition-all duration-100! rounded-lg border-gray-200 px-8 py-2.5">
+              {step == 1 && (
+                 <button onClick={onClose}  className="border   hover:scale-105 transition-all duration-100! rounded-lg border-gray-200 px-8 py-2.5">
             Cancel
           </button>
+              )}
               {step > 1 && (
                 <button
                   onClick={handleBack}
@@ -183,15 +185,14 @@ const Migration = ({ isOpen, onClose }) => {
               {step < 3 ? (
                 <button
                   onClick={handleNext}
-                  className="px-6 py-2.5 rounded-lg text-base font-semibold text-white bg-[#1c3db8] hover:bg-blue-800 transition-colors flex items-center gap-2 shadow-md shadow-blue-500/30"
-                >
+            className="rounded-lg flex gap-2 items-center  hover:scale-110 transition-all duration-200  bg-[linear-gradient(116deg,#1A326D_28.88%,#045DC3_98.12%)] shadow-[0_1px_2px_0_rgba(16,24,40,0.04),0_1px_2px_0_rgba(16,24,40,0.04)] px-4 py-3 text-white"                        >
                   Next Step
                   <ArrowRightIcon />
                 </button>
               ) : (
                 <button
                   onClick={handleSubmit}
-                  className="px-6 py-2.5 rounded-lg text-base font-semibold text-white bg-[#1c3db8] hover:bg-blue-800 transition-colors flex items-center gap-2 shadow-md shadow-blue-500/30"
+                  className="px-6 py-2.5 rounded-lg text-base font-semibold text-white bg-[linear-gradient(116deg,#1A326D_28.88%,#045DC3_98.12%)] shadow-[0_1px_2px_0_rgba(16,24,40,0.04),0_1px_2px_0_rgba(16,24,40,0.04)]  transition-colors flex items-center gap-2 shadow-blue-500/30"
                 >
                   Submit Request
                 </button>

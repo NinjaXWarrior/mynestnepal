@@ -34,10 +34,7 @@ const Hero = () => {
     <div>
       <section>
         <div
-          className={
-            "text-3xl md:text-5xl font-semibold text-[#E3E3E3] bg-[#1818B3] flex items-center justify-center flex-col text-center py-10 md:py-[84px] bg-[url(/images/other/journeybg.png)] bg-bottom bg-no-repeat bg-contain " 
-          }
-        >
+          className={"text-3xl md:text-5xl font-semibold text-[#E3E3E3]  bg-linear-to-r from-[#1A326D] to-[#045DC3] flex items-center justify-center flex-col text-center py-10 md:py-[84px] "}>
           <div className="container">
             <h1>Privacy Policy</h1>
             <div
@@ -50,7 +47,7 @@ const Hero = () => {
             </div>
           </div>
         </div>
-        <div className="container flex flex-row flex-wrap my-10">
+        <div className="container flex flex-row flex-wrap sticky top-10 my-10">
           <div
             className={
               "basis-full md:basis-3/12 w-full rounded-[8px] border-[1px] border-[#1818B3] h-fit p-5 flex flex-col items-start justify-center gap-4 text-[16px] text-[#393939] " 
@@ -122,7 +119,7 @@ const Hero = () => {
                         dangerouslySetInnerHTML={{ __html: data.title }}
                       ></h2>
                       <p
-                        className="font-light text-[#212529] text-sm mt-2"
+                        className=" text-[#212529] text-base mt-2"
                         dangerouslySetInnerHTML={{ __html: data.description }}
                       ></p>
                     </div>

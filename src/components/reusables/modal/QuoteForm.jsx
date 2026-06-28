@@ -148,7 +148,7 @@ function QuoteForm({
             {loading ? (
               <>
                 <Loader2 className="size-4 animate-spin" />
-                Processing Quote Request...
+                Processing ...
               </>
             ) : (
               <>

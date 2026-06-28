@@ -1,7 +1,6 @@
 import GradientWrapper from '@/app/(microsoft)/microsoft-office-365/components/GradientWrapper'
 import PeoplesChoice from '@/components/home/PeoplesChoice'
 import TrustedBy from '@/components/home/TrustedBy'
-import Footer from '@/components/layout/footer'
 import Header from '@/components/layout/header/Header'
 import Why from '@/components/reusables/Why'
 import TopHeader from '@/components/TopHeader'
@@ -10,30 +9,26 @@ import FAQS from './components/FAQS'
 import FeatureFAQ from './components/FeatureFAQ'
 import Hero from './components/Hero'
 import HostingPlans from './components/Plans'
+import WorkspaceFeatures from './components/WorkspaceFeature'
 import ZoomComparison from './components/ZoomComparison'
 import ZoomServicesSection from './components/ZoomFeatures'
 import ZoomMate from './components/ZoomMate'
 import ZoomServicesSlider from './components/ZoomServicesSlider'
-import WorkspaceFeatures from './components/WorkspaceFeature'
 
 export const metadata = {
     metadataBase: new URL("https://nestnepal.com/"),
 
     title: "Buy Zoom Pro License in Nepal | Secure Video Meetings ",
-    keywords:
-        "",
-    description:
-        "Get a Zoom License in Nepal. Buy Pro, Business, or Large Meeting plans with professional enterprise tools and 24/7 local support.",
+    keywords: "",
+    description: "Get a Zoom License in Nepal. Buy Pro, Business, or Large Meeting plans with professional enterprise tools and 24/7 local support.",
     alternates: {
         canonical: "zoom/",
     },
 
     openGraph: {
         title: "Buy Zoom Pro License in Nepal | Secure Video Meetings ",
-        description:
-            "Get a Zoom License in Nepal. Buy Pro, Business, or Large Meeting plans with professional enterprise tools and 24/7 local support.",
-        images:
-            "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
+        description: "Get a Zoom License in Nepal. Buy Pro, Business, or Large Meeting plans with professional enterprise tools and 24/7 local support.",
+        images: "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
         url: "zoom/",
     },
 };
@@ -46,10 +41,8 @@ export default function Page() {
                 customGradientStyle={{
                     background: `linear-gradient(0deg, #FFFFFF 0%, rgba(255, 255, 255, 0) 20%),
                     radial-gradient(61.69% 61.69% at 50% 100%, #FFFFFF 0%, rgba(11, 92, 255, 0) 100%),
-    radial-gradient(101.75% 101.75% at 50% 79.94%, #0B5CFF 0%, rgba(11, 92, 255, 0) 100%),
-    linear-gradient(0deg, #00010C, #00010C)`,
-
-
+                    radial-gradient(101.75% 101.75% at 50% 79.94%, #0B5CFF 0%, rgba(11, 92, 255, 0) 100%),
+                    linear-gradient(0deg, #00010C, #00010C)`,
                     minHeight: ""
                 }}
                 gradientClassName={"opacity-100"}
