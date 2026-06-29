@@ -116,7 +116,7 @@ function NewHero() {
                   type="text"
                   name="query"
                   placeholder="Search your domain.."
-                  className="w-full py-2.5 px-3 text-sm text-gray-700 placeholder-gray-400 border-none outline-none bg-transparent"
+                  className="w-full py-2.5 px-3 text-sm text-gray-700 placeholder-gray-500 border-none outline-none bg-transparent"
                 />       
                 <button
                   type="submit"
@@ -311,6 +311,8 @@ function NewHero() {
                 height={987}
                 src="https://res.cloudinary.com/dltfmxs9j/image/upload/v1781775042/newhero_ceuqxp.webp"
                 alt="Illustration of a woman showcasing web hosting services"
+                title="Nest Nepal Web Hosting — fast, reliable hosting in Nepal"
+                aria-label="Illustration of a woman showcasing web hosting services"
                 className="object-contain h-full sm:h-[85%] xl:h-full xl:object-cover relative z-15"
                 priority
                 fetchPriority="high"

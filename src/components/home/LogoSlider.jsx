@@ -52,7 +52,9 @@ const LogoSlider = () => {
                       className=" object-contain w-[20vw]! aspect-video md:w-[15vw]! lg:w-[12vw]! pointer-events-none w-auto "
                       src={src}
                       alt={alt}
-                      priority
+                      title={alt}
+                      aria-label={alt}
+                      loading="lazy"
                     />
                   </div>
                 )

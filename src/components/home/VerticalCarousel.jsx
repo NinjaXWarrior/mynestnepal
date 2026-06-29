@@ -76,30 +76,28 @@ const VerticalCarousel = ({ items = [], className = "" }) => {
   const displayItems = [...items, ...items, ...items];
 
   const getSlideStyle = (index) => {
-    // Simple absolute distance – the carousel never goes outside the middle region
     const distance = Math.abs(index - selectedIndex);
 
-    let scale, opacity, marginTop;
+    let scale, opacity, translateY;
     if (distance === 0) {
       scale = 1.25;
       opacity = 1;
-      marginTop = "0rem";
+      translateY = "0rem";
     } else if (distance === 1) {
       scale = 1;
       opacity = 0.9;
-      marginTop = "0rem";
+      translateY = "0rem";
     } else if (distance === 2) {
       scale = 0.8;
       opacity = 0.7;
-      // Slide above center gets positive margin, below gets negative
-      marginTop = index < selectedIndex ? "1rem" : "-1rem";
+      translateY = index < selectedIndex ? "1rem" : "-1rem";
     } else {
       scale = 0.7;
       opacity = 0.5;
-      marginTop = "0rem";
+      translateY = "0rem";
     }
 
-    return { scale, opacity, marginTop };
+    return { scale, opacity, translateY };
   };
 
   if (!items.length) return null;
@@ -125,10 +123,9 @@ const VerticalCarousel = ({ items = [], className = "" }) => {
                     "bg-[#F4F9FF] text-[#045DC3] px-2 sm:px-4 py-1 sm:py-2 rounded-[10px] text-[10px] sm:text-base xl:text-[18px] whitespace-nowrap shadow-sm transition-all duration-300 ease-out flex items-center gap-2 will-change-transform"
                   )}
                   style={{
-                    transform: `scale(${style.scale})`,
+                    transform: `scale(${style.scale}) translateY(${style.translateY})`,
                     opacity: style.opacity,
                     transformOrigin: "center",
-                    marginTop: style.marginTop || "0rem",
                   }}
                 >
                   {typeof item === "object" && item?.icon && item?.text ? (

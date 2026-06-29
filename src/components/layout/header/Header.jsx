@@ -172,7 +172,9 @@ function Header({ desktopNavTextClassName, desktopNavHoverClassName }) {
               }
               width={50}
               height={10}
-              alt="Nest Nepal Logo sm"
+              alt="Nest Nepal Logo"
+              title="Nest Nepal — Web Hosting in Nepal"
+              aria-label="Nest Nepal Logo"
               className="sm:hidden cursor-pointer"
               priority
             />
@@ -180,17 +182,23 @@ function Header({ desktopNavTextClassName, desktopNavHoverClassName }) {
               <Image
                 src={navbarIconMap[pathname].src}
                 alt={navbarIconMap[pathname].alt}
+                title={navbarIconMap[pathname].alt}
+                aria-label={navbarIconMap[pathname].alt}
                 width={navbarIconMap[pathname].width}
                 height={navbarIconMap[pathname].height}
                 className="hidden sm:block cursor-pointer"
+                priority
               />
             ) : (
               <Image
                 src={navbarIconMap.default.src}
                 alt={navbarIconMap.default.alt}
+                title={navbarIconMap.default.alt}
+                aria-label={navbarIconMap.default.alt}
                 width={navbarIconMap.default.width}
                 height={navbarIconMap.default.height}
                 className="hidden sm:block cursor-pointer"
+                priority
               />
             )}
           </Link>

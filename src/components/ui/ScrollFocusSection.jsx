@@ -73,6 +73,9 @@ function SectionCard({ item, index, isActive, isAdjacent, sectionRef, isLg }) {
           height={600}
           width={900}
           alt={item.title}
+          title={item.title}
+          aria-label={item.title}
+          loading="lazy"
           className="w-full object-cover"
         />
       </div>
@@ -127,6 +130,8 @@ function BrowserFrame({ items, activeIndex, sectionRefs, browserUrl }) {
                 <Image
                   src={item.image}
                   alt={item.title}
+                  title={item.title}
+                  aria-label={item.title}
                   fill
                   priority
                   sizes="(max-width: 768px) 100vw, 50vw"

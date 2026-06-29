@@ -51,7 +51,7 @@ export default function HostingCards() {
                 {hostingData.map((card, index) => (
                     <div
                         key={index}
-                        className="bg-white rounded-2xl sm:rounded-3xl hover:bg-gray-200 cursor-pointer p-6 flex flex-col justify-between shadow-xl transition-all duration-300  hover:shadow-2xl overflow-hidden "
+                        className="bg-white rounded-2xl sm:rounded-3xl hover:bg-gray-200 cursor-pointer p-6 flex flex-col justify-between shadow-xl overflow-hidden transition-[transform,opacity] duration-300 hover:scale-[1.01]"
                         onMouseEnter={handleCardMouseEnter}
                         onMouseLeave={handleCardMouseLeave}
                     >

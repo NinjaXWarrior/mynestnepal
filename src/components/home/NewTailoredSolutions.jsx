@@ -92,6 +92,8 @@ const FeatureCard = memo(function FeatureCard({
           <Image
             src={feature.imageSrc}
             alt={feature.altText}
+            title={feature.altText}
+            aria-label={feature.altText}
             height={360}
             width={360}
             loading="lazy"

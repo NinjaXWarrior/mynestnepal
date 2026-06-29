@@ -67,9 +67,11 @@ function FeatureCard({ imageSrc, altText, title, description }) {
       {/* Container for the image UI mockups */}
       <div className="w-full aspect-[16/10]  rounded-3xl    flex items-center justify-center overflow-hidden mb-4 transition-transform duration-300 ">
         {/* Replace standard <img> with Next.js <Image /> component if using optimal sizing configs */}
-        <img 
-          src={imageSrc} 
-          alt={altText} 
+        <img
+          src={imageSrc}
+          alt={altText}
+          title={altText}
+          loading="lazy"
           className="w-full h-full object-contain object-center rounded-xl"
         />
       </div>

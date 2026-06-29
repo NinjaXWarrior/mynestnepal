@@ -258,7 +258,7 @@ const PlatformIconGrid = memo(function PlatformIconGrid({
                     // Hover only on pointer devices (avoids sticky-hover on touch)
                     "md:hover:shadow-lg md:hover:-translate-y-0.5"
                   )}
-                  style={{ transition: "box-shadow 150ms ease, transform 150ms ease, border-color 150ms ease" }}
+                  style={{ transition: "transform 150ms ease" }}
                 >
                   <div className="w-14 h-14 min-w-14 min-h-14 rounded-lg flex items-center justify-center shrink-0">
                     {platform.icon}
