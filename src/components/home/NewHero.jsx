@@ -3,11 +3,11 @@ import HeroData from "@/data/home.json";
 import dynamic from "next/dynamic";
 import Image from "next/image";
 import { Suspense, useState } from "react";
-import CountUp from "react-countup";
 import HoverButton from "../ui/HoverButton";
 import "./Home.css";
-import VerticalCarousel from "./VerticalCarousel";
 const Modal = dynamic(() => import("@/components/reusables/Modal"), { ssr: false });
+const CountUp = dynamic(() => import("react-countup"), { ssr: false });
+const VerticalCarousel = dynamic(() => import("./VerticalCarousel"));
 
 function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
