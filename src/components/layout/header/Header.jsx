@@ -187,7 +187,6 @@ function Header({ desktopNavTextClassName, desktopNavHoverClassName }) {
                 width={navbarIconMap[pathname].width}
                 height={navbarIconMap[pathname].height}
                 className="hidden sm:block cursor-pointer"
-                priority
               />
             ) : (
               <Image
@@ -198,7 +197,6 @@ function Header({ desktopNavTextClassName, desktopNavHoverClassName }) {
                 width={navbarIconMap.default.width}
                 height={navbarIconMap.default.height}
                 className="hidden sm:block cursor-pointer"
-                priority
               />
             )}
           </Link>
