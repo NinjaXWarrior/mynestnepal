@@ -1,56 +1,39 @@
 import FAQ from "@/components/reusables/FAQ";
 
+const menuItem = [
+  {
+    question:
+      "Which specific Python frameworks does Nest Nepal support?",
+    answer:
+      "Our advanced cloud servers fully support your Python deployments using popular frameworks like Django, Flask, FastAPI, or custom scripts.	",
+  },
+  {
+    question:
+      "Does the service include free site migration?",
+    answer:
+      "Yes, our specialized technical support team will transfer your existing Python files and databases over to our system with zero downtime.",
+  },
+  {
+    question:
+      "Can I select my preferred Python version inside the dashboard?",
+    answer:
+      "Yes, you can easily pick and manage your required Python software versions directly from your cPanel control panel settings at any time.",
+  },
+  {
+    question:
+      "How does Nest Nepal protect my Python databases from data loss?",
+    answer:
+      "We run automated routine backups of your entire server ecosystem, allowing you to restore your critical files and databases when needed.",
+  },
+  {
+    question:
+      "Can I upgrade my server RAM and CPU allocations later?",
+    answer:
+      "Yes, our on-demand system allows you to upgrade your memory, processing cores, and storage space instantly as your business grows larger",
+  },
+];
+
 function FAQS() {
-  const menuItem = [
-    {
-      question:
-        "What is business hosting, and how is it different from other hosting plans?",
-      answer: `Business hosting is a specialized hosting service designed for businesses, offering advanced features, higher performance, and increased resources compared to standard hosting plans.`,
-    },
-    {
-      question: "Why is business hosting important for my company's website?",
-      answer: `Business hosting ensures higher reliability, faster loading times, and better security, which are crucial for maintaining a professional online presence.`,
-    },
-    {
-      question: "What features should I look for in a business hosting plan?",
-      answer: `Look for features such as dedicated resources, robust security measures, scalability, excellent customer support, and performance optimization tools.`,
-    },
-    {
-      question:
-        "Can I upgrade from a shared hosting plan to a business hosting plan?",
-      answer: `Yes, Nest Nepal allows seamless upgrades from shared hosting to business hosting as your website grows.`,
-    },
-    {
-      question:
-        "How does business hosting contribute to website performance and speed?",
-      answer: `Business hosting provides dedicated resources, faster servers, and optimized configurations, resulting in improved website performance and loading speeds.`,
-    },
-    {
-      question:
-        "Is business hosting suitable for e-commerce websites and online stores?",
-      answer: `Yes, business hosting is ideal for e-commerce sites, offering the performance and security required for handling online transactions.`,
-    },
-    {
-      question:
-        "What security measures are included in business hosting packages?",
-      answer: `Business hosting typically includes advanced security features like SSL certificates, firewalls, malware scanning, and regular backups to protect your website.`,
-    },
-    {
-      question:
-        "Can I host multiple domains under a single business hosting account?",
-      answer: `Yes, Nest Nepal’s business hosting plans support hosting multiple domains, allowing you to manage several websites from one account.`,
-    },
-    {
-      question:
-        "How does business hosting support scalability for growing businesses?",
-      answer: `Business hosting plans are designed to be scalable, allowing you to easily upgrade resources as your business expands and website traffic increases.`,
-    },
-    {
-      question:
-        "Are there any specific technical requirements for choosing a business hosting plan?",
-      answer: `While requirements may vary, businesses should consider factors like server performance, storage space, bandwidth, and the ability to run specific applications.`,
-    },
-  ];
   return <FAQ menuItem={menuItem} />;
 }
 

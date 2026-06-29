@@ -1,59 +1,57 @@
-import FAQS from "./components/FAQS";
-import BestPlan from "./components/BestPlan";
-import SEOSchema from "./components/SEOSchema";
-import SEOScript from "./components/SEOScript";
-import WebHostingInNepal from "./components/WebHostingInNepal";
-
-import Header from "@/components/layout/header/Header";
-
-import NewHero from "./components/NewHero";
-import Testimonials from "@/components/home/Testimonials";
-import CustomizedSolution from "@/components/reusables/CustomizedSolution";
-import TheNestStandard from "@/components/reusables/TheNestStandard";
-
-import Star from "@/components/reusables/Star";
 import Why from "@/components/reusables/Why";
-import Workspace from "./components/Workspace";
+import FAQS from "./components/FAQS";
+import Hero from "./components/Hero";
+import TopHeader from "@/components/TopHeader";
+import PeoplesChoice from "@/components/home/PeoplesChoice";
+import Ratings from "@/components/home/Ratings";
+import TrustedBy from "@/components/home/TrustedBy";
+import Header from "@/components/layout/header/Header";
+import TailoredSolutions from "./components/NewTailoredSolutions";
+import GradientWrapper from "./components/GradientWrapper";
+import EmailSolutions from "./components/EmailSolutions";
+import CRMSolutions from "./components/CRMSolutions";
+import Collaboration from "./components/Collaboration";
+import HostingandDomain from "./components/HostingandDomain";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
-
-  title: "Best Hosting for Business in Nepal | Business Hosting - Nest Nepal",
-  keywords:
-    "hosting in nepal, nepal web hosting, web host nepal, web hosting in nepal, Web Hosting Nepal, free domain, nepal domain, best hosting in nepal,  best web hosting in nepal, web hosting services in nepal, reseller hosting, SSL security, reseller hosting, free hosting linux, web hosting company, litespeed hosting, best web hosting company in nepal, google workspace in nepal, g-suite in nepal, google workspace, Microsoft office 365, ms 365 in nepal, ms 365, microsoft 365 in nepal, zoho, zoho mail in nepal, zoho workplace, zoho workplace in nepal, wordpress hosting in nepal, cloud hosting in nepal, business hosting, cloud solutions, best hosting provider in nepal, hosting company in nepal, ecommerce hosting, email hosting, businesss solutions",
-  description:
-    "Explore top-tier hosting solutions for businesses and enterprises at Nest Nepal. Enhance your online presence with premium hosting customized for your business needs.",
+  title: "",
+  keywords: "",
+  description: "",
   alternates: {
     canonical: "business/",
   },
-
   openGraph: {
-    title: "Best Hosting for Business in Nepal | Business Hosting - Nest Nepal",
-    description:
-      "Explore top-tier hosting solutions for businesses and enterprises at Nest Nepal. Enhance your online presence with premium hosting customized for your business needs. Join Nest Nepal and enjoy reliable, secure, and personalized hosting services, where your success is our mission.",
-    images:
-      "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
-    url: "business/",
+    title: "",
+    description: "",
   },
 };
 
 export default async function page() {
   return (
     <>
-      <Header />
-      <SEOScript />
-      <SEOSchema />
-      <NewHero />
-      <Star />
-      <BestPlan />
-      <WebHostingInNepal />
-      <CustomizedSolution />
-      <Testimonials />
-      <TheNestStandard />
-      <Workspace />
+      {/* Activated the black gradient overlay prop here */}
+      <GradientWrapper gradientUrl="/revamp/business/hero-bg.webp" blackGradientOverlay={true}>
+        <TopHeader bgColor='' textColor='#fff' wrapperClassName="border-b border-white/40" />
+        <Header
+          desktopNavTextClassName="text-[#fff]"
+          desktopNavHoverClassName="hover:text-[#fff]/80"
+        />
+        <div className="xl:min-h-[75vh] items-center justify-center flex">
+          <Hero />
+        </div>
+      </GradientWrapper>
+      
+      <TrustedBy />
+      <Ratings />
+      <HostingandDomain />
+      <EmailSolutions />
+      <CRMSolutions />
+      <Collaboration />
+      <TailoredSolutions />
+      <PeoplesChoice showStats={true} trustedText="white" padding="py-18 mb-12 bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] " textClassName={"text-white!"} bgImage="radial-gradient(186.47% 128.92% at 50% 50%, #0953A8 0%, #042142 100%)" />
       <Why />
       <FAQS />
-      
     </>
   );
 }

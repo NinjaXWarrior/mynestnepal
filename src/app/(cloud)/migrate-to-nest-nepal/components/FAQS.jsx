@@ -13,13 +13,13 @@ function FAQS() {
     },
     {
       question:
-        "Does Nest Nepal charge any extra fees to move my website files?",
-      answer: `No, we offer our expert website migration services completely free of charge with every active web or cloud hosting package you purchase.`,
+        "Can Nest Nepal migrate my corporate emails and records?",
+      answer: `Yes, we securely transfer your entire cPanel configuration, including all inbox contents, email routing accounts, and custom filters.`,
     },
     {
       question:
-        "Can Nest Nepal migrate my corporate emails and records?",
-      answer: `Yes, we securely transfer your entire cPanel configuration, including all inbox contents, email routing accounts, and custom filters.`,
+        "Is there any charge for migrating website files?",
+      answer: `We offer a one cPanel migration completely free. After that, we charge a small fee of Rs. 400 for each additional cPanel you move.`,
     },
     {
       question: "What information do I need to provide for the migration?",

@@ -8,17 +8,17 @@ export default function WorkspaceFeatures() {
       <div className="container mx-auto text-center">
         {/* Header Section */}
         <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 tracking-tight mb-4">
-           Intelligent Hybrid Workplace
+          Intelligent Hybrid Workplace
         </h2>
         <p className="text-lg sm:text-xl text-slate-600 font-medium mb-12">
-       Make daily teamwork easier with interactive video screens, shared staff feeds, and smart AI notes 
+          Make daily teamwork easier with interactive video screens, shared staff feeds, and smart AI notes
         </p>
 
         {/* Features Grid */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
-          
+
           {/* Card 1: Digital Signage */}
-          <FeatureCard 
+          <FeatureCard
             imageSrc="/revamp/zoom/first.png" // Update with your image asset path
             altText="Digital Signage Interface"
             title="Digital Signage"
@@ -30,26 +30,26 @@ export default function WorkspaceFeatures() {
           />
 
           {/* Card 2: WorkVivo */}
-          <FeatureCard 
+          <FeatureCard
             imageSrc="/revamp/zoom/second.png" // Update with your image asset path
             altText="WorkVivo Document List"
             title="WorkVivo"
             description={
               <>
-              Build a vibrant workplace culture using custom employee feeds, direct company announcements, social spaces, and interactive peer recognition boards.
+                Build a vibrant workplace culture using custom employee feeds, direct company announcements, social spaces, and interactive peer recognition boards.
 
               </>
             }
           />
 
           {/* Card 3: AI Queries */}
-          <FeatureCard 
+          <FeatureCard
             imageSrc="/revamp/zoom/third.png" // Update with your image asset path
             altText="AI Queries Prompt Interface"
             title="AI Queries"
             description={
               <>
-               Ask your AI companion natural-language questions during live video calls to catch up on missed discussions and review active decisions instantly now.
+                Ask your AI companion natural-language questions during live video calls to catch up on missed discussions and review active decisions instantly now.
               </>
             }
           />
@@ -67,9 +67,9 @@ function FeatureCard({ imageSrc, altText, title, description }) {
       {/* Container for the image UI mockups */}
       <div className="w-full aspect-[16/10]  rounded-3xl    flex items-center justify-center overflow-hidden mb-4 transition-transform duration-300 ">
         {/* Replace standard <img> with Next.js <Image /> component if using optimal sizing configs */}
-        <img 
-          src={imageSrc} 
-          alt={altText} 
+        <img
+          src={imageSrc}
+          alt={altText}
           className="w-full h-full object-contain object-center rounded-xl"
         />
       </div>
