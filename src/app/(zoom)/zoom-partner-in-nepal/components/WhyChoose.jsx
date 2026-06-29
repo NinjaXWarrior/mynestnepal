@@ -32,7 +32,7 @@ const AWSFeatures = () => {
         </>
       }
       data={AWS_FEATURES}
-      titleClassName="font-bold text-gray-900 text-3xl md:text-4xl lg:text-[42px] leading-[1.2] tracking-tight bg-transparent"
+      titleClassName="font-bold text-[#12141D] text-[36px] leading-[46px] z-[99]"
       faqTitleClassName="text-gray-900"
     />
   );

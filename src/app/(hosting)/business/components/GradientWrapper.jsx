@@ -15,7 +15,7 @@ export default function GradientWrapper({
             className={`h-full w-full relative overflow-hidden ${gradientClassName}`}
             style={{
                 ...customGradientStyle,
-                minHeight: "var(--vpn-height)"
+                minHeight: "var(--vpn-minHeight)"
             }}
         >
             {/* Desktop Image Layer (Visible on 2xl and larger) */}

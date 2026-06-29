@@ -23,7 +23,7 @@ const AWSFeatures = () => {
     <ReusableGridFAQ
       title={<>Why Choose Nest Nepal for <br className="hidden lg:block" />  Your Google Services ? </>}
       data={GOOGLEFEATURES}
-      titleClassName="font-medium text-[#F18C46] text-[36px] leading-[46px] bg-white z-[99] "
+      titleClassName="font-bold text-[#12141D] text-[36px] leading-[46px] z-[99]"
       faqTitleClassName="text-[#F18C46]"
       buttonText="Learn More"
       buttonClassName={"bg-[#F18C46] hover:bg-[#F18C46]"}

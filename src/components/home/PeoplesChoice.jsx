@@ -57,6 +57,7 @@ function PeoplesChoice({
   padding = "py-[2rem]",
   textClassName,
   showStats = false,
+  statsColor = "text-white"
 }) {
   const autoplayPlugin = useRef(
     Autoplay({ delay: 4000, stopOnInteraction: false, stopOnMouseEnter: false }),
@@ -156,13 +157,13 @@ function PeoplesChoice({
 
         {
           showStats && (
-            <div className="grid grid-cols-2 gap-6 text-white  ">
+            <div className={`grid grid-cols-2 gap-6 ${statsColor}`}>
               <div className="flex flex-col items-center justify-center ">
-                <h3 className="text-white text-[30px] md:text-[40px]  font-medium">20k+</h3>
+                <h3 className={`${statsColor} text-[30px] md:text-[40px]  font-medium`}>20k+</h3>
                 <p>Clients Served</p>
               </div>
               <div className="flex flex-col items-center justify-center ">
-                <h3 className="text-white text-[30px] md:text-[40px]  font-medium">25k+</h3>
+                <h3 className={`${statsColor} text-[30px] md:text-[40px]  font-medium`}>25k+</h3>
                 <p>Service Delivered</p>
               </div>
             </div>

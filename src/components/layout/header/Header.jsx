@@ -145,6 +145,12 @@ function Header({ desktopNavTextClassName, desktopNavHoverClassName }) {
       width: 200,
       height: 200,
     },
+    "/business/": {
+      src: "/images/optimized/header/nestnepal-white.png",
+      alt: "Google Workspace with nest nepal",
+      width: 200,
+      height: 200,
+    },
     default: {
       src: "https://res.cloudinary.com/dltfmxs9j/image/upload/v1782462595/Nest-Nepal-Title-dark-1080x216_1_1_rw3gzb.png",
       alt: "Nest Nepal Logo",
