@@ -1,15 +1,14 @@
-import FAQS from "./components/FAQS";
 import BestPlan from "./components/BestPlan";
+import FAQS from "./components/FAQS";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import WebHostingInNepal from "./components/WebHostingInNepal";
 
 import Header from "@/components/layout/header/Header";
 
-import NewHero from "./components/NewHero";
-import Testimonials from "@/components/home/Testimonials";
 import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import TheNestStandard from "@/components/reusables/TheNestStandard";
+import NewHero from "./components/NewHero";
 
 import Star from "@/components/reusables/Star";
 import Why from "@/components/reusables/Why";
@@ -48,7 +47,6 @@ export default async function page() {
       <BestPlan />
       <WebHostingInNepal />
       <CustomizedSolution />
-      <Testimonials />
       <TheNestStandard />
       <Workspace />
       <Why />
