@@ -47,7 +47,7 @@ export default async function page() {
       <SEOScript />
       <SEOSchema />
       <NewHero />
-      <TrustedBy />
+      <TrustedBy showBorder={false}/>
       <Plans />
       <BusinessBenefits />
       <Suspense>

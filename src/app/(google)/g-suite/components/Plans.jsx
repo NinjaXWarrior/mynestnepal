@@ -102,7 +102,7 @@ function Plans() {
       featuredPlanSlug="gsuite-business-plus"
       featuredCardClassName="border-[4px]! border-[#1A73E8] rounded-2xl"
       defaultBillingCycle="annually"
-      activeOffer={GSUITE_PROMO}
+      // activeOffer={GSUITE_PROMO}
       refFrom={GSUITE_PROMO}
       featuresTitle="All plans billed annually"
       currencyLabel="All Price in NPR"

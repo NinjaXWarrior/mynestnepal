@@ -171,7 +171,7 @@ function PeoplesChoice({
       </div>
 
       {/* Embla Carousel */}
-      <div className="overflow-hidden mt-10" ref={emblaRef}>
+      <div className="overflow-hidden mt-12" ref={emblaRef}>
         <div className="flex gap-4 px-4">
           {list?.map((testimonial) => (
             <div

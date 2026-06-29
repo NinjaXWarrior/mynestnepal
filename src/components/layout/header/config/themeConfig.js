@@ -37,6 +37,7 @@ export const dropdownBgColorMap = {
   "/microsoft-azure/": " bg-linear-to-r from-[#f4faff] via-[#f4faff] to-[#d9ecf8]! ",
   "/microsoft-copilot-in-nepal/": " bg-[#fff8f3] ",
   "/nord-vpn-in-nepal/": " bg-linear-to-r from-[#010d28] via-[#12223c] to-[#04122e] ",
+  "/g-suite/":" bg-[#ebf1ff] ",
   default: "bg-white shadow! "
 };
 

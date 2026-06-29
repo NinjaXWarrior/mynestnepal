@@ -65,7 +65,7 @@ function NewHero() {
 
 <div className="w-[30vw] h-[45vh] rounded-full blur-[100px] bg-[linear-gradient(90deg,rgba(33,123,254,0.3)_5.18%,rgba(7,142,251,0.3)_31.68%,rgba(172,135,235,0.3)_54.88%,rgba(238,77,93,0.3)_96.92%)] absolute top-1/2  -translate-y-1/2 right-[-20%]"/>
 
-        <div className="relative z-3 h-full!   flex flex-col lg:flex-row gap-8  2xl:gap-14 container items-center py-4 lg:py-0    overflow-clip ">
+        <div className="relative z-3 h-full!   flex flex-col lg:flex-row gap-8  2xl:gap-0 container items-center py-4 lg:py-0 lg:mb-10!   overflow-clip ">
           <div className="flex flex-col justify-center w-full lg:flex-1 gap-4">
             <span className=" px-4  py-1 rounded-full font-semibold w-fit"
               style={{
@@ -73,7 +73,7 @@ function NewHero() {
               }}>
               Google Workspace
             </span>
-            <h1 className={" lg:max-w-lg leading-[110%]! "}>
+            <h1 className={"  leading-[110%]! "}>
                Enhance Workplace Efficiency with   <GoogleWorkspaceWord /> <br className="hidden lg:block" /> in Nepal
             </h1>
 
@@ -126,8 +126,8 @@ Experience seamless communication, secure cloud storage, and real-time collabora
               <Image
                 src="https://res.cloudinary.com/dltfmxs9j/image/upload/v1782019024/googleworkspace_xm0q3j.webp"
                 alt="ellipse"
-                width={700}
-                height={700}
+                width={1000}
+                height={1000}
                 loading="eager"
                 className="lg:min-h-100  object-contain lg:min-w-162.5"
               />
