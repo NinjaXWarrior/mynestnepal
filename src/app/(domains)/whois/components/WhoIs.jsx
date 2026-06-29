@@ -1,6 +1,5 @@
 
 
-import React from 'react';
 import { Check } from 'lucide-react';
 import Image from 'next/image';
 

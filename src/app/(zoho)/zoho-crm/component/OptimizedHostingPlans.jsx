@@ -6,7 +6,7 @@ import EachPlans from "@/components/reusables/universal/EachPlans";
 import { useBillingCycle } from "@/context/BillingCycleContext";
 import { cn } from "@/lib/utils";
 import { Check } from "lucide-react";
-import React, { useEffect, useState, useRef } from "react";
+import { useEffect, useState, useRef } from "react";
 import whmcsData from "../../../../../data/whmcs.json";
 import AdditionalPurchases from "./Additional";
 import BillingCycleToggle from "./BillingCycleToggle";

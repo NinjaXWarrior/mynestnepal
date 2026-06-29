@@ -1,6 +1,3 @@
-import React from "react";
-
-// Data constant extracted from image_a366a1.png
 const USE_CASES_DATA = [
   {
     id: 1,

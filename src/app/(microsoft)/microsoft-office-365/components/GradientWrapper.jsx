@@ -1,5 +1,4 @@
 import Image from 'next/image'
-import React from 'react'
 
 export default function GradientWrapper({ children, gradientUrl = "/revamp/microsoft/gradient.webp", gradientClassName, customGradientStyle, whiteOverlay = true }) {
     return (

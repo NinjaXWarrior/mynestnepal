@@ -1,4 +1,3 @@
-import React from 'react';
 import { CheckCircle2, Calendar, X, Save } from 'lucide-react';
 import Image from 'next/image';
 

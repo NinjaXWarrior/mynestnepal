@@ -1,7 +1,7 @@
 "use client";
 import HoverButton from '@/components/ui/HoverButton';
 import Image from 'next/image';
-import React, { useState } from 'react';
+import { useState } from 'react';
 
 export default function HostingPlans() {
   const [showAll, setShowAll] = useState(false);

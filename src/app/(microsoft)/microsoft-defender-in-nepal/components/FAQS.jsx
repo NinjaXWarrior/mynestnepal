@@ -28,7 +28,6 @@ const menuItem = [
   }
 ];
 import FAQ from "@/components/reusables/FAQ";
-import React from "react";
 
 function FAQS() {
   return <FAQ menuItem={menuItem} />;

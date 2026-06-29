@@ -1,6 +1,5 @@
 import HoverButton from '@/components/ui/HoverButton';
 import Image from 'next/image';
-import React from 'react';
 
 const HeroSection = () => {
   const floatingElements = [

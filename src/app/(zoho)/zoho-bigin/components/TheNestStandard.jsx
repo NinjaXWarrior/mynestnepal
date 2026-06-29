@@ -1,5 +1,3 @@
-import React from 'react';
-
 export default function AiFeatureSection() {
   return (
     <section className="relative w-full container mx-auto my-8 overflow-hidden rounded-[40px] bg-linear-to-b from-[#117C4E] to-[#0A4B30] text-white px-6 py-16 md:py-24 text-center">

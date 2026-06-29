@@ -1,8 +1,6 @@
 
 import Image from "next/image";
-// import Image from "../CloudflareImage";
 import Link from "next/link";
-import React from "react";
 
 const AboutTrustedBy = ({className}) => {
   return (

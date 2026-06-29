@@ -1,7 +1,7 @@
 "use client";
 
 import { MessageCircle } from "lucide-react";
-import React, { useState } from "react";
+import { useState } from "react";
 
 const Chatwoot = () => {
   const [isChatLoaded, setIsChatLoaded] = useState(false);

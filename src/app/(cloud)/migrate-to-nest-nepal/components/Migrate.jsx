@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useCallback, useEffect } from 'react';
+import { useState, useCallback, useEffect } from 'react';
 import LeftPanel from './migrate/LeftPanel';
 import StepIndicator from './migrate/StepIndicator';
 import StepOnePersonal from './migrate/StepOnePersonal';

@@ -1,6 +1,5 @@
 
 import Button from "@/components/reusables/Button";
-import React from "react";
 
 const Collaborate = () => {
   return (

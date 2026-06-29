@@ -1,6 +1,5 @@
 "use client";
 
-import React from "react";
 
 import ppData from "./ppData.json";
 import Link from "next/link";

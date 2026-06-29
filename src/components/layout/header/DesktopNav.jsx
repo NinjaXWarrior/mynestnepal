@@ -2,7 +2,6 @@
 
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-// import { OfferContexts } from "@/context/OfferContext";
 import AuthButtons from "./components/AuthButtons";
 import MegaMenu from "./components/MegaMenu";
 import NavLinks from "./components/NavLinks";

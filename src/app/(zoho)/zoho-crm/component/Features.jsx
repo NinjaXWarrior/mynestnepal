@@ -1,5 +1,5 @@
 "use client";
-import React, { memo, useMemo, useRef, useEffect, useCallback } from "react";
+import { memo, useMemo, useRef, useEffect, useCallback } from "react";
 import useEmblaCarousel from "embla-carousel-react";
 import AutoScroll from "embla-carousel-auto-scroll";
 import Image from "next/image";

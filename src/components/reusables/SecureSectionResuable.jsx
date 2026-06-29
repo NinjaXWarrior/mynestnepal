@@ -1,7 +1,6 @@
 import { Check } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
-import React from "react";
 import HoverButton from "../ui/HoverButton";
 
 const SecureSectionReusable = ({

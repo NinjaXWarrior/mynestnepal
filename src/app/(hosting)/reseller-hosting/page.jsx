@@ -16,7 +16,6 @@ import TailoredSolutions from "./components/NewTailoredSolutions";
 import NextHero from "./components/NextHero";
 import { Suspense } from "react";
 import CoreFeautures from "./components/CoreFeautures";
-// import WebHostingBenefit from "@/components/reusables/WebHostingBenefit";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 

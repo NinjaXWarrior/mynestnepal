@@ -1,4 +1,3 @@
-import React from "react";
 import Image from "next/image";
 import { LineChart, Link, Users } from "lucide-react";
 

@@ -1,5 +1,4 @@
 "use client"
-import React from 'react';
 import ComparisonTable1 from "@/components/reusables/ComparisonTable1";
 
 const ZohoPageComparisonTable = () => {

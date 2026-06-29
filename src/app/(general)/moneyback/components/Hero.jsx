@@ -1,6 +1,5 @@
 "use client";
 
-import React from "react";
 
 import mbData from "./mbData.json";
 import Link from "next/link";

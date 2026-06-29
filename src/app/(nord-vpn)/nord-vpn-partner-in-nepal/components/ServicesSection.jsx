@@ -1,7 +1,6 @@
 import HoverButton from '@/components/ui/HoverButton';
 import Image from 'next/image';
 import Link from 'next/link';
-import React from 'react';
 
 // 1. Extract content data (Updated with your new copywriting)
 const SERVICES_DATA = [

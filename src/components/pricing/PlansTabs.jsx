@@ -1,5 +1,5 @@
 // components/reusables/universal/PlanTabs.tsx
-import React, { useState } from "react";
+import { useState } from "react";
 import { cn } from "@/lib/utils";
 import { BillingToggle } from "./BillingToggle";
 

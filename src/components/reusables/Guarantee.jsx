@@ -1,7 +1,6 @@
 
 
 import Image from "next/image";
-// import Image from "../CloudflareImage";
 
 const Guarantee = () => {
   return (

@@ -12,8 +12,6 @@ const SendToTop = dynamic(() => import("@/components/layout/SendToTop"), {
   ssr: false,
 });
 
-
-
 const Chatwoot = dynamic(() => import("./Chatwoot"), {
   ssr: false,
 });
@@ -26,8 +24,6 @@ export default function ClientProviders() {
   return (
     <>
       <NextTopLoader color="#2563eb" height={3} showSpinner={false} />
-
-      {/* <OfferModal /> */}
       <SendToTop />
 
       {process.env.NODE_ENV === "production" && (

@@ -1,5 +1,4 @@
 import CustomCarousel from "@/components/reusables/CustomCarousel";
-import React from "react";
 
 const WorkSpaceCarousel = () => {
   const GoogleWorkspaceWord = () => (

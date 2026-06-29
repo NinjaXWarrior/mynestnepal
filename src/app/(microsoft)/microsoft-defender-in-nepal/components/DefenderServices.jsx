@@ -1,5 +1,5 @@
 "use client"
-import React, { useState, useEffect, useRef } from 'react';
+import { useState, useEffect, useRef } from 'react';
 
 // Embedded Services JSON Data (Exactly 9 items)
 const SERVICES_DATA = [

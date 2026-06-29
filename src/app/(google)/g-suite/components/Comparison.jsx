@@ -1,5 +1,5 @@
 "use client";
-import React, { useMemo, useEffect, useState } from "react";
+import { useMemo, useEffect, useState } from "react";
 import ComparisonTable1 from "@/components/reusables/ComparisonTable1";
 import whmcsData from "../../../../../data/whmcs.json";
 

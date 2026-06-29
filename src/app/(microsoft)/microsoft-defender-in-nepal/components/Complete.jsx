@@ -1,5 +1,4 @@
 import AccordionSection from '@/components/reusables/ReusableFAQ'
-import React from 'react'
 
 export default function ReusableFAQSection() {
   const tabsData = [

@@ -12,7 +12,6 @@ const VerticalCarousel = dynamic(() => import("./VerticalCarousel"));
 function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [category, setCategory] = useState("All");
-  // const [activeTab, setActiveTab] = useState("web-hosting");
 
   return (
     <>

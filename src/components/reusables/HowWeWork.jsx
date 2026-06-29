@@ -1,5 +1,4 @@
 import Image from "next/image";
-import React from "react";
 
 const HowWeWork = ({ tag, title, content, list }) => {
   const icons = [

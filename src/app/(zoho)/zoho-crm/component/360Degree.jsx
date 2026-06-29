@@ -1,6 +1,5 @@
 import AnimatedRadar from '@/app/(zoho)/Rotate'
 import Button from '@/components/reusables/Button'
-import React from 'react'
 
 export default function FullDegree() {
   return (

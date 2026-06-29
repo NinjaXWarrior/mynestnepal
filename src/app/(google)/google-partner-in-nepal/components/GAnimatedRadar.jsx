@@ -1,7 +1,6 @@
 "use client";
 
 /* cspell:ignore gdrive gicon */
-import React from "react";
 import Image from "next/image";
 
 const centerIcon = "/revamp/google/gdrive.webp";

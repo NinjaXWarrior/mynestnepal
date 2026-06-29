@@ -1,4 +1,3 @@
-import React from 'react';
 
 // --- Icon Components ---
 const MailIcon = () => (

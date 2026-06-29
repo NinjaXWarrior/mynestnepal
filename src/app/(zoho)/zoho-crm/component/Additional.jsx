@@ -1,7 +1,7 @@
 import HoverButton from '@/components/ui/HoverButton';
 import Image from 'next/image';
 import Link from 'next/link';
-import React, { useState } from 'react';
+import { useState } from 'react';
 
 const STORAGE_TIERS = ['1GB', '5GB', '10GB', '25GB', '50GB', '100GB', '500GB', '1TB'];
 const STORAGE_PRICES = [1, 5, 10, 25, 50, 100, 500, 1000];

@@ -1,6 +1,5 @@
 import { ArrowRight, Mail, Phone } from "lucide-react";
 import Image from "next/image";
-// import Image from "../CloudflareImage";
 
 
 import Button from "./Button";

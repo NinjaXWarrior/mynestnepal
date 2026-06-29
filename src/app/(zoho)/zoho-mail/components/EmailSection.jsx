@@ -1,5 +1,4 @@
 import HoverButton from '@/components/ui/HoverButton';
-import React from 'react';
 
 const EmailSection = () => {
 

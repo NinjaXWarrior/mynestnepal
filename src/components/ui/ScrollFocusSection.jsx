@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import React, { useRef, useEffect, useState, useCallback } from "react";
+import { useRef, useEffect, useState, useCallback } from "react";
 
 // ─── TimelineDot ─────────────────────────────────────────────────────────────
 function TimelineDot({ icon, isActive }) {

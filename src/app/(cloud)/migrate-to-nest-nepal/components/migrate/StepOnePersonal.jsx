@@ -1,4 +1,4 @@
-import React, { memo } from 'react';
+import { memo } from 'react';
 
 const inputClass = (hasError) =>
   `w-full pl-10 pr-4 py-2.5 bg-gray-50/50 border rounded-lg text-base focus:outline-none focus:ring-1 transition-colors ${

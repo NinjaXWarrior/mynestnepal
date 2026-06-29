@@ -5,7 +5,6 @@
 import Button from "@/components/reusables/Button";
 import { GoogleIcon } from "@/icons/google/Google";
 import Image from "next/image";
-import React from "react";
 
 const ContactPlan = () => {
   return (

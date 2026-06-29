@@ -5,7 +5,7 @@ import { PlanTabs } from "@/components/pricing/PlansTabs";
 import { BillingCycleProvider, useBillingCycle } from "@/context/BillingCycleContext";
 import { cn } from "@/lib/utils";
 import { Check } from "lucide-react";
-import React, { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import whmcsData from "../../../../../data/whmcs.json";
 
 // ======================= Feature lists (unchanged) =======================

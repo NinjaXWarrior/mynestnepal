@@ -1,7 +1,6 @@
 import Button from "@/components/reusables/Button";
 import HoverButton from "@/components/ui/HoverButton";
 import Image from "next/image";
-import React from "react";
 
 const Related = () => {
   return (
