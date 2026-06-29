@@ -11,7 +11,8 @@ const Modal = dynamic(() => import("@/components/reusables/Modal"), { ssr: false
 
 function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
-  const [activeTab, setActiveTab] = useState("web-hosting");
+  const [category, setCategory] = useState("All");
+  // const [activeTab, setActiveTab] = useState("web-hosting");
 
   return (
     <>
@@ -25,7 +26,7 @@ function NewHero() {
       <div className="relative max-w-screen   2xl:py-2   mb-12 lg:mb-0">
 
 
-        <div className="absolute left-0 right-0 bottom-0 top-0 max-w-screen ">
+        <div className="absolute pointer-events-none left-0 right-0 bottom-0 top-0 max-w-screen ">
           <div className="h-full w-full hidden md:block relative">
             <div className="absolute hero-box h-70 w-80 min-[1800px]:h-80! blur-[500px]! min-[1800px]:blur-[150px]! min-[1800px]:w-70! left-[-10%] top-1/2 translate-y-[-40%]"></div>
             <div className="absolute hero-box h-50 w-80 min-[1800px]:h-80! min-[1800px]:blur-[150px]! min-[1800px]:w-70! right-0 translate-y-[-60%] top-1/2 translate-x-[-50%]"></div>
@@ -103,17 +104,28 @@ function NewHero() {
                 </HoverButton>
               </div>
 
-              <div className="mt-8 relative">
-                <div className="absolute top-1/2 -translate-y-1/2 left-4">
-                  <svg width="21" height="21" viewBox="0 0 21 21" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path fillRule="evenodd" clipRule="evenodd" d="M13.3695 14.9779C12.1517 15.9306 10.6183 16.4984 8.95232 16.4984C4.98971 16.4984 1.77734 13.286 1.77734 9.32337C1.77734 5.36071 4.98971 2.14835 8.95232 2.14835C12.915 2.14835 16.1273 5.36071 16.1273 9.32337C16.1273 10.9893 15.5595 12.5227 14.6069 13.7405L18.8896 18.0232C19.2313 18.3649 19.2313 18.919 18.8895 19.2607C18.5478 19.6023 17.9938 19.6023 17.6521 19.2607L13.3695 14.9779ZM14.3773 9.32337C14.3773 12.3195 11.9485 14.7484 8.95232 14.7484C5.9562 14.7484 3.52734 12.3195 3.52734 9.32337C3.52734 6.32721 5.9562 3.89835 8.95232 3.89835C11.9485 3.89835 14.3773 6.32721 14.3773 9.32337Z" fill="#797980" />
-                  </svg></div>
-                <input type="text" name="" id="" placeholder="Search your domain.."
-                  className="px-12 py-4 border-[#DEDEE2] bg-white rounded-xl border w-full"
-                />
-                <div className="absolute top-1/2 right-2 -translate-y-1/2">
-                  <button className="bg-linear-to-br! from-[#1A326D] to-[#045DC3] text-white py-2.5 px-4 rounded-lg">Search</button></div>
-              </div>
+              <form
+                method="post"
+                action="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register&query"
+                className="mt-8 flex items-center bg-white pl-4 pr-2 py-1.5 rounded-xl border border-gray-200/60 shadow-xs"
+              >
+                <svg width="21" height="21" viewBox="0 0 21 21" fill="none" xmlns="http://www.w3.org/2000/svg" className="shrink-0">
+                  <path fillRule="evenodd" clipRule="evenodd" d="M13.3695 14.9779C12.1517 15.9306 10.6183 16.4984 8.95232 16.4984C4.98971 16.4984 1.77734 13.286 1.77734 9.32337C1.77734 5.36071 4.98971 2.14835 8.95232 2.14835C12.915 2.14835 16.1273 5.36071 16.1273 9.32337C16.1273 10.9893 15.5595 12.5227 14.6069 13.7405L18.8896 18.0232C19.2313 18.3649 19.2313 18.919 18.8895 19.2607C18.5478 19.6023 17.9938 19.6023 17.6521 19.2607L13.3695 14.9779ZM14.3773 9.32337C14.3773 12.3195 11.9485 14.7484 8.95232 14.7484C5.9562 14.7484 3.52734 12.3195 3.52734 9.32337C3.52734 6.32721 5.9562 3.89835 8.95232 3.89835C11.9485 3.89835 14.3773 6.32721 14.3773 9.32337Z" fill="#797980" />
+                </svg>
+                <input
+                  type="text"
+                  name="query"
+                  placeholder="Search your domain.."
+                  className="w-full py-2.5 px-3 text-sm text-gray-700 placeholder-gray-400 border-none outline-none bg-transparent"
+                />       
+                <button
+                  type="submit"
+                  aria-label="Search domain"
+                  className="bg-[#0044BB]  rounded-md px-4! py-2 text-white flex justify-center items-center shrink-0"
+                >
+                 Search
+                </button>
+              </form>
             </div>
           </div>
 

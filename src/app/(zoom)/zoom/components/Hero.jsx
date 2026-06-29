@@ -114,7 +114,7 @@ export default function ZoomPartnerHero() {
 
         <div className="relative mx-auto max-w-5xl px-6 pb-10 pt-14 text-center">
           <h1 className="gap-3 text-white text-[30px] sm:text-[36px]! lg:text-[54px]! font-semibold tracking-tight">
-            <span className="relative inline-block h-[1em] w-[1em] shrink-0 align-middle">
+            <span className="relative inline-block -translate-y-1.5 size-15 mr-4  shrink-0 align-middle">
               <Image
                 src="/revamp/zoom/gemini.svg"
                 alt="Gemini logo"

@@ -6,27 +6,180 @@ import { useState } from "react";
 
 
 const initialDomainData= [
-  { extension: ".com", firstYear: "Rs. 0.01", secondYear: "Rs. 19.99/yr", thirdYear: "Rs. 9.99" },
-  { extension: ".tech", firstYear: "Rs. 6.99", secondYear: "Rs. 63.99/yr", thirdYear: "Rs. 53.99" },
-  { extension: ".xyz", firstYear: "Rs. 0.99", secondYear: "Rs. 18.99/yr", thirdYear: "Rs. 13.99" },
-  { extension: ".shop", firstYear: "Rs. 0.99", secondYear: "Rs. 34.99/yr", thirdYear: "Rs. 27.99" },
-  { extension: ".org", firstYear: "Rs. 8.99", secondYear: "Rs. 17.99/yr", thirdYear: "Rs. 12.99" },
-  { extension: ".online", firstYear: "Rs. 0.99", secondYear: "Rs. 35.99/yr", thirdYear: "Rs. 30.99" },
-  { extension: ".pro", firstYear: "Rs. 2.99", secondYear: "Rs. 28.99/yr", thirdYear: "Rs. 20.99" },
-  { extension: ".store", firstYear: "Rs. 0.99", secondYear: "Rs. 54.99/yr", thirdYear: "Rs. 46.99" },
-  { extension: ".space", firstYear: "Rs. 0.99", secondYear: "Rs. 32.99/yr", thirdYear: "Rs. 27.99" },
-  { extension: ".site", firstYear: "Rs. 0.99", secondYear: "Rs. 38.99/yr", thirdYear: "Rs. 32.99" },
-];
+  {
+    "extension": ".com",
+    "firstYear": "Rs.2,500.00",
+    "secondYear": "Rs.2,500.00",
+    "thirdYear": "Rs.2,500.00"
+  },
+  {
+    "extension": ".net",
+    "firstYear": "Rs.3,000.00",
+    "secondYear": "Rs.3,000.00",
+    "thirdYear": "Rs.3,000.00"
+  },
+  {
+    "extension": ".org",
+    "firstYear": "Rs.3,000.00",
+    "secondYear": "Rs.3,000.00",
+    "thirdYear": "Rs.3,000.00"
+  },
+  {
+    "extension": ".in",
+    "firstYear": "Rs.1,500.00",
+    "secondYear": "Rs.1,500.00",
+    "thirdYear": "Rs.1,500.00"
+  },
+  {
+    "extension": ".info",
+    "firstYear": "Rs.5,000.00",
+    "secondYear": "Rs.5,000.00",
+    "thirdYear": "Rs.5,000.00"
+  },
+  {
+    "extension": ".xyz",
+    "firstYear": "Rs.500.00",
+    "secondYear": "Rs.3,000.00",
+    "thirdYear": "Rs.3,000.00"
+  },
+  {
+    "extension": ".in.net",
+    "firstYear": "Rs.348.73",
+    "secondYear": "Rs.1,236.03",
+    "thirdYear": "Rs.1,442.38"
+  },
+  {
+    "extension": ".online",
+    "firstYear": "Rs.1,204.76",
+    "secondYear": "Rs.8,286.00",
+    "thirdYear": "Rs.8,286.00"
+  },
+  {
+    "extension": ".site",
+    "firstYear": "Rs.1,000.00",
+    "secondYear": "Rs.6,399.00",
+    "thirdYear": "Rs.6,399.00"
+  },
+  {
+    "extension": ".pw",
+    "firstYear": "Rs.472.54",
+    "secondYear": "Rs.3,093.18",
+    "thirdYear": "Rs.5,156.67"
+  },
+  {
+    "extension": ".it.com",
+    "firstYear": "Rs.720.16",
+    "secondYear": "Rs.4,950.32",
+    "thirdYear": "Rs.4,950.32"
+  },
+  {
+    "extension": ".me",
+    "firstYear": "Rs.3,500.00",
+    "secondYear": "Rs.3,500.00",
+    "thirdYear": "Rs.3,500.00"
+  },
+  {
+    "extension": ".biz",
+    "firstYear": "Rs.1,300.00",
+    "secondYear": "Rs.3,000.00",
+    "thirdYear": "Rs.3,000.00"
+  },
+  {
+    "extension": ".io",
+    "firstYear": "Rs.7,200.00",
+    "secondYear": "Rs.7,840.00",
+    "thirdYear": "Rs.7,840.00"
+  },
+  {
+    "extension": ".dev",
+    "firstYear": "Rs.2,319.00",
+    "secondYear": "Rs.2,319.00",
+    "thirdYear": "Rs.2,319.00"
+  },
+  {
+    "extension": ".store",
+    "firstYear": "Rs.1,759.00",
+    "secondYear": "Rs.6,559.00",
+    "thirdYear": "Rs.6,559.00"
+  },
+  {
+    "extension": ".digital",
+    "firstYear": "Rs.400.00",
+    "secondYear": "Rs.9,000.00",
+    "thirdYear": "Rs.9,000.00"
+  },
+  {
+    "extension": ".co",
+    "firstYear": "Rs.2,199.00",
+    "secondYear": "Rs.5,999.00",
+    "thirdYear": "Rs.5,999.00"
+  },
+  {
+    "extension": ".company",
+    "firstYear": "Rs.2,588.57",
+    "secondYear": "Rs.2,588.57",
+    "thirdYear": "Rs.2,588.57"
+  },
+  {
+    "extension": ".associates",
+    "firstYear": "Rs.2,893.33",
+    "secondYear": "Rs.5,750.47",
+    "thirdYear": "Rs.5,750.47"
+  },
+  {
+    "extension": ".ca",
+    "firstYear": "Rs.1,499.00",
+    "secondYear": "Rs.1,499.00",
+    "thirdYear": "Rs.1,499.00"
+  },
+  {
+    "extension": ".asia",
+    "firstYear": "Rs.1,372.80",
+    "secondYear": "Rs.3,900.80",
+    "thirdYear": "Rs.3,900.80"
+  },
+  {
+    "extension": ".app",
+    "firstYear": "Rs.1,857.13",
+    "secondYear": "Rs.3,850.46",
+    "thirdYear": "Rs.3,990.78"
+  },
+  {
+    "extension": ".ai",
+    "firstYear": "Rs.27,299.00",
+    "secondYear": "Rs.30,499.00",
+    "thirdYear": "Rs.30,499.00"
+  },
+  {
+    "extension": ".cc",
+    "firstYear": "Rs.1,029.68",
+    "secondYear": "Rs.2,061.42",
+    "thirdYear": "Rs.2,061.42"
+  },
+  {
+    "extension": ".com.np",
+    "firstYear": "N/A",
+    "secondYear": "N/A",
+    "thirdYear": "N/A"
+  }
+]
+
+const categoryMap = {
+  Popular: [".com", ".net", ".org", ".in", ".co", ".me", ".biz", ".info"],
+  Tech: [".io", ".dev", ".app", ".ai", ".digital", ".online", ".site", ".xyz"],
+  Commerce: [".store", ".company", ".associates", ".cc", ".it.com", ".pw"],
+};
 
 function CompareDomainPrices() {
   const [searchQuery, setSearchQuery] = useState("");
-  const [category, setCategory] = useState("Popular");
-  const [visibleCount, setVisibleCount] = useState(5); // Initially show 5 rows as per standard table logic, expanding to more
+  const [category, setCategory] = useState("All");
+  const [visibleCount, setVisibleCount] = useState(5);
 
-  // Handle row filtering based on user input
-  const filteredDomains = initialDomainData.filter((domain) =>
-    domain.extension.toLowerCase().includes(searchQuery.toLowerCase())
-  );
+  const filteredDomains = initialDomainData.filter((domain) => {
+    const matchesSearch = domain.extension.toLowerCase().includes(searchQuery.toLowerCase());
+    const matchesCategory = category === "All" || (categoryMap[category] ?? []).includes(domain.extension);
+    return matchesSearch && matchesCategory;
+  });
 
   const visibleDomains = filteredDomains.slice(0, visibleCount);
 
@@ -66,9 +219,10 @@ function CompareDomainPrices() {
             <div className="relative">
               <select
                 value={category}
-                onChange={(e) => setCategory(e.target.value)}
+                onChange={(e) => { setCategory(e.target.value); setVisibleCount(5); }}
                 className="w-full px-4 py-2 text-base text-black bg-white border border-gray-200 rounded-lg appearance-none focus:outline-hidden focus:border-[#1546A0] transition-colors cursor-pointer"
               >
+                <option value="All">All</option>
                 <option value="Popular">Popular</option>
                 <option value="Tech">Tech</option>
                 <option value="Commerce">Commerce</option>
@@ -98,7 +252,7 @@ function CompareDomainPrices() {
                 {visibleDomains.length > 0 ? (
                   visibleDomains.map((row, index) => (
                     <tr key={index} className="hover:bg-gray-50/50 transition-colors">
-                      <td className="py-4.5 px-6 font-bold text-[#045DC3] cursor-pointer hover:underline">
+                      <td className="py-4.5 px-6 font-bold text-[#045DC3] cursor-pointer ">
                         {row.extension}
                       </td>
                       <td className="py-4.5 px-6 text-gray-800">{row.firstYear}</td>

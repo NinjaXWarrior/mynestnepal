@@ -1,5 +1,7 @@
 "use client";
 import "@/components/home/Home.css";
+import HeroBadge from "@/components/reusables/HeroBadge";
+import HeroBlurBg from "@/components/reusables/HeroBlurBg";
 import HoverButton from "@/components/ui/HoverButton";
 import dynamic from "next/dynamic";
 import Image from "next/image";
@@ -8,7 +10,6 @@ const Modal = dynamic(() => import("@/components/reusables/Modal"), { ssr: false
 
 function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
-  const [activeTab, setActiveTab] = useState("web-hosting");
 
   const checkItems = [
     "Designed for scalability and high-traffic workloads",
@@ -19,25 +20,26 @@ function NewHero() {
   return (
     <>
       <Suspense fallback={null}>
-               <Modal
-                isOpen={isModalOpen}
-                onClose={() => setIsModalOpen(false)}
-              />
+        <Modal
+          isOpen={isModalOpen}
+          onClose={() => setIsModalOpen(false)}
+        />
       </Suspense>
 
       <div className="relative   overflow-hidden lg:overflow-visible  mb-12 lg:mb-10">
-        <div className="absolute left-0 right-0 bottom-0 top-0 max-w-screen ">
-          <div className="h-full w-full relative">
-            <div className="absolute hero-box h-50 w-70 min-[1800px]:h-80! min-[1800px]:blur-[150px]! min-[1800px]:w-70! left-[-10%] top-1/2 translate-y-[-40%]"></div>
-            <div className="absolute hero-box h-50 w-70 min-[1800px]:h-80! min-[1800px]:blur-[150px]! min-[1800px]:w-70! right-0 translate-y-[-60%] top-1/2 translate-x-[-50%]"></div>
-          </div>
-        </div>
+        <HeroBlurBg color="#045DC3" />
 
         <div className="container grid lg:grid-cols-2 xl:grid-cols-10 gap-10 2xl:gap-10 items-center ">
           <div className="xl:col-span-4 h-fit flex flex-col pt-4 sm:pt-8  ">
             <div className="lg:max-w-xl">
-
-              <h1>Cloud Hosting in Nepal for Scalable Digital Growth</h1>
+              <HeroBadge icon={
+                <svg width="17" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M4.60677 14.1673C3.53247 14.1673 2.6147 13.7954 1.85348 13.0517C1.09226 12.3079 0.71141 11.3989 0.710938 10.3246C0.710938 9.40378 0.988368 8.58329 1.54323 7.86315C2.09809 7.14301 2.82413 6.6826 3.72135 6.4819C4.01649 5.39579 4.60677 4.51628 5.49219 3.84336C6.3776 3.17044 7.38108 2.83398 8.5026 2.83398C9.88385 2.83398 11.0557 3.31518 12.0181 4.27757C12.9805 5.23996 13.4614 6.41154 13.4609 7.79232C14.2755 7.88676 14.9515 8.2381 15.4889 8.84632C16.0263 9.45454 16.2947 10.1657 16.2943 10.9798C16.2943 11.8652 15.9845 12.618 15.3649 13.238C14.7454 13.858 13.9927 14.1678 13.1068 14.1673H4.60677ZM4.60677 12.7507H13.1068C13.6026 12.7507 14.0217 12.5795 14.3641 12.2371C14.7064 11.8947 14.8776 11.4757 14.8776 10.9798C14.8776 10.484 14.7064 10.0649 14.3641 9.72253C14.0217 9.38017 13.6026 9.20898 13.1068 9.20898H12.0443V7.79232C12.0443 6.81246 11.6988 5.9771 11.008 5.28623C10.3171 4.59537 9.48199 4.25018 8.5026 4.25065C7.52322 4.25112 6.68809 4.59655 5.99723 5.28694C5.30637 5.97733 4.96094 6.81246 4.96094 7.79232H4.60677C3.92205 7.79232 3.33767 8.03433 2.85365 8.51836C2.36962 9.00239 2.1276 9.58676 2.1276 10.2715C2.1276 10.9562 2.36962 11.5406 2.85365 12.0246C3.33767 12.5086 3.92205 12.7507 4.60677 12.7507Z" fill="#114490" />
+                </svg>
+              }>
+                Managed Cloud Hosting
+              </HeroBadge>
+              <h1> <span className="text-[#114490]" > Cloud Hosting </span> in Nepal for Scalable Digital Growth</h1>
               <p className="leading-tight lg:max-w-131.25 sm:leading-relaxed text-sm sm:text-lg pt-2.5 sm:pt-4.5 text-[#393939] text-left">
                 Manage your websites and applications with high-performance cloud hosting in Nepal. Enjoy flexible resources, fast infrastructure, and reliable uptime built for modern businesses.
               </p>

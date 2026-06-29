@@ -33,18 +33,18 @@ function ProductSelector({ selectedProducts, onToggle, onRemove, error }) {
           <button
             type="button"
             onClick={() => setPopoverOpen((prev) => !prev)}
-            className="w-full flex items-center justify-between px-3 py-2.5 border border-gray-200 rounded-md focus:ring-1 focus:ring-blue-500 outline-none transition-all bg-[#E8E8EE]/5 text-left text-sm text-gray-700 font-medium"
+            className="w-full flex items-center justify-between px-3 py-3 border border-gray-200 rounded-md focus:ring-1 focus:ring-blue-500 outline-none transition-all bg-[#E8E8EE]/5 text-left text-sm text-gray-700 font-medium"
           >
             <span className={selectedProducts.length ? "text-gray-800 flex gap-1.5 flex-wrap" : "text-gray-500"}>
               {selectedProducts.length ? (
                 selectedProducts.map((p) => (
                   <span
                     key={p}
-                    className="bg-blue-100 text-blue-800 text-xs px-2 py-0.5 rounded-full flex items-center gap-1"
+                    className="bg-blue-100 text-blue-800 text-base px-2 py-0.5 rounded-full flex items-center gap-1"
                   >
                     {p}
                     <X
-                      size={11}
+                      size={16}
                       onClick={(e) => { e.stopPropagation(); onRemove(p); }}
                       className="hover:text-red-500 cursor-pointer"
                     />

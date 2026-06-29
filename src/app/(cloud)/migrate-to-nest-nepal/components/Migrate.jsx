@@ -49,6 +49,17 @@ const Migration = ({ isOpen, onClose }) => {
   const [step, setStep] = useState(1);
   const [formData, setFormData] = useState(INITIAL_FORM);
   const [errors, setErrors] = useState({});
+  const [visible, setVisible] = useState(false);
+
+  // Trigger slide-in animation after mount
+  useEffect(() => {
+    if (isOpen) {
+      const id = requestAnimationFrame(() => setVisible(true));
+      return () => cancelAnimationFrame(id);
+    } else {
+      setVisible(false);
+    }
+  }, [isOpen]);
 
   // Lock background scroll when modal is open
   useEffect(() => {
@@ -110,13 +121,13 @@ const Migration = ({ isOpen, onClose }) => {
       onClick={onClose}
     >
       <div
-        className="relative w-full max-w-6xl transition-all duration-300 max-h-[90vh] overflow-y-auto rounded-2xl shadow-2xl"
+        className={`relative w-full max-w-6xl max-h-[90vh] overflow-y-auto rounded-2xl shadow-2xl transition-all duration-300 ease-out ${visible ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'}`}
         onClick={(e) => e.stopPropagation()}
       >
         {/* Close button */}
         <button
           onClick={onClose}
-          className="absolute top-4 right-4 z-20 size-10 flex items-center justify-center rounded-full bg-white/80 text-red-500 hover:bg-white hover:scale-110 transition-all shadow"
+          className="absolute top-4 right-4 z-20 size-10 flex items-center justify-center rounded-full  text-red-500 hover:bg-white hover:scale-110 transition-all "
           aria-label="Close"
         >
           <CloseIcon className="text-2xl shrink-0" />
@@ -155,7 +166,12 @@ const Migration = ({ isOpen, onClose }) => {
             </div>
 
             {/* Navigation controls */}
-            <div className={`mt-8 pt-6 border-t border-gray-100 flex items-center ${step === 1 ? 'justify-end' : 'justify-between'}`}>
+            <div className={`mt-8 pt-6 border-t border-gray-100 flex gap-4 items-center ${step === 1 ? 'justify-end' : 'justify-between'}`}>
+              {step == 1 && (
+                 <button onClick={onClose}  className="border   hover:scale-105 transition-all duration-100! rounded-lg border-gray-200 px-8 py-2.5">
+            Cancel
+          </button>
+              )}
               {step > 1 && (
                 <button
                   onClick={handleBack}
@@ -169,15 +185,14 @@ const Migration = ({ isOpen, onClose }) => {
               {step < 3 ? (
                 <button
                   onClick={handleNext}
-                  className="px-6 py-2.5 rounded-lg text-base font-semibold text-white bg-[#1c3db8] hover:bg-blue-800 transition-colors flex items-center gap-2 shadow-md shadow-blue-500/30"
-                >
+            className="rounded-lg flex gap-2 items-center  hover:scale-110 transition-all duration-200  bg-[linear-gradient(116deg,#1A326D_28.88%,#045DC3_98.12%)] shadow-[0_1px_2px_0_rgba(16,24,40,0.04),0_1px_2px_0_rgba(16,24,40,0.04)] px-4 py-3 text-white"                        >
                   Next Step
                   <ArrowRightIcon />
                 </button>
               ) : (
                 <button
                   onClick={handleSubmit}
-                  className="px-6 py-2.5 rounded-lg text-base font-semibold text-white bg-[#1c3db8] hover:bg-blue-800 transition-colors flex items-center gap-2 shadow-md shadow-blue-500/30"
+                  className="px-6 py-2.5 rounded-lg text-base font-semibold text-white bg-[linear-gradient(116deg,#1A326D_28.88%,#045DC3_98.12%)] shadow-[0_1px_2px_0_rgba(16,24,40,0.04),0_1px_2px_0_rgba(16,24,40,0.04)]  transition-colors flex items-center gap-2 shadow-blue-500/30"
                 >
                   Submit Request
                 </button>

@@ -31,7 +31,7 @@ const features = [
 ];
 
 const LeftPanel = memo(() => (
-  <div className="lg:w-[45%] bg-gradient-to-br from-[#2f55e5] to-[#1c3db8] text-white p-8 md:p-12 flex flex-col">
+  <div className="lg:w-[45%] bg-radial from-[#045DC3] to-[#1A326D] text-white p-8 md:p-12 flex flex-col">
     <div className="mb-4">
       <span className="inline-block border border-blue-400/30 bg-white/10 text-sm font-medium px-4 py-1.5 rounded-full mb-6">
         With Minimum DownTime
@@ -40,16 +40,16 @@ const LeftPanel = memo(() => (
         Seamless Migration to Nest Nepal
       </h3>
       <p className="text-gray-200 leading-relaxed mb-8">
-        Moving to a better hosting experience has never been easier! Let our experts handle the heavy lifting. Fill out the form and we'll migrate your website—quickly, securely, and without downtime.
+        Moving to a better hosting experience has never been easier! Let our experts handle the heavy lifting. Fill out the form and we'll migrate your website quickly.
       </p>
     </div>
 
-    <div className="space-y-6 mt-auto">
+    <div className="space-y-6 mt-4">
       {features.map((f) => (
-        <div key={f.title} className="flex items-start gap-4">
-          <div className="flex-shrink-0 w-10 h-10 rounded-lg bg-blue-800/40 flex items-center justify-center">
-            {f.icon}
-          </div>
+        <div key={f.title} className="flex items-start gap-2">
+          <svg className="w-5 h-5 m-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7" />
+      </svg>
           <div>
             <h3 className="font-semibold text-lg">{f.title}</h3>
             <p className="text-gray-200 text-sm">{f.desc}</p>

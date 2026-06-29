@@ -1,20 +1,17 @@
-import AboutStats from "@/app/(general)/about/components/AboutStats";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
 import TrustedBy from "@/components/home/TrustedBy";
 
 import DataCenter from "@/app/(hosting)/web-hosting/components/DataCenter";
+import HostingGrid from "@/app/(hosting)/web-hosting/components/GridSection";
 import Ratings from "@/components/home/Ratings";
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
-import FeaturedApps from "@/components/ui/FeaturedApps";
 import ComparisonSection from "./components/ComparisonSection";
 import FAQS from "./components/FAQS";
 import HostingPlans from "./components/HostingPlans";
-import NepalBasedFeatures from "./components/NepalBasedFeatures";
 import NextHero from "./components/NextHero";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
-import HostingGrid from "@/app/(hosting)/web-hosting/components/GridSection";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),

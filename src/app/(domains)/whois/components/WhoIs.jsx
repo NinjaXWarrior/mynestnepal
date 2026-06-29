@@ -63,7 +63,7 @@ function DomainFeaturesSection() {
 
           {/* Action Button */}
           <button className="bg-[#16388A] hover:bg-[#0F2968] text-white font-medium text-[14px] px-7 py-3.5 rounded-md transition-colors shadow-xs">
-            Check Plans
+            Get Domain
           </button>
         </div>
 
