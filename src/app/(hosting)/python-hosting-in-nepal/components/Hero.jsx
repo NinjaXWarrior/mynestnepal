@@ -1,5 +1,7 @@
 "use client";
 import "@/components/home/Home.css";
+import HeroBadge from "@/components/reusables/HeroBadge";
+import HeroBlurBg from "@/components/reusables/HeroBlurBg";
 import HoverButton from "@/components/ui/HoverButton";
 import dynamic from "next/dynamic";
 import Image from "next/image";
@@ -23,23 +25,23 @@ function NewHero() {
         />
       </Suspense>
 
-      <div className="relative   overflow-hidden lg:overflow-visible  mb-12 lg:mb-10">
-        <div className="absolute hero-box left-[-10%] top-1/2 -translate-y-1/2"></div>
+      <div className="relative max-w-screen  overflow-hidden lg:overflow-visible  mb-12 lg:mb-10">
+        <HeroBlurBg color="#045DC3" />
 
-        <div className="container grid lg:grid-cols-2 xl:grid-cols-10 gap-10 2xl:gap-10 items-center ">
+        <div className="container grid lg:grid-cols-2 xl:grid-cols-10 gap-10 2xl:gap-10 items-center">
           <div className="xl:col-span-4 h-fit flex flex-col pt-4 sm:pt-8  ">
             <div className="lg:max-w-xl">
 
-              <p className="flex w-fit px-2 mb-4 py-1 gap-1 rounded-md bg-[linear-gradient(287deg,rgba(255,204,60,0.29)_-21.87%,rgba(146,153,112,0.29)_11.02%,rgba(54,110,156,0.29)_81.68%)] items-center">
+              <HeroBadge icon={
                 <Image
                   src="/revamp/python/python.png"
                   alt="Python Hosting Icon"
                   width={20}
                   height={20}
-                  className="mr-2"
                 />
+              }>
                 Managed Python Hosting
-              </p>
+              </HeroBadge>
 
               <h1> <span className="text-[#366E9C]">Python Hosting</span> in Nepal - Grow Your Web Projects</h1>
               <p className="leading-tight lg:max-w-131.25 sm:leading-relaxed text-sm sm:text-lg pt-2.5 sm:pt-4.5 text-[#393939] text-left">
@@ -69,7 +71,7 @@ function NewHero() {
                     </div>
 
                     <div className="relative flex items-baseline gap-1 sm:gap-2">
-                      <div className="shine-bg absolute -top-2 sm:-top-3 right-8 sm:right-9 text-white font-bold text-[10px] sm:text-xs px-1.5 sm:px-2.5 py-0.5 sm:py-1.5 rounded-full shadow-md z-[1]">
+                      <div className="shine-bg absolute -top-2 sm:-top-3 right-8 sm:right-9 text-white font-bold text-[10px] sm:text-xs px-1.5 sm:px-2.5 py-0.5 sm:py-1.5 rounded-full shadow-md z-1">
                         70% OFF
                       </div>
                       <p className="text-3xl sm:text-4xl lg:text-5xl font-bold">
@@ -145,7 +147,7 @@ function NewHero() {
                   <span>Samir</span>
                 </div>
               </div>
-              <div className="absolute bottom-20 -right-25 z-20 px-1 py-1 pr-3 bg-[linear-gradient(288deg,#FFCC3C_-66.15%,#929970_-13.07%,#366E9C_100.96%)] text-white flex gap-2 items-center rounded-full animate-float-diagonal-reverse">
+              <div className="absolute bottom-20 right-15 xl:right-5 2xl:-right-25 z-20 px-1 py-1 pr-3 bg-[linear-gradient(288deg,#FFCC3C_-66.15%,#929970_-13.07%,#366E9C_100.96%)] text-white flex gap-2 items-center rounded-full animate-float-diagonal-reverse">
                 <div className="relative flex gap-2 items-center">
 
                   <svg width="14" className="absolute size-6 -left-12.5 rotate-180 -top-7.5" height="13" viewBox="0 0 14 13" fill="none" xmlns="http://www.w3.org/2000/svg">

@@ -12,6 +12,7 @@ import { ToggleGroup, ToggleGroupItem } from "@/components/home/ui/toggle-group"
 import { DjangoLogo, NodeIcon, ShopIcon, TomcatIcon, WindowLogo } from "@/icons/tempIcons";
 import { cn } from "@/lib/utils";
 import { ArrowRight } from "lucide-react";
+import HoverButton from "./HoverButton";
 
 // ─── Default data ─────────────────────────────────────────────────────────────
 const DEFAULT_PLATFORMS = [
@@ -179,14 +180,14 @@ const PlatformContent = memo(function PlatformContent({ platform, isPending }) {
         ))}
       </ul>
 
-      <div className="pt-2">
+      <HoverButton className="mt-2 bg-transparent px-0! mx-0!">
         <a
           href={href ?? "#"}
           className="border border-[#1E62FB] text-[#1E62FB] font-medium text-sm px-6 py-3 rounded-lg hover:bg-blue-50 inline-flex items-center gap-2 transition-colors duration-150"
         >
           {buttonText} <ArrowRight className="w-4 h-4" />
         </a>
-      </div>
+      </HoverButton>
     </div>
   );
 });
