@@ -11,14 +11,9 @@ import Modal from "@/components/reusables/Modal";
 /* ---------- Carousel card content ---------- */
 const cards = [
   { title: "ZoomMate", image: "/revamp/zoom/zoom1.webp" },
-  { title: "ZoomMate", image: "/revamp/zoom/zoom1.webp" },
-  { title: "AI Productivity Suite", image: "/revamp/zoom/zoom2.webp" },
   { title: "AI Productivity Suite", image: "/revamp/zoom/zoom2.webp" },
   { title: "Phone", image: "/revamp/zoom/zoom3.webp" },
-  { title: "Phone", image: "/revamp/zoom/zoom3.webp" },
   { title: "Webinars", image: "/revamp/zoom/zoom4.webp" },
-  { title: "Webinars", image: "/revamp/zoom/zoom4.webp" },
-  { title: "Bonsai", image: "/revamp/zoom/zoom5.webp" },
   { title: "Bonsai", image: "/revamp/zoom/zoom5.webp" },
 ];
 
