@@ -79,7 +79,7 @@ const NewHero = () => {
         </div>
 
         {/* Right Image Column */}
-        <div className="relative h-fit w-full items-start lg:col-span-3 mb-4 sm:mb-6 lg:mb-0">
+        <div className="relative z-5! h-fit w-full items-start lg:col-span-3 mb-4 sm:mb-6 lg:mb-0">
           <svg className="absolute lg:-left-10 animate-pulse lg:-top-7" width="39" height="38" viewBox="0 0 39 38" fill="none" xmlns="http://www.w3.org/2000/svg">
             <mask id="mask0_21_36896" style={{ maskType: "alpha" }} maskUnits="userSpaceOnUse" x="0" y="0" width="39" height="38">
               <g clip-path="url(#clip0_21_36896)">

@@ -9,6 +9,7 @@ import DesktopNav from "./DesktopNav";
 
 function Header({ desktopNavTextClassName, desktopNavHoverClassName }) {
   const [isActive, setIsActive] = useState(false);
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const handleClick = () => {
     setIsActive((current) => !current);
@@ -160,7 +161,7 @@ function Header({ desktopNavTextClassName, desktopNavHoverClassName }) {
     pathname === "/zoom/" ||
     pathname === "/zoom-partner-in-nepal/";
   return (
-    <div className="w-full z-[999]  py-3  top-0 header">
+    <div className="w-full relative z-45! py-3 header">
       <header className="container">
         <div className="flex items-center  justify-between  gap-4 sm:gap-12 mx-auto">
           <Link href="/" className="shrink-0">
@@ -168,14 +169,14 @@ function Header({ desktopNavTextClassName, desktopNavHoverClassName }) {
               src={
                 isNordVPNPage
                   ? "/revamp/logo.png"
-                  : "https://res.cloudinary.com/dltfmxs9j/image/upload/v1782462595/Nest-Nepal-Title-dark-1080x216_1_1_rw3gzb.png"
+                  : "https://res.cloudinary.com/dltfmxs9j/image/upload/v1782734327/nestNepallogodark_1_dniimm.png"
               }
               width={50}
-              height={10}
+              height={22}
               alt="Nest Nepal Logo"
               title="Nest Nepal — Web Hosting in Nepal"
               aria-label="Nest Nepal Logo"
-              className="sm:hidden cursor-pointer"
+              className="lg:hidden cursor-pointer"
               priority
             />
             {navbarIconMap[pathname] ? (
@@ -186,17 +187,21 @@ function Header({ desktopNavTextClassName, desktopNavHoverClassName }) {
                 aria-label={navbarIconMap[pathname].alt}
                 width={navbarIconMap[pathname].width}
                 height={navbarIconMap[pathname].height}
-                className="hidden sm:block cursor-pointer"
+                className="hidden lg:block cursor-pointer"
               />
             ) : (
               <Image
-                src={navbarIconMap.default.src}
+                src={
+                  isMenuOpen
+                    ? "https://res.cloudinary.com/dltfmxs9j/image/upload/v1782462567/Nest-Nepal-Title-dark-1080x216_1_rlripi.png"
+                    : navbarIconMap.default.src
+                }
                 alt={navbarIconMap.default.alt}
                 title={navbarIconMap.default.alt}
                 aria-label={navbarIconMap.default.alt}
                 width={navbarIconMap.default.width}
                 height={navbarIconMap.default.height}
-                className="hidden sm:block cursor-pointer"
+                className="hidden lg:block cursor-pointer"
               />
             )}
           </Link>
@@ -206,6 +211,7 @@ function Header({ desktopNavTextClassName, desktopNavHoverClassName }) {
           <DesktopNav
             desktopNavTextClassName={desktopNavTextClassName}
             desktopNavHoverClassName={desktopNavHoverClassName}
+            onMenuOpenChange={setIsMenuOpen}
           />
 
           <div className="block lg:hidden">

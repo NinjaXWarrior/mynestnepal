@@ -11,6 +11,7 @@ import { useNavigation } from "./hooks/useNavigation";
 const DesktopNav = ({
   desktopNavTextClassName = "text-[#353535]",
   desktopNavHoverClassName = "hover:text-black",
+  onMenuOpenChange,
 }) => {
   const [mounted, setMounted] = useState(false);
   // const { offerBarHeight } = useContext(OfferContexts);
@@ -41,11 +42,16 @@ const DesktopNav = ({
     secondaryButtonBg
   } = getThemeColors(pathname);
 
+  const activeKey = isDomainOpen ? "domain" : isHostingOpen ? "hosting" : isCloudOpen ? "cloud" : null;
+
   useEffect(() => {
     setMounted(true);
   }, []);
 
-  if (!mounted) return null;
+  useEffect(() => {
+    onMenuOpenChange?.(visible);
+  }, [visible, onMenuOpenChange]);
+
 
   return (
     <div
@@ -59,9 +65,11 @@ const DesktopNav = ({
         handleNavbarContentState={handleNavbarContentState}
         setCurrentOrder={setCurrentOrder}
         mainLinksRef={mainLinksRef}
+        activeKey={activeKey}
+        isMenuOpen={visible}
       />
 
-      <div ref={focusRef} className="">
+      <div ref={focusRef} className="z-50!">
         <MegaMenu
           visible={visible}
           megamenuRef={megamenuRef}
@@ -85,6 +93,7 @@ const DesktopNav = ({
         desktopNavHoverClassName={desktopNavHoverClassName}
         currentButtonBg={buttonBg}
         secondaryButtonBg={secondaryButtonBg}
+        isMenuOpen={visible}
       />
     </div>
   );

@@ -35,8 +35,6 @@ export default async function page() {
       <TrustedBy />
       <ContactPlan />
       <EmailSpecific />
-      {/* <Address /> */}
-      {/* <CompanyStats /> */}
       <AddressSection />
       <PeoplesChoice
         trustedText="white"
@@ -44,7 +42,9 @@ export default async function page() {
         textClassName={"text-white!"}
         bgImage="radial-gradient(186.47% 128.92% at 50% 50%, #0953A8 0%, #042142 100%)"
         showStats={true} />
-      <Why />
+      <div className="mb-12 lg:mb-0">
+        <Why className="" />
+      </div>
     </>
   );
 }

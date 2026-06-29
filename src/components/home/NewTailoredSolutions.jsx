@@ -192,7 +192,7 @@ export default function TailoredSolutions({
 
         {/* Cards Container */}
         <div
-          className={`w-full mt-4 container mx-auto ${isGridView
+          className={`w-full mt-4 container px-0! lg:px-4! mx-auto ${isGridView
               ? `grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 ${gridClassName}`
               : "flex overflow-x-auto snap-x snap-mandatory gap-12 pb-4 scrollbar-hide"
             }`}

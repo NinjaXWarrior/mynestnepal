@@ -26,7 +26,7 @@ export default function ClientProviders() {
       <NextTopLoader color="#2563eb" height={3} showSpinner={false} />
       <SendToTop />
 
-      {process.env.NODE_ENV === "production" && (
+      { (
         <>
           <Chatwoot />
           <PixelAnalytics />

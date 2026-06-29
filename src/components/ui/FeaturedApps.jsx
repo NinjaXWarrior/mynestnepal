@@ -1,18 +1,17 @@
 "use client";
 
-import {
-  useState,
-  useMemo,
-  useCallback,
-  useTransition,
-  memo,
-} from "react";
 import { FlipReveal, FlipRevealItem } from "@/components/home/ui/flip-reveal";
 import { ToggleGroup, ToggleGroupItem } from "@/components/home/ui/toggle-group";
 import { DjangoLogo, NodeIcon, ShopIcon, TomcatIcon, WindowLogo } from "@/icons/tempIcons";
 import { cn } from "@/lib/utils";
 import { ArrowRight } from "lucide-react";
-import HoverButton from "./HoverButton";
+import {
+  memo,
+  useCallback,
+  useMemo,
+  useState,
+  useTransition,
+} from "react";
 
 // ─── Default data ─────────────────────────────────────────────────────────────
 const DEFAULT_PLATFORMS = [
@@ -148,7 +147,8 @@ const PlatformContent = memo(function PlatformContent({ platform, isPending }) {
 
   return (
     <div
-      className="space-y-6 transition-opacity duration-150"
+      key={platform.id}
+      className="space-y-6 animate-content-fade lg:animate-none transition-opacity duration-150"
       style={{ opacity: isPending ? 0.6 : 1 }}
     >
       <span className="home-badge text-sm font-semibold px-4 py-1.5 rounded-full">
@@ -182,7 +182,7 @@ const PlatformContent = memo(function PlatformContent({ platform, isPending }) {
 
       <a
         href={href ?? "#"}
-        className="mt-2 border border-[#1E62FB] text-[#1E62FB] font-medium text-sm px-6 py-3 min-h-11 rounded-lg hover:bg-blue-50 inline-flex items-center gap-2 transition-colors duration-150"
+        className="mt-2 border border-[#1E62FB] hover:scale-110 transition-all duration-200 text-[#1E62FB] font-medium text-sm px-6 py-3 min-h-11 rounded-lg hover:bg-blue-50 inline-flex items-center gap-2 "
       >
         {buttonText} <ArrowRight className="w-4 h-4" />
       </a>
@@ -199,6 +199,7 @@ const PlatformIconGrid = memo(function PlatformIconGrid({
   activeTab,
   onTabChange,
   flipKeys,
+  layout,
 }) {
   const isSingleItem = useMemo(() => {
     if (activeTab === "all") return platforms.length === 1;
@@ -210,7 +211,7 @@ const PlatformIconGrid = memo(function PlatformIconGrid({
       {/* Filter tabs */}
       <ToggleGroup
         type="single"
-        className="bg-[linear-gradient(116deg,#1A326D_28.88%,#045DC3_98.12%)] w-fit p-1.5 rounded-lg flex overflow-x-auto text-nowrap items-center gap-1 md:gap-2"
+        className={cn("bg-[linear-gradient(116deg,#1A326D_28.88%,#045DC3_98.12%)] w-fit p-1.5 rounded-lg flex overflow-x-auto text-nowrap items-center flex-wrap gap-1 md:gap-2", layout === "content-left" && "ml-auto")}
         value={activeTab}
         onValueChange={onTabChange}
       >
@@ -218,7 +219,7 @@ const PlatformIconGrid = memo(function PlatformIconGrid({
           <ToggleGroupItem
             key={cat.value}
             value={cat.value}
-            className="bg-transparent data-[state=on]:bg-white data-[state=on]:text-slate-950 text-slate-300 hover:text-white text-sm font-medium  px-3 sm:px-4 py-1.5 sm:py-2 rounded-lg transition-colors duration-150"
+            className="bg-transparent data-[state=on]:bg-white data-[state=on]:text-slate-950 text-slate-300 hover:text-white text-sm font-medium px-3 sm:px-4 py-1.5 sm:py-2 rounded-lg transition-[colors,transform] duration-150 active:scale-95"
           >
             {cat.label}
           </ToggleGroupItem>
@@ -251,12 +252,11 @@ const PlatformIconGrid = memo(function PlatformIconGrid({
                 <div
                   className={cn(
                     "w-20 h-20 bg-white rounded-2xl flex items-center justify-center",
-                    // Only animate border, shadow, translate — not all properties
                     isSelected
                       ? "border-2 border-blue-500 shadow-md shadow-blue-200"
                       : "border border-slate-100 shadow-md shadow-slate-200/50",
-                    // Hover only on pointer devices (avoids sticky-hover on touch)
-                    "md:hover:shadow-lg md:hover:-translate-y-0.5"
+                    "md:hover:shadow-lg md:hover:-translate-y-0.5",
+                    "active:scale-95"
                   )}
                   style={{ transition: "transform 150ms ease" }}
                 >
@@ -352,6 +352,7 @@ export default function FeaturedApps({
       activeTab={activeTab}
       onTabChange={handleTabChange}
       flipKeys={flipKeys}
+      layout={layout}
     />
   );
 

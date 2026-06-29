@@ -11,7 +11,7 @@ function StarRating({ count }) {
   const filledCount = Math.floor(count ?? 0);
 
   return (
-    <div className="flex gap-[4px]">
+    <div className="flex gap-1">
       {Array.from({ length: totalStars })?.map((_, i) => (
         <span
           key={i}
@@ -30,7 +30,7 @@ function Avatar({ image, name }) {
   if (hasValidImage) {
     return (
       <Image
-        className="w-full h-full object-cover rounded-full size-[46px]"
+        className="w-full h-full object-cover rounded-full size-11.5"
         src={image}
         alt={`${name} avatar`}
         title={name}
@@ -126,7 +126,7 @@ function PeoplesChoice({
             {tag}
           </p>
 
-          <h3 className={`font-semibold  text-[28px] sm:text-[32px] md:text-[40px] max-w-3xl  leading-tight md:-tracking-[1.5px]  ${textClassName}`}>
+          <h3 className={`font-semibold  text-[28px] sm:text-[32px] md:text-[40px] max-w-3xl  leading-tight md:tracking-[-1.5px]  ${textClassName}`}>
             {title}
           </h3>
           <div className={`mx-auto hidden md:flex gap-2 font-medium ${!showStats && "items-center justify-center"} mt-5 ${textClassName}`}>

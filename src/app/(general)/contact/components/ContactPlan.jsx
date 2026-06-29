@@ -1,17 +1,86 @@
 "use client";
 
-
-
 import Button from "@/components/reusables/Button";
 import { GoogleIcon } from "@/icons/google/Google";
 import Image from "next/image";
+import { useState } from "react";
+
+const CHAT_BASE_URL = "https://chat.nestnepal.com";
+const CHAT_TOKEN    = "4XtyhyB3iqQd4VMdKRu4vidM";
+
+function triggerChatwoot(setLoading) {
+  // Already loaded — toggle immediately
+  if (window.$chatwoot && typeof window.$chatwoot.toggle === "function") {
+    window.$chatwoot.toggle();
+    return;
+  }
+
+  setLoading(true);
+
+  let opened = false;
+  let poll;
+
+  const openChat = () => {
+    if (opened) return;
+    opened = true;
+    if (poll) clearInterval(poll);
+    window.removeEventListener("chatwoot:ready", openChat);
+    setLoading(false);
+    window.$chatwoot.toggle();
+  };
+
+  window.addEventListener("chatwoot:ready", openChat);
+
+  // Script already in DOM (floating button may be loading) — just wait
+  if (document.querySelector(`script[src*="${CHAT_BASE_URL}"]`)) {
+    poll = setInterval(() => {
+      if (window.$chatwoot && typeof window.$chatwoot.toggle === "function") {
+        openChat();
+      }
+    }, 300);
+    return;
+  }
+
+  // First ever load — inject SDK
+  window.chatwootSettings = {
+    position: "right",
+    type: "standard",
+    launcherTitle: "Chat with us",
+  };
+
+  const script = document.createElement("script");
+  script.src   = `${CHAT_BASE_URL}/packs/js/sdk.js`;
+  script.defer = true;
+  script.async = true;
+  document.head.appendChild(script);
+
+  script.onerror = () => {
+    setLoading(false);
+    window.removeEventListener("chatwoot:ready", openChat);
+  };
+
+  script.onload = () => {
+    if (!window.chatwootSDK) { setLoading(false); return; }
+    window.chatwootSDK.run({ websiteToken: CHAT_TOKEN, baseUrl: CHAT_BASE_URL });
+
+    poll = setInterval(() => {
+      if (window.$chatwoot && typeof window.$chatwoot.toggle === "function") {
+        openChat();
+      }
+    }, 300);
+  };
+}
 
 const ContactPlan = () => {
+  const [chatLoading, setChatLoading] = useState(false);
+
+  const handleChat = () => triggerChatwoot(setChatLoading);
+
   return (
     <div className="container  py-12">
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3  gap-8 ">
         <div className="row-span-2 grid grid-rows-2 justify-between bg-[#E6F5FF] rounded-xl">
-          <div className=" flex flex-col justify-center items-center max-w-full lg:max-w-[350px]">
+          <div className=" flex flex-col justify-center items-center max-w-full lg:max-w-87.5">
             <div>
               {" "}
               <Image
@@ -29,7 +98,7 @@ const ContactPlan = () => {
               </p>
               <p
                 className={
-                  "font-normal text-sm sm:text-base leading-6 text-[#393939] sm:py-2 max-w-[280px] "
+                  "font-normal text-sm sm:text-base leading-6 text-[#393939] sm:py-2 max-w-70 "
                 }
               >
                 Don't hesitate to reach out to us - whether by email, WhatsApp,
@@ -37,13 +106,8 @@ const ContactPlan = () => {
               </p>
               <div className={"flex mt-4 "}>
 
-                <Button
-                  onClick={() => {
-                    window?.$chatwoot.toggle();
-                  }}
-                  variant="blackbg"
-                >
-                  Chat Now
+                <Button onClick={handleChat} variant="blackbg" disabled={chatLoading}>
+                  {chatLoading ? "Loading…" : "Chat Now"}
                 </Button>
               </div>
             </div>
@@ -101,7 +165,7 @@ const ContactPlan = () => {
           </div>
         </div>
 
-        <div className=" bg-cover bg-center w-full p-8 h-[375px] bg-[#E6F5FF] rounded-xl">
+        <div className=" bg-cover bg-center w-full p-8 h-93.75 bg-[#E6F5FF] rounded-xl">
 
           <div className="">
             <Image
@@ -125,13 +189,8 @@ const ContactPlan = () => {
             chat.
           </p>
 
-          <Button
-            onClick={() => {
-              window?.$chatwoot.toggle();
-            }}
-            variant="blackbg"
-          >
-            Chat Now
+          <Button onClick={handleChat} variant="blackbg" disabled={chatLoading}>
+            {chatLoading ? "Loading…" : "Chat Now"}
           </Button>
         </div>
 
@@ -147,7 +206,7 @@ const ContactPlan = () => {
               </p>
               <p
                 className={
-                  "font-normal text-sm sm:text-base leading-6 text-[#393939] py-2 max-w-[261px] "
+                  "font-normal text-sm sm:text-base leading-6 text-[#393939] py-2 max-w-65.25 "
                 }
               >
                 Our Team is Ready to Assist You - Dial Our Number for Instant
@@ -166,7 +225,7 @@ const ContactPlan = () => {
             </div>
           </div>
           <div className="relative">
-            <div className=" absolute h-[95px] w-[95px] hidden lg:flex items-center justify-center rounded-full bg-white shadow-[0px_4px_4px_0px_#00000014] top-5 left-1/2 -translate-x-1/2 sm:-left-[3%]">
+            <div className=" absolute h-23.75 w-23.75 hidden lg:flex items-center justify-center rounded-full bg-white shadow-[0px_4px_4px_0px_#00000014] top-5 left-1/2 -translate-x-1/2 sm:left-[-3%]">
               <Image
                 src="/images/optimized/contact/cont.png"
                 height={65}

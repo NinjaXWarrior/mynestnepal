@@ -84,7 +84,7 @@ export default function AddressSection() {
       <div className="w-full  mx-auto h-100 md:h-150 bg-gray-100 rounded-2xl overflow-hidden shadow-sm border border-gray-200">
         <iframe
           title="Nest Nepal Location"
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d56534.629555198884!2d85.28493297127415!3d27.67406981414343!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb198a307baabf%3A0xb5137c1bf18db1ea!2sPatan%2044700%2C%20Nepal!5e0!3m2!1sen!2sus!4v1680000000000!5m2!1sen!2sus"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3532.96715614501!2d85.30901357546668!3d27.687409976193955!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb1b665586d5cb%3A0x33fd4202091e0911!2sNest%20Nepal!5e0!3m2!1sen!2sus!4v1782733312851!5m2!1sen!2sus"
           width="100%"
           height="100%"
           style={{ border: 0 }}

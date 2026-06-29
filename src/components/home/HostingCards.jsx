@@ -84,7 +84,7 @@ export default function HostingCards() {
                         {/* Bottom Visual Mockup Area */}
                         <div className=" relative w-full h-45 mt-6 flex items-end justify-center  rounded-2xl overflow-hidden mt-3">
                             <div className="w-full h-full ">
-                                <video muted loop playsInline preload="none" aria-hidden="true" src={card.video}></video>
+                                <video muted loop playsInline  aria-hidden="true" src={card.video}></video>
                             </div>
                         </div>
                     </div>
