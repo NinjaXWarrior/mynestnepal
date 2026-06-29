@@ -1,40 +1,32 @@
 "use client";
 
-import React from "react";
+import { useEffect } from "react";
 
 const PixelAnalytics = () => {
-  !(function (f, b, e, v, n, t, s) {
-    if (f.fbq) return;
-    n = f.fbq = function () {
+  useEffect(() => {
+    if (window.fbq) return;
+
+    const f = window;
+    const n = (f.fbq = function () {
       n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
-    };
+    });
     if (!f._fbq) f._fbq = n;
     n.push = n;
-    n.loaded = !0;
+    n.loaded = true;
     n.version = "2.0";
     n.queue = [];
-    t = b.createElement(e);
-    t.async = !0;
-    t.src = v;
-    s = b.getElementsByTagName(e)[0];
+
+    const t = document.createElement("script");
+    t.async = true;
+    t.src = "https://connect.facebook.net/en_US/fbevents.js";
+    const s = document.getElementsByTagName("script")[0];
     s.parentNode.insertBefore(t, s);
-  })(
-    window,
-    document,
-    "script",
-    "https://connect.facebook.net/en_US/fbevents.js"
-  );
-  fbq("init", "852246647048985");
-  fbq("track", "PageView");
-  <noscript>
-    <img
-      height="1"
-      width="1"
-      style="display:none"
-      src="https://www.facebook.com/tr?id=852246647048985&ev=PageView&noscript=1"
-    />
-  </noscript>;
-  return <></>;
+
+    window.fbq("init", "852246647048985");
+    window.fbq("track", "PageView");
+  }, []);
+
+  return null;
 };
 
 export default PixelAnalytics;

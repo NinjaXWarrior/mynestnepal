@@ -203,7 +203,7 @@ export default function ScrollFocusSection({
   }, [updateActive]);
 
   return (
-    <section className={`pt-16 container text-gray-900 ${className}`}>
+    <section className={`py-16 container text-gray-900 ${className}`}>
       {/* Header */}
       {(heading || subheading) && (
         <div className="pb-5 sm:pb-10 mb-8 text-center sm:text-left md:mb-12">

@@ -69,7 +69,7 @@ const FeatureCard = memo(function FeatureCard({
 }) {
   return (
     <div
-      className={`flex flex-col group rounded-2xl overflow-hidden bg-white ${!isGridView ? "shrink-0 w-[85vw] md:w-[55vw] lg:w-[38vw] snap-center" : ""
+      className={`flex flex-col group  rounded-2xl overflow-hidden bg-white ${!isGridView ? "shrink-0 w-[85vw] md:w-[55vw] lg:w-[38vw] snap-center" : ""
         } ${cardClassName ?? ""}`}
     >
       {/* Image container */}
@@ -94,11 +94,9 @@ const FeatureCard = memo(function FeatureCard({
             alt={feature.altText}
             height={360}
             width={360}
-            priority
-            loading="eager"
-            fetchPriority="high"
+            loading="lazy"
             className={` ${imageClassName ?? ""} b`}
-            // sizes="(max-width: 768px) 85vw, (max-width: 1200px) 55vw, 38vw"
+            sizes="(max-width: 768px) 85vw, (max-width: 1200px) 55vw, 380px"
           />
       </div>
     </div>

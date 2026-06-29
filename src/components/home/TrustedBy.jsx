@@ -71,7 +71,8 @@ const TrustedBy = ({ bgColor = "", showBorder=true }) => {
                         className={`object-contain pointer-events-none h-full w-full ${className || ""}`}
                         src={src}
                         alt={alt}
-                        priority
+                        loading="lazy"
+                        sizes="(max-width: 1024px) 40vw, 10vw"
                       />
                     </div>
                   </div>
@@ -92,7 +93,8 @@ const TrustedBy = ({ bgColor = "", showBorder=true }) => {
                     className={`object-contain pointer-events-none h-full ${index < 2 ? "w-[10vw]" : "w-[7vw]"} ${className || ""}`}
                     src={src}
                     alt={alt}
-                    priority
+                    loading="lazy"
+                    sizes="10vw"
                   />
                 </div>
               ))}

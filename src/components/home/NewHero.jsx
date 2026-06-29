@@ -308,12 +308,12 @@ function NewHero() {
               <Image
                 width={1290}
                 height={987}
-                src="/revamp/home/newhero.webp"
+                src="https://res.cloudinary.com/dltfmxs9j/image/upload/v1781775042/newhero_ceuqxp.webp"
                 alt="Illustration of a woman showcasing web hosting services"
                 className="object-contain h-full sm:h-[85%] xl:h-full xl:object-cover relative z-15"
                 priority
-                loading="eager"
                 fetchPriority="high"
+                sizes="(max-width: 1024px) 100vw, 60vw"
               />
             </div>
           </div>
