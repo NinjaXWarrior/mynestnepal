@@ -20,13 +20,13 @@ export default function NordVPNPartnerSection() {
 
         {/* Right Side: Text Content */}
         <div className="space-y-4 text-left order-1 lg:order-2">
-          <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-gray-950">
-How Nest Nepal Became a NordVPN Partner?
+          <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-gray-950">
+            How Nest Nepal Became a NordVPN Partner?
           </h2>
 
           <div className="space-y-4 text-gray-600 font-medium leading-relaxed  sm:text-lg">
             <p>
-           Nest Nepal established its strategic partnership with NordVPN to bridge a critical infrastructure gap for local businesses and remote workers. International payment limitations and complex deployment processes had made access to global cybersecurity tools difficult. Recognizing this need, Nest Nepal joined the formal NordVPN Reseller and B2B Partnership Program. This allowed us to integrate enterprise-grade privacy solutions directly into our existing cloud and hosting ecosystem.
+              Nest Nepal established its strategic partnership with NordVPN to bridge a critical infrastructure gap for local businesses and remote workers. International payment limitations and complex deployment processes had made access to global cybersecurity tools difficult. Recognizing this need, Nest Nepal joined the formal NordVPN Reseller and B2B Partnership Program. This allowed us to integrate enterprise-grade privacy solutions directly into our existing cloud and hosting ecosystem.
 
 
             </p>

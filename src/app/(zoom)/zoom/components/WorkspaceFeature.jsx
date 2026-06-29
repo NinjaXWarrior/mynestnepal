@@ -10,23 +10,38 @@ export default function WorkspaceFeatures() {
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+
+          {/* Card 1: Digital Signage */}
           <FeatureCard
-            imageSrc="/revamp/zoom/first.png"
+            imageSrc="/revamp/zoom/first.png" // Update with your image asset path
             altText="Digital Signage Interface"
             title="Digital Signage"
             description="Turn empty office screens into dynamic communication displays to share real-time company updates, live webinars, and custom branding messages easily."
           />
+
+          {/* Card 2: WorkVivo */}
           <FeatureCard
-            imageSrc="/revamp/zoom/second.png"
+            imageSrc="/revamp/zoom/second.png" // Update with your image asset path
             altText="WorkVivo Document List"
             title="WorkVivo"
-            description="Build a vibrant workplace culture using custom employee feeds, direct company announcements, social spaces, and interactive peer recognition boards."
+            description={
+              <>
+                Build a vibrant workplace culture using custom employee feeds, direct company announcements, social spaces, and interactive peer recognition boards.
+
+              </>
+            }
           />
+
+          {/* Card 3: AI Queries */}
           <FeatureCard
-            imageSrc="/revamp/zoom/third.png"
+            imageSrc="/revamp/zoom/third.png" // Update with your image asset path
             altText="AI Queries Prompt Interface"
             title="AI Queries"
-            description="Ask your AI companion natural-language questions during live video calls to catch up on missed discussions and review active decisions instantly now."
+            description={
+              <>
+                Ask your AI companion natural-language questions during live video calls to catch up on missed discussions and review active decisions instantly now.
+              </>
+            }
           />
         </div>
       </div>
@@ -37,12 +52,12 @@ export default function WorkspaceFeatures() {
 function FeatureCard({ imageSrc, altText, title, description }) {
   return (
     <div className="flex flex-col items-center sm:max-w-sm mx-auto md:max-w-none text-center">
-      <div className="w-full aspect-[16/10] rounded-3xl flex items-center justify-center overflow-hidden mb-4 transition-transform duration-300">
+      {/* Container for the image UI mockups */}
+      <div className="w-full aspect-[16/10]  rounded-3xl    flex items-center justify-center overflow-hidden mb-4 transition-transform duration-300 ">
+        {/* Replace standard <img> with Next.js <Image /> component if using optimal sizing configs */}
         <img
           src={imageSrc}
           alt={altText}
-          title={altText}
-          loading="lazy"
           className="w-full h-full object-contain object-center rounded-xl"
         />
       </div>

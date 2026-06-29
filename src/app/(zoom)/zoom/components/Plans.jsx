@@ -114,12 +114,11 @@ function ZoomPlans() {
         billingCycle === "monthly"
           ? prices.monthly
           : billingCycle === "annually"
-          ? prices.annually
-          : prices.triennially;
+            ? prices.annually
+            : prices.triennially;
 
-      const buyLink = `https://myaccount.nestwebhost.com/store/zoom/${config.slug}?billingcycle=${billingCycle}${
-        refFrom ? "&promocode=" + refFrom.toUpperCase() : ""
-      }`;
+      const buyLink = `https://myaccount.nestwebhost.com/store/zoom/${config.slug}?billingcycle=${billingCycle}${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""
+        }`;
 
       return {
         ...config,
@@ -218,10 +217,10 @@ function ZoomPlans() {
           {/* Heading */}
           <div className="mx-auto flex flex-col gap-4 mb-10 items-center">
             <h2 className="text-center font-bold text-2xl sm:text-3xl md:text-4xl lg:text-5xl">
-              Choose your <span className="text-[#008DFF]">Zoom</span> plan !
+              Choose the Best <span className="text-[#008DFF]">Zoom Plan</span> for Your Business
             </h2>
             <h3 className="text-center text-[#424B57] text-sm sm:text-lg max-w-[700px]">
-              Tailored Plans to Elevate and Empower Every Aspect of Your Online Presence.
+              Select a plan to unify your team communications, video meetings, and group chat.
             </h3>
           </div>
 

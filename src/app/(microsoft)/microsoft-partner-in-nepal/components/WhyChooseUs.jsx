@@ -29,7 +29,7 @@ const AWSFeatures = () => {
     <ReusableGridFAQ
       title={<>Why Choose <span className="text-[#0067B8]">Nest Nepal</span> for <br className="hidden  lg:block" /> Your Microsoft Solutions?</>}
       data={AWS_FEATURES}
-      titleClassName="font-medium text-[#F18C46] text-[36px] leading-[46px] bg-white z-[99] "
+      titleClassName="font-bold text-[#12141D] text-[36px] leading-[46px] z-[99]"
       faqTitleClassName="text-[#F18C46]"
       buttonText="Learn More"
       buttonClassName={"bg-[#F18C46] hover:bg-[#F18C46]"}
@@ -39,14 +39,10 @@ const AWSFeatures = () => {
 
 export default AWSFeatures;
 
-
-
-
 function ReusableGridFAQ({
   title,
   data,
   titleClassName,
-
   faqTitleClassName,
 }) {
   const [activeIndex, setActiveIndex] = useState(0);
@@ -82,8 +78,6 @@ function ReusableGridFAQ({
               lineColor="bg-[#0078D4]"
             />
           </div>
-
-
         </div>
       </div>
     </section>

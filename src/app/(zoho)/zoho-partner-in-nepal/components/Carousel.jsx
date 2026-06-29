@@ -163,7 +163,7 @@ export default function StaggeredCarousel() {
 
       {/* Carousel View - Desktop (lg and above, 1024px+) */}
       <div
-        className="hidden lg:block relative w-full  container h-115 mt-24 px-0!"
+        className="hidden lg:block relative w-full h-115 mt-24 px-0!"
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
       >

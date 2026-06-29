@@ -1,0 +1,9 @@
+.gradient-border {
+  border: 2px solid transparent; 
+  border-radius: 12px;
+  background-clip: padding-box, border-box;
+  background-origin: border-box;
+  background-image: linear-gradient(#BCDEFD, #BCDEFD),
+    linear-gradient(to bottom , #BBD9BE , #F9FFF8); 
+}
+

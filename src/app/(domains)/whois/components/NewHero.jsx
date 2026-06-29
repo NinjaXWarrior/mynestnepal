@@ -123,10 +123,10 @@ function NewHero() {
             </div>
 
             <h3 className="text-[22px] font-bold text-gray-800 mb-2 tracking-tight">
-              Check domain name availability
+              Check Domain availability
             </h3>
             <p className="text-[15px] text-gray-600 leading-relaxed">
-              A domain name is how people find your site online. It's much easier to remember than a lengthy IP address, so it's vital to register one.
+              Instantly search on our lookup tool to see if your domain name is available for registration or if it is already taken by someone else.
             </p>
           </div>
 
@@ -135,7 +135,7 @@ function NewHero() {
             {/* Image Container with relative positioning and defined height */}
             <div className="relative w-full min-h-65 rounded-xl overflow-hidden mb-5">
               <Image
-                src="/revamp/whois/two.webp" 
+                src="/revamp/whois/two.webp"
                 alt="Find a domain name owner graphic"
                 fill
                 className="object-cover"
@@ -144,10 +144,10 @@ function NewHero() {
             </div>
 
             <h3 className="text-[22px] font-bold text-gray-800 mb-2 tracking-tight">
-              Find a domain name owner
+              Find a Domain Owner Info
             </h3>
             <p className="text-[15px] text-gray-600 leading-relaxed">
-              A domain name is how people find your site online. It's much easier to remember than a lengthy IP address, so it's vital to register one.
+              Find verified contact details, organization names, and complete registration histories of website owners through our domain lookup tool.
             </p>
           </div>
 
@@ -165,10 +165,12 @@ function NewHero() {
             </div>
 
             <h3 className="text-[22px] font-bold text-gray-800 mb-2 tracking-tight">
-              See the domain expiration date
+
+              See Domain Expiration Date
+
             </h3>
             <p className="text-[15px] text-gray-600 leading-relaxed">
-              A domain name is how people find your site online. It's much easier to remember than a lengthy IP address, so it's vital to register one.
+              Check the exact registration and expiration date to track when a targeted web address goes back on the market or requires a renewal.
             </p>
           </div>
 
