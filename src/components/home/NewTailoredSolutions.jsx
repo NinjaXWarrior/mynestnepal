@@ -131,10 +131,10 @@ export default function TailoredSolutions({
     const ctx = gsap.context(() => {
       gsap.fromTo(
         tailorParentRef.current,
-        { scale: 0.93, borderRadius: "16px" },
+        { scale: 0.93, clipPath: "inset(0% round 16px)" },
         {
           scale: 1,
-          borderRadius: "0px",
+          clipPath: "inset(0% round 0px)",
           ease: "linear",
           scrollTrigger: {
             trigger: tailorParentRef.current,

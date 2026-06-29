@@ -160,10 +160,12 @@ const ReusablePricing = ({
         {headerExtra}
 
              {scrollSnaps.length > 1 && (
-            <div className="flex justify-center my-6 mt-10 gap-2" role="tablist">
+            <div className="flex justify-center my-6 mt-10 gap-2" role="tablist" aria-label="Pricing plan slides">
               {scrollSnaps.map((_, index) => (
                 <button
                   key={index}
+                  role="tab"
+                  aria-selected={index === selectedIndex}
                   onClick={() => scrollTo(index)}
                   className={`h-2 rounded-full transition-all ${
                     index === selectedIndex ? "bg-[#2F487F] w-14" : "bg-[#2F487F]/20 w-8"

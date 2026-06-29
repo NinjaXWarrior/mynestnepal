@@ -57,9 +57,9 @@ export default function HostingCards() {
                     >
                         {/* Top Content Area */}
                         <div>
-                            <h3 className="text-[#1a1a1a] text-[26px] font-semibold tracking-tight mb-3">
+                            <h2 className="text-[#1a1a1a] text-[26px] font-semibold tracking-tight mb-3">
                                 {card.title}
-                            </h3>
+                            </h2>
                             <p className="text-[#555555] text-[15px] leading-relaxed mb-6 font-normal">
                                 {card.description}
                             </p>
@@ -85,7 +85,7 @@ export default function HostingCards() {
                         {/* Bottom Visual Mockup Area */}
                         <div className=" relative w-full h-45 mt-6 flex items-end justify-center  rounded-2xl overflow-hidden mt-3">
                             <div className="w-full h-full ">
-                                <video muted loop  playsInline src={card.video}></video>
+                                <video muted loop playsInline preload="none" aria-hidden="true" src={card.video}></video>
                             </div>
                         </div>
                     </div>

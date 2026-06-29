@@ -180,14 +180,12 @@ const PlatformContent = memo(function PlatformContent({ platform, isPending }) {
         ))}
       </ul>
 
-      <HoverButton className="mt-2 bg-transparent px-0! mx-0!">
-        <a
-          href={href ?? "#"}
-          className="border border-[#1E62FB] text-[#1E62FB] font-medium text-sm px-6 py-3 rounded-lg hover:bg-blue-50 inline-flex items-center gap-2 transition-colors duration-150"
-        >
-          {buttonText} <ArrowRight className="w-4 h-4" />
-        </a>
-      </HoverButton>
+      <a
+        href={href ?? "#"}
+        className="mt-2 border border-[#1E62FB] text-[#1E62FB] font-medium text-sm px-6 py-3 min-h-11 rounded-lg hover:bg-blue-50 inline-flex items-center gap-2 transition-colors duration-150"
+      >
+        {buttonText} <ArrowRight className="w-4 h-4" />
+      </a>
     </div>
   );
 });
@@ -271,7 +269,7 @@ const PlatformIconGrid = memo(function PlatformIconGrid({
                 <span
                   className={cn(
                     "text-sm font-medium",
-                    isSelected ? "text-blue-600 font-semibold" : "text-slate-500"
+                    isSelected ? "text-blue-600 font-semibold" : "text-slate-600"
                   )}
                   style={{ transition: "color 150ms ease" }}
                 >
