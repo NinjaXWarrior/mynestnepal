@@ -121,6 +121,7 @@ function NewHero() {
                 <button
                   type="submit"
                   aria-label="Search domain"
+
                   className="bg-[#0044BB]  rounded-md px-4! py-2 text-white flex justify-center items-center shrink-0"
                 >
                  Search
