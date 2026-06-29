@@ -45,6 +45,7 @@ const MegaMenu = React.memo(({
               descColor={currentDropdownDescColor}
               hoverBorderColor={currentDropdownHoverBorder}
             />
+            // restart
           )}
           {isHostingOpen && (
             <HostingMenu
