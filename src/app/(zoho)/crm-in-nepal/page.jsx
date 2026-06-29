@@ -1,12 +1,11 @@
-import Hero from './components/Hero'
+import TrustedBy from '@/components/home/TrustedBy'
 import Header from '@/components/layout/header/Header'
-import UltimateSolution from './components/UltimateSolution'
-import TrustedCrm from './components/TrustedCrm'
 import BenefitCrm from './components/BenefitCrm'
 import FAQS from './components/FAQS'
-import Footer from '@/components/layout/footer'
-import TrustedBy from '@/components/home/TrustedBy'
+import Hero from './components/Hero'
 import SEOSchema from './components/SEOSchema'
+import TrustedCrm from './components/TrustedCrm'
+import UltimateSolution from './components/UltimateSolution'
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
