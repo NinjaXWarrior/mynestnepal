@@ -57,7 +57,7 @@ const NewHero = () => {
 
 
 
-      <div className="container relative z-10">
+      <div className="container relative">
         <div className="grid grid-cols-1 items-center lg:grid-cols-12 gap-2 lg:gap-12">
 
           {/* Left Column */}
@@ -98,7 +98,7 @@ const NewHero = () => {
               />
 
               {/* Main UI Image Wrapper */}
-              <div className="relative z-20 w-full">
+              <div className="relative z-2 w-full">
                 <Image
                   src="/revamp/zoho-mail/zoho-hero.png"
                   width={1200}

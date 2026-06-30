@@ -41,7 +41,6 @@ export default async function page() {
           <Hero />
         </div>
       </GradientWrapper>
-
       <TrustedBy />
       <Ratings />
       <HostingandDomain />

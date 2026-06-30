@@ -48,7 +48,7 @@ function page() {
         whiteOverlay={false}
       >
         <div className="relative ">
-        
+
           <TopHeader
             bgColor=""
             textColor="#fff"
@@ -70,15 +70,13 @@ function page() {
       <WhyLtsc />
       <AllInOne />
       <Suspense>
-
-      <ZohoComparison />
+        <ZohoComparison />
       </Suspense>
       <FeatureCards />
       <MeaningfulAiSection />
-      <PeoplesChoice padding="py-16" bgImage="/revamp/zoho/trustedbg.svg" />
+      <PeoplesChoice padding="py-16" bgImage="/revamp/zoho/trustedbg.svg" showStats={true} statsColor="text-[#1B1B1B]" />
       <Why />
       <FAQS />
-
     </div>);
 }
 

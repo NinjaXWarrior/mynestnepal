@@ -16,6 +16,7 @@ import GradientWrapper from "@/app/(microsoft)/microsoft-office-365/components/G
 import ZohoMailComparison from "./components/ZohoMailComparison";
 import TeamCollaboration from "./components/TeamCollaboration";
 import { Suspense } from "react";
+import PeoplesChoice from "@/components/home/PeoplesChoice";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -62,6 +63,7 @@ export default async function page() {
         <EmailSection />
         <Workspace />
         <FeaturesGrid />
+        <PeoplesChoice  bgImage="/revamp/zoho-mail/people-bg.webp" showStats={true} statsColor="text-[#1B1B1B]"/>
         <Why />
       </div>
       <FAQS />

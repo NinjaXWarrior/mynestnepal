@@ -255,7 +255,7 @@ button {
   @media (width >= 64rem) { max-width: 64rem; }
   @media (width >= 80rem) { max-width: 80rem; }
   @media (width >= 90rem) { max-width: 88rem; }
-  margin: auto;
+  margin-inline: auto;
 }
 
 .h {

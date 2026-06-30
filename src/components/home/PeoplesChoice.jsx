@@ -167,12 +167,12 @@ function PeoplesChoice({
         {
           showStats && (
             <div className={`grid grid-cols-2 gap-6 ${statsColor}`}>
-              <div className="flex flex-col items-center justify-center ">
-                <h3 className={`${statsColor} text-[30px] md:text-[40px]  font-medium`}>20k+</h3>
+              <div className="flex flex-col items-start justify-center ">
+                <h3 className={`${statsColor} text-[30px] md:text-[40px]  font-medium`}>20,000+</h3>
                 <p>Clients Served</p>
               </div>
-              <div className="flex flex-col items-center justify-center ">
-                <h3 className={`${statsColor} text-[30px] md:text-[40px]  font-medium`}>25k+</h3>
+              <div className="flex flex-col items-start justify-center ">
+                <h3 className={`${statsColor} text-[30px] md:text-[40px]  font-medium`}>25,000+</h3>
                 <p>Service Delivered</p>
               </div>
             </div>
