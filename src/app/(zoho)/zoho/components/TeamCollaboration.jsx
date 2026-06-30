@@ -112,10 +112,11 @@ export default function TeamCollaboration() {
               <button
                 key={tab.id}
                 onClick={() => setActiveIndex(idx)}
-                className={`rounded-full px-4 py-2 text-xs sm:text-sm font-medium whitespace-nowrap transition-all duration-300 shrink-0 ${isActive
-                  ? "bg-white text-black shadow-[2px_4px_0px_0px] shadow-rose-500/10"
-                  : "text-gray-400 bg-white/40"
-                  }`}
+                className={`rounded-full px-4 py-2 text-xs sm:text-sm font-medium whitespace-nowrap transition-all duration-300 shrink-0 ${
+                  isActive
+                    ? "bg-white text-black shadow-[2px_4px_0px_0px] shadow-rose-500/10"
+                    : "text-gray-400 bg-white/40"
+                }`}
               >
                 {tab.label}
               </button>
@@ -141,10 +142,11 @@ export default function TeamCollaboration() {
               <button
                 key={tab.id}
                 onClick={() => setActiveIndex(idx)}
-                className={`rounded-full px-6 py-2.5 text-sm sm:text-base font-medium transition-all duration-300 ${isActive
-                  ? "bg-white text-black shadow-[2px_6px_0px_0px] shadow-rose-500/10"
-                  : "text-gray-500 hover:text-black hover:bg-white/40"
-                  }`}
+                className={`rounded-full px-6 py-2.5 text-sm sm:text-base font-medium transition-all duration-300 ${
+                  isActive
+                    ? "bg-white text-black shadow-[2px_6px_0px_0px] shadow-rose-500/10"
+                    : "text-gray-500 hover:text-black hover:bg-white/40"
+                }`}
               >
                 {tab.label}
               </button>
@@ -182,15 +184,17 @@ export default function TeamCollaboration() {
           className={`relative w-full h-full transition-colors duration-500 bg-none flex items-center justify-center rounded-t-2xl sm:rounded-t-3xl rounded-b-none overflow-hidden`}
         >
           {activeTab.mediaType === "video" ? (
-            <video
-              key={activeTab.mediaSrc}
-              src={activeTab.mediaSrc}
-              autoPlay
-              muted
-              loop
-              playsInline
-              className="object-contain w-full h-full rounded-t-2xl sm:rounded-t-3xl rounded-b-none shadow-md"
-            />
+            <div className="object-contain w-full h-full">
+              <video
+                key={activeTab.mediaSrc}
+                src={activeTab.mediaSrc}
+                autoPlay
+                muted
+                loop
+                playsInline
+                className="w-5xl mx-auto rounded-t-2xl sm:rounded-t-3xl rounded-b-none shadow-md"
+              />
+            </div>
           ) : (
             <div className="relative w-full h-full">
               <Image

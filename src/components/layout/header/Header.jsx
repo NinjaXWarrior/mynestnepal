@@ -212,7 +212,6 @@ function Header({ desktopNavTextClassName, desktopNavHoverClassName }) {
             )}
           </Link>
 
-
           <MobileNav isActive={isActive} handleClick={handleClick} />
           <DesktopNav
             desktopNavTextClassName={desktopNavTextClassName}
@@ -237,8 +236,6 @@ function Header({ desktopNavTextClassName, desktopNavHoverClassName }) {
             </svg>
           </div>
         </div>
-
-
       </header>
     </div>
   );

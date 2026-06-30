@@ -35,7 +35,7 @@ Get secure, custom domain email with advanced spam protection and seamless acces
             title: "Smart Video Meetings",
             description: (
                 <>
-Host clear, secure video calls and online team meetings easily from any device using Google Meet. 
+Host clear, secure video calls and online team meetings easily from any device using Google Meet.
                 </>
             ),
         },
@@ -122,7 +122,7 @@ Share files securely with customizable permissions, access limits, and password 
     ];
 
     return (
-      <section className="container mb-10 sm:mb-0">
+      <section className="container mb-10 sm:mb-0 my-16!">
           <div className="w-full container px-6 xl:px-10 py-12  text-[#1f1f1f]"
             style={{
                 borderRadius: "16px",

@@ -8,6 +8,7 @@ import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import { BillingCycleProvider } from "@/context/BillingCycleContext";
 import { Suspense } from "react";
+import TopHeader from "@/components/TopHeader";
 
 const TeamCollaboration = dynamic(() => import("./components/TeamCollaboration"));
 const DashboardCustomizer = dynamic(() => import("./components/DragableSection"));
@@ -46,6 +47,7 @@ export default async function page() {
           "linear-gradient(0deg, rgba(245, 247, 215, 0.20) 0%, rgba(245, 247, 215, 0.20) 100%)",
       }}
     >
+      <TopHeader />
       <Header />
       <SEOScript />
       <SEOSchema />

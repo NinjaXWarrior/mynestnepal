@@ -9,7 +9,7 @@ gsap.registerPlugin(ScrollTrigger);
 // ------------------- Default Data -------------------
 const defaultFeatures = [
   {
-    title: "Free site Migration",
+    title: "Free Site Migration",
     description:
       "We safely migrate your applications from traditional providers to our cloud platform with minimal business service downtime.",
     imageSrc: "/revamp/home/cloudhosting.png",

@@ -17,12 +17,21 @@ const footerSections = [
       {
         heading: "Partners",
         links: [
-          { label: "Google partner in Nepal", href: "/google-partner-in-nepal/" },
-          { label: "Microsoft Partner in Nepal", href: "/microsoft-partner-in-nepal/" },
+          {
+            label: "Google partner in Nepal",
+            href: "/google-partner-in-nepal/",
+          },
+          {
+            label: "Microsoft Partner in Nepal",
+            href: "/microsoft-partner-in-nepal/",
+          },
           { label: "Zoom Partner in Nepal", href: "/zoom-partner-in-nepal/" },
           { label: "AWS Partner in Nepal", href: "/aws-partner-in-nepal/" },
           { label: "Zoho Partner in Nepal", href: "/zoho-partner-in-nepal/" },
-          { label: "Nord VPN Partner in Nepal", href: "/nord-vpn-partner-in-nepal/" },
+          {
+            label: "Nord VPN Partner in Nepal",
+            href: "/nord-vpn-partner-in-nepal/",
+          },
         ],
       },
     ],
@@ -51,12 +60,30 @@ const footerSections = [
         links: [
           { label: "Web Hosting in Nepal", href: "/web-hosting" },
           { label: "Cloud Hosting in Nepal", href: "/cloud-hosting" },
-          { label: "Wordpress Hosting in Nepal", href: "/wordpress-hosting-in-nepal" },
-          { label: "eCommerce Hosting in Nepal", href: "/ecommerce-hosting-in-nepal" },
-          { label: "NodeJS Hosting in Nepal", href: "/nodejs-hosting-in-nepal" },
-          { label: "Python Hosting in Nepal", href: "/python-hosting-in-nepal" },
-          { label: "Django Hosting in Nepal", href: "/python-hosting-in-nepal" },
-          { label: "Tomcat Hosting in Nepal", href: "/tomcat-hosting-in-nepal" },
+          {
+            label: "Wordpress Hosting in Nepal",
+            href: "/wordpress-hosting-in-nepal",
+          },
+          {
+            label: "eCommerce Hosting in Nepal",
+            href: "/ecommerce-hosting-in-nepal",
+          },
+          {
+            label: "NodeJS Hosting in Nepal",
+            href: "/nodejs-hosting-in-nepal",
+          },
+          {
+            label: "Python Hosting in Nepal",
+            href: "/python-hosting-in-nepal",
+          },
+          {
+            label: "Django Hosting in Nepal",
+            href: "/python-hosting-in-nepal",
+          },
+          {
+            label: "Tomcat Hosting in Nepal",
+            href: "/tomcat-hosting-in-nepal",
+          },
           { label: "Business Hosting in Nepal", href: "/business" },
           { label: "Reseller Hosting in Nepal", href: "/reseller-hosting" },
         ],
@@ -68,10 +95,19 @@ const footerSections = [
       {
         heading: "Domain",
         links: [
-          { label: "My Domains", href: "https://myaccount.nestwebhost.com/clientarea.php?action=domains" },
+          {
+            label: "My Domains",
+            href: "https://myaccount.nestwebhost.com/clientarea.php?action=domains",
+          },
           { label: "Register New Domain", href: "/domains" },
-          { label: "Transfer Domain to us", href: "https://myaccount.nestwebhost.com/cart.php?a=add&domain=transfer" },
-          { label: "Domain Registration in Nepal", href: "https://myaccount.nestwebhost.com/cart/domain/renew" },
+          {
+            label: "Transfer Domain to us",
+            href: "https://myaccount.nestwebhost.com/cart.php?a=add&domain=transfer",
+          },
+          {
+            label: "Domain Registration in Nepal",
+            href: "https://myaccount.nestwebhost.com/cart/domain/renew",
+          },
         ],
       },
       {
@@ -79,9 +115,15 @@ const footerSections = [
         links: [
           { label: "Microsoft Office 365", href: "/microsoft-office-365" },
           { label: "Microsoft Copilot", href: "/microsoft-copilot-in-nepal" },
-          { label: "Microsoft Power BI in Nepal", href: "/microsoft-power-bi-in-nepal" },
+          {
+            label: "Microsoft Power BI in Nepal",
+            href: "/microsoft-power-bi-in-nepal",
+          },
           { label: "Microsoft LTSC", href: "/microsoft-office-ltsc" },
-          { label: "Microsoft Defender in Nepal", href: "/microsoft-defender-in-nepal" },
+          {
+            label: "Microsoft Defender in Nepal",
+            href: "/microsoft-defender-in-nepal",
+          },
           { label: "Microsoft Azure", href: "/microsoft-azure" },
         ],
       },
@@ -92,15 +134,27 @@ const footerSections = [
       {
         heading: "Account",
         links: [
-          { label: "My Products", href: "https://myaccount.nestwebhost.com/clientarea.php?action=services" },
-          { label: "Renewals & Billing", href: "https://myaccount.nestwebhost.com/clientarea.php?action=invoices" },
-          { label: "Create Account", href: "https://myaccount.nestwebhost.com/clientarea.php" },
+          {
+            label: "My Products",
+            href: "https://myaccount.nestwebhost.com/clientarea.php?action=services",
+          },
+          {
+            label: "Renewals & Billing",
+            href: "https://myaccount.nestwebhost.com/clientarea.php?action=invoices",
+          },
+          {
+            label: "Create Account",
+            href: "https://myaccount.nestwebhost.com/clientarea.php",
+          },
         ],
       },
       {
         heading: "VPS",
         links: [
-          { label: "Nepal Based VPS Hosting", href: "/nepal-based-vps-hosting" },
+          {
+            label: "Nepal Based VPS Hosting",
+            href: "/nepal-based-vps-hosting",
+          },
           { label: "International VPS Hosting", href: "/vps-hosting" },
           { label: "Windows VPS Hosting", href: "/window-vps" },
         ],
@@ -116,11 +170,20 @@ const footerSections = [
       {
         heading: "Help",
         links: [
-          { label: "Knowledgebase", href: "https://myaccount.nestwebhost.com/knowledgebase" },
-          { label: "Support Ticket", href: "https://myaccount.nestwebhost.com/supporttickets.php" },
+          {
+            label: "Knowledgebase",
+            href: "https://myaccount.nestwebhost.com/knowledgebase",
+          },
+          {
+            label: "Support Ticket",
+            href: "https://myaccount.nestwebhost.com/supporttickets.php",
+          },
           { label: "Call Us", href: "tel:+977-9815111199" },
           { label: "Sitemap", href: "/sitemap" },
-          { label: "Report Abuse", href: "https://myaccount.nestwebhost.com/supporttickets.php" },
+          {
+            label: "Report Abuse",
+            href: "https://myaccount.nestwebhost.com/supporttickets.php",
+          },
         ],
       },
       {
@@ -159,12 +222,11 @@ const socialLinks = [
 ];
 
 const paymentGateways = [
-  { src: "/temp/paymentfirst.png", alt: "Visa" },
-  { src: "/temp/payment0.png",     alt: "Mastercard" },
-  { src: "/temp/payment1.png",     alt: "American Express" },
-  { src: "/temp/payment2.png",     alt: "Discover" },
-  { src: "/temp/payment3.png",     alt: "JCB" },
-  { src: "/temp/payment4.png",     alt: "Diners Club International" },
+  { src: "/temp/payment5.png", alt: "Esewa" },
+  { src: "/temp/payment6.png", alt: "FonePay" },
+  { src: "/temp/payment7.png", alt: "Khalti" },
+  { src: "/temp/payment8.png", alt: "Bank Transfer" },
+  { src: "/temp/payment9.png", alt: "Paypal" },
 ];
 
 const legalLinks = [
@@ -280,8 +342,8 @@ function Footer() {
                   <div key={src} role="listitem" title={alt}>
                     <Image
                       src={src}
-                      height={40}
-                      width={60}
+                      height={60}
+                      width={70}
                       alt={alt}
                       title={alt}
                       aria-label={`Accepted payment: ${alt}`}
@@ -326,7 +388,10 @@ function Footer() {
             </div>
 
             {/* Legal links */}
-            <nav aria-label="Legal" className="flex items-center gap-5 font-medium text-[14px] text-white">
+            <nav
+              aria-label="Legal"
+              className="flex items-center gap-5 font-medium text-[14px] text-white"
+            >
               {legalLinks?.map(({ label, href }) => (
                 <Link
                   key={href}
@@ -343,7 +408,8 @@ function Footer() {
           {/* Copyright */}
           <div className="lg:col-span-10 flex gap-4 items-center flex-wrap justify-between">
             <p className="text-left leading-[160%] tracking-[0.3px]">
-              © 2018-{currentYear} Nest Nepal – Launch, grow, and succeed online, supported by AI that puts the power in your hands.
+              © 2018-{currentYear} Nest Nepal – Launch, grow, and succeed
+              online, supported by AI that puts the power in your hands.
             </p>
             <p>Prices are listed without VAT</p>
           </div>
