@@ -172,9 +172,9 @@ export default function Plans() {
   ], []);
 
   return (
-    <section className="my-16 container mx-auto" id="plans">
-      <div className="text-center max-w-5xl mx-auto mb-4">
-        <h2 className="font-bold text-2xl sm:text-4xl md:text-5xl mb-2">
+    <section className="my-16! container mx-auto" id="plans">
+      <div className="text-center max-w-full mx-auto">
+        <h2 className="font-bold text-2xl sm:text-4xl md:text-[40px] mb-2">
           Choose the Best{" "}
           <span className="text-[#DC2022]">Zoho Workplace</span> with Nest Nepal
         </h2>

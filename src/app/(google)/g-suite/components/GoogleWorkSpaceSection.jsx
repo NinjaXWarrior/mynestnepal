@@ -1,4 +1,4 @@
-import HoverButton from '@/components/ui/HoverButton';
+import HoverButton from "@/components/ui/HoverButton";
 import AppsheetIcon from "@/icons/google/AppSheet.svg";
 import CalendarIcon from "@/icons/google/Calendar.svg";
 import ChatIcon from "@/icons/google/Chat.svg";
@@ -15,56 +15,72 @@ import SitesIcon from "@/icons/google/Sites.svg";
 import SlidesIcon from "@/icons/google/Slides.svg";
 import TaskIcon from "@/icons/google/Tasks.svg";
 import VidsIcon from "@/icons/google/Vids.svg";
-import Image from 'next/image';
+import Image from "next/image";
+import Link from "next/link";
 
 const GoogleWorkspaceUI = () => {
   const apps = [
     {
-      title: "Gmail", icon: GmailIcon
+      title: "Gmail",
+      icon: GmailIcon,
     },
     {
-      title: "Drive", icon: DriveIcon
+      title: "Drive",
+      icon: DriveIcon,
     },
     {
-      title: "Meet", icon: MeetIcon
+      title: "Meet",
+      icon: MeetIcon,
     },
     {
-      title: "Calendar", icon: CalendarIcon
+      title: "Calendar",
+      icon: CalendarIcon,
     },
     {
-      title: "Chat", icon: ChatIcon
+      title: "Chat",
+      icon: ChatIcon,
     },
     { title: "Gemini", icon: GeminiIcon },
     {
-      title: "Docs", icon: DocsIcon
+      title: "Docs",
+      icon: DocsIcon,
     },
     {
-      title: "Sheets", icon: SheetsIcon
+      title: "Sheets",
+      icon: SheetsIcon,
     },
     {
-      title: "Slides", icon: SlidesIcon
+      title: "Slides",
+      icon: SlidesIcon,
     },
     {
-      title: "Vids", icon: VidsIcon
+      title: "Vids",
+      icon: VidsIcon,
     },
     {
-      title: "Keep", icon: KeepIcon
+      title: "Keep",
+      icon: KeepIcon,
     },
     {
-      title: "Sites", icon: SitesIcon
+      title: "Sites",
+      icon: SitesIcon,
     },
     {
-      title: "Forms", icon: FormsIcon
+      title: "Forms",
+      icon: FormsIcon,
     },
     {
-      title: "Tasks", icon: TaskIcon
+      title: "Tasks",
+      icon: TaskIcon,
     },
     {
-      title: "NotebookLM", icon: NotebookIcon
+      title: "NotebookLM",
+      icon: NotebookIcon,
     },
     {
-      title: "AppSheet", icon: AppsheetIcon
-    }
+      title: "AppSheet",
+      icon: AppsheetIcon,
+    },
   ];
 
   return (
@@ -72,10 +88,10 @@ const GoogleWorkspaceUI = () => {
       <div className=" w-full text-center">
         <header className="mb-12 text-[#2A2A2D]">
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-semibold text-[#2A2A2D]! tracking-tight mb-4 leading-tight">
-           Everything you need to do your best work.
+            Everything you need to do your best work.
           </h1>
           <p className="text-base md:text-lg  mx-auto">
-           Google Workspace includes:
+            Google Workspace includes:
           </p>
         </header>
         <section className="flex flex-wrap justify-center gap-4 xl:gap-6 container mx-auto mb-6 sm:mb-12">
@@ -87,7 +103,7 @@ const GoogleWorkspaceUI = () => {
                   alt={`${app.title} icon`}
                   width={40}
                   height={40}
-                  className='size-11 lg:size-12'
+                  className="size-11 lg:size-12"
                 />
               </div>
               <span className="text-xs  font-medium text-[#4a4a4a] whitespace-nowrap group-hover:text-black">
@@ -96,10 +112,12 @@ const GoogleWorkspaceUI = () => {
             </div>
           ))}
         </section>
-        <div className="flex flex-col items-center gap-4">
-          <HoverButton className="bg-[#0056ff]  text-white font-semibold  px-6 sm:px-8 py-3 sm:py-3.5 rounded-full transition-all duration-200  ">
-            Get Google Workspace
-          </HoverButton>
+        <div className="flex flex-col items-center gap-4 mt-8">
+          <Link href="#plans">
+            <HoverButton className="bg-[#0056ff]  text-white font-semibold px-6 py-2 rounded-full transition-all duration-200  ">
+              Get Google Workspace
+            </HoverButton>
+          </Link>
         </div>
       </div>
     </div>
