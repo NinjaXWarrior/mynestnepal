@@ -18,6 +18,7 @@ import TeamCollaboration from "./component/TeamCollaboration";
 import ZiaAgentsSection from "./component/ZiaAgents";
 import AppIntegrations from "./component/AppIntegrations";
 import { Suspense } from "react";
+import PeoplesChoice from "@/components/home/PeoplesChoice";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -57,16 +58,15 @@ function page() {
         <TeamCollaboration />
         <Features />
         <Suspense>
-
         <Comparision />
         </Suspense>
         <ZiaAgentsSection />
         <AppIntegrations />
         <FullDegree />|
         <FeatureFAQ/>
+        <PeoplesChoice showStats={true} statsColor="text-[#1B1B1B]"/>
         <Why />
         <FAQS />
-        
       </BillingCycleProvider>
    </div>  );
 }

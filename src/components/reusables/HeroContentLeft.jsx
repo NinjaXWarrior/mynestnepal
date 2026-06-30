@@ -1,8 +1,8 @@
 "use client";
-import Modal from "@/components/reusables/Modal";
 import Link from "next/link";
 import { useState } from "react";
 import HoverButton from "../ui/HoverButton";
+import Modal from "./Modal";
 
 export default function HeroContentLeft({
   badge,

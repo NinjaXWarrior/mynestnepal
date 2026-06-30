@@ -5,39 +5,39 @@ import FeatureCarousel from "@/components/reusables/FeatureCarousal";
 
 // Localized content object containing the features data
 const CORE_FEATURES_DATA = {
-  title: "Key Features and Performance",
-  subtitle: "Get the secure resources and tools needed to run your online business.",
+  title: "Core Features and Performance",
+  subtitle: "Get the flexible resources and tools needed to run your custom scripts.",
   bgImage: "/images/optimized/home/blue_frame.png",
   features: [
     {
-      icon: "/revamp/home/developers.svg",
-      title: "99.99% Uptime",
-      description: "Keep your store online at all times with reliable infrastructure, active monitoring, and a 99.99% uptime guarantee."
-    },
-    {
-      icon: "/revamp/home/business.svg",
+      icon: "/revamp/corefeatures/free-ssl-certificate.svg",
       title: "Free SSL Certificate",
-      description: "Secure your online shop automatically with free Let's Encrypt SSL certificates to protect critical customer data."
+      description: "Protect your Python applications with free SSL certificates that encrypt data and build user trust."
     },
     {
-      icon: "/revamp/home/bloggers.svg",
-      title: "One-Click WooCommerce",
-      description: "Launch your online marketplace instantly with pre-configured software optimized for fast and smooth digital sales."
+      icon: "/revamp/corefeatures/uptime-guarantee.svg",
+      title: "99.99% Uptime",
+      description: "Enjoy reliable hosting with a 99.99% uptime guarantee that keeps your applications accessible."
     },
     {
-      icon: "/revamp/home/agency.svg",
-      title: "Advanced DDoS Protection",
-      description: "Defend your digital shop from malicious online attacks with powerful, real-time security filters and traffic shielding."
-    },
-    {
-      icon: "/revamp/home/developers.svg",
-      title: "High-Speed NVMe Storage",
-      description: "Accelerate your website loading times using top-tier solid-state drives designed for lightning-fast database performance."
-    },
-    {
-      icon: "/revamp/home/business.svg",
+      icon: "/revamp/corefeatures/unlimited-bandwidth.svg",
       title: "Unlimited Bandwidth",
-      description: "Handle massive spikes in holiday customer traffic without worrying about data limits, bandwidth caps, or extra fees."
+      description: "Handle growing traffic without worrying about bandwidth limits or unexpected restrictions."
+    },
+    {
+      icon: "/revamp/corefeatures/wordpress.svg",
+      title: "Managed WordPress",
+      description: "Manage your WordPress websites with automatic updates, security monitoring, and optimized performance."
+    },
+    {
+      icon: "/revamp/corefeatures/whm-and-cpanel.svg",
+      title: "WHM and cPanel",
+      description: "Easily manage hosting accounts, databases, domains, and emails with intuitive control panels."
+    },
+    {
+      icon: "/revamp/corefeatures/fast-storage.svg",
+      title: "NVMe SSD Storage",
+      description: "Experience faster loading speeds and better application performance with advanced NVMe SSD storage."
     }
   ]
 };

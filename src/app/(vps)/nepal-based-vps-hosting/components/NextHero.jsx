@@ -28,7 +28,7 @@ function NewHero() {
         />
       </Suspense>
 
-      <div className="relative   overflow-hidden lg:overflow-visible  mb-10">
+      <div className="relative overflow-hidden mb-10">
         <HeroBlurBg color="#045DC3" />
 
         <div className="container grid lg:grid-cols-2 xl:grid-cols-10 gap-10 2xl:gap-10 items-center ">
@@ -116,8 +116,6 @@ function NewHero() {
 
           <div className="overflow-hidden xl:col-span-6 xl:min-h-130  relative flex justify-center items-center">
             <div className="flex relative justify-center items-center 2xl:items-start  h-fit w-full">
-
-
               <Image
                 width={1290}
                 height={987}

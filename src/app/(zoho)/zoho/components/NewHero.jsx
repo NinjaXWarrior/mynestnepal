@@ -47,7 +47,7 @@ const NewHero = () => {
   return (
     <section className="min-h-[70vh] relative bg-cover bg-center bg-no-repeat overflow-hidden">
       {/* Background SVG — behind everything */}
-      <div className="absolute bottom-0 left-0 w-full h-[50vh] z-0 pointer-events-none">
+      <div className="absolute bottom-0 left-0 w-full h-[50vh] -z-1 pointer-events-none">
         <Image
           src="/revamp/zoho/bgzoho2.svg"
           alt=""
@@ -60,12 +60,12 @@ const NewHero = () => {
       <div className="container mx-auto grid grid-cols-1 lg:grid-cols-5 min-h-[70vh] gap-10">
 
         {/* Left — vertically centred in the full section height */}
-        <div className="lg:col-span-2 z-20 flex items-center py-12 lg:py-0">
+        <div className="lg:col-span-2 flex items-center py-12 lg:py-0">
           <HeroContentLeft {...HERO_LEFT_CONTENT_PROPS} />
         </div>
 
         {/* Right — showcase anchored to bottom of section */}
-        <div className="lg:col-span-3 z-10 flex items-center self-center">
+        <div className="lg:col-span-3 z-1 flex items-center self-center">
           <ZohoAppShowcase />
         </div>
 

@@ -28,9 +28,8 @@ function NewHero() {
               />
       </Suspense>
 
-      <div className="relative   overflow-hidden lg:overflow-visible  mb-10">
+      <div className="relative overflow-hidden mb-10">
         <HeroBlurBg color="#045DC3" />
-
         <div className="container grid lg:grid-cols-2 xl:grid-cols-10 gap-10 2xl:gap-10 items-center ">
           <div className="xl:col-span-4 h-fit flex flex-col pt-4 sm:pt-8  ">
             <div className="lg:max-w-xl">

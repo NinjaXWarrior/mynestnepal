@@ -66,7 +66,7 @@ export default async function page() {
         <ZohoComparison />
       </Suspense>
       <ZohoCarousel />
-      <PeoplesChoice bgColor="#FDF6F2" />
+      <PeoplesChoice bgColor="#FDF6F2" showStats={true} statsColor="text-[#1B1B1B]" />
       <Why containerClass="md:mb-0!" />
       <FAQS />
     </div>

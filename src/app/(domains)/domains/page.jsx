@@ -2,9 +2,7 @@ import FAQS from "./components/FAQS";
 import NewDomainName from "./components/NewDomainName";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
-
 import TrustedBy from "@/components/home/TrustedBy";
-
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
 import TopHeader from "@/components/TopHeader";
@@ -15,7 +13,6 @@ import SecureSection from "./components/SecureSection";
 import WhyWork from "./components/WhyWork";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
-
   title:
     "Domain Registration in Nepal – Get Your Domain  | Nest Nepal",
   keywords:
@@ -47,7 +44,6 @@ export default async function page() {
       <NewHero />
       <TrustedBy />
       <NewDomainName />
-
       <CompareDomainPrices/>
       <WhyWork/>
       <SecureSection />
@@ -55,7 +51,6 @@ export default async function page() {
       <Why />
       <FAQS />
       {/* <CompanyStats /> */}
-      
     </>
   );
 }
