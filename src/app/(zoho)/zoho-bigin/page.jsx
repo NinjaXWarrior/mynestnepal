@@ -47,7 +47,7 @@ function page() {
         gradientClassName={"opacity-100"}
         whiteOverlay={false}
       >
-        <div className="relative z-20">
+        <div className="relative ">
         
           <TopHeader
             bgColor=""

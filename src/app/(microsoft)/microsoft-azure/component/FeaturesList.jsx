@@ -1,4 +1,3 @@
-import React from 'react';
 import azureData from "@/data/microsoft-azure.json";
 
 export default function AzureFeatures() {

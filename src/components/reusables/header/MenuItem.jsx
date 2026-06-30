@@ -2,7 +2,6 @@
 
 
 import Link from "next/link";
-import React from "react";
 
 const NavItem = ({ href, menuName, menuDesc, handleClick, children }) => {
   return (

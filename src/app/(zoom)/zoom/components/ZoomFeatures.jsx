@@ -1,5 +1,5 @@
 "use client"
-import React, { useState, useEffect, useRef } from 'react';
+import { useState, useEffect, useRef } from 'react';
 
 // Isolated Service Card Component to track individual scroll entry points
 function ServiceCard({ item, index }) {

@@ -1,6 +1,3 @@
-import React from "react";
-
-// Data constant extracted from image_a366a1.png
 const USE_CASES_DATA = [
   {
     id: 1,
@@ -71,9 +68,11 @@ export const UseCases = () => {
           <div key={item.id} className="flex flex-col items-start space-y-4">
             {/* Icon Wrapper */}
             <div className="w-10 h-10 flex items-center justify-center bg-white rounded-lg shadow-sm border border-gray-100 p-2">
-              <img 
-                src={item.icon} 
-                alt={`${item.title} icon`} 
+              <img
+                src={item.icon}
+                alt={`${item.title} icon`}
+                title={item.title}
+                loading="lazy"
                 className="w-full h-full object-contain"
               />
             </div>

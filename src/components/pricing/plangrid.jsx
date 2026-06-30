@@ -1,5 +1,4 @@
 // components/reusables/universal/PlanGrid.tsx
-import React from "react";
 import { Check } from "lucide-react";
 import { cn } from "@/lib/utils";
 import EachPlans from "../reusables/universal/EachPlans";

@@ -1,4 +1,3 @@
-import React from 'react';
 
 // Centralized Feature Data Array (Updated with new content)
 const NORD_FEATURES_DATA = {

@@ -1,6 +1,5 @@
 "use client";
 
-import React from "react";
 
 import atData from "./atData.json";
 import Link from "next/link";

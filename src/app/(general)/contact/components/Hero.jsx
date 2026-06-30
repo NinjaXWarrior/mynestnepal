@@ -1,6 +1,6 @@
+import HeroBlurBg from '@/components/reusables/HeroBlurBg';
 import HoverButton from '@/components/ui/HoverButton';
 import Image from 'next/image';
-import React from 'react';
 
 const HeroSection = () => {
   const floatingElements = [
@@ -15,8 +15,8 @@ const HeroSection = () => {
   ];
 
   return (
-    <section className="relative w-full lg:min-h-[80vh] flex items-center justify-center  pt-6 mb-12">
-
+    <section className="relative w-full lg:min-h-[80vh] flex items-center justify-center max-w-screen overflow-hidden  pt-6 mb-12">
+   <HeroBlurBg color="#045DC3" />
       <div className="hidden lg:block absolute inset-0 pointer-events-none">
         {floatingElements.map((el) => (
           <div

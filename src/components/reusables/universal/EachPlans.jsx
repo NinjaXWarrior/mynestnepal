@@ -72,44 +72,30 @@ function EachPlans({
     <>
       <div
         className={
-          ` ${border} md:mb-4 flex flex-col w-auto min-w-[330px] md:min-w-[330px] ${height} transition-all duration-500 ease-in-out h-full `
+          ` ${border} md:mb-4 flex flex-col w-auto min-w-82.5 md:min-w-82.5 ${height} transition-all duration-500 ease-in-out h-full `
         }
       >
-        {/* <div
-          className={cn(
-            `${primaryColor} w-full uppercase font-medium text-white text-[12.5px] px-4 py-2 text-center relative`,            featured ? "visible" : "invisible"
-          )}
-        >
-          Recommended
-          <div className={`w-0 h-0 border-l-[20px] border-l-transparent border-r-[20px] border-r-transparent border-b-[20px] ${chevronColor} absolute right-[50%] left-[50%] -bottom-3 -translate-x-[50%] rotate-180`}></div>
-        </div> */}
         {showRenew && (
-            <span
-              className={
-                "bg-[#E6F4EA] w-fit mx-4 text-[#217B40] font-medium text-sm px-2 py-0.5 rounded-full "}
-            >
-              {savings}
-            </span>
-          )}
+          <span
+            className={
+              "bg-[#E6F4EA] w-fit mx-4 text-[#217B40] font-medium text-sm px-2 py-0.5 rounded-full "}
+          >
+            {savings}
+          </span>
+        )}
         <h3
           className={
-            `px-5 mt-4 py-1 flex justify-between items-center w-full font-semibold text-black  text-xl leading-[21px] `}
+            `px-5 mt-4 py-1 flex justify-between items-center w-full font-semibold text-black  text-2xl leading-5.25 `}
         >
           {productTitle}
-
-          
         </h3>
 
-
-
-
-
         <div
-          className={`px-5 pb-5 flex flex-col items-start w-full h-full rounded-[4px] `}
+          className={`px-5 pb-5 flex flex-col items-start w-full h-full rounded-sm `}
         >
           <div
             className={
-              "text-[14px] pt-3 pb-1 text-[#393939]  leading-6 "}
+              "text-[16px] pt-3 pb-1 text-[#393939]  leading-6 "}
           >
             {productMoto}
           </div>
@@ -180,23 +166,23 @@ function EachPlans({
               </div>
 
               <span
-                className={"text-[#5F6368] pb-1.5  text-sm font-normal leading-[22px] tracking-[0.2px] "}
+                className={"text-[#5F6368] pb-1.5  text-sm font-normal leading-5.5 tracking-[0.2px] "}
               >
                 /{duration}
               </span>
               <span className="pb-1.5">&nbsp; &nbsp; - </span>
-              <p className="text-[#5F6368] ml-2 pb-1.5  text-sm font-normal leading-[22px] tracking-[0.2px]">
+              <p className="text-[#5F6368] ml-2 pb-1.5  text-sm font-normal leading-5.5 tracking-[0.2px]">
                 {` Rs.${billingCycle === "monthly"
+                  ? offer && offer === "active"
+                    ? parseInt(price) - parseInt(price) * 0.1
+                    : parseInt(price)
+                  : billingCycle === "annually"
                     ? offer && offer === "active"
                       ? parseInt(price) - parseInt(price) * 0.1
                       : parseInt(price)
-                    : billingCycle === "annually"
-                      ? offer && offer === "active"
-                        ? parseInt(price) - parseInt(price) * 0.1
-                        : parseInt(price)
-                      : offer && offer === "active"
-                        ? parseInt(price) - parseInt(price) * 0.1
-                        : parseInt(price)
+                    : offer && offer === "active"
+                      ? parseInt(price) - parseInt(price) * 0.1
+                      : parseInt(price)
                   } today.`}
               </p>
             </div>
@@ -218,10 +204,10 @@ function EachPlans({
                   <>
                     <p className="py-1.5">
                       {`Renews at ${offer && offer === "active"
-                          ? "different"
-                          : renewOption
-                            ? renewOption
-                            : "same"
+                        ? "different"
+                        : renewOption
+                          ? renewOption
+                          : "same"
                         } price on ${billingCycle === "monthly"
                           ? dateAfter1Month.getDate()
                           : billingCycle === "semiannually"

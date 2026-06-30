@@ -7,7 +7,7 @@ const NavItem = React.memo(({
   menuDesc,
   handleNavbarContentState,
   children,
-  descColor = "text-left text-[14px] tracking-wide opacity-75",
+  descColor = "",
   hoverBorderColor = "hover:border-[#BECAFF]",
 }) => {
   return (
@@ -28,8 +28,8 @@ const NavItem = React.memo(({
           </div>
         </div>
         <div className="flex flex-col items-start justify-start gap-[2px]">
-          <h3 className="text-left  font-medium">{menuName}</h3>
-          <p className={descColor}>
+          <h3 className="text-left  font-semibold tracking-wide">{menuName}</h3>
+          <p className={"text-left text-[12px] tracking-wide opacity-75"}>
             {menuDesc}
           </p>
         </div>

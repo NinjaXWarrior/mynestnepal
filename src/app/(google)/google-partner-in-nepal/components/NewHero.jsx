@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import React, { useState } from "react";
+import { useState } from "react";
 import Modal from "@/components/reusables/Modal";
 import "../index.css";
 import GAnimated from "./GAnimatedRadar";

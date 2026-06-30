@@ -1,6 +1,5 @@
 import FeatureCarousel from "@/components/reusables/FeatureCarousal";
 import { AppWindow, ArrowLeftRightIcon, EarthLock, Network, Phone } from "lucide-react";
-import React from "react";
 
 const featuresData = {
   title: (

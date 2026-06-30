@@ -2,7 +2,6 @@
 
 
 import Image from "next/image";
-import React from "react";
 
 const Functionality = () => {
   return (
@@ -36,7 +35,7 @@ const Functionality = () => {
             </p>
             <p
               className={
-                "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-sm pt-2 "
+                "font-light text-sm sm:text-base text-[#393939] leading-6 max-w-sm pt-2 "
               }
             >
               Ensure zero downtime with a guaranteed 99.9% uptime for a smooth

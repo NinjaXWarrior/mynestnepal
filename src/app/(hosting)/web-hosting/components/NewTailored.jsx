@@ -1,4 +1,3 @@
-import React from 'react'
 import NewTailoredSolutions from '@/components/home/NewTailoredSolutions'
 
 const defaultFeatures = [

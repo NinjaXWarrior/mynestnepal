@@ -1,5 +1,4 @@
 import Accordion from "@/components/reusables/Accordion";
-import React from "react";
 
 const nodeAccordionContent = {
   badge: {

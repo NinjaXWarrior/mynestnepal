@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(file /home/surendra-sir/work/nest-nepal/public/revamp/domains/*.webp)",
+      "Bash(identify /home/surendra-sir/work/nest-nepal/public/revamp/domains/one.webp)"
+    ]
+  }
+}

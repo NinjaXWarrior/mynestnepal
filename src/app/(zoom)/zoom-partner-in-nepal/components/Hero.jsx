@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import React, { useState } from "react";
+import { useState } from "react";
 import Button from "@/components/reusables/Button";
 import Modal from "@/components/reusables/Modal";
 import Image from "next/image";

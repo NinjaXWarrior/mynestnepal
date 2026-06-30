@@ -1,5 +1,4 @@
 "use client";
-import React from 'react';
 
 export default function AnimatedRadar() {
     return (
@@ -18,7 +17,7 @@ export default function AnimatedRadar() {
                     <div className="absolute bottom-[33%] -right-[4%] z-40 bg-white px-[19px] py-[6px] text-[16px] text-base text-[#0067FF] shadow rounded-full text-center leading-tight"> Kiosk <br /> Studio  </div>
                     <div className="absolute top-[28%] right-[35%] z-40 bg-white px-[19px] py-[6px] text-[14px] text-base text-[#0067FF] shadow rounded-full text-center tracking-wider leading-tight"> Sales Force <br /> Animation  </div>
 
-                    <img src="/revamp/zoho/Image.png" alt="" className="w-22  -translate-y-12 perspective-distant  drop-shadow-black/70 " />
+                    <img src="/revamp/zoho/Image.png" alt="" aria-hidden="true" loading="lazy" className="w-22  -translate-y-12 perspective-distant  drop-shadow-black/70 " />
                 </div>
             </div>
 

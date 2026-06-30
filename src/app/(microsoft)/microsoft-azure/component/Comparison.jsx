@@ -1,5 +1,5 @@
 "use client";
-import React, { useState, useEffect, useMemo } from "react";
+import { useState, useEffect, useMemo } from "react";
 import { Check, X, Zap, Bot, ArrowLeft, ArrowRight } from "lucide-react";
 
 

@@ -1,5 +1,5 @@
 "use client";
-import React, { useState, useEffect, useRef } from "react";
+import { useState, useEffect, useRef } from "react";
 
 /* ─── Default icon renders ─── */
 const ActiveIcon = ({ color = "#40AD77" }) => (

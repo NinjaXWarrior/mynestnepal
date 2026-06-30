@@ -1,4 +1,3 @@
-import React from 'react';
 import { Code2, Building2, TrendingUp, Users, FileText, Megaphone } from 'lucide-react';
 
 const NestAffiliateSection = () => {

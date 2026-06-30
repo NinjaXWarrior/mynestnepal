@@ -1,22 +1,22 @@
-// import HostingCards from "@/components/home/CardsSection";
 import TopHeader from "@/components/TopHeader";
-import DataCenter from "@/components/home/DataCenter";
-import FAQS from "@/components/home/FAQS";
-import FeaturedApps from "@/components/home/FeaturedApps";
-import HostingCards from "@/components/home/HostingCards";
 import NewHero from "@/components/home/NewHero";
-import NewTailoredSolutions from "@/components/home/NewTailoredSolutions";
-import PeoplesChoice from "@/components/home/PeoplesChoice";
-import Plans from "@/components/home/Plans";
-import Ratings from "@/components/home/Ratings";
 import SEOSchema from "@/components/home/SEOSchema";
 import SEOScript from "@/components/home/SEOScript";
-import EmailSolutions from "@/components/home/Solutions";
 import Header from "@/components/layout/header/Header";
-import Why from "@/components/reusables/Why";
 import dynamic from "next/dynamic";
 import { Suspense } from "react";
+
 const TrustedBy = dynamic(() => import("@/components/home/TrustedBy"));
+const Ratings = dynamic(() => import("@/components/home/Ratings"));
+const HostingCards = dynamic(() => import("@/components/home/HostingCards"));
+const Plans = dynamic(() => import("@/components/home/Plans"));
+const NewTailoredSolutions = dynamic(() => import("@/components/home/NewTailoredSolutions"));
+const EmailSolutions = dynamic(() => import("@/components/home/Solutions"));
+const DataCenter = dynamic(() => import("@/components/home/DataCenter"));
+const FeaturedApps = dynamic(() => import("@/components/home/FeaturedApps"));
+const PeoplesChoice = dynamic(() => import("@/components/home/PeoplesChoice"));
+const Why = dynamic(() => import("@/components/reusables/Why"));
+const FAQS = dynamic(() => import("@/components/home/FAQS"));
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),

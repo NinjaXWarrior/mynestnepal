@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import React from "react";
 
 const TopHeader = ({ 
   bgColor = "bg-gradient-to-r from-[#1A326D] to-[#045DC3]", 
@@ -52,7 +51,7 @@ const TopHeader = ({
 
   return (
     <div 
-      className={` hidden sm:block z-[40] ${isTailwindBg ? bgColor : ""} ${wrapperClassName}`} 
+      className={` hidden sm:block  ${isTailwindBg ? bgColor : ""} ${wrapperClassName}`} 
       style={{ 
         backgroundColor: !isTailwindBg ? bgColor : undefined, 
         color: textColor 

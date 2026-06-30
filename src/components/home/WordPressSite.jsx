@@ -1,5 +1,5 @@
 "use client";
-import React, { useState, useRef, useEffect } from "react";
+import { useState, useRef, useEffect } from "react";
 import { ArrowRight, Plus, Minus } from "lucide-react";
 import Image from "next/image";
 import { gsap } from "gsap";

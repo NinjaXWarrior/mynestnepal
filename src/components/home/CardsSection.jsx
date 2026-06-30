@@ -2,7 +2,6 @@ import { cn } from "@/lib/utils";
 import { ArrowRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
-import React from "react";
 import homeData from "@/data/home.json";
 
 const HostingCards = () => {

@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import whmcsData from "../../../../../data/whmcs.json";
 import Image from "next/image";
 import EachPlans from "../components/EachPlans";

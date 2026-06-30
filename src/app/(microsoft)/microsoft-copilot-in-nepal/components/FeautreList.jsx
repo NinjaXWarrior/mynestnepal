@@ -1,4 +1,3 @@
-import React from 'react'
 import FeaturesElements from "@/components/reusables/FeaturesElements";
 import GlobalData from "@/data/microsoft-powerbi.json";
 

@@ -1,7 +1,6 @@
 "use client";
 
 import FAQ from "@/components/reusables/FAQ";
-import React from "react";
 // Adjust this path to wherever your json file sits
 import data from "@/data/microsoft-azure.json"; 
 

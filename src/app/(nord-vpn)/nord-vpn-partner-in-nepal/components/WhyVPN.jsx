@@ -2,7 +2,6 @@
 
 import { ImageData } from '@/images/cloudinary';
 import Image from 'next/image';
-import React from 'react';
 
 export default function NordVPNPartnerSection() {
   return (

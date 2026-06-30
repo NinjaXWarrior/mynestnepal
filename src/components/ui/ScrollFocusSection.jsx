@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import React, { useRef, useEffect, useState, useCallback } from "react";
+import { useRef, useEffect, useState, useCallback } from "react";
 
 // ─── TimelineDot ─────────────────────────────────────────────────────────────
 function TimelineDot({ icon, isActive }) {
@@ -73,6 +73,9 @@ function SectionCard({ item, index, isActive, isAdjacent, sectionRef, isLg }) {
           height={600}
           width={900}
           alt={item.title}
+          title={item.title}
+          aria-label={item.title}
+          loading="lazy"
           className="w-full object-cover"
         />
       </div>
@@ -127,6 +130,8 @@ function BrowserFrame({ items, activeIndex, sectionRefs, browserUrl }) {
                 <Image
                   src={item.image}
                   alt={item.title}
+                  title={item.title}
+                  aria-label={item.title}
                   fill
                   priority
                   sizes="(max-width: 768px) 100vw, 50vw"
@@ -203,7 +208,7 @@ export default function ScrollFocusSection({
   }, [updateActive]);
 
   return (
-    <section className={`pt-16 container text-gray-900 ${className}`}>
+    <section className={`py-16 container text-gray-900 ${className}`}>
       {/* Header */}
       {(heading || subheading) && (
         <div className="pb-5 sm:pb-10 mb-8 text-center sm:text-left md:mb-12">

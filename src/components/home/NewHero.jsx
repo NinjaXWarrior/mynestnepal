@@ -3,16 +3,15 @@ import HeroData from "@/data/home.json";
 import dynamic from "next/dynamic";
 import Image from "next/image";
 import { Suspense, useState } from "react";
-import CountUp from "react-countup";
 import HoverButton from "../ui/HoverButton";
 import "./Home.css";
-import VerticalCarousel from "./VerticalCarousel";
 const Modal = dynamic(() => import("@/components/reusables/Modal"), { ssr: false });
+const CountUp = dynamic(() => import("react-countup"), { ssr: false });
+const VerticalCarousel = dynamic(() => import("./VerticalCarousel"));
 
 function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [category, setCategory] = useState("All");
-  // const [activeTab, setActiveTab] = useState("web-hosting");
 
   return (
     <>
@@ -116,11 +115,12 @@ function NewHero() {
                   type="text"
                   name="query"
                   placeholder="Search your domain.."
-                  className="w-full py-2.5 px-3 text-sm text-gray-700 placeholder-gray-400 border-none outline-none bg-transparent"
+                  className="w-full py-2.5 px-3 text-sm text-gray-700 placeholder-gray-500 border-none outline-none bg-transparent"
                 />       
                 <button
                   type="submit"
                   aria-label="Search domain"
+
                   className="bg-[#0044BB]  rounded-md px-4! py-2 text-white flex justify-center items-center shrink-0"
                 >
                  Search
@@ -308,12 +308,14 @@ function NewHero() {
               <Image
                 width={1290}
                 height={987}
-                src="/revamp/home/newhero.webp"
+                src="https://res.cloudinary.com/dltfmxs9j/image/upload/v1781775042/newhero_ceuqxp.webp"
                 alt="Illustration of a woman showcasing web hosting services"
+                title="Nest Nepal Web Hosting — fast, reliable hosting in Nepal"
+                aria-label="Illustration of a woman showcasing web hosting services"
                 className="object-contain h-full sm:h-[85%] xl:h-full xl:object-cover relative z-15"
                 priority
-                loading="eager"
                 fetchPriority="high"
+                sizes="(max-width: 1024px) 100vw, 60vw"
               />
             </div>
           </div>

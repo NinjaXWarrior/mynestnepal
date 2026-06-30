@@ -1,5 +1,4 @@
 "use client";
-import React from 'react';
 import Link from 'next/link';
 
 
@@ -51,15 +50,15 @@ export default function HostingCards() {
                 {hostingData.map((card, index) => (
                     <div
                         key={index}
-                        className="bg-white rounded-2xl sm:rounded-3xl hover:bg-gray-200 cursor-pointer p-6 flex flex-col justify-between shadow-xl transition-all duration-300  hover:shadow-2xl overflow-hidden "
+                        className="bg-white rounded-2xl sm:rounded-3xl hover:bg-gray-200 cursor-pointer p-6 flex flex-col justify-between shadow-xl overflow-hidden transition-[transform,opacity] duration-300 hover:scale-[1.01]"
                         onMouseEnter={handleCardMouseEnter}
                         onMouseLeave={handleCardMouseLeave}
                     >
                         {/* Top Content Area */}
                         <div>
-                            <h3 className="text-[#1a1a1a] text-[26px] font-semibold tracking-tight mb-3">
+                            <h2 className="text-[#1a1a1a] text-[26px] font-semibold tracking-tight mb-3">
                                 {card.title}
-                            </h3>
+                            </h2>
                             <p className="text-[#555555] text-[15px] leading-relaxed mb-6 font-normal">
                                 {card.description}
                             </p>
@@ -85,7 +84,7 @@ export default function HostingCards() {
                         {/* Bottom Visual Mockup Area */}
                         <div className=" relative w-full h-45 mt-6 flex items-end justify-center  rounded-2xl overflow-hidden mt-3">
                             <div className="w-full h-full ">
-                                <video muted loop src={card.video}></video>
+                                <video muted loop playsInline  aria-hidden="true" src={card.video}></video>
                             </div>
                         </div>
                     </div>

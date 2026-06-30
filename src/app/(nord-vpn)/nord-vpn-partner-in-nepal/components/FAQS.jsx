@@ -1,5 +1,4 @@
 import FAQ from "@/components/reusables/FAQ";
-import React from "react";
 
 const menuItems = [
   {

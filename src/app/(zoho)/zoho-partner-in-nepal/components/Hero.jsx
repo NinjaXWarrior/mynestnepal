@@ -2,7 +2,6 @@
 import HoverButton from '@/components/ui/HoverButton';
 import Image from 'next/image';
 import Link from 'next/link';
-import React from 'react';
 
 export default function ZohoHeroSection() {
   const productIcons = [

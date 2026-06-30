@@ -29,6 +29,9 @@ const nextConfig = {
       "@radix-ui/react-dropdown-menu",
       "@radix-ui/react-navigation-menu",
       "embla-carousel-react",
+      "embla-carousel-autoplay",
+      "embla-carousel-auto-scroll",
+      "react-countup",
     ],
   },
   images: {

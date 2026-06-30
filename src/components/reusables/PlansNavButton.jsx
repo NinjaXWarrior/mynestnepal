@@ -1,5 +1,4 @@
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import React from "react";
 
 const PlansNavButton = ({ scrollNext, scrollPrev }) => {
     return (

@@ -1,5 +1,3 @@
-// import HeroContentLeft from "@/components/reusables/HeroContentLeft";
-// import Image from "next/image";
 
 // const Hero = () => {
 //   const HERO_LEFT_CONTENT_PROPS = {

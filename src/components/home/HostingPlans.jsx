@@ -224,8 +224,7 @@ function Plans() {
                 </span>
               </div>
               <div>
-                <div className="w-[100px] bg-[#1D4ED8] absolute md:-top-[26px] md:right-[24px] -top-[27px] right-[32px] h-[26px] md:hidden rounded-t-md" />
-                <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[58px] font-[500] z-[1] md:hidden">
+                <div className="absolute bg-[#1D4ED8] text-white text-sm font-medium -top-6.75 right-8 h-6.5 px-3 flex items-center md:hidden rounded-t-md z-1">
                   {refFrom && refFrom === activeOffer ? "80% off" : "70% off"}
                 </div>
 

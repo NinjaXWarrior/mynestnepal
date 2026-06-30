@@ -1,7 +1,7 @@
 'use client';
 
 import HoverButton from '@/components/ui/HoverButton';
-import React, { useState } from 'react';
+import { useState } from 'react';
 
 const baseProducts = [
   {

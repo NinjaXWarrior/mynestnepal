@@ -11,7 +11,7 @@ function StarRating({ count }) {
   const filledCount = Math.floor(count ?? 0);
 
   return (
-    <div className="flex gap-[4px]">
+    <div className="flex gap-1">
       {Array.from({ length: totalStars })?.map((_, i) => (
         <span
           key={i}
@@ -30,11 +30,14 @@ function Avatar({ image, name }) {
   if (hasValidImage) {
     return (
       <Image
-        className="w-full h-full object-cover rounded-full size-[46px]"
+        className="w-full h-full object-cover rounded-full size-11.5"
         src={image}
-        alt={name}
+        alt={`${name} avatar`}
+        title={name}
+        aria-label={`${name} profile picture`}
         width={46}
         height={46}
+        loading="lazy"
       />
     );
   }
@@ -124,15 +127,18 @@ function PeoplesChoice({
             {tag}
           </p>
 
-          <h3 className={`font-semibold  text-[28px] sm:text-[32px] md:text-[40px] max-w-3xl  leading-tight md:-tracking-[1.5px]  ${textClassName}`}>
+          <h3 className={`font-semibold  text-[28px] sm:text-[32px] md:text-[40px] max-w-3xl  leading-tight md:tracking-[-1.5px]  ${textClassName}`}>
             {title}
           </h3>
           <div className={`mx-auto hidden md:flex gap-2 font-medium ${!showStats && "items-center justify-center"} mt-5 ${textClassName}`}>
             <p>{Data.rating_label}</p>
             <Image
-              alt="stars"
+              alt="Customer star rating on Google"
+              title="Customer star rating on Google"
+              aria-label="Customer star rating on Google"
               height={200}
               width={200}
+              loading="lazy"
               src="/images/optimized/home/reviews.png"
               className="object-contain mb-px h-5 w-auto"
             />
@@ -146,9 +152,12 @@ function PeoplesChoice({
               reviews on
             </a>
             <Image
-              alt="google"
+              alt="Google Reviews"
+              title="Google Reviews"
+              aria-label="Google Reviews"
               height={20}
               width={80}
+              loading="lazy"
               src="/revamp/user/google.png"
               className="object-contain size-4.25 md:size-6"
             />
@@ -172,7 +181,7 @@ function PeoplesChoice({
       </div>
 
       {/* Embla Carousel */}
-      <div className="overflow-hidden mt-10" ref={emblaRef}>
+      <div className="overflow-hidden mt-12" ref={emblaRef}>
         <div className="flex gap-4 px-4">
           {list?.map((testimonial) => (
             <div
@@ -198,9 +207,11 @@ function PeoplesChoice({
                     </div>
                   </div>
                   <Image
-                    alt="google"
+                    alt=""
+                    aria-hidden="true"
                     height={42}
                     width={42}
+                    loading="lazy"
                     src="/revamp/user/google.png"
                     className="object-contain w-10.5 h-auto"
                   />

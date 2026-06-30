@@ -1,24 +1,26 @@
-import PeoplesChoice from "@/components/home/PeoplesChoice";
-import TrustedBy from "@/components/home/TrustedBy";
+import dynamic from "next/dynamic";
 import Header from "@/components/layout/header/Header";
+import TrustedBy from "@/components/home/TrustedBy";
 import Why from "@/components/reusables/Why";
-import FAQS from "./components/FAQS";
 import NewHero from "./components/NewHero";
 import Plans from "./components/Plans";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
-import TeamCollaboration from "./components/TeamCollaboration";
-import ZohoAccordian from "./components/ZohoAccordian";
-import ZohoCarousel from "./components/ZohoCarousel";
-import ZohoComparison from "./components/ZohoComparison";
-import ZohoTools from "./components/ZohoTools";
-import DashboardCustomizer from "./components/DragableSection";
 import { BillingCycleProvider } from "@/context/BillingCycleContext";
 import { Suspense } from "react";
+import TopHeader from "@/components/TopHeader";
+
+const TeamCollaboration = dynamic(() => import("./components/TeamCollaboration"));
+const DashboardCustomizer = dynamic(() => import("./components/DragableSection"));
+const ZohoTools = dynamic(() => import("./components/ZohoTools"));
+const ZohoAccordian = dynamic(() => import("./components/ZohoAccordian"));
+const ZohoComparison = dynamic(() => import("./components/ZohoComparison"));
+const ZohoCarousel = dynamic(() => import("./components/ZohoCarousel"));
+const PeoplesChoice = dynamic(() => import("@/components/home/PeoplesChoice"));
+const FAQS = dynamic(() => import("./components/FAQS"));
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
-
   title: "Buy Zoho Workplace in Nepal | Secure Business Mail | Nest Nepal",
   description:
     "Get Zoho Workplace in Nepal for secure business email, file sharing, and office editing. Run your team operations efficiently with 24/7 local support.",
@@ -27,7 +29,6 @@ export const metadata = {
   alternates: {
     canonical: "zoho/",
   },
-
   openGraph: {
     title: "Buy Zoho Workplace in Nepal | Secure Business Mail | Nest Nepal",
     description:
@@ -42,9 +43,11 @@ export default async function page() {
   return (
     <div
       style={{
-        background: "linear-gradient(0deg, rgba(245, 247, 215, 0.20) 0%, rgba(245, 247, 215, 0.20) 100%)"
+        background:
+          "linear-gradient(0deg, rgba(245, 247, 215, 0.20) 0%, rgba(245, 247, 215, 0.20) 100%)",
       }}
     >
+      <TopHeader />
       <Header />
       <SEOScript />
       <SEOSchema />
@@ -66,7 +69,6 @@ export default async function page() {
       <PeoplesChoice bgColor="#FDF6F2" />
       <Why containerClass="md:mb-0!" />
       <FAQS />
-
     </div>
   );
 }

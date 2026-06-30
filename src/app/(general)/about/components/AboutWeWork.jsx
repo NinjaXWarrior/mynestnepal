@@ -1,5 +1,4 @@
 "use client"
-import React from 'react';
 import Image from 'next/image';
 import { Check, TrendingUp } from 'lucide-react';
 import HoverButton from '@/components/ui/HoverButton';

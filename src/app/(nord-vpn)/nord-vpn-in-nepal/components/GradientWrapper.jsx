@@ -1,5 +1,4 @@
 import Image from 'next/image'
-import React from 'react'
 
 export default function GradientWrapper({ 
     children, 
@@ -48,7 +47,7 @@ export default function GradientWrapper({
             
             {whiteOverlay && <div className="absolute inset-0 bg-linear-to-t from-white -z-10"></div>}
             
-            <div className="relative z-10">
+            <div className="relative z-50">
                 {children}
             </div>
         </div>

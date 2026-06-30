@@ -3,7 +3,7 @@
 import BenefitsReusable from "@/components/reusables/BenefitsReusable";
 import { useBillingCycle } from "@/context/BillingCycleContext";
 
-import React, { useState } from "react";
+import { useState } from "react";
 import BillingCycleToggle from "./BillingCycleToggle";
 import SectionToggle from "./SectionToggle";
 import AdditionalPurchases from "./Additional";

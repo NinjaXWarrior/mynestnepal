@@ -40,7 +40,8 @@ const page = () => {
   return (
     <div>
       <GradientWrapper>
-        <TopHeader bgColor='' textColor='#fff' wrapperClassName="border-b border-white/40" />
+       <div className="relative">
+         <TopHeader bgColor='' textColor='#fff' wrapperClassName="border-b border-white/40" />
         <Header
           desktopNavTextClassName="text-[#fff]"
           desktopNavHoverClassName="hover:text-[#fff]/80"
@@ -50,6 +51,7 @@ const page = () => {
         <div className="xl:min-h-[80vh] items-center justify-center flex">
           <Hero />
         </div>
+       </div>
       </GradientWrapper>
       <TrustedBy />
       <Plans />

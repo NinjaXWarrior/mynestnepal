@@ -1,25 +1,26 @@
-import TrustedBy from "@/components/home/TrustedBy";
+import dynamic from "next/dynamic";
 import Header from "@/components/layout/header/Header";
-import Why from "@/components/reusables/Why";
+import TrustedBy from "@/components/home/TrustedBy";
 import TopHeader from "@/components/TopHeader";
-import Comparison from "./components/Comparison";
-import FAQS from "./components/FAQS";
-import GoogleWorkspaceUI from "./components/GoogleWorkSpaceSection";
 import NewHero from "./components/NewHero";
 import Plans from "./components/Plans";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
-import WorkAIComponent from "./components/WorkAIComponent";
 import WorkspaceDemo from "./components/WorkspaceDemo";
-import WorkspacePlan from "./components/WorkspacePlan";
-import BusinessBenefits from "./components/BusinessBenefit";
-import PeoplesChoice from "@/components/home/PeoplesChoice";
-import GoogleWorkspaceFeatures from "./components/GoogleWorkspaceFeatures";
 import { Suspense } from "react";
+
+const BusinessBenefits = dynamic(() => import("./components/BusinessBenefit"));
+const Comparison = dynamic(() => import("./components/Comparison"));
+const GoogleWorkspaceUI = dynamic(() => import("./components/GoogleWorkSpaceSection"));
+const GoogleWorkspaceFeatures = dynamic(() => import("./components/GoogleWorkspaceFeatures"));
+const WorkspacePlan = dynamic(() => import("./components/WorkspacePlan"));
+const WorkAIComponent = dynamic(() => import("./components/WorkAIComponent"));
+const PeoplesChoice = dynamic(() => import("@/components/home/PeoplesChoice"));
+const Why = dynamic(() => import("@/components/reusables/Why"));
+const FAQS = dynamic(() => import("./components/FAQS"));
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
-
   title: " Buy Google Workspace (G-Suite) in Nepal - Best Reseller",
   keywords:
     "google workspace in nepal, gsuite in nepal, buy google workspace in nepal, buy gsuite in nepal, google workspace reseller in nepal, gsuite reseller in nepal, cheap google workspace in nepal, cheap gsuite in nepal, authorized gsuite reseller in nepal, authorized google workspace reseller in nepal",
@@ -28,7 +29,6 @@ export const metadata = {
   alternates: {
     canonical: "g-suite/",
   },
-
   openGraph: {
     title: "Buy Google WorkSpace (G-Suite) in Nepal - Best Reseller",
     description:
@@ -47,22 +47,20 @@ export default async function page() {
       <SEOScript />
       <SEOSchema />
       <NewHero />
-      <TrustedBy />
+      <TrustedBy showBorder={false} />
       <Plans />
       <BusinessBenefits />
       <Suspense>
-
-      <Comparison />
+        <Comparison />
       </Suspense>
       <WorkspaceDemo />
       <GoogleWorkspaceUI />
       <GoogleWorkspaceFeatures />
       <WorkspacePlan />
       <WorkAIComponent />
-      <PeoplesChoice/>
+      <PeoplesChoice />
       <Why />
       <FAQS />
-
     </div>
   );
 }

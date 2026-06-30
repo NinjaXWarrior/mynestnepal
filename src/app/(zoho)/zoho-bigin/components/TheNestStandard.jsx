@@ -1,5 +1,3 @@
-import React from 'react';
-
 export default function AiFeatureSection() {
   return (
     <section className="relative w-full container mx-auto my-8 overflow-hidden rounded-[40px] bg-linear-to-b from-[#117C4E] to-[#0A4B30] text-white px-6 py-16 md:py-24 text-center">
@@ -117,9 +115,11 @@ export default function AiFeatureSection() {
             {/* User prompt message bubble */}
             <div className="flex items-start gap-2.5">
               <div className="w-6 h-6 rounded-full bg-linear-to-tr from-pink-400 to-indigo-500 overflow-hidden flex-shrink-0">
-                <img 
-                  src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=80&h=80&q=80" 
-                  alt="User avatar" 
+                <img
+                  src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=80&h=80&q=80"
+                  alt="User avatar"
+                  title="User avatar"
+                  loading="lazy"
                   className="w-full h-full object-cover"
                 />
               </div>

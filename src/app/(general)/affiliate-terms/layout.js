@@ -1,5 +1,4 @@
 
-// import HeaderReverse from "@/components/layout/headerReverse/HeaderReverse";
 
 const Layout = ({ children }) => {
   return (

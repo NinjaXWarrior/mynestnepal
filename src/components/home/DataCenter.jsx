@@ -13,9 +13,12 @@ const DataCenter = () => {
           <Image
             loading="lazy"
             src={image}
-            alt="datacenter"
+            alt="Nest Nepal data center infrastructure with high-performance servers"
+            title="Nest Nepal Data Center — enterprise-grade infrastructure"
+            aria-label="Nest Nepal data center infrastructure"
             width={1050}
             height={450}
+            sizes="(max-width: 768px) 100vw, 50vw"
           />
         </div>
         <div className="flex flex-col items-start justify-center">

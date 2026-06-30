@@ -1,4 +1,3 @@
-import React from 'react'
 import SecureSectionReusable from '@/components/reusables/SecureSectionResuable'
 
 export default function GridSections() {

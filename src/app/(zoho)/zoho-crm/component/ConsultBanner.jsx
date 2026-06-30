@@ -3,7 +3,7 @@ import Button from "@/components/reusables/Button";
 import Modal from "@/components/reusables/Modal";
 import { Check } from "lucide-react";
 import Image from "next/image";
-import React, { useState } from "react";
+import { useState } from "react";
 
 const ConsultBanner = ({
   title,

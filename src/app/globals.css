@@ -1,6 +1,38 @@
 @import "tailwindcss";
 
-/* ─── CSS Variables ──────────────────────────────────────────────────────── */
+/* ─── Tailwind v4 Theme Extensions ──────────────────────────────────────── */
+@theme {
+  /* Brand Colors — generates text-*, bg-*, border-*, fill-*, etc. */
+  --color-primaryBlue: #1818b3;
+  --color-secondaryBlue: #242472;
+  --color-lightBlue: #3166c2;
+  --color-primaryOrange: #f58400;
+
+  /* Border Radius — overrides built-in rounded-* utilities */
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+
+  /* Custom Shadow */
+  --shadow-custom-card: 0px 4px 10px 0px #00000014;
+
+  /* Keyframe Animations — generates animate-* utilities */
+  --animate-accordion-down: accordion-down 0.44s cubic-bezier(0.16, 1, 0.3, 1);
+  --animate-accordion-up: accordion-up 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+  --animate-content-fade: content-fade-in 180ms ease-out both;
+  --animate-marquee: marquee 20s infinite linear;
+  --animate-marquee2: marquee2 20s infinite linear;
+  --animate-loop-scroll: loop-scroll 200s linear infinite;
+  --animate-float-diagonal: float-diagonal 4s ease-in-out infinite;
+  --animate-float-diagonal-slow: float-diagonal 9s ease-in-out infinite;
+  --animate-float-diagonal-delay: float-diagonal 7.5s ease-in-out 1.2s infinite;
+  --animate-float-diagonal-right: float-diagonal-right 4s linear infinite;
+  --animate-float-diagonal-reverse: float-diagonal-reverse 4s linear infinite;
+  --animate-float-right-down: float-right-down 6s ease-in-out infinite;
+  --animate-float-left-up: float-left-up 5s ease-in-out infinite;
+}
+
+/* ─── CSS Variables (shadcn/ui) ─────────────────────────────────────────── */
 :root {
   --background: hsl(0 0% 100%);
   --foreground: hsl(222.2 84% 4.9%);
@@ -84,43 +116,35 @@ button {
   }
 }
 
-/* ─── @layer utilities — Font Weights ───────────────────────────────────── */
+/* ─── @layer utilities — Float Animations (need will-change) ────────────── */
 @layer utilities {
-  .font-hairline {
-    font-weight: 100;
-  }
-  .font-extralight-250 {
-    font-weight: 250;
-  }
-  .font-extrablack {
-    font-weight: 950;
+  .font-hairline       { font-weight: 100; }
+  .font-extralight-250 { font-weight: 250; }
+  .font-extrablack     { font-weight: 950; }
+
+  .animate-float-diagonal,
+  .animate-float-diagonal-slow,
+  .animate-float-diagonal-delay,
+  .animate-float-diagonal-right,
+  .animate-float-diagonal-reverse,
+  .animate-float-right-down,
+  .animate-float-left-up {
+    will-change: transform;
   }
 }
 
 /* ─── Keyframes ──────────────────────────────────────────────────────────── */
+@keyframes content-fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
 @keyframes accordion-down {
-  from {
-    height: 0;
-    opacity: 0;
-    transform: translateY(-6px);
-  }
-  to {
-    height: var(--radix-accordion-content-height);
-    opacity: 1;
-    transform: translateY(0);
-  }
+  from { height: 0; opacity: 0; transform: translateY(-6px); }
+  to   { height: var(--radix-accordion-content-height); opacity: 1; transform: translateY(0); }
 }
 @keyframes accordion-up {
-  from {
-    height: var(--radix-accordion-content-height);
-    opacity: 1;
-    transform: translateY(0);
-  }
-  to {
-    height: 0;
-    opacity: 0;
-    transform: translateY(-4px);
-  }
+  from { height: var(--radix-accordion-content-height); opacity: 1; transform: translateY(0); }
+  to   { height: 0; opacity: 0; transform: translateY(-4px); }
 }
 @keyframes marquee {
   from { transform: translateX(0%); }
@@ -159,72 +183,6 @@ button {
   to   { background-position: 200% 0; }
 }
 
-/* ─── Animation Utilities ────────────────────────────────────────────────── */
-.animate-accordion-down {
-  animation: accordion-down 0.44s cubic-bezier(0.16, 1, 0.3, 1);
-}
-.animate-accordion-up {
-  animation: accordion-up 0.28s cubic-bezier(0.4, 0, 0.2, 1);
-}
-.animate-marquee {
-  animation: marquee 20s infinite linear;
-}
-.animate-marquee2 {
-  animation: marquee2 20s infinite linear;
-}
-.animate-loop-scroll {
-  animation: loop-scroll 200s linear infinite;
-}
-.animate-float-diagonal {
-  animation: float-diagonal 4s ease-in-out infinite;
-  will-change: transform;
-}
-.animate-float-diagonal-slow {
-  animation: float-diagonal 9s ease-in-out infinite;
-  will-change: transform;
-}
-.animate-float-diagonal-delay {
-  animation: float-diagonal 7.5s ease-in-out 1.2s infinite;
-  will-change: transform;
-}
-.animate-float-diagonal-right {
-  animation: float-diagonal-right 4s linear infinite;
-  will-change: transform;
-}
-.animate-float-diagonal-reverse {
-  animation: float-diagonal-reverse 4s linear infinite;
-  will-change: transform;
-}
-.animate-float-right-down {
-  animation: float-right-down 6s ease-in-out infinite;
-  will-change: transform;
-}
-.animate-float-left-up {
-  animation: float-left-up 5s ease-in-out infinite;
-  will-change: transform;
-}
-
-/* ─── Border Radius ──────────────────────────────────────────────────────── */
-.rounded-lg { border-radius: var(--radius); }
-.rounded-md { border-radius: calc(var(--radius) - 2px); }
-.rounded-sm { border-radius: calc(var(--radius) - 4px); }
-
-/* ─── Colors ─────────────────────────────────────────────────────────────── */
-.text-primaryBlue    { color: #1818b3; }
-.text-secondaryBlue  { color: #242472; }
-.text-lightBlue      { color: #3166c2; }
-.text-primaryOrange  { color: #f58400; }
-
-.bg-primaryBlue      { background-color: #1818b3; }
-.bg-secondaryBlue    { background-color: #242472; }
-.bg-lightBlue        { background-color: #3166c2; }
-.bg-primaryOrange    { background-color: #f58400; }
-
-/* ─── Box Shadows ────────────────────────────────────────────────────────── */
-.shadow-custom-card {
-  box-shadow: 0px 4px 10px 0px #00000014;
-}
-
 /* ─── Component Styles ───────────────────────────────────────────────────── */
 .home-badge {
   background: linear-gradient(94deg, #89bfff 0%, #e6f2ff 20%, #ebf4ff 80%, #89bfff 100%);
@@ -261,7 +219,6 @@ button {
   border-radius: 12px;
 }
 
-/* ─── Gradients ──────────────────────────────────────────────────────────── */
 .primary-gradient {
   background: radial-gradient(186.47% 128.92% at 50% 50%, #0953a8 0%, #042142 100%);
 }
@@ -298,5 +255,9 @@ button {
   @media (width >= 64rem) { max-width: 64rem; }
   @media (width >= 80rem) { max-width: 80rem; }
   @media (width >= 90rem) { max-width: 88rem; }
-  margin:auto
+  margin: auto;
+}
+
+.h {
+  border: 1px solid red;
 }

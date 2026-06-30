@@ -1,12 +1,7 @@
-import React from 'react';
-
-
-
 export default function WorkspaceFeatures() {
   return (
-    <section className=" py-10 px-4 sm:px-6 lg:px-8 ">
+    <section className="py-10 px-4 sm:px-6 lg:px-8">
       <div className="container mx-auto text-center">
-        {/* Header Section */}
         <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 tracking-tight mb-4">
           Intelligent Hybrid Workplace
         </h2>
@@ -14,7 +9,6 @@ export default function WorkspaceFeatures() {
           Make daily teamwork easier with interactive video screens, shared staff feeds, and smart AI notes
         </p>
 
-        {/* Features Grid */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
 
           {/* Card 1: Digital Signage */}
@@ -22,11 +16,7 @@ export default function WorkspaceFeatures() {
             imageSrc="/revamp/zoom/first.png" // Update with your image asset path
             altText="Digital Signage Interface"
             title="Digital Signage"
-            description={
-              <>
-                Turn empty office screens into dynamic communication displays to share real-time company updates, live webinars, and custom branding messages easily.
-              </>
-            }
+            description="Turn empty office screens into dynamic communication displays to share real-time company updates, live webinars, and custom branding messages easily."
           />
 
           {/* Card 2: WorkVivo */}
@@ -53,14 +43,12 @@ export default function WorkspaceFeatures() {
               </>
             }
           />
-
         </div>
       </div>
     </section>
   );
 }
 
-// Reusable Feature Card Component
 function FeatureCard({ imageSrc, altText, title, description }) {
   return (
     <div className="flex flex-col items-center sm:max-w-sm mx-auto md:max-w-none text-center">
@@ -73,16 +61,8 @@ function FeatureCard({ imageSrc, altText, title, description }) {
           className="w-full h-full object-contain object-center rounded-xl"
         />
       </div>
-
-      {/* Title */}
-      <h3 className="text-2xl font-semibold text-slate-800 mb-3">
-        {title}
-      </h3>
-
-      {/* Description paragraph */}
-      <p className="text-lg text-slate-500 leading-relaxed  sm:max-w-sm">
-        {description}
-      </p>
+      <h3 className="text-2xl font-semibold text-slate-800 mb-3">{title}</h3>
+      <p className="text-lg text-slate-500 leading-relaxed sm:max-w-sm">{description}</p>
     </div>
   );
 }

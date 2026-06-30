@@ -1,6 +1,5 @@
 "use client";
 
-import React from "react";
 
 import rpData from "./rpData.json";
 import Link from "next/link";

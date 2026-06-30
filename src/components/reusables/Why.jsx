@@ -18,12 +18,13 @@ const Why = ({
   return (
     <div className={`container  sm:p-8 lg:p-10 mb-12 md:mb-1  ${containerClass}`}>
 
-      <div className="relative w-full  py-8 rounded-3xl sm:min-h-75 md:min-h-112.5 lg:min-h-100 2xl:min-h-105 py-7 md:py-10 lg:py-12 overflow-hidden px-4 content-start sm:content-center bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] sm:bg-transparent ">
+      <div className="relative w-full  py-8 rounded-3xl sm:min-h-75 md:min-h-112.5 lg:min-h-100 2xl:min-h-105 md:py-10 lg:py-12 overflow-hidden px-4 content-start sm:content-center bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] sm:bg-transparent ">
         <Image
           src={ImageData.home.why}
-          alt="Home banner background"
+          alt=""
+          aria-hidden="true"
           fill
-          priority={95}
+          loading="lazy"
           className="object-cover object-center sm:block hidden rounded-2xl"
         />
 

@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect, useRef } from "react";
+import { useState, useEffect, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -103,9 +103,9 @@ export default function MicrosoftCarousel() {
 
   return (
     <section className="w-full py-4 lg:pt-5 lg:pb-20 sm:px-4 overflow-x-hidden overflow-y-visible flex flex-col items-center justify-between relative" id="microsoft-services">
-      <div className="absolute inset-0 bg-linear-to-b from-white"></div>
+      <div className="absolute inset-0 "></div>
       {/* Top Section Copy */}
-      <div className="flex flex-col items-center justify-center text-center space-y-4 z-10">
+      <div className="flex flex-col items-center justify-center text-center space-y-4 z-10 mb-16">
         <span className="bg-[#0067FF24] text-[#141414] text-sm font-medium px-4 py-1.5 rounded-full tracking-wide">
           Our Services
         </span>

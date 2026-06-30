@@ -1,6 +1,6 @@
 "use client"
 import Image from 'next/image';
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 
 export default function GoogleWorkspaceFeatures() {
     // State to track the currently active feature

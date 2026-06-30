@@ -3,7 +3,6 @@
 import HoverButton from '@/components/ui/HoverButton';
 import { CheckIcon } from '@/icons/CheckIcon';
 import Image from 'next/image';
-import React from 'react';
 
 // 1. Extracted JSON feature data localized above the component
 const featureData = {
