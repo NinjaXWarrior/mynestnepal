@@ -30,11 +30,9 @@ const logos = [
     alt: "DHI happier logo",
     className: "py-4 lg:py-8",
   },
-
 ];
 
-
-const TrustedBy = ({ bgColor = "", showBorder=true }) => {
+const TrustedBy = ({ bgColor = "", showBorder = true }) => {
   const [emblaRef] = useEmblaCarousel({ loop: true }, [
     AutoScroll({ speed: 1, stopOnInteraction: false, stopOnMouseEnter: true }),
   ]);
@@ -44,7 +42,9 @@ const TrustedBy = ({ bgColor = "", showBorder=true }) => {
   return (
     <section className={`${bgColor}`}>
       <div className=" p-2 lg:p-4 pt-4 container">
-      {showBorder && <div className="h-0.5 w-full mb-3 lg:mb-0 bg-linear-to-r from-gray-50/50 via-gray-200 to-gray-50/50"/>}
+        {showBorder && (
+          <div className="h-0.5 w-full mb-3 lg:mb-0 bg-linear-to-r from-gray-50/50 via-gray-200 to-gray-50/50" />
+        )}
         <div className=" flex justify-center">
           <div className="w-full lg:divide-x-2 divide-[#36415331] flex flex-col lg:flex-row items-center">
             <div
@@ -52,8 +52,7 @@ const TrustedBy = ({ bgColor = "", showBorder=true }) => {
                 " lg:max-w-52 text-center lg:text-left lg:mr-5 xl:pr-4 font-medium text-[18px] 2xl:text-xl text-black w-full leading-[120%] "
               }
             >
-             Brands that we have helped
-
+              Trusted by Leading Brands
             </div>
             {/* mobile */}
             <div className="lg:hidden  overflow-hidden" ref={emblaRef}>
@@ -63,7 +62,9 @@ const TrustedBy = ({ bgColor = "", showBorder=true }) => {
                     className={`${index < 2 ? "flex-[0_0_20%] sm:flex-[0_0_40%] md:flex-[0_0_30%]" : "flex-[0_0_40%] md:flex-[0_0_20%]"} min-w-0 px-2 sm:px-4`}
                     key={`${src}-${index}`}
                   >
-                    <div className={`relative flex items-center justify-center ${index < 2 ? "h-20" : "h-15"}`}>
+                    <div
+                      className={`relative flex items-center justify-center ${index < 2 ? "h-20" : "h-15"}`}
+                    >
                       <Image
                         width={200}
                         height={100}
@@ -74,7 +75,11 @@ const TrustedBy = ({ bgColor = "", showBorder=true }) => {
                         aria-label={alt}
                         loading="lazy"
                         quality={55}
-                        sizes={index < 2 ? "(max-width: 1024px) 20vw, 10vw" : "(max-width: 1024px) 40vw, 10vw"}
+                        sizes={
+                          index < 2
+                            ? "(max-width: 1024px) 20vw, 10vw"
+                            : "(max-width: 1024px) 40vw, 10vw"
+                        }
                       />
                     </div>
                   </div>
@@ -106,7 +111,9 @@ const TrustedBy = ({ bgColor = "", showBorder=true }) => {
             </div>
           </div>
         </div>
-         {showBorder && <div className="h-0.5 w-full bg-linear-to-r from-gray-50/50 via-gray-200 to-gray-50/50"/>}
+        {showBorder && (
+          <div className="h-0.5 w-full bg-linear-to-r from-gray-50/50 via-gray-200 to-gray-50/50" />
+        )}
       </div>
     </section>
   );

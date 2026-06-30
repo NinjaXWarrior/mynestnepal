@@ -9,44 +9,44 @@ gsap.registerPlugin(ScrollTrigger);
 // ------------------- Default Data -------------------
 const defaultFeatures = [
   {
-    title: "Free site Migration",
+    title: "Instant Server Deployment",
     description:
-      "Our expert team transfers your existing Python applications, databases, and files with zero downtime, handling everything so you will have peace of mind.",
+      "Our automated configuration system sets up, configures, and fully activates your virtual private server immediately after you complete your payment transaction.",
     imageSrc: "/revamp/home/cloudhosting.png",
     altText: "Free migration chat and confirmation interface layout",
   },
   {
-    title: "Local Payment Options",
+    title: "99.9% Reliable Uptime",
     description:
-      "Pay for your Python hosting in Nepali Rupees using eSewa, Khalti, Fonepay, or direct bank transfer. No international transaction fees, no hassle.",
+      "Experience consistent platform stability with our solid 99.9% network uptime guarantee that keeps your virtual private servers and critical business systems running.",
     imageSrc: "/revamp/home/cloudhosting.png",
     altText: "Local payment partner gateways like eSewa, fonepay, and khalti",
   },
   {
-    title: "14-Day Money Back Guarantee",
+    title: "High-Speed Network",
     description:
-      "If we cannot deliver a specific feature you need for your Python hosting, you can request a full refund within 14 days. Our primary focus is users satisfaction.",
+      "Enjoy our ultra-fast internet infrastructure architecture featuring a high-speed connection for fast application data transfers and minimal network lag.",
     imageSrc: "/revamp/home/cloudhosting.png",
     altText: "",
   },
   {
-    title: "On Demand Resource Scaling",
+    title: " Local Payment Support",
     description:
-      "Upgrade your RAM, CPU, and storage resources whenever your application grows, ensuring consistent speed and reliable performance.",
+      "Purchase cloud infrastructure using Nepalese Rupees easily via popular digital wallets like eSewa, Khalti, Fonepay, or direct corporate bank transfer.",
     imageSrc: "/revamp/home/cloudhosting.png",
     altText: "On demand resource scaling interface",
   },
   {
-    title: " Automated Daily Backups",
+    title: "Easy Resource Scalability",
     description:
-      "Keep your Python projects and databases protected with automatic daily backups that allow quick and easy restoration when needed.",
+      "Upgrade your RAM allocations, processing CPU cores, and NVMe cloud storage space instantly inside your client dashboard as your traffic expands.",
     imageSrc: "/revamp/home/cloudhosting.png",
     altText: "Automated daily backups interface",
   },
   {
-    title: " 24/7 Local Support",
+    title: "24/7 Local Assistance",
     description:
-      "Get assistance anytime from our experienced Nepal based support team through live chat, phone calls, and support tickets.",
+      "Receive reliable 24/7 help from skilled local experts via live telephone, chat, or support tickets to resolve technical issues fast and get professional advice.",
     imageSrc: "/revamp/home/cloudhosting.png",
     altText: "24/7 local support interface",
   },
@@ -63,13 +63,16 @@ const FeatureCard = memo(function FeatureCard({
   return (
     <div
       className={`flex flex-col group rounded-2xl bg-white ${
-        !isGridView ? "shrink-0 w-[85vw] md:w-[55vw] lg:w-[38vw] snap-center" : ""
+        !isGridView
+          ? "shrink-0 w-[85vw] md:w-[55vw] lg:w-[38vw] snap-center"
+          : ""
       } ${cardClassName ?? ""}`}
     >
       {/* Image container */}
       <div
         className={`h-60 flex items-center justify-center overflow-hidden relative transition-transform duration-300  ${
-          imageWrapperClassName ?? ""}`}
+          imageWrapperClassName ?? ""
+        }`}
       >
         <div className="relative w-full h-full">
           <Image
@@ -99,7 +102,7 @@ const FeatureCard = memo(function FeatureCard({
 export default function TailoredSolutions({
   // Data props
   features = defaultFeatures,
-  heading = "Why Choose Nest Nepal for Python Hosting?",
+  heading = "Why Choose Nest Nepal for Nepal-Based VPS Hosting?",
   subheading = "Trusted by 20,000+ customers and powering 25,000+ websites, we drive business growth with reliable hosting, email, and security solutions.",
 
   // Layout & style overrides
@@ -119,10 +122,9 @@ export default function TailoredSolutions({
   const tailorParentRef = useRef(null);
   const gsapContextRef = useRef(null);
 
-
   // GSAP scale animation – only when NOT in grid view & on desktop
   useEffect(() => {
-    const shouldAnimate = window.innerWidth > 1000 ;
+    const shouldAnimate = window.innerWidth > 1000;
     if (!shouldAnimate || !tailorParentRef.current) return;
 
     const ctx = gsap.context(() => {
@@ -139,7 +141,7 @@ export default function TailoredSolutions({
             end: "top 5%",
             scrub: 1,
           },
-        }
+        },
       );
     }, tailorParentRef);
 
@@ -181,7 +183,6 @@ export default function TailoredSolutions({
           <p className="text-white md:text-xl max-w-2xl leading-relaxed mb-6">
             {subheading}
           </p>
-
         </div>
 
         {/* Cards Container */}

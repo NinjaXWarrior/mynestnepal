@@ -9,53 +9,60 @@ gsap.registerPlugin(ScrollTrigger);
 // ------------------- Default Data -------------------
 const defaultFeatures = [
   {
-    title: "Free Migration",
+    title: "Instant Server Deployment",
     description:
-      "Polish your brand, protect your inbox, and grow your business with tools that keep you in the driver’s seat.",
-    imageSrc: "https://res.cloudinary.com/dltfmxs9j/image/upload/v1782462483/migration_ouxn9e.webp",
+      "Upon completion of your payment transaction, our automated configuration system will set up, configure, and fully activate your international virtual private server.",
+    imageSrc:
+      "https://res.cloudinary.com/dltfmxs9j/image/upload/v1782462483/migration_ouxn9e.webp",
     altText: "Free migration chat and confirmation interface layout",
     imageClassName: "w-[380px] h-[220px] object-contain drop-shadow-2xl",
   },
   {
-    title: "Elastic Scalability on Demand",
+    title: "High-Speed Network",
     description:
-      "LPolish your brand, protect your inbox, and grow your business with tools that keep you in the driver’s seat.",
-    imageSrc: "https://res.cloudinary.com/dltfmxs9j/image/upload/v1782462484/secure_dtxdht.webp",
+      "Experience our ultra-fast internet infrastructure architecture, which provides a high-speed connection that enables fast data transfers and minimal global network lag.",
+    imageSrc:
+      "https://res.cloudinary.com/dltfmxs9j/image/upload/v1782462484/secure_dtxdht.webp",
     altText: "Server rack with speed and uptime indicators",
     imageClassName: " h-full w-full object-left object-cover",
   },
   {
-    title: "Local Payment",
+    title: "Local Payment Options",
     description:
-      "Pay easily using eSewa, Khalti, Fonepay, or direct bank transfer in NPR without international payment barriers.",
+      "Pay for your enterprise global hosting in Nepalese Rupees easily using popular digital wallets like eSewa, Khalti, Fonepay, or direct local corporate bank transfers.",
     imageSrc: "/revamp/home/tailored/payments.webp",
     altText: "Local payment partner gateways like eSewa, fonepay, and khalti",
     imageClassName: "w-[350px]  h-[170px] object-contain",
-    imageText:"Payment Methods"
+    imageText: "Payment Methods",
   },
   {
-    title: "Automated Daily Backups",
+    title: "99.9% Reliable Uptime",
     description:
-      "LPolish your brand, protect your inbox, and grow your business with tools that keep you in the driver’s seat.",
-    imageSrc: "https://res.cloudinary.com/dltfmxs9j/image/upload/v1782462483/backups_y83cby.webp",
+      "Get the advantage of our 99.9% network uptime guarantee, ensuring that your virtual private servers and major business systems operate continuously without interruptions.",
+    imageSrc:
+      "https://res.cloudinary.com/dltfmxs9j/image/upload/v1782462483/backups_y83cby.webp",
     altText: "Free migration chat and confirmation interface layout",
-    imageClassName: "object-contain object-top w-[340px] mx-8 mb-4 drop-shadow-2xl",
+    imageClassName:
+      "object-contain object-top w-[340px] mx-8 mb-4 drop-shadow-2xl",
   },
   {
-    title: "14 Day Money-back Guarantee",
+    title: "On-Demand Resource Scaling",
     description:
-      "Polish your brand, protect your inbox, and grow your business with tools that keep you in the driver’s seat.",
-    imageSrc: "https://res.cloudinary.com/dltfmxs9j/image/upload/v1782462484/moeyback_i6fz1j.webp",
+      "Instantly scale your server RAM allocations, processing cores, and NVMe SSD storage space directly inside your dashboard to handle sudden enterprise user traffic spikes.",
+    imageSrc:
+      "https://res.cloudinary.com/dltfmxs9j/image/upload/v1782462484/moeyback_i6fz1j.webp",
     altText: "Server rack with speed and uptime indicators",
-    imageClassName: "object-contain w-[280px] -translate-y-12 drop-shadow-2xl  ",
+    imageClassName:
+      "object-contain w-[280px] -translate-y-12 drop-shadow-2xl  ",
   },
   {
-    title: "24/7 Technical Assistance",
+    title: "24/7 Local Support",
     description:
-      "Polish your brand, protect your inbox, and grow your business with tools that keep you in the driver’s seat.",
+      "Receive reliable 24/7 help from qualified local hosting experts via live chat, telephone, or support tickets to resolve technical issues fast and to get professional advice.",
     imageSrc: "/revamp/contact/livechat.webp",
     altText: "Local payment partner gateways like eSewa, fonepay, and khalti",
-    imageClassName: "object-contain w-[95%] object-left object-cover rounded-lg  overflow-hidden m-2",
+    imageClassName:
+      "object-contain w-[95%] object-left object-cover rounded-lg  overflow-hidden m-2",
   },
 ];
 
@@ -69,11 +76,13 @@ const FeatureCard = memo(function FeatureCard({
 }) {
   return (
     <div
-      className={`flex flex-col group  rounded-2xl overflow-hidden bg-white ${!isGridView ? "shrink-0 w-[85vw] md:w-[55vw] lg:w-[38vw] snap-center" : ""
-        } ${cardClassName ?? ""}`}
+      className={`flex flex-col group  rounded-2xl overflow-hidden bg-white ${
+        !isGridView
+          ? "shrink-0 w-[85vw] md:w-[55vw] lg:w-[38vw] snap-center"
+          : ""
+      } ${cardClassName ?? ""}`}
     >
       {/* Image container */}
-
 
       {/* Text content */}
       <div className=" p-6 xl:p-8 text-black ">
@@ -88,18 +97,22 @@ const FeatureCard = memo(function FeatureCard({
       <div
         className={`h-60  flex flex-col  items-center    overflow- relative   ${imageWrapperClassName ?? ""}`}
       >
-        {feature.imageText && (<p className="text-black text-xl font-medium text-left w-full px-6 xl:px-8">{feature.imageText}</p>)}
-          <Image
-            src={feature.imageSrc}
-            alt={feature.altText}
-            title={feature.altText}
-            aria-label={feature.altText}
-            height={360}
-            width={360}
-            loading="lazy"
-            className={` ${imageClassName ?? ""} b`}
-            sizes="(max-width: 768px) 85vw, (max-width: 1200px) 55vw, 380px"
-          />
+        {feature.imageText && (
+          <p className="text-black text-xl font-medium text-left w-full px-6 xl:px-8">
+            {feature.imageText}
+          </p>
+        )}
+        <Image
+          src={feature.imageSrc}
+          alt={feature.altText}
+          title={feature.altText}
+          aria-label={feature.altText}
+          height={360}
+          width={360}
+          loading="lazy"
+          className={` ${imageClassName ?? ""} b`}
+          sizes="(max-width: 768px) 85vw, (max-width: 1200px) 55vw, 380px"
+        />
       </div>
     </div>
   );
@@ -109,7 +122,7 @@ const FeatureCard = memo(function FeatureCard({
 export default function TailoredSolutions({
   // Data props
   features = defaultFeatures,
-  heading = "Why Choose Nest Nepal for Python Hosting?",
+  heading = " Why Choose Nest Nepal for International VPS Hosting?",
   subheading = "Trusted by 20,000+ customers and powering 25,000+ websites, we drive business growth with reliable hosting, email, and security solutions.",
 
   // Layout & style overrides
@@ -118,12 +131,10 @@ export default function TailoredSolutions({
   cardClassName = "",
   imageWrapperClassName = "",
   imageClassName = "",
-
 }) {
   const [isGridView, setIsGridView] = useState(true); // default to grid
   const tailorParentRef = useRef(null);
   const gsapContextRef = useRef(null);
-
 
   // GSAP scale animation – only when NOT in grid view & on desktop
   useEffect(() => {
@@ -144,7 +155,7 @@ export default function TailoredSolutions({
             end: "top top",
             scrub: 0.8,
           },
-        }
+        },
       );
     }, tailorParentRef);
 
@@ -171,11 +182,10 @@ export default function TailoredSolutions({
 
   return (
     <section
-            ref={tailorParentRef}
+      ref={tailorParentRef}
       className={`max-w-screen overflow-hidden mt-6 h-full min-h-screen ${sectionClassName}`}
     >
       <div
-
         className="relative  overflow-hidden mx-auto bg-[linear-gradient(116deg,#1A326D_28.88%,#045DC3_98.12%)] text-white py-20 px-4 sm:px-6 lg:px-8 flex flex-col items-center justify-center"
         style={{ zIndex: 10, isolation: "isolate" }}
       >
@@ -187,15 +197,15 @@ export default function TailoredSolutions({
           <p className="text-white md:text-xl max-w-2xl leading-relaxed mb-6">
             {subheading}
           </p>
-
         </div>
 
         {/* Cards Container */}
         <div
-          className={`w-full mt-4 container px-0! lg:px-4! mx-auto ${isGridView
+          className={`w-full mt-4 container px-0! lg:px-4! mx-auto ${
+            isGridView
               ? `grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 ${gridClassName}`
               : "flex overflow-x-auto snap-x snap-mandatory gap-12 pb-4 scrollbar-hide"
-            }`}
+          }`}
         >
           {features.map((feature, index) => (
             <FeatureCard

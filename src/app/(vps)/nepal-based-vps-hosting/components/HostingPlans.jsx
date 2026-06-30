@@ -68,9 +68,9 @@ const VPS_PLANS = [
 function HostingPlans() {
   return (
     <ReusablePricing
-      title="Choose your Nepal VPS plan!"
-      titleHighlight="Nepal VPS"
-      subtitle="Tailored Plans to Elevate and Empower Every Aspect of Your Online Presence."
+      title="Choose Your Nepal-based VPS Hosting Plan"
+      titleHighlight="Nepal-based VPS"
+      subtitle="Select a scalable VPS server configuration tailored perfectly to your workload. "
       plans={VPS_PLANS}
       defaultBillingCycle="annually"
       featuredPlanSlug="np-3c-6g"

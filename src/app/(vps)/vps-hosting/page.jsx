@@ -14,30 +14,38 @@ import FeaturedApps from "@/components/ui/FeaturedApps";
 import InternationalVpsComparison from "./components/Comparison";
 import NextHero from "./components/NextHero";
 import TailoredSolutions from "@/components/home/NewTailoredSolutions";
-import HostingGrid from "@/app/(hosting)/web-hosting/components/GridSection";
+// import HostingGrid from "@/app/(hosting)/web-hosting/components/GridSection";
 import CoreFeautures from "./components/CoreFeautures";
+import VPSHostingGrid from "./components/InternationalVpsGrid";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
-  title: "Fast & Secure VPS Hosting Nepal | Global Cloud Servers | Nest Nepal",
-  keywords:
-    "vps hosting in nepal, vps in nepal, vps hosting, vps host nepal, buy vps in nepal, buy server in nepal, cloud server nepal, cloud nepal",
+  title: "International VPS Hosting | Global Infrastructure | Nepal",
+  keywords: "International VPS Hosting ",
   description:
-    "Host globally with Nest Nepal VPS. Access international & Nepal-based servers, Linux & Windows options, root access, uptime guarantee & 24/7 expert support.",
+    "Set up high-performance virtual private servers across global data center zones with full root access, unmetered bandwidth, and 24/7 local support.",
   alternates: {
     canonical: "vps-hosting/",
   },
 
   openGraph: {
-    title:
-      "Fast & Secure VPS Hosting Nepal | Global Cloud Servers | Nest Nepal",
+    title: "International VPS Hosting | Global Infrastructure | Nepal",
     description:
-      "Host globally with Nest Nepal VPS. Access international & Nepal-based servers, Linux & Windows options, root access, uptime guarantee & 24/7 expert support.",
+      "Set up high-performance virtual private servers across global data center zones with full root access, unmetered bandwidth, and 24/7 local support.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
     url: "vps-hosting/",
   },
+};
+
+const dataCenterContent = {
+  title:
+    " A Trusted, Authorized Infrastructure Partner for International Hosting",
+  paragraphs: [
+    "As a fully registered and regulated corporate business entity in Nepal, Nest Nepal provides completely transparent cloud services. We eliminate purchasing risks by delivering official VAT invoices and local business accountability.",
+    "Our globally managed server network operates under strict data security protocols, ensuring maximum application protection. Partnering with us grants your business top-tier cloud architecture backed by legally binding local service contracts.",
+  ],
 };
 
 export default async function page() {
@@ -52,13 +60,22 @@ export default async function page() {
       <HostingPlans />
       <CoreFeautures />
       <InternationalVpsComparison />
-      <TailoredSolutions/>
-      <DataCenter />
-      <HostingGrid />
-      <PeoplesChoice showStats={true} trustedText="white" padding="py-18 mb-12 bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] " textClassName={"text-white!"} bgImage="radial-gradient(186.47% 128.92% at 50% 50%, #0953A8 0%, #042142 100%)" />
+      <TailoredSolutions />
+      <DataCenter
+        sectionTitle={dataCenterContent.title}
+        sectionParagraphs={dataCenterContent.paragraphs}
+      />
+      {/* <HostingGrid /> */}
+      <VPSHostingGrid />
+      <PeoplesChoice
+        showStats={true}
+        trustedText="white"
+        padding="py-18 mb-12 bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] "
+        textClassName={"text-white!"}
+        bgImage="radial-gradient(186.47% 128.92% at 50% 50%, #0953A8 0%, #042142 100%)"
+      />
       <Why />
       <FAQS />
-
     </>
   );
 }

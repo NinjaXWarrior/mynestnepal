@@ -1,24 +1,34 @@
 const menuItem = [
-	{
-		question: "What is VPS Hosting in Nepal",
-		answer:
-			"Virtual Private Server hosting, aka VPS hosting, is a website hosting environment that allows for resources such as RAM and CPU to be dedicated to your account. This is achieved by virtualising a Dedicated server and splitting the resources amongst the users on that server.",
-	},
-	{
-		question: "Is Nest Nepal reliable for VPS Hosting in Nepal ?",
-		answer:
-			"Right alongside awesome support and blazing fast server speeds is the need to have a web hosting provider that you can depend on. Depend on Nest Nepal Web Hosting! We’re the best VPS hosting provider! We understand that there’s nothing more frustrating than server downtime.",
-	},
-	{
-		question: "What is the difference between Shared vs VPS Hosting?",
-		answer:
-			"Users of Shared hosting all share the resources on the server their websites are on. There is no guarantee of RAM or CPU with Shared hosting. Shared hosting also does not provide full root access to the server, as opposed to a VPS hosting package where users are given full root access to perform commands and make configuration changes to their hosting environment.",
-	},
+  {
+    question: "Why choose Nest Nepal over foreign cloud hosting brands?",
+    answer:
+      "We deliver world-class global server networks combined with simple local payments, VAT invoices, and 24/7 local assistance in Nepal.",
+  },
+  {
+    question: "Where are these international data centers located?",
+    answer:
+      "Our servers are located in premium cloud facilities across major global tech hubs in America, Europe, and the Asia-Pacific.",
+  },
+  {
+    question: "How does global placement improve website speeds?",
+    answer:
+      "Placing your VPS near your foreign users significantly lowers network routing latency and delivers extremely fast page loading times.",
+  },
+  {
+    question: "Can I choose which global data center zone to use?",
+    answer:
+      "Yes, you can easily select your preferred international server location from our plant so match your exact target audience base.",
+  },
+  {
+    question: "Do these international plans provide full root access?",
+    answer:
+      "Yes, we grant you full root SSH access so your technical team can install custom operating systems, web panels, and software scripts.",
+  },
 ];
 import FAQ from "@/components/reusables/FAQ";
 
 function FAQS() {
-	return <FAQ menuItem={menuItem} />;
+  return <FAQ menuItem={menuItem} />;
 }
 
 export default FAQS;

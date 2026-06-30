@@ -22,40 +22,76 @@ const REGION_PLANS = {
     {
       slug: "vps-4c-8g-eu-us-amd",
       name: "4C / 8G",
-      motto: "Suitable for small web applications & blogs that have outgrown shared hosting.",
-      features: ["<b>4</b> vCPU", "<b>8 GB</b> RAM", "<b>160 GB</b> NVMe-SSD", ...AMD_BASE_FEATURES],
+      motto:
+        "Suitable for small web applications & blogs that have outgrown shared hosting.",
+      features: [
+        "<b>4</b> vCPU",
+        "<b>8 GB</b> RAM",
+        "<b>160 GB</b> NVMe-SSD",
+        ...AMD_BASE_FEATURES,
+      ],
     },
     {
       slug: "vps-8c-16g-eu-us-amd",
       name: "8C / 16G",
-      motto: "Scalable resources for growing traffic of small to mid-sized websites and SaaS.",
-      features: ["<b>8</b> vCPU", "<b>16 GB</b> RAM", "<b>240 GB</b> NVMe-SSD", ...AMD_BASE_FEATURES],
+      motto:
+        "Scalable resources for growing traffic of small to mid-sized websites and SaaS.",
+      features: [
+        "<b>8</b> vCPU",
+        "<b>16 GB</b> RAM",
+        "<b>240 GB</b> NVMe-SSD",
+        ...AMD_BASE_FEATURES,
+      ],
     },
     {
       slug: "vps-16c-32g-eu-us-amd",
       name: "16C / 32G",
-      motto: "Designed for advanced web applications and CRM software with fast loading speeds.",
-      features: ["<b>16</b> vCPU", "<b>32 GB</b> RAM", "<b>360 GB</b> NVMe-SSD", ...AMD_BASE_FEATURES],
+      motto:
+        "Designed for advanced web applications and CRM software with fast loading speeds.",
+      features: [
+        "<b>16</b> vCPU",
+        "<b>32 GB</b> RAM",
+        "<b>360 GB</b> NVMe-SSD",
+        ...AMD_BASE_FEATURES,
+      ],
     },
   ],
   "ap-amd": [
     {
       slug: "vps-4c-8g-ap-amd",
       name: "4C / 8G",
-      motto: "Suitable for small web applications & blogs that have outgrown shared hosting.",
-      features: ["<b>4</b> vCPU", "<b>8 GB</b> RAM", "<b>160 GB</b> NVMe-SSD", ...AMD_BASE_FEATURES],
+      motto:
+        "Suitable for small web applications & blogs that have outgrown shared hosting.",
+      features: [
+        "<b>4</b> vCPU",
+        "<b>8 GB</b> RAM",
+        "<b>160 GB</b> NVMe-SSD",
+        ...AMD_BASE_FEATURES,
+      ],
     },
     {
       slug: "vps-8c-16g-ap-amd",
       name: "8C / 16G",
-      motto: "Scalable resources for growing traffic of small to mid-sized websites and SaaS.",
-      features: ["<b>8</b> vCPU", "<b>16 GB</b> RAM", "<b>240 GB</b> NVMe-SSD", ...AMD_BASE_FEATURES],
+      motto:
+        "Scalable resources for growing traffic of small to mid-sized websites and SaaS.",
+      features: [
+        "<b>8</b> vCPU",
+        "<b>16 GB</b> RAM",
+        "<b>240 GB</b> NVMe-SSD",
+        ...AMD_BASE_FEATURES,
+      ],
     },
     {
       slug: "vps-16c-32g-ap-amd",
       name: "16C / 32G",
-      motto: "Designed for advanced web applications and CRM software with fast loading speeds.",
-      features: ["<b>16</b> vCPU", "<b>32 GB</b> RAM", "<b>360 GB</b> NVMe-SSD", ...AMD_BASE_FEATURES],
+      motto:
+        "Designed for advanced web applications and CRM software with fast loading speeds.",
+      features: [
+        "<b>16</b> vCPU",
+        "<b>32 GB</b> RAM",
+        "<b>360 GB</b> NVMe-SSD",
+        ...AMD_BASE_FEATURES,
+      ],
     },
   ],
 };
@@ -98,15 +134,18 @@ function HostingPlans() {
   return (
     <ReusablePricing
       key={selectedRegion}
-      title="Choose your International VPS plan!"
+      title="Choose Your International VPS Hosting Plan"
       titleHighlight="International VPS"
-      subtitle="Tailored Plans to Elevate and Empower Every Aspect of Your Online Presence."
+      subtitle="Select a globally deployed VPS plan designed perfectly for your international workloads."
       plans={REGION_PLANS[selectedRegion]}
       defaultBillingCycle="annually"
       featuredPlanSlug={REGION_FEATURED[selectedRegion]}
       containerClassName="bg-[#F8F9FA] xl:py-12"
       headerExtra={
-        <RegionTabs selectedRegion={selectedRegion} onSelect={setSelectedRegion} />
+        <RegionTabs
+          selectedRegion={selectedRegion}
+          onSelect={setSelectedRegion}
+        />
       }
       getBuyLink={(slug, cycle) =>
         `https://myaccount.nestwebhost.com/store/${REGION_STORE[selectedRegion]}/${slug}?billingcycle=${cycle}`

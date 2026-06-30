@@ -1,48 +1,36 @@
 const menuItem = [
-	{
-		question:
-			"What is Nepal Based VPS Hosting ? Is the VPS Present Physically in Nepal ?",
-		answer:
-			"Nepal Based VPS Hosting is one of our Most Selling VPS Hosting Plans where We have your Virtual Private Server directly provided From Our own Nepal based Datacenters & Architecture. Yes, The VPS is Physically present in Nepal at Kathmandu. This ensures that you have the highest speed possible and minimal latency for your Online Applications.",
-	},
-	{
-		question: "Do I get the Root Access for the VPS ?",
-		answer:
-			"Yes, We do Provide Root access for the Nepal based VPS, You’re free to Provision the Web App of your choice without any Permission Limitations. That’s What Nepal Based VPS Hosting is meant for.",
-	},
-	{
-		question: "How much is an Average Latency if Pinged ?",
-		answer:
-			"The Average Latency is Around 5-10ms if pinged even at peak hours.",
-	},
-	{
-		question:
-			"Can you Provide us any Example of Site Hosted at Nepal Based VPS?",
-		answer:
-			"Yes, Our Main Website “nestnepal.com” and Our Client Portal “myaccount.nestnepal.com” are hosted on Nepal Based VPS. This is done to ensure transparency among our clients, That’s how it works at Nest Nepal.",
-	},
-	{
-		question: "Do you Provide Control Panel along with the VPS ?",
-		answer:
-			"We do Provide Control Panel with the VPS and a facility of installing it too.",
-	},
-	{
-		question: "Can I Put cPanel on it and Resell it to Other Clients ?",
-		answer:
-			"We at Nest Nepal are transparent about any restrictions we have. Thus, We have no restriction regarding usage and consumption",
-	},
-	{
-		question:
-			"Can I add Additional Storage to the Nepal Based VPS Hosting ?",
-		answer:
-			"Yes, For a Very Minimal Amount, You can add Additional Storage of your requirements.",
-	},
+  {
+    question: "Where is the VPS server physically located?",
+    answer:
+      "Our VPS is hosted within local data centers in Thapathali to eliminate network latency and maximize response speeds for regional traffic.",
+  },
+  {
+    question: "How does the local network architecture prevent lag? ",
+    answer:
+      "Local network architecture uses high-capacity connections to local ISPs, which ensures fast application data transfers and minimal network routing lag.",
+  },
+  {
+    question: "Is there a bandwidth limit on your VPS hosting packages?",
+    answer:
+      "Yes, Nest Nepal provides generous bandwidth allocations up to 20 TB monthly to allow your high-traffic corporate applications to run smoothly.",
+  },
+  {
+    question: "Is the 20 TB bandwidth limit reset every month?",
+    answer:
+      "Yes, your high-capacity bandwidth pool resets automatically on your monthly billing cycle date, giving you sufficient space for heavy traffic.",
+  },
+  {
+    question:
+      "How does Nest Nepal protect my virtual server data from threats? ",
+    answer:
+      "Our established network operates under strict data security protocols and lets you configure custom firewall rules for max safety.",
+  },
 ];
 
 import FAQ from "@/components/reusables/FAQ";
 
 function FAQS() {
-	return <FAQ menuItem={menuItem} />;
+  return <FAQ menuItem={menuItem} />;
 }
 
 export default FAQS;

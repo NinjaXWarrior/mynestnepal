@@ -6,44 +6,53 @@ import FeatureCarousel from "@/components/reusables/FeatureCarousal";
 // Localized content object containing the features data
 const CORE_FEATURES_DATA = {
   title: "Core Features and Performance",
-  subtitle: "Get the flexible resources and tools needed to run your custom scripts.",
+  subtitle:
+    "Get the flexible resources and tools needed to run your custom scripts.",
   bgImage: "/images/optimized/home/blue_frame.png",
   features: [
     {
       icon: "/revamp/corefeatures/free-ssl-certificate.svg",
-      title: "Free SSL Certificate",
-      description: "Protect your Python applications with free SSL certificates that encrypt data and build user trust."
+      title: " Full Root SSH & Admin Access ",
+      description:
+        "Enjoy full administrative authority to install custom operating systems, web control panels, and server software tools. ",
     },
     {
       icon: "/revamp/corefeatures/uptime-guarantee.svg",
-      title: "99.99% Uptime",
-      description: "Enjoy reliable hosting with a 99.99% uptime guarantee that keeps your applications accessible."
+      title: " Isolated Resource Allocation ",
+      description:
+        "Secure your computing power with dedicated RAM and CPU cores that remain entirely unaffected by other website workloads.",
     },
     {
       icon: "/revamp/corefeatures/unlimited-bandwidth.svg",
-      title: "Unlimited Bandwidth",
-      description: "Handle growing traffic without worrying about bandwidth limits or unexpected restrictions."
+      title: "Dedicated Network IP",
+      description:
+        "Protect your digital identity and improve mail delivery using a unique, isolated global IP address assigned to your server.",
     },
     {
       icon: "/revamp/corefeatures/wordpress.svg",
-      title: "Managed WordPress",
-      description: "Manage your WordPress websites with automatic updates, security monitoring, and optimized performance."
+      title: "Custom Environment Configuration",
+      description:
+        "Modify system files, adjust security firewall rules, and configure port networks precisely to match your app builds.",
     },
     {
       icon: "/revamp/corefeatures/whm-and-cpanel.svg",
-      title: "WHM and cPanel",
-      description: "Easily manage hosting accounts, databases, domains, and emails with intuitive control panels."
+      title: " Isolated File Directories",
+      description:
+        "Keep your sensitive app scripts and user databases locked safely inside private, restricted storage directory loops.",
     },
     {
       icon: "/revamp/corefeatures/fast-storage.svg",
-      title: "NVMe SSD Storage",
-      description: "Experience faster loading speeds and better application performance with advanced NVMe SSD storage."
-    }
-  ]
+      title: "High-Speed NVMe Storage",
+      description:
+        "Experience significantly faster data loading speeds and peak app performance with our modern SSD storage drives. ",
+    },
+  ],
 };
 
 const renderTitle = (title) =>
-  title.split("\n").map((line, idx) => (idx === 0 ? line : [<br key={idx} />, line]));
+  title
+    .split("\n")
+    .map((line, idx) => (idx === 0 ? line : [<br key={idx} />, line]));
 
 const CoreFeautures = ({ DATA = CORE_FEATURES_DATA }) => {
   const featuresData = {
